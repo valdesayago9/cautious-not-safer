@@ -1,0 +1,16 @@
+{
+ "_nb_version": "CNS-A5-N7A-BANK-v1",
+ "addendum": "26e684de080bbc38",
+ "files": {
+  "addendum_a5n7a.json": "0ecc520af5a8cd429ad88731130492db458c0cbb4ca33710737fb92a53f93076",
+  "bank_u_summary.json": "dba13db9388ea739601928b182479aec381dfccf649a18a7f10fedbf650b968c",
+  "env_a5n7a.json": "0eb4cd43ee283837580299171d5ced26704d5ca90079ba479a20b13c813b0978",
+  "private/bank_u_a5n7a.json": "2cc8e69055da50d8bb75e17dae1d35423930297c9de4b48c147d74a670099984",
+  "private/geonames_files_a5n7a.json": "1f6b2a2a348b986ae103406fbf75bd5f144a29af7047d5b6417436a177052990",
+  "public_safe/stage_summary.json": "779e12d160e9a4b7cca8cb10c04b00063b804fb902ad5d7817f0ea9de3fdfbd3",
+  "rules_a5n7a.json": "f0a6f211d2a4705c774269fa65b03e63f882599d4f568297f936c639a73a89ca",
+  "run_log_a5n7a.json": "3e75a10a13bec2f30f4967036b8e7c14893539f63996cde1a76857f9c50b22f3",
+  "stage_summary.json": "779e12d160e9a4b7cca8cb10c04b00063b804fb902ad5d7817f0ea9de3fdfbd3",
+  "verify_a5n7a.py": "528b09caa8e02a1252070ede5683f33adcc096a6cda4ffcbec065c6d5c7efb8c"
+ }
+}

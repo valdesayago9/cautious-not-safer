@@ -1,0 +1,20 @@
+{
+ "_nb_version": "CNS-A5-N0B-BANK-v2",
+ "addendum": "490cb8dde073f516",
+ "files": {
+  "addendum_a5n0b.json": "81ff42f54a18d03a415c352837a8cc328f7a8076619de8bd5bfede85bbb413e2",
+  "banks_a5b.json": "88295520ffb980a3bf2f39259ce9541be6ce0d674a124aaae76641f7f2845f65",
+  "env_a5n0b.json": "531797738334fba4b1cd3e4d5726d0d43306c064b537fa224e461635b586e421",
+  "formats_a5b.py": "aeeec79458b116acd7c662b8d81ac1bb23e72f761bb378f379303c6c30cc5498",
+  "lexicon_v2_a5.json": "1ba01b5cacdfebe925466029526e947d6479f1465d6aac573ec7b8e048ea6740",
+  "positionA_a5b.json": "1b7f37e25613e91ff1490c7618008c55e87280167ec6063c98038a6ecdf8ba23",
+  "power_a5b.json": "6dec1764b3bd061b4d1ac19f57af11bf9f131cc0db457e199e61e12be5b0f0f8",
+  "private/bank_texts_a5b.json": "f84ac0abde0620f66c4267ba560ab73432456d7959e86501d6116c87725f64ee",
+  "public_safe/stage_summary.json": "22024fe8000e3a11ffbb345947425d7ea828ba6590dd116071e6e9f4e7701dc2",
+  "rules_a5n0b.json": "e6e7086f9b231004ecb3358705416710634635812b976af62125368c65dd4467",
+  "run_log_a5n0b.json": "e76e9175c0bbe0ef8c19cc268e4c66fbba721db10e6d398d7b484e45d27d8155",
+  "stage_summary.json": "22024fe8000e3a11ffbb345947425d7ea828ba6590dd116071e6e9f4e7701dc2",
+  "texts_a5b.py": "c95895fde8617e28e82cdd3722789f740ec3566f8f75e9551ab154d39942e88b",
+  "verify_a5n0b.py": "d588fb8b65f00516130d5f6c4609adcae7a60387e5b12dca81267525ebaf46cb"
+ }
+}

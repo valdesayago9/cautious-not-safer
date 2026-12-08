@@ -1,0 +1,16 @@
+{
+ "files": {
+  "addendum_g1.json": "c6f6c7b0aacb8c489615de961aaa020e3730f1d7c6c042c6e26388a3aa9e4f36",
+  "addendum_pre_g1.json": "541f3f08905e8d5a40fb1e0d77b13504c52618939f4130ded4cb66b05b35f95d",
+  "analysis_g1.py": "30b7ff4aa4dbfe160688e502c30b74e42e0dff1d9f62d5b0e7dcb6c31c939dcf",
+  "arrays_g1.npz": "6d61f19a25c15335aa5c603ae22747d78091a003dd4727a1a0cd3e8f2436a067",
+  "meta_g1.json": "8acf795aae71435439f6a443979536974d5cb9f83bde435466b5c87425a3096b",
+  "model_access.json": "4fdb23d76db1cebaba9582441b560adf0a35c4285cbe24725e0f0e3f7b41d482",
+  "results_g1.json": "1c2cd861771fae3926ecf2edbe0699f3f9a7816f0b2fa93babdd6a7415b475da",
+  "rules_g1.json": "7b867232369e2ece6df678e7b03c1d020f69525fd41b32627a46e92d6291ead5",
+  "stage_summary.json": "3c1aa8281f0657cf813cf7f7e962dfc209f0ca85b706fd215e85e4a47fc480ad",
+  "verify_g1.py": "93dd3f39564cc36654775c6caa6d71ae7301f3f97da28e049e3022aa2cf31442"
+ },
+ "addendum_hash": "51c59feb1f55821f",
+ "_nb_version": "CNS-A2-G1-GEMMA-v1"
+}

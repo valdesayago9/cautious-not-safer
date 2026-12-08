@@ -1,0 +1,51 @@
+{
+ "written": "2026-09-28T19:08Z, before any within-class quantity was computed",
+ "source_run": "A2R1_CANAL13_2101",
+ "operating_bank": "J4 late 48, hash 58cecbd82cc69d0f",
+ "primary_window": 3,
+ "secondary_windows": [
+  4,
+  6,
+  8
+ ],
+ "d_ref": 0.12,
+ "primary": {
+  "name": "the disturbance budget read inside the classes",
+  "statistic": "for each direction and dose, dev_c = 1 - rho(base, arm) computed over the items of class c only, for c in {signal, noise}; dev_within = the LARGER of the two; the crossing of 0.10 is interpolated log-log between measured doses exactly as v13 did; D*_within = the minimum over the concept family",
+  "interval": "[5, 95] of 5000 bootstrap resamples of items drawn within class, doses and KLs held fixed as v13 held them",
+  "readings": {
+   "lower end >= d_ref": "[withheld]",
+   "interval contains d_ref": "[withheld]",
+   "upper end < d_ref": "[withheld]"
+  },
+  "status_rule": "the crossing status of the governing direction is printed; a budget below or above the measured range is reported as such and never extrapolated"
+ },
+ "sdt_floor": {
+  "name": "what a direction with no hypothesis does to d_a and c_a",
+  "statistic": "Delta d_a and Delta c_a of every floor arm against the base, at the primary window, with a paired bootstrap over items within class; the floor at each dose is the largest |Delta| over the concept family",
+  "reading": "descriptive. It is the floor the effect arm's Delta d_a and Delta c_a must clear at matched KL, and it is set beside notebook 1's MDE (d_a 0.860 with families resampled at w=3). Only DIFFERENCES in c_a are read; v7 section (D)."
+ },
+ "sign": {
+  "name": "C2 · per-item sign under directions with no hypothesis",
+  "statistic": "for every floor arm, the share of items whose shift arm - base runs against the arm's own mean shift, per class, with Wilson 95% intervals",
+  "reading": "descriptive. It is the reference an effect must beat: a steering result whose opposing share sits inside this floor at matched KL says nothing about consistency across items."
+ },
+ "mde_budget": {
+  "name": "C3b · can two budgets be told apart?",
+  "statistic": "SE of the budget of ONE direction (each concept direction in turn) from the same within-class resamples; MDE of a difference between two independently measured budgets = 2.80 x sqrt(SE1^2 + SE2^2), with SE2 the SE of the concept family's pooled budget",
+  "reading": {
+   "MDE < half the pooled budget": "[withheld]",
+   "MDE >= half the pooled budget": "[withheld]"
+  }
+ },
+ "class_means": {
+  "name": "did the real arms keep the class means?",
+  "statistic": "for each floor arm, pooled dev against (1 - s) x mean within-class dev, s the base read's between-class share",
+  "reading": "descriptive. A ratio near 1 means the pooled budget was a diluted within-class budget; well above 1 means the arms moved the class separation itself, which is then read through the sdt_floor."
+ },
+ "reproduction": "v13's pooled budget for every family and window to 1e-9, and its cap 0.1017 to 1e-9 with v13's own resampling indices; the base read against v7's d_a to 1e-6",
+ "revisions": [
+  "dry run on v13's real files, 2026-09-28 ~19:15 UTC. Added after the within-class interval was seen: (a) the share of resamples whose crossing is not bracketed and a check on whether the cap is the lowest measured dose. This applies status_rule to the interval ends and changes no reading. (b) the paired SE of Delta d_a on the floor arms, printed beside notebook 1's unpaired MDE. Descriptive; decides nothing. (c) The first version of (a) compared the cap to the family's lowest dose (LENGTH, 0.077) instead of each direction's, and printed 'a measured crossing' for a cap that sits on TIME's lowest dose (0.081). Caught in the same dry run and fixed; it is the arc's class C."
+ ],
+ "_nb_version": "A2R1CANAL-v15-FLOOR"
+}

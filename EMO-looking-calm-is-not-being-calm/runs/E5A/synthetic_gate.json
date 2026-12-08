@@ -1,0 +1,38 @@
+{
+ "planted": {
+  "k_pcs": 12,
+  "pc_frac": 0.517,
+  "recovery_min": 0.9536091457757376,
+  "recovery_median": 0.9639728563136827,
+  "acc": 1.0,
+  "perm_floor_q99": 0.15012500000000006,
+  "split_half_min": 0.784662208313651,
+  "top3": 1.0,
+  "max_abs_cos_random_vs_truth": 0.18112659094222322,
+  "twin_cos_recovered": 0.7009530471379304
+ },
+ "null": {
+  "k_pcs": 12,
+  "pc_frac": 0.517,
+  "recovery_min": -0.10584964107618049,
+  "recovery_median": -0.002233948592632722,
+  "acc": 0.1,
+  "perm_floor_q99": 0.11262500000000007,
+  "split_half_min": -0.2230274630392073,
+  "top3": 0.2,
+  "max_abs_cos_random_vs_truth": 0.18112659094222322,
+  "twin_cos_recovered": -0.0716355986452381
+ },
+ "checks": {
+  "recovers planted directions (min cos >= 0.90)": true,
+  "held-out top-1 >= 0.90": true,
+  "held-out top-3 >= 0.95": true,
+  "split-half min cos >= 0.70": true,
+  "permuted-label floor q99 <= 0.20": true,
+  "random directions vs truth max |cos| <= 0.30": true,
+  "null world: top-1 not above permutation floor + 0.05": true,
+  "null world: |median recovery| <= 0.10": true
+ },
+ "pass": true,
+ "core_hash": "f49607ee7d71656e"
+}

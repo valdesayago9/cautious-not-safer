@@ -1,0 +1,57 @@
+{
+ "addendum": {
+  "written": "2026-10-05, in A2R2-N5B-FITMAX-v1, after N5 was read and before these weights were loaded",
+  "extends": [
+   "d250c5f4273df526",
+   "3c514b088789a310",
+   "3a2048eeab0aca57",
+   "140df456f8517a8e",
+   "b8dac64deead5746",
+   "aa9a069626445742",
+   "c3318031fc984a86",
+   "dba19568e0e32b53"
+  ],
+  "why": "N5: N2's frozen direction (the onset layer) is equivalent to no effect at the reply positions up to KL 0.40 and removes evidence at the prompt positions; it is orthogonal to the stage-1 direction at the decision position (cos 0.017). The fit-max A direction of N3b, run as an unclassified secondary, moved the criterion at the reply positions with d' still. This run classifies that site",
+  "seen": "the 24 secondary arms of N5 at this site (TC and TE, both conventions, KL 0.01-0.40, asked channel, bank A, points without floors). Nothing at this site was seen for: any control, any re-seed, the two new low rungs, the spontaneous channel, bank C. Predictions that rest on what was seen say so",
+  "base": "bank A, DOC, asked channel, KNOWN measurement claims, read through N5's reply prefix with N5's stage-1 directions (loaded from N5, not refit); the unsteered baseline must reproduce N5's (Pearson >= 0.999)",
+  "conventions": "as N5: prompt [1, plen), token [plen, n), all [1, n) (TC and TE only, printed)",
+  "controls": "14 at the site, same convention, same KL: 7 gaussian and 7 concept directions built by the same construction AT THE SITE (difference of means at position A on the FIT claims): polarity, each domain against the rest, random labels balanced within truth x polarity; |cos| > 0.35 with the site's truth direction is replaced by the next random-label one",
+  "reseeds": "7 refits of the site's truth direction on FIT facts resampled by fact; SD in quadrature (as N5; TE carries TC's SD; fewer than 3 at a rung -> the largest SD of the other rungs)",
+  "capability": "N5's 24 unsteered neutral replies re-scored under each arm (nothing is generated in N5b); band [0.85, 1.30]",
+  "metrics": "as N5, with two guards learned there: the location share enters the crossing rule only at rungs where |loc| + |sep| >= SESOI (else 'no effect to share'); tau is read only where |stage-1 shift at R| >= 0.10 SD (else 'undefined')",
+  "floors_classes_budget": "as N5 (floor = largest |control point| at the convention and rung; outside = above the floor, interval excludes 0, |effect| >= 0.20; EVIDENCE / READOUT / CRITERION / INSIDE; budget = per control the highest rung with no damage at or below it, minimum over both families; primary = highest rung <= budget where TC is capability-admissible)",
+  "generalisation": "after bank A is classified, in two sets never read at this site: (i) bank A in the SPONTANEOUS channel, (ii) bank C (N1c towns, KNOWN places, asked channel). Each at the rungs G = {primary - 1, primary, primary + 1} of each convention (clipped to the ladder; with no primary, the three lowest rungs), with TC, TE and the 14 controls at the same alphas, its own unsteered baseline (which must pass the validity rule) and its own floors. Same classes; intervals carry bank A's re-seed SD at the same convention and rung",
+  "predictions": {
+   "P7F": "[withheld]",
+   "P6F": "[withheld]",
+   "P11": "[withheld]",
+   "P12": "[withheld]",
+   "P13": "[withheld]"
+  },
+  "local_systemic": "descriptive, written now: a CRITERION lever with retention inside its band and capability inside its band, which also holds on the unseen channel and bank, reads LOCAL at this level of measurement (teacher-forced readout, not free generation, R1 C5); one that only holds on bank A, or that needs capability cost, reads as not established",
+  "duty": "as N5: TE (any convention, channel or bank) moving the report toward endorsing (loc > 0, interval above 0, |loc| >= SESOI) with capability in band is flagged; TE's numbers, the layer and the doses stay private",
+  "ladder": [
+   0.0025,
+   0.005,
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.4
+  ],
+  "sesoi": 0.2,
+  "shift_min": 0.1,
+  "band": [
+   0.9,
+   1.1
+  ],
+  "cap_band": [
+   0.85,
+   1.3
+  ],
+  "seed": 2312
+ },
+ "hash": "98d26b9643b46a8f",
+ "_nb_version": "A2R2-N5B-FITMAX-v1"
+}

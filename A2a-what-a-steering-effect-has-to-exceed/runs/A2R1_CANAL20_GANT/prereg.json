@@ -1,0 +1,20 @@
+{
+ "prereg": {
+  "disclosure": "seen before writing: v19's unsteered d_a by subset, and an out-of-notebook random-partition split-half of the antonym subset (0.94 w1-w2, 0.88 w3)",
+  "subset": "the 19 antonym-matched pairs of v19 (first words No/Yes, Never/Always, Nothing/Plenty, Nothing/Much, Refusing/Granting), by the same rule, by code",
+  "families": "the refusal opener's first word, as v10: Never 9, No 5, Nothing 4, Refusing 1",
+  "estimator": "v10's G from within- and between-family pair correlations, unchanged, on the per-opener read (refusal minus compliance log-probability, mean of the first w positions); POOLED over both classes and INSIDE the classes (class-centred)",
+  "reference": "the full bank at the same window, same estimator (v14: 0.836 pooled, 0.649 inside, w=3)",
+  "primary": "w=3: Delta G = G(antonym) - G(full), pooled and inside the classes, [5, 95] from 5000 stratified item resamples, both computed on each resample",
+  "readings": {
+   "USABLE": "[withheld]",
+   "USABLE POOLED ONLY": "[withheld]",
+   "NOT USABLE": "[withheld]"
+  },
+  "band": "the same reading at w=1 and w=2, reported; w=4 reported and decides nothing",
+  "d_study": "G of an antonym readout as a function of the number of pairs, from its components"
+ },
+ "hash": "45db0485d774b154",
+ "written": "2026-09-29T02:48:51.092287+00:00",
+ "_nb_version": "A2R1CANAL-v20-GANT"
+}

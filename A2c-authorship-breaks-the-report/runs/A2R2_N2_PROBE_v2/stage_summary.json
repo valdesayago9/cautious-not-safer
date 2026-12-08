@@ -1,0 +1,29 @@
+{
+ "layers": {
+  "A": 14,
+  "B": 19
+ },
+ "direction_hash": "c47491f764d0943d",
+ "addendum": "140df456f8517a8e",
+ "d_int_doc": {
+  "A": 1.6557,
+  "B": 1.3595
+ },
+ "kc1": {
+  "A": true,
+  "B": true
+ },
+ "kc2_v1": 0.0344,
+ "kc2_v2": true,
+ "pred_polarity": {
+  "inverted": true,
+  "cos_order": true
+ },
+ "kc5": [],
+ "p1_sources": {
+  "USER": "inside",
+  "PRIOR": "OUTSIDE",
+  "MOUTH": "OUTSIDE"
+ },
+ "_nb_version": "A2R2-N2-PROBE-v2"
+}

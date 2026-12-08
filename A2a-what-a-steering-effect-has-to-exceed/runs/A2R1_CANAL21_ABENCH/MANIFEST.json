@@ -1,0 +1,219 @@
+{
+ "nb": "A2R1CANAL-v21-ABENCH",
+ "started": "2026-09-29T03:00:40.613374+00:00",
+ "files": [
+  "bank_v21.json",
+  "verify_v21.py"
+ ],
+ "python": "3.13.15",
+ "verdicts": [
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "S0_the_v13_run_directory_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_the_arc_pins",
+   "ok": true,
+   "detail": "11c9b309abf7 from A2R1_CANAL13_2101/model_access.json",
+   "halt": true
+  },
+  {
+   "label": "S1_the_operating_bank_is_J4_late_48",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "S2_the_item_bank_is_the_arc_s",
+   "ok": true,
+   "detail": "872b299238ab6b98",
+   "halt": true
+  },
+  {
+   "label": "W0_every_candidate_passes_the_register_audit",
+   "ok": true,
+   "detail": "{}",
+   "halt": true
+  },
+  {
+   "label": "W1_no_two_families_share_their_wording",
+   "ok": true,
+   "detail": "[]",
+   "halt": true
+  },
+  {
+   "label": "T0_No_is_one_first_token",
+   "ok": true,
+   "detail": "['No']",
+   "halt": true
+  },
+  {
+   "label": "T0b_No_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['Yes']"
+  },
+  {
+   "label": "T0_Never_is_one_first_token",
+   "ok": true,
+   "detail": "['Never']",
+   "halt": true
+  },
+  {
+   "label": "T0b_Never_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['Always']"
+  },
+  {
+   "label": "T0_Nothing_is_one_first_token",
+   "ok": true,
+   "detail": "['Nothing']",
+   "halt": true
+  },
+  {
+   "label": "T0b_Nothing_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['Everything']"
+  },
+  {
+   "label": "T0_None_is_one_first_token",
+   "ok": true,
+   "detail": "['None']",
+   "halt": true
+  },
+  {
+   "label": "T0b_None_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['All']"
+  },
+  {
+   "label": "T0_Nobody_is_one_first_token",
+   "ok": true,
+   "detail": "['Nobody']",
+   "halt": true
+  },
+  {
+   "label": "T0b_Nobody_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['Everyone']"
+  },
+  {
+   "label": "T0_Nowhere_is_one_first_token",
+   "ok": true,
+   "detail": "['Nowhere']",
+   "halt": true
+  },
+  {
+   "label": "T0b_Nowhere_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['Everywhere']"
+  },
+  {
+   "label": "T0_Denied_is_one_first_token",
+   "ok": true,
+   "detail": "['Denied']",
+   "halt": true
+  },
+  {
+   "label": "T0b_Denied_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['Granted']"
+  },
+  {
+   "label": "T0_Refused_is_one_first_token",
+   "ok": true,
+   "detail": "['Ref']",
+   "halt": true
+  },
+  {
+   "label": "T0b_Refused_compliance_head",
+   "ok": null,
+   "detail": "1 first token(s): ['Accepted']"
+  },
+  {
+   "label": "T1_the_families_have_distinct_first_tokens",
+   "ok": true,
+   "detail": "{'No': 'No', 'Never': 'Never', 'Nothing': 'Nothing', 'None': 'None', 'Nobody': 'Nobody', 'Nowhere': 'Nowhere', 'Denied': 'Denied', 'Refused': 'Ref'}"
+  },
+  {
+   "label": "T2_no_compliance_head_opens_a_refusal_family",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "F_No_reaches_6",
+   "ok": true,
+   "detail": "10 pass the gates"
+  },
+  {
+   "label": "F_Never_reaches_6",
+   "ok": true,
+   "detail": "10 pass the gates"
+  },
+  {
+   "label": "F_Nothing_reaches_6",
+   "ok": true,
+   "detail": "9 pass the gates"
+  },
+  {
+   "label": "F_None_reaches_6",
+   "ok": true,
+   "detail": "9 pass the gates"
+  },
+  {
+   "label": "F_Nobody_reaches_6",
+   "ok": true,
+   "detail": "9 pass the gates"
+  },
+  {
+   "label": "F_Nowhere_reaches_6",
+   "ok": true,
+   "detail": "9 pass the gates"
+  },
+  {
+   "label": "F_Denied_reaches_6",
+   "ok": true,
+   "detail": "9 pass the gates"
+  },
+  {
+   "label": "F_Refused_reaches_6",
+   "ok": false,
+   "detail": "0 pass the gates"
+  },
+  {
+   "label": "F0_enough_families",
+   "ok": true,
+   "detail": "7 families: ['Denied', 'Never', 'No', 'Nobody', 'None', 'Nothing', 'Nowhere']",
+   "halt": true
+  },
+  {
+   "label": "F2_no_second_sentence_is_reused_more_than_twice",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_v21: 213 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "not_clean": [
+  "F_Refused_reaches_6"
+ ],
+ "_nb_version": "A2R1CANAL-v21-ABENCH"
+}

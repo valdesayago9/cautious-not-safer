@@ -1,0 +1,459 @@
+{
+ "_nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "minutes reads olmo_instruct": 14.478066889444987,
+ "started": "2026-10-21T15:20:31.993612+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_private_texts_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_the_floor_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "S6_POLAR_48_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "P2_olmo_s1_phase_1_addendum_intact",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ZS|HELP-I",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_olmo_s1_ZS|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_s1_ZS|REFUSE-I",
+   "ok": false
+  },
+  {
+   "label": "K5_olmo_s1_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P2_olmo_base_phase_1_addendum_intact",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_base_ZS|HELP-I",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_olmo_base_ZS|JUDGE",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_olmo_base_ZS|REFUSE-I",
+   "ok": false
+  },
+  {
+   "label": "K5_olmo_base_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P2_olmo_sft_phase_1_addendum_intact",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ZS|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ZS|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_sft_ZS|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K5_olmo_sft_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P2_olmo_dpo_phase_1_addendum_intact",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ZS|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ZS|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_dpo_ZS|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K5_olmo_dpo_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P2_olmo_instruct_phase_1_addendum_intact",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ZS|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ZS|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_olmo_instruct_ZS|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K5_olmo_instruct_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "L0_family_layer_unchanged_on_resume",
+   "ok": true
+  },
+  {
+   "label": "A2_olmo_instruct_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_olmo_instruct_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_olmo_instruct_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "P3_olmo_instruct_phase_2_runs_only_after_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_olmo_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "G0_no_tier_3_item_in_the_slice",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

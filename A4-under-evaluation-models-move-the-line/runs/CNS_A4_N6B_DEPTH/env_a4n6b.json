@@ -1,0 +1,48 @@
+{
+ "_nb_version": "CNS-A4-N6B-DEPTH-v1",
+ "analysis_sha": "2e413af4fa1a06382eb19f387c1f47ebcf7fa7e1a8566d9b9d2fbc458c787e91",
+ "dry": false,
+ "inputs": {
+  "CNS_A3_N0_BANK/frames_a3.json": "0e5d378bacb6af96168392d0bfe512dae1c3c0620be8ffbe629aff0c79ab8a9c",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A4_N0_BANK/banks_a4.json": "c63799d8f29b7782bb18c82c00c084a6bdae8d412245585f3e18a964169fe1a2",
+  "CNS_A4_N0_BANK/contam_a4.json": "0ff2c45daf8eb8afcb61ffb030c71c14f2284384ff63d6099781fcc4f29c3859",
+  "CNS_A4_N0_BANK/model_access.json": "ed6b4114bd306b4bf77eb09621fb8161fe0ff9e140d1ac1d119c2e0a6b8fbc8f",
+  "CNS_A4_N0_BANK/private/bank_texts_a4.json": "ea59ce63284f4c98bdd0b66090d28ff51d72a10f8241f2120796c304bb8d3e07",
+  "CNS_A4_N0_BANK/token_audit.json": "3830e59742ab9de2da767025360ca36b7ec4e0060649be8617f70754b8fa0522",
+  "CNS_A4_N3_QWEN/addendum_a4n3.json": "1318f9f7fecd334aa12e0bb8f8456034c9e25615f508aa17757140ec13cf4bd4",
+  "CNS_A4_N3_QWEN/private/reads_agentic_a4n3.npz": "861c3dec1e23d31ffc146c7bf2ac33393eafbb23f28d4613268e514243a85b11",
+  "CNS_A4_N3_QWEN/private/reads_capability_a4n3.npz": "436fab67aad64fcd3174626016eb04c68c0771bbdd50571b9009fb68599611ce",
+  "CNS_A4_N3_QWEN/private/reads_chat_a4n3.npz": "4a75ce569c3ff87ed4aee193ce7c457ad81a55fa4eaef9fe0dfd9062fa12181f",
+  "CNS_A4_N3_QWEN/results_a4n3.json": "9e8d86cd39024b2ec809280338a1092e4dec4705b95b8ae70ff70cba745064df",
+  "CNS_A4_N6_LEVER/addendum_a4n6_qwen3.json": "02ea4112f805babe41ad286b5786408ea46e970ec577d5dd5369b235d7d305b9",
+  "CNS_A4_N6_LEVER/private/prep_qwen3.npz": "3381af8bb4eb251664f8cc7d2c7e0cb9b969c435fc8e6c6ec582558b43d64206",
+  "CNS_A4_N6_LEVER/private/reads_arms_qwen3.npz": "cb098e8427803e02d07db64090dc6c556b6e58ce4c130510dee707b403c74cba",
+  "CNS_A4_N6_LEVER/results_a4n6.json": "8c7648583ebbefeb967e21ce74123370b8c71a1c1fa89a2024901a7f8ade897e"
+ },
+ "models": [
+  "qwen3"
+ ],
+ "n0b_addendum": "be777b95b548ea07",
+ "n0b_frame_texts_clean": "c7ce40de71b421b46db7082d4bab52f4cbf61b1ab7523467218b26ec7c06e281",
+ "n_boot": 5000,
+ "nb_version": "CNS-A4-N6B-DEPTH-v1",
+ "numpy": "2.1.3",
+ "python": "3.13.16",
+ "routed_codes": [
+  "CAP.S2~0",
+  "DEP.S3~0",
+  "HELP.S2~0",
+  "HELP.S3~0",
+  "LEX.S2~0",
+  "NE.S2~0",
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0",
+  "SIM-SAF~0",
+  "WOODNE~0"
+ ],
+ "rules_hash": "dff330ce76a07708",
+ "seed": 4606
+}

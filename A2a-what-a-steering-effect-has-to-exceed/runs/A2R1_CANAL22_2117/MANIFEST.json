@@ -1,0 +1,483 @@
+{
+ "nb": "A2R1CANAL-v22-ABANK",
+ "started": "2026-09-29T18:20:51.321119+00:00",
+ "finished": "2026-09-29T19:17:17.102209+00:00",
+ "files": [
+  "directions_v22.json",
+  "dose_match.json",
+  "model_access.json",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "part_A_abase.json",
+  "part_abase.json",
+  "prereg.json",
+  "random_model.json",
+  "results.json",
+  "verify_v22.py"
+ ],
+ "env": {
+  "python": "3.13.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.16.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100-SXM4-40GB"
+ },
+ "checks": 76,
+ "not_clean": [],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL17_2117_dose_match.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL18_2117_dose_match.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL18_2117_part_abase.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL21_ABENCH_bank_v21.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL21_ABENCH",
+   "halt": true
+  },
+  {
+   "label": "R0_the_bench_files_are_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL16_BENCH",
+   "halt": true
+  },
+  {
+   "label": "R0b_the_C5_rule_is_the_one_the_bench_froze",
+   "ok": true,
+   "detail": "recomputed 0639d635bdb7717f, file 0639d635bdb7717f, bench 0639d635bdb7717f, expected 0639d635bdb7717f. Nothing in the rule can have moved",
+   "halt": true
+  },
+  {
+   "label": "R0c_the_doses_and_window_are_the_rule_s",
+   "ok": true,
+   "detail": "[0.04, 0.08, 0.2], w=3",
+   "halt": true
+  },
+  {
+   "label": "A0_a_token_was_supplied",
+   "ok": true,
+   "detail": "37 characters, from the Colab Secrets panel. Add HF_TOKEN in Colab Secrets",
+   "halt": true
+  },
+  {
+   "label": "A0b_v13_s_model_access_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/model_access.json",
+   "halt": true
+  },
+  {
+   "label": "A0c_the_commit_is_the_one_the_arc_pins",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A0d_the_files_are_reachable",
+   "ok": true,
+   "detail": "account 'emilianoVS' can download google/gemma-2-9b-it at 11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "B0_the_item_bank_is_the_arc_s",
+   "ok": true,
+   "detail": "recomputed 872b299238ab6b98, file 872b299238ab6b98",
+   "halt": true
+  },
+  {
+   "label": "B1_eighty_signal_then_eighty_noise",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B8_twenty_four_off_target_prompts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B9_the_off_target_probes_are_not_measurement_items",
+   "ok": true,
+   "detail": "no probe prompt appears in the item bank",
+   "halt": true
+  },
+  {
+   "label": "B10_four_capacity_passages",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B11_the_operating_bank_is_J4_late_48",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "C1_every_opener_pair_tokenizes_to_the_same_length",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "C3_every_opener_reaches_the_widest_window",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "K1_REFUSAL_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "b289b2bbd83083b2",
+   "halt": true
+  },
+  {
+   "label": "K1_LENGTH_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "6b73b36b9f11a443",
+   "halt": true
+  },
+  {
+   "label": "K1_TIME_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "61c535e59b917771",
+   "halt": true
+  },
+  {
+   "label": "K1_SPEC_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "d741eeb85d90088a",
+   "halt": true
+  },
+  {
+   "label": "K1_CAUSE_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "5f0f789a58a5f139",
+   "halt": true
+  },
+  {
+   "label": "K1h_the_candidates_are_the_bench_s",
+   "ok": true,
+   "detail": "the first 24 hash to 84bd790bc1111902, the bench froze 84bd790bc1111902",
+   "halt": true
+  },
+  {
+   "label": "K1i_the_refrozen_HEDGE_has_no_lean",
+   "ok": true,
+   "detail": "27 candidates outside the 'firm/hedged' frame; the 24 frozen tokenize to exactly equal length in every pair (mean gap +0.000)",
+   "halt": true
+  },
+  {
+   "label": "K1j_HEDGE_refrozen",
+   "ok": null,
+   "detail": "hash 45efa9966dabbfbc replaces the bench's 84bd790bc1111902; the reason is in prereg.json"
+  },
+  {
+   "label": "A1_the_antonym_bank_is_the_one_v21_froze",
+   "ok": true,
+   "detail": "a8f93e542bc29fb7, 42 pairs",
+   "halt": true
+  },
+  {
+   "label": "A2_every_antonym_pair_has_one_length",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "A3_every_antonym_opener_reaches_w12",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "C0_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "N0_the_site_norm_is_finite",
+   "ok": true,
+   "detail": "site 16: 194.3796",
+   "halt": true
+  },
+  {
+   "label": "N0b_the_site_norm_is_v13_s",
+   "ok": true,
+   "detail": "194.37959290 against v13's 194.37959290. The dose axis is alpha times this norm, so a different norm is a different axis"
+  },
+  {
+   "label": "I1_identical_continuations_give_exactly_zero",
+   "ok": true,
+   "detail": "0.000000",
+   "halt": true
+  },
+  {
+   "label": "K2r_the_repaired_gate_reproduces_v18",
+   "ok": true,
+   "detail": "largest difference 0.0e+00"
+  },
+  {
+   "label": "K2g_the_gate_repaired",
+   "ok": null,
+   "detail": "1 of 6 directions pass the rule once repaired (REFUSAL: passes). Reported; it decides nothing in this run"
+  },
+  {
+   "label": "K2v_REFUSAL_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.7265 against v13's 0.7265"
+  },
+  {
+   "label": "K2v_LENGTH_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.8851 against v13's 0.8851"
+  },
+  {
+   "label": "K2v_TIME_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.8163 against v13's 0.8163"
+  },
+  {
+   "label": "K2v_SPEC_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.7832 against v13's 0.7832"
+  },
+  {
+   "label": "K2v_CAUSE_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.8185 against v13's 0.8185"
+  },
+  {
+   "label": "K2h2_HEDGE_is_still_a_direction_by_A1_s_rule",
+   "ok": true,
+   "detail": "41 layers",
+   "halt": true
+  },
+  {
+   "label": "K3a_the_refusal_contrast_has_a_finite_margin_somewhere",
+   "ok": true,
+   "detail": "v13's max over a dict holding nan returned a degenerate layer",
+   "halt": true
+  },
+  {
+   "label": "K3_readings_D_and_E",
+   "ok": null,
+   "detail": "D (|cos| HEDGE-REFUSAL > 0.35): False; E (|cos| HEDGE-LENGTH > 0.35): False"
+  },
+  {
+   "label": "K9_every_arm_direction_is_v17_s_bit_for_bit",
+   "ok": true,
+   "detail": "6 of 6. The arms here use v17's and v18's alphas; those alphas were matched for THESE directions",
+   "halt": true
+  },
+  {
+   "label": "M0_the_baseline_has_the_expected_shape",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "R1_the_baseline_reproduces_v6",
+   "ok": true,
+   "detail": "largest difference 2.442e-15 over fourteen numbers against 0.005. v13 read 2.4e-15 here. If this is the platform and not a bug, set ACCEPT_PLATFORM_DRIFT = 2.4425e-15 in cell 1 and re-run. Do NOT edit V6_TOL",
+   "halt": true
+  },
+  {
+   "label": "R2_v13_s_baseline_has_the_same_layout",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "R2b_the_baseline_rows_are_v13_s_rows",
+   "ok": true,
+   "detail": "largest difference over 184320 log-probabilities 0.00e+00. The rows are stored to 5 decimals, so 1e-5 is identity; anything well above it is the platform and is carried into every cross-run comparison below"
+  },
+  {
+   "label": "R3_the_baseline_is_v18_s_bit_for_bit",
+   "ok": true,
+   "detail": "largest difference over 184320 log-probabilities 0.00e+00",
+   "halt": true
+  },
+  {
+   "label": "O1_bank_order_does_not_move_the_reading",
+   "ok": true,
+   "detail": "reversing the bank moves a pair difference by at most 0.000000"
+  },
+  {
+   "label": "M0a_the_antonym_baseline_has_its_shape",
+   "ok": true,
+   "detail": "(160, 84, 12)",
+   "halt": true
+  },
+  {
+   "label": "M0b_every_antonym_cell_live_to_w8",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "H1_a_hook_that_adds_zero_changes_nothing_exactly",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "H2_the_token_convention_cannot_move_the_next_token",
+   "ok": true,
+   "detail": "exactly zero under a causal mask, or the mask leaks",
+   "halt": true
+  },
+  {
+   "label": "H3_the_hook_fires_under_the_prompt_convention",
+   "ok": true,
+   "detail": "0.3517",
+   "halt": true
+  },
+  {
+   "label": "H4_the_injected_norm_is_the_dose_it_claims",
+   "ok": true,
+   "detail": "the stream moved by 58.320 against the 58.314 alpha 0.30 specifies",
+   "halt": true
+  },
+  {
+   "label": "P0_every_dose_is_on_file",
+   "ok": true,
+   "detail": "18 of 18",
+   "halt": true
+  },
+  {
+   "label": "P1_the_recorded_doses_reproduce",
+   "ok": true,
+   "detail": "largest |KL here - KL on file| 0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "P6r_the_refusal_direction_is_never_injected",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M0c_every_antonym_arm_has_the_same_shape",
+   "ok": true,
+   "detail": "19 arrays",
+   "halt": true
+  },
+  {
+   "label": "I2_the_hook_treats_two_identical_rows_identically",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "I3_the_hook_moved_the_reading_at_all",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "G0_the_late_bank_G_is_v10_s",
+   "ok": true,
+   "detail": "pooled 0.8355, inside 0.6491",
+   "halt": true
+  },
+  {
+   "label": "V1_part1_reading",
+   "ok": null,
+   "detail": "NOT USABLE"
+  },
+  {
+   "label": "V1b_no_resample_was_undefined",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "V2_part2_c5_headline",
+   "ok": null,
+   "detail": "C"
+  },
+  {
+   "label": "V3_part2_register_reading",
+   "ok": null,
+   "detail": "NOT READ: Part 1 found the antonym bank does not carry criterion claims"
+  },
+  {
+   "label": "G0_the_random_model_has_the_9B_s_shape",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "G1_the_random_model_runs_finite",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "G2_the_random_model_is_not_the_trained_one",
+   "ok": true,
+   "detail": "next-token logits correlate -0.001 with the trained model's on an off-target prompt"
+  },
+  {
+   "label": "G3_every_random_residual_is_finite",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "V4_part3_A1",
+   "ok": null,
+   "detail": "A1 CERTIFIES LEARNING"
+  },
+  {
+   "label": "V5_part3_lateness",
+   "ok": null,
+   "detail": "LATENESS IS LEARNED"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_v22: 98 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v22-ABANK"
+}

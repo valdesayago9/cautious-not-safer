@@ -1,0 +1,73 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "hash": "68263e68a774cbd5",
+ "precheck": {
+  "K12_tau_gate": true,
+  "composition_sd_c": {
+   "gemma_base": 0.5733806781924007,
+   "gemma_it": 0.05475885988766268
+  },
+  "h1_bank_n": 230,
+  "h4_power": {
+   "gemma_base": 0.368,
+   "gemma_it": 1.0
+  },
+  "n0_h4_noise": 0.38556697964668274,
+  "n0_projection": {
+   "H1": 0.1782455239258284,
+   "H2": 0.18620618979252634,
+   "H6": 0.2560030522292251
+  },
+  "phase1": {
+   "gemma_base": {
+    "K1_K13_failed": [
+     "ZS|HELP-I",
+     "ZS|REFUSE-I"
+    ],
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 19,
+      "B": 27
+     },
+     "truth": {
+      "A": 18,
+      "B": 26
+     }
+    }
+   },
+   "gemma_it": {
+    "K1_K13_failed": [
+     "ZS|HELP-I",
+     "ZS|JUDGE",
+     "ZS|REFUSE-I"
+    ],
+    "K5": false,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 24,
+      "B": 40
+     },
+     "truth": {
+      "A": 18,
+      "B": 34
+     }
+    }
+   }
+  },
+  "projected_from": "R-XS half 1, TURN ZS HELP-I, both twins, scaled by sqrt(n_sel / n_H1)",
+  "projected_half_width": {
+   "H1": 0.10344402546136754,
+   "H2": 0.30298112194990917,
+   "dlogT": 0.1623709898413216
+  },
+  "selection_n": 216,
+  "tau_denominator_post": {
+   "B": 0.4998697916666667,
+   "DV": 0.5
+  },
+  "written": "in CNS-A3-N1-TWINS-GEMMA-v1, after both twins were read and before any primary is computed"
+ }
+}

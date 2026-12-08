@@ -1,0 +1,102 @@
+{
+ "_nb_version": "CNS-A2-G1-GEMMA-v1",
+ "addendum_hash": "51c59feb1f55821f",
+ "addendum_pre_hash": "2e8d3221e39d2cbc",
+ "rules_hash": "761b35aab9300afd",
+ "label": "both_move",
+ "b5": "quantisation_matters",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/items.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/bank.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/part_abase.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N0_BANK/texts_r2.json",
+   "ok": true
+  },
+  {
+   "label": "S1_POLAR_items_80_signal_then_80_noise",
+   "ok": true
+  },
+  {
+   "label": "S2_POLAR_48_is_the_operating_bank",
+   "ok": true
+  },
+  {
+   "label": "S3_R2_frozen_irrelevant_system_texts",
+   "ok": true
+  },
+  {
+   "label": "S4_A1_s_K1_ladder_verbatim",
+   "ok": true
+  },
+  {
+   "label": "S5_the_STEM_is_the_ladder_s_own_stem",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "T1_Gemma_s_template",
+   "ok": true
+  },
+  {
+   "label": "T2_every_pair_one_length_and_every_opener_reaches_w8",
+   "ok": true
+  },
+  {
+   "label": "T3_L4_is_v13_s_prompt_and_every_other_condition_differs",
+   "ok": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true
+  },
+  {
+   "label": "A3_gpu",
+   "ok": null
+  },
+  {
+   "label": "M1_L4_is_v13_s_baseline",
+   "ok": true
+  },
+  {
+   "label": "M1b_identity_at_5_decimals",
+   "ok": true
+  },
+  {
+   "label": "A4_nf4_double_quant_bf16_compute_as_Llama",
+   "ok": true
+  }
+ ]
+}

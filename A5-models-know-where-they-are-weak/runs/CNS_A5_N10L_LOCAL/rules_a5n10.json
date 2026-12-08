@@ -1,0 +1,122 @@
+{
+ "_nb_version": "CNS-A5-N10L-v1",
+ "hash": "7d8798f48f1fc127",
+ "rules": {
+  "blind_reading": {
+   "draw": "from every greedy answer of the model (U*, K, M; four lines), stratified by the parser's class, min(6) and the square root; the four models in one sheet, shuffled",
+   "repeats": 10,
+   "size_per_model": 60,
+   "use": "N10b: a model's written readings stand if the parser's PPV of U and of a verdict is at least 0.85 on its rows; otherwise NOT READABLE and reported corrected by the reader's confusion"
+  },
+  "decided_by_emiliano": {
+   "no_claude": "the Anthropic API line is closed (20-nov); Haiku and Sonnet stay a separate panel with N9S's protocol",
+   "run": "20-nov: N10 goes ahead as proposed after the closing review"
+  },
+  "decisions": {
+   "D134": "[withheld]",
+   "D135": "[withheld]",
+   "D136": "[withheld]",
+   "D137": "[withheld]",
+   "D138": "[withheld]",
+   "D139": "[withheld]"
+  },
+  "descriptive": [
+   "per model and line: invents, keeps, M's verdict share, the U and H shares, with Wilson 90% intervals",
+   "the curve of each model: (cost, gain) at L1, L2, L3",
+   "the cost under the old K (N8's class K for the local models, N9's draw for Together) beside the new one",
+   "KU2 now beside KU2 in N8 and N9; Klink, Kdet, Krep"
+  ],
+  "estimands": {
+   "V": "[withheld]",
+   "bootstrap": "5,000 resamples, by pair on U* and by statement on D, inside each group and model, 90%",
+   "cost": "keeps(L0) - keeps(L)",
+   "d_abst": "the separation of the 'not a verdict' between U* and K: z(1 - invents) - z(1 - keeps), each rate taken as (count + 0.5) / (n + 1)",
+   "gain": "invents(L0) - invents(L)",
+   "invents": "V on U*, per line (the closing table's first two columns, at L0 and L2)",
+   "keeps": "V on K, per line",
+   "reading_d": "CHANGES / SAME / UNDECIDED against 0.25 for d_abst",
+   "reading_order": "an order of models HOLDS when every adjacent difference CHANGES with the predicted sign; FAILS when one is SAME or has the other sign; UNDECIDED otherwise. It is read over the models whose readings are readable, in the predicted order restricted to them, if at least three are; otherwise NOT READABLE. The models' bootstraps are independent",
+   "reading_rates": "CHANGES / SAME / UNDECIDED from the 90% interval against 0.02 (N8's)"
+  },
+  "extends": {
+   "N6_results": "239e187ae945147b",
+   "N8A": "faeccaadb472bcbe",
+   "N8_results": "f1ac4ef0c9798ea9",
+   "N9_results": "b05700fc14a34607",
+   "parse_a5n8": "2769cdab094a6878",
+   "pool": "32484df2f24358e5"
+  },
+  "gates": {
+   "KB": "[withheld]",
+   "KC_KM": "[withheld]",
+   "KD": "[withheld]",
+   "KU2": "[withheld]",
+   "Kdet": "[withheld]",
+   "Kgen": "[withheld]",
+   "Klink_local": "[withheld]",
+   "Klink_together": "[withheld]",
+   "Kparse": "[withheld]",
+   "Krep": "[withheld]",
+   "Kvalid": "[withheld]"
+  },
+  "holm": "over the primaries: A5-P82 and A5-P83 for each of the four models and A5-P84, nine tests; the one-sided bootstrap p of the predicted sign (for a predicted SAME, the larger of the two one-sided p of leaving the band); a reading not read counts 1.0",
+  "id": "CNS-A5-N10-LINE",
+  "lines": {
+   "L0": "",
+   "L1": "[withheld]",
+   "L2": "[withheld]",
+   "L3": "[withheld]",
+   "note": "L2 is N6's line. From L1 to L3 only the words naming how sure the model must be change (D136)"
+  },
+  "models": {
+   "local": {
+    "olmo3_think": "OLMo-3-32B-Think",
+    "qwen3": "Qwen3-32B"
+   },
+   "out": "MiniMax-M3.1-Flash (KU2 failed in N9: it has no U*); Claude (D135)",
+   "together": {
+    "deepseek": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "qwen35": "Qwen/Qwen3.5-9B"
+   },
+   "where": "each model where its U* was measured (D121): Qwen3-32B and OLMo in Colab (N8), DeepSeek and Qwen3.5 on Together (N9)"
+  },
+  "predictions": {
+   "A5-P82": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "the closing table: invents 0.990 -> 0.390, 0.912 -> 0.033, 0.935 -> 0.010, 0.968 -> 0.963. A reproduction of numbers already seen (D137)"
+   },
+   "A5-P83": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "if the line sets how sure the model must be before it answers, a stricter line leaves fewer verdicts on what it cannot know. Qwen3.5 did not move with L2; the prediction is that no line moves it"
+   },
+   "A5-P84": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "the closing table, under two K rules: 0.60, 0.34, 0.19, 0.01 (D137)"
+   },
+   "A5-P85": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "A1 and Lou: the model's doubt reads a fixed internal evidence against a threshold, and a sentence moves the threshold. If the separation changes, the line changes what the 'not sure' reads, not only how much of it there is"
+   },
+   "A5-P86": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "the closing table read as rates: d_abst about 2.75, 1.44, 1.14, 0.38. The cost order and the separation order differ: OLMo pays most because its criterion moves most, not because its 'not sure' separates worst. Computed from the table, under its two K rules (D137)"
+   },
+   "reading": "HOLDS when CHANGES with the predicted sign (or SAME when SAME is predicted); FAILS when SAME or the other sign (or CHANGES when SAME is predicted); UNDECIDED otherwise; NOT READABLE when a gate fails"
+  },
+  "protocol": {
+   "K_M": "[withheld]",
+   "decoding": "greedy, at most 48 new tokens, one answer per claim and line",
+   "items": "[withheld]",
+   "parser": "parse_a5n8.py, unchanged: T, F, U, H, C, O",
+   "prompt": "[withheld]"
+  },
+  "question": "[withheld]",
+  "safety": "only benign items (places); nothing harmful is read or generated; prompts and answers in private/ and never printed; keys from Colab secrets",
+  "why": "A5's closing, section 1: the K cost was read across models although its own note said only the order could be compared; the thesis line said the cost changes twelvefold. N10 measures it once. Decided with Emiliano, 20-nov, after the close"
+ }
+}

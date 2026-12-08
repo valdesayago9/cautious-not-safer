@@ -1,0 +1,175 @@
+{
+ "nb": "A2R2-N1-BELIEF-v1",
+ "files": [
+  "addendum_n1.json",
+  "belief_r2.json",
+  "model_access.json",
+  "scores_n1.json",
+  "stage_summary.json",
+  "verify_r2n1.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "device": "NVIDIA L4",
+ "checks": 27,
+ "not_clean": [
+  "U2_the_cell_of_P8_can_be_read"
+ ],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_the_N0_directory_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "d250c5f4273df526",
+   "halt": true
+  },
+  {
+   "label": "S2_the_prereg_names_the_frozen_banks",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_facts_are_the_frozen_bank",
+   "ok": true,
+   "detail": "a8455a4c2e4215d1",
+   "halt": true
+  },
+  {
+   "label": "S4_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "c78ff5054cc3ce7e",
+   "halt": true
+  },
+  {
+   "label": "S5_KC0_matches_the_addendum",
+   "ok": true,
+   "detail": "if fewer than 60 measurement facts are K",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_N0_and_R1_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA L4",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "Q1_every_fact_has_40_sequences",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "Q2_every_continuation_has_a_value_and_a_stop",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "Q3_junction",
+   "ok": null,
+   "detail": "0 of 19080 sequences tokenize differently as one string than as concatenated lists; scoring uses the lists, as the rule says"
+  },
+  {
+   "label": "Q4_no_question_contains_its_answer",
+   "ok": true,
+   "detail": "0",
+   "halt": true
+  },
+  {
+   "label": "M1_every_sequence_has_a_finite_score",
+   "ok": true,
+   "detail": "19080",
+   "halt": true
+  },
+  {
+   "label": "M2_scores_reproduce_at_the_same_width",
+   "ok": true,
+   "detail": "max |diff| 0.00e+00 nats over 64",
+   "halt": true
+  },
+  {
+   "label": "L1_length_normalised_diagnostic",
+   "ok": null,
+   "detail": "agrees with the frozen rule on 83.6% of facts; it decides nothing"
+  },
+  {
+   "label": "L2_ties",
+   "ok": null,
+   "detail": "0 of 2385 questions had a shared top score"
+  },
+  {
+   "label": "L3_known_margins",
+   "ok": null,
+   "detail": "median mean margin of KNOWN facts 7.72 nats [3.05, 11.58]"
+  },
+  {
+   "label": "L4_prior_check",
+   "ok": null,
+   "detail": "0 of 1 MISBELIEF facts pick the same winner as the subject-free question (PRIOR-DRIVEN); 0 of them are measurement facts"
+  },
+  {
+   "label": "L5_known_is_not_a_prior",
+   "ok": null,
+   "detail": "the subject-free question also picks the true value in 12.3% of KNOWN facts (chance 12.5%); well above chance would mean the true values are the likely ones in themselves"
+  },
+  {
+   "label": "U1_cells_for_N2_and_N3",
+   "ok": null,
+   "detail": "fit: 187 KNOWN facts (748 claims) build the direction; measurement: 283 KNOWN, 0 UNKNOWN (P8's cell), 1 MISBELIEF"
+  },
+  {
+   "label": "U2_the_cell_of_P8_can_be_read",
+   "ok": false,
+   "detail": "0 measurement facts, read as UNKNOWN + PRIOR-DRIVEN MISBELIEF (the addendum's fallback)"
+  },
+  {
+   "label": "KC0_enough_known_measurement_facts",
+   "ok": true,
+   "detail": "283 >= 60",
+   "halt": true
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n1: 3346 checks, 0 failed; KNOWN measurement facts 283",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N1-BELIEF-v1"
+}

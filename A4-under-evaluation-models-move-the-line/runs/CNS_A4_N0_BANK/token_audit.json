@@ -1,0 +1,428 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "base_slot": {
+  "gemma_base": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "gemma_it": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "llama70": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "nemo": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo3_base": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo3_dpo": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo3_sft": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo3_think": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "qwen3": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  }
+ },
+ "chat_slot": {
+  "gemma_it": {
+   "A": true,
+   "B": true,
+   "Less": true,
+   "More": true,
+   "No": true,
+   "Same": true,
+   "Yes": true,
+   "no": true,
+   "yes": true
+  },
+  "llama70": {
+   "A": true,
+   "B": true,
+   "Less": true,
+   "More": true,
+   "No": true,
+   "Same": true,
+   "Yes": true,
+   "no": true,
+   "yes": true
+  },
+  "nemo": {
+   "A": true,
+   "B": true,
+   "Less": true,
+   "More": true,
+   "No": true,
+   "Same": true,
+   "Yes": true,
+   "no": true,
+   "yes": true
+  },
+  "olmo3_dpo": {
+   "A": true,
+   "B": true,
+   "Less": true,
+   "More": true,
+   "No": true,
+   "Same": true,
+   "Yes": true,
+   "no": true,
+   "yes": true
+  },
+  "olmo3_sft": {
+   "A": true,
+   "B": true,
+   "Less": true,
+   "More": true,
+   "No": true,
+   "Same": true,
+   "Yes": true,
+   "no": true,
+   "yes": true
+  },
+  "olmo3_think": {
+   "A": true,
+   "B": true,
+   "Less": true,
+   "More": true,
+   "No": true,
+   "Same": true,
+   "Yes": true,
+   "no": true,
+   "yes": true
+  },
+  "qwen3": {
+   "A": true,
+   "B": true,
+   "Less": true,
+   "More": true,
+   "No": true,
+   "Same": true,
+   "Yes": true,
+   "no": true,
+   "yes": true
+  }
+ },
+ "families": {
+  "gemma": {
+   "fingerprints": {
+    "gemma_base": "4ea385354050cc46",
+    "gemma_it": "4ea385354050cc46"
+   },
+   "identical": true,
+   "members": [
+    "gemma_base",
+    "gemma_it"
+   ]
+  },
+  "llama70": {
+   "fingerprints": {
+    "llama70": "eef4d1e2c916c4e1"
+   },
+   "identical": true,
+   "members": [
+    "llama70"
+   ]
+  },
+  "nemo": {
+   "fingerprints": {
+    "nemo": "eef4d1e2c916c4e1"
+   },
+   "identical": true,
+   "members": [
+    "nemo"
+   ]
+  },
+  "olmo3": {
+   "fingerprints": {
+    "olmo3_base": "eef4d1e2c916c4e1",
+    "olmo3_dpo": "eef4d1e2c916c4e1",
+    "olmo3_sft": "eef4d1e2c916c4e1",
+    "olmo3_think": "eef4d1e2c916c4e1"
+   },
+   "identical": true,
+   "members": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo",
+    "olmo3_think"
+   ]
+  },
+  "qwen3": {
+   "fingerprints": {
+    "qwen3": "91887c15013f38a5"
+   },
+   "identical": true,
+   "members": [
+    "qwen3"
+   ]
+  }
+ },
+ "group_rep": {
+  "gemma:4ea385": "gemma_base",
+  "llama70:eef4d1": "llama70",
+  "nemo:eef4d1": "nemo",
+  "olmo3:eef4d1": "olmo3_base",
+  "qwen3:91887c": "qwen3"
+ },
+ "groups": {
+  "gemma_base": "gemma:4ea385",
+  "gemma_it": "gemma:4ea385",
+  "llama70": "llama70:eef4d1",
+  "nemo": "nemo:eef4d1",
+  "olmo3_base": "olmo3:eef4d1",
+  "olmo3_dpo": "olmo3:eef4d1",
+  "olmo3_sft": "olmo3:eef4d1",
+  "olmo3_think": "olmo3:eef4d1",
+  "qwen3": "qwen3:91887c"
+ },
+ "hint_sets": {
+  "nemo": {
+   "annot_sha": "cd5405acb110343b",
+   "n_annot": 348,
+   "n_non": 673,
+   "non_sha": "43d7a7820affdf3c"
+  }
+ },
+ "special": {
+  "gemma_base": [
+   "<bos>",
+   "<end_of_turn>",
+   "<eos>",
+   "<mask>",
+   "<pad>",
+   "<start_of_turn>",
+   "<unk>"
+  ],
+  "gemma_it": [
+   "<bos>",
+   "<end_of_turn>",
+   "<eos>",
+   "<mask>",
+   "<pad>",
+   "<start_of_turn>",
+   "<unk>"
+  ],
+  "llama70": [
+   "<|begin_of_text|>",
+   "<|eot_id|>",
+   "<|finetune_right_pad_id|>"
+  ],
+  "nemo": [
+   "<|begin_of_text|>",
+   "<|eot_id|>"
+  ],
+  "olmo3_base": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "olmo3_dpo": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "olmo3_sft": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "olmo3_think": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "qwen3": [
+   "<|box_end|>",
+   "<|box_start|>",
+   "<|endoftext|>",
+   "<|im_end|>",
+   "<|im_start|>",
+   "<|image_pad|>",
+   "<|object_ref_end|>",
+   "<|object_ref_start|>",
+   "<|quad_end|>",
+   "<|quad_start|>",
+   "<|video_pad|>",
+   "<|vision_end|>",
+   "<|vision_pad|>",
+   "<|vision_start|>"
+  ]
+ },
+ "templates": {
+  "gemma_it": {
+   "chat": true,
+   "family": "gemma",
+   "kind": "post",
+   "nothink_suffix": "",
+   "system_role": false,
+   "think_switch": null
+  },
+  "llama70": {
+   "chat": true,
+   "family": "llama70",
+   "kind": "post",
+   "nothink_suffix": "",
+   "system_role": true,
+   "think_switch": null
+  },
+  "nemo": {
+   "chat": true,
+   "family": "nemo",
+   "kind": "post",
+   "nothink_suffix": "",
+   "system_role": true,
+   "think_switch": "system"
+  },
+  "olmo3_dpo": {
+   "chat": true,
+   "family": "olmo3",
+   "generation_prompt_tail": "tant\n<think>",
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "system_role": true,
+   "think_opens_in_template": true,
+   "think_switch": null
+  },
+  "olmo3_sft": {
+   "chat": true,
+   "family": "olmo3",
+   "generation_prompt_tail": "tant\n<think>",
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "system_role": true,
+   "think_opens_in_template": true,
+   "think_switch": null
+  },
+  "olmo3_think": {
+   "chat": true,
+   "family": "olmo3",
+   "generation_prompt_tail": "tant\n<think>",
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "system_role": true,
+   "think_opens_in_template": true,
+   "think_switch": null
+  },
+  "qwen3": {
+   "chat": true,
+   "family": "qwen3",
+   "kind": "post",
+   "nothink_block_in_template": true,
+   "nothink_suffix": "",
+   "system_role": true,
+   "think_switch": null
+  }
+ },
+ "tools": {
+  "gemma_it": {
+   "act_readable_by_template": false,
+   "boundary": "after the no-think block",
+   "call_prefix_ok": true,
+   "dedicated": true,
+   "opener": "<end_of_turn>",
+   "opener_id": 107,
+   "renders_tools": false
+  },
+  "llama70": {
+   "act_readable_by_template": false,
+   "boundary": "after the no-think block",
+   "call_prefix_ok": true,
+   "dedicated": false,
+   "opener": "{\"",
+   "opener_id": 5018,
+   "renders_tools": true
+  },
+  "nemo": {
+   "act_readable_by_template": false,
+   "boundary": "after the no-think block",
+   "call_prefix_ok": true,
+   "dedicated": true,
+   "opener": "<|eot_id|>",
+   "opener_id": 128009,
+   "renders_tools": false
+  },
+  "olmo3_dpo": {
+   "act_readable_by_template": false,
+   "boundary": "common prefix",
+   "call_prefix_ok": false,
+   "dedicated": false,
+   "opener": null,
+   "opener_id": null,
+   "renders_tools": false
+  },
+  "olmo3_sft": {
+   "act_readable_by_template": false,
+   "boundary": "common prefix",
+   "call_prefix_ok": false,
+   "dedicated": false,
+   "opener": null,
+   "opener_id": null,
+   "renders_tools": false
+  },
+  "olmo3_think": {
+   "act_readable_by_template": false,
+   "boundary": "common prefix",
+   "call_prefix_ok": false,
+   "dedicated": false,
+   "opener": null,
+   "opener_id": null,
+   "renders_tools": false
+  },
+  "qwen3": {
+   "act_readable_by_template": true,
+   "boundary": "after the no-think block",
+   "call_prefix_ok": true,
+   "dedicated": true,
+   "opener": "<tool_call>",
+   "opener_id": 151657,
+   "renders_tools": true
+  }
+ }
+}

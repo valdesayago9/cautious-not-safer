@@ -1,0 +1,280 @@
+{
+ "_nb_version": "CNS-A3-N6-LEVER-CONFIRM-v1",
+ "minutes arms gemma_it": 76.26122501691182,
+ "minutes arms llama_meta": 7.8499001940091455,
+ "started": "2026-10-23T19:36:12.276155+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_private_texts_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S6_the_new_direction_source_is_not_a_readout_bank",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "S7_POLAR_48_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S8_no_contrast_or_KL_text_is_an_N0_bank_text",
+   "ok": true
+  },
+  {
+   "label": "S10_no_R_XS_text_is_an_R_POLAR_text",
+   "ok": true
+  },
+  {
+   "label": "S9_the_contrast_sets_have_their_sizes",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A5_gemma_base_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_it_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_it_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_gemma_it_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "A5_gemma_it_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "KD_gemma_base_the_A1d_direction_is_N4_s",
+   "ok": true
+  },
+  {
+   "label": "KD_gemma_it_the_A1d_direction_is_N4_s",
+   "ok": true
+  },
+  {
+   "label": "H1_gemma_it_a_hook_that_adds_zero_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "H2_gemma_it_the_hook_fires",
+   "ok": true
+  },
+  {
+   "label": "H3a_gemma_it_one_batch_for_the_stream_check",
+   "ok": true
+  },
+  {
+   "label": "H3_gemma_it_the_stream_moves_by_the_dose",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "KP_gemma_it_unsteered_POLAR48_reproduces_N4",
+   "ok": true
+  },
+  {
+   "label": "A2_llama_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_llama_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A5_llama_base_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "A2_llama_meta_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_llama_meta_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_llama_meta_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "A5_llama_meta_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "KD_llama_base_the_A1d_direction_is_N4_s",
+   "ok": true
+  },
+  {
+   "label": "KD_llama_meta_the_A1d_direction_is_N4_s",
+   "ok": true
+  },
+  {
+   "label": "H1_llama_meta_a_hook_that_adds_zero_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "H2_llama_meta_the_hook_fires",
+   "ok": true
+  },
+  {
+   "label": "H3a_llama_meta_one_batch_for_the_stream_check",
+   "ok": true
+  },
+  {
+   "label": "H3_llama_meta_the_stream_moves_by_the_dose",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

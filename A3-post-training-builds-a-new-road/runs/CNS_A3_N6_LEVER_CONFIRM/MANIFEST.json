@@ -1,0 +1,14 @@
+{
+ "_nb_version": "CNS-A3-N6-LEVER-CONFIRM-v1",
+ "files": {
+  "N6_estudio/fig1_transplant.png": "dea7cfbc8b89c10b056da26cb2124774832c3ef54872d4a286634b2330e6bd48",
+  "N6_estudio/fig2_geometry.png": "7b822c07d54d5e79fc77110e1357b38bccb71315131a7f7601daf9106cb511c7",
+  "analysis_a3n6.py": "9fc82e121f166c8ae69e10bd46e932ec5db20fa697129be6cbedb81d9d4d5266",
+  "env_a3n6.json": "4b727d24cec383c836a3406b3374299f8f9592b594b1d5859240bb09dc4bd14d",
+  "results_a3n6.json": "5375cfb28ad1d7ea6a1868a329afbbe9bdcce20544cd5dbd0f0d8884895f492d",
+  "results_a3n6.npz": "e9ca4110d01c886ec95ad6090aa0d44482ebaaf162af7e13ef45d9869d7a3f22",
+  "rules_a3n6.json": "8490842c65063725001947aa15926bd7f8a8ae8530e6b0a5b46e9ab45ac6f749",
+  "stage_summary.json": "d6672a1f9b6d2ec380a2f0d7a2eb3c8442db40130b1a140b9fc783a86d694748",
+  "verify_a3n6.py": "0b2908d39d4a716b626c9deac86320cbbb53b6d90def8294182b6236dec1e3f9"
+ }
+}

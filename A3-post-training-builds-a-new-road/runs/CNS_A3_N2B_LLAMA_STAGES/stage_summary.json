@@ -1,0 +1,79 @@
+{
+ "H10": {
+  "c": true,
+  "holds": null,
+  "p_a": 0.9586082783443312,
+  "p_b": 0.9948010397920416,
+  "readable": {
+   "a_b": false,
+   "c": true
+  }
+ },
+ "H11": {
+  "holds": true,
+  "readable": true,
+  "same_sign": 4,
+  "terms": [
+   "dlogA",
+   "dlogT",
+   "dlogEta",
+   "dkappa"
+  ]
+ },
+ "K3_icl": {
+  "DPO": false,
+  "META": false,
+  "RL": true,
+  "SFT": false,
+  "TULU": false
+ },
+ "K6": {
+  "G-BL": 0,
+  "R-A1": 5,
+  "R-POLAR": 3,
+  "R-XS:2": 4
+ },
+ "_nb_version": "CNS-A3-N2B-LLAMA-STAGES-v1",
+ "addenda": {
+  "tulu_dpo": "dace8a70949a76c4",
+  "tulu_final": "d071fd460c734ac7",
+  "tulu_sft": "478fce0b9b29a59a"
+ },
+ "chain_readout": "HELP-I",
+ "gates": {
+  "K1_K13_failed": {
+   "llama_base": [
+    "ZS|REFUSE-I"
+   ],
+   "llama_meta": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ],
+   "tulu_dpo": [
+    "ZS|JUDGE"
+   ],
+   "tulu_final": [
+    "ZS|JUDGE"
+   ],
+   "tulu_sft": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ]
+  },
+  "criterion_cells_read": {
+   "llama_base": true,
+   "llama_meta": true,
+   "tulu_dpo": true,
+   "tulu_final": true,
+   "tulu_sft": true
+  }
+ },
+ "generation": "[withheld]",
+ "n0": "a9f87df34be5463d",
+ "n2a": "885e9d698d695ba6",
+ "precheck": "351e32ef79d2c84b",
+ "rules": "95c692d9ab5888c1",
+ "status": "read; N3 reads blind once, after N2c; N2c writes its addendum from N1, N2a and these numbers"
+}

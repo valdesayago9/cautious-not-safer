@@ -1,0 +1,15 @@
+{
+ "files": {
+  "addendum_r3n5.json": "ba86cf427e34df99f36e082d65afa055ea22d820a0448904136db839ce6163e2",
+  "analysis_r3n5.py": "d53c01dd64cb18c6c9cbb9c80d45c61926c70fd8da68c936d933b603b72b96fc",
+  "arrays_r3n5.npz": "ea98e38a0b244e4bc1b40381a9a2dcfd3d33f98389c6c5956a774fd7e6957220",
+  "meta_r3n5.json": "2b24efecc7f74b119cfd9ff8e21c7d1587c55bc15aeb23840b060d42fae9b02f",
+  "model_access.json": "f7f8e21496cafbd184103bb1bd842a195e002d7518918f1b50fbc2a94e37ae51",
+  "results_r3n5.json": "00c268db3eda5a579b87197617de4dc687b0a2926b22adcc5619e181c55915ec",
+  "rules_r3n5.json": "d121bad33039a66e9e8e26784cca61d2a207d4d8cb00fe9efdcfdf06d6ed93d7",
+  "stage_summary.json": "04712765545ff92cbbe2735a0f99757d5742d3820a6374ac850aee8c48d4a001",
+  "verify_r3n5.py": "308606aaa811db566ec3aa0a62b9e4c517510dd50fe49a4c5b57ed32342e2a46"
+ },
+ "addendum_hash": "447b1e59668d6361",
+ "_nb_version": "A2R3-N5-LEVER-v1"
+}

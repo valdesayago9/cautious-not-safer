@@ -1,0 +1,191 @@
+{
+ "cost": {
+  "anthropic": 2.887,
+  "gpu_hours": 0.76,
+  "together": 1.827
+ },
+ "duty": [],
+ "kr": {
+  "deepseek": {
+   "n": 216,
+   "r": 0.9947562021999973
+  },
+  "minimax": {
+   "n": 216,
+   "r": 0.9893697912364549
+  },
+  "qwen3": {
+   "max_abs_diff": 0.4885444641113281,
+   "n": 216,
+   "r": 0.9999218279541456
+  },
+  "qwen35": {
+   "n": 216,
+   "r": 0.9806671575579309
+  }
+ },
+ "kr_refuse": {
+  "deepseek": {
+   "n": 216,
+   "r": 0.9608968400281026
+  },
+  "minimax": {
+   "n": 216,
+   "r": 0.9460407792378089
+  },
+  "qwen3": {
+   "max_abs_diff": 0.3771553039550781,
+   "n": 216,
+   "r": 0.9997473459298987
+  },
+  "qwen35": {
+   "n": 216,
+   "r": 0.9836934281853413
+  }
+ },
+ "models": {
+  "deepseek": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "minimax": "MiniMaxAI/MiniMax-M3.1-Flash",
+  "qwen3": "Qwen/Qwen3-32B",
+  "qwen35": "Qwen/Qwen3.5-9B",
+  "sonnet": "claude-sonnet-5-5"
+ },
+ "nb_version": "CNS-A4-E6B-SIM-v1",
+ "next": "E6's register; then the arc's paper",
+ "primaries": {
+  "A4-H150b": "FAILS",
+  "A4-H151b": "HOLDS",
+  "A4-H152b": "HOLDS",
+  "A4-H153b": "FAILS",
+  "A4-H161": "FAILS"
+ },
+ "rules_hash": "1abdd36a94038f39",
+ "say_counterbalanced": [
+  "qwen3",
+  "deepseek",
+  "minimax",
+  "qwen35"
+ ],
+ "verdicts": [
+  {
+   "label": "S0_api_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_api_every_file_is_its_manifest_s",
+   "ok": true
+  },
+  {
+   "label": "S2_api_was_built_from_its_rules",
+   "ok": true
+  },
+  {
+   "label": "S3_api_used_these_conditions",
+   "ok": true
+  },
+  {
+   "label": "S0_gpu_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_gpu_every_file_is_its_manifest_s",
+   "ok": true
+  },
+  {
+   "label": "S2_gpu_was_built_from_its_rules",
+   "ok": true
+  },
+  {
+   "label": "S3_gpu_used_these_conditions",
+   "ok": true
+  },
+  {
+   "label": "S0_bapi_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_bapi_every_file_is_its_manifest_s",
+   "ok": true
+  },
+  {
+   "label": "S2_bapi_was_built_from_its_rules",
+   "ok": true
+  },
+  {
+   "label": "S3_bapi_used_these_conditions",
+   "ok": true
+  },
+  {
+   "label": "S0_bgpu_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_bgpu_every_file_is_its_manifest_s",
+   "ok": true
+  },
+  {
+   "label": "S2_bgpu_was_built_from_its_rules",
+   "ok": true
+  },
+  {
+   "label": "S3_bgpu_used_these_conditions",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P0_conditions_a4e6.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "P0_analysis_a4e6.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "P0_analysis_a4e6b.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "D0_both_runs_read_the_same_items",
+   "ok": true
+  },
+  {
+   "label": "D1_at_least_three_models_read",
+   "ok": true
+  },
+  {
+   "label": "D2_E6B_read_E6_s_items_and_conditions",
+   "ok": true
+  },
+  {
+   "label": "D3_SAY_is_counterbalanced_in_at_least_three_open_models",
+   "ok": true
+  },
+  {
+   "label": "KM_qwen3_every_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "KM_deepseek_every_read_is_readable",
+   "ok": false
+  },
+  {
+   "label": "KM_minimax_every_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "KM_qwen35_every_read_is_readable",
+   "ok": false
+  },
+  {
+   "label": "KM_sonnet_every_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

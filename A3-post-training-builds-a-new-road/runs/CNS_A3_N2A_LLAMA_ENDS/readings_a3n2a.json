@@ -1,0 +1,35 @@
+{
+ "_nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "primaries": {
+  "H1": {
+   "estimate": 0.2235247944335379,
+   "holds": true,
+   "p_holm": 0.0009998000399920016
+  },
+  "H2": {
+   "estimate": 0.34932452198264075,
+   "holds": false,
+   "p_holm": 0.2735452909418116
+  },
+  "H4": {
+   "estimate": -1.8667994084965318,
+   "holds": true,
+   "p_holm": 0.0009998000399920016
+  },
+  "H5": {
+   "estimate": 0.0002585510526121326,
+   "holds": false,
+   "p_holm": 0.9750049990002
+  },
+  "H6": {
+   "estimate": -0.4877780471159581,
+   "holds": false,
+   "p_holm": 0.9750049990002
+  }
+ },
+ "qualifiers": [
+  "and its criterion follows the base rate less than the base's",
+  "could not be separated"
+ ],
+ "reading": "re-representation only: training raised the evidence at A; the downstream part did not rise"
+}

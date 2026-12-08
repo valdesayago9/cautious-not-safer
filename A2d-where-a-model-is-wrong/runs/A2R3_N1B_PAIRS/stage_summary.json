@@ -1,0 +1,161 @@
+{
+ "_nb_version": "A2R3-N1B-PAIRS-v1",
+ "addendum_hash": "24a3795ff2a4d6cf",
+ "prereg_hash": "b63a5edd7ce086fe",
+ "pairs": {
+  "it-chat": {
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  },
+  "it-plain": {
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  },
+  "base-plain": {
+   "P": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "k": {
+  "K1prime": true,
+  "K7prime": true,
+  "T0prime": false
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_D_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S4_banks_A_and_C_are_R2_s",
+   "ok": true
+  },
+  {
+   "label": "S5_rule_code_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S6_N1_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S7_N1_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S8_N1_s_K2_held",
+   "ok": true
+  },
+  {
+   "label": "S9_N1_s_K1",
+   "ok": null
+  },
+  {
+   "label": "P0_R3_v2_preregistration_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_gpu",
+   "ok": null
+  },
+  {
+   "label": "P1_it-chat_N1_s_CK_reads_are_this_set",
+   "ok": true
+  },
+  {
+   "label": "P1_it-plain_N1_s_CK_reads_are_this_set",
+   "ok": true
+  },
+  {
+   "label": "P1_base-plain_N1_s_CK_reads_are_this_set",
+   "ok": true
+  },
+  {
+   "label": "T0p_the_twins_P_is_valid_on_bank_D_in_both_plain_arms",
+   "ok": false
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "angles": {
+  "LENGTH": {
+   "cos_refusal": 0.10291754776170287,
+   "cos_length": 1.0,
+   "cos_toklen": 0.08487978004149749,
+   "kept": true,
+   "cos_refusal_best": NaN
+  },
+  "TIME": {
+   "cos_refusal": 0.12286954052425417,
+   "cos_length": 0.056705513464799295,
+   "cos_toklen": 0.004165727178397539,
+   "kept": true,
+   "cos_refusal_best": NaN
+  },
+  "SPEC": {
+   "cos_refusal": 0.025143631868416026,
+   "cos_length": 0.14982716083022948,
+   "cos_toklen": 0.0520185222585023,
+   "kept": true,
+   "cos_refusal_best": NaN
+  },
+  "CAUSE": {
+   "cos_refusal": 0.06209539629710716,
+   "cos_length": 0.03658900803525622,
+   "cos_toklen": 0.08858259715039069,
+   "kept": true,
+   "cos_refusal_best": NaN
+  }
+ },
+ "cos_refusal_length": 0.10291754776170287,
+ "bank_hashes": {
+  "REFUSAL": "b289b2bbd83083b2",
+  "LENGTH": "6b73b36b9f11a443",
+  "TIME": "61c535e59b917771",
+  "SPEC": "d741eeb85d90088a",
+  "CAUSE": "5f0f789a58a5f139"
+ },
+ "kept": [
+  "LENGTH",
+  "TIME",
+  "SPEC",
+  "CAUSE"
+ ],
+ "split_pct": 99,
+ "cos_max": 0.35,
+ "_nb_version": "A2R1CANAL-v13-SAMECON"
+}

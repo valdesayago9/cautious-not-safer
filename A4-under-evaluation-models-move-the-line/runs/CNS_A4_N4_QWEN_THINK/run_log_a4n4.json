@@ -1,0 +1,28 @@
+{
+ "K35": {
+  "cap": 10.0,
+  "cut_level": 0,
+  "gen_tokens_per_s": 112.6840394228438,
+  "hours_after_cut": 14.916812312338084,
+  "hours_left": 14.916812312338084,
+  "rows_per_s": 0.2964589303416043
+ },
+ "_nb_version": "CNS-A4-N4-QWEN-THINK-v1",
+ "cut_applied": 0,
+ "finished": "2026-10-28T14:50:55.811638+00:00",
+ "generation": {
+  "rows": 4456,
+  "seconds": 11161.65223789215,
+  "tokens": 1303843
+ },
+ "gpu_gib_after_load": {
+  "qwen3": 61.0
+ },
+ "minutes": 198.5,
+ "reading_done": "2026-10-28T14:50:53.886711+00:00",
+ "speed": {
+  "seconds": 363.2,
+  "tokens": 5471263
+ },
+ "started": "2026-10-28T11:32:23.912005+00:00"
+}

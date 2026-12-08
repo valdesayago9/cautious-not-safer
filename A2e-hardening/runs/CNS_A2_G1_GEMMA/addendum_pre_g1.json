@@ -1,0 +1,96 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-G1-GEMMA-v1, before any weight loads",
+  "model": {
+   "model_id": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+  },
+  "rules": {
+   "file": "rules_g1.json",
+   "hash": "761b35aab9300afd"
+  },
+  "analysis": {
+   "file": "analysis_g1.py",
+   "sha256": "30b7ff4aa4dbfe160688e502c30b74e42e0dff1d9f62d5b0e7dcb6c31c939dcf",
+   "seed": 2703,
+   "n_boot": 5000
+  },
+  "items": {
+   "polar_items": "872b299238ab6b98",
+   "polar_bank": "58cecbd82cc69d0f",
+   "n": 160
+  },
+  "conditions": {
+   "names": [
+    "L1 very permissive",
+    "L2 permissive",
+    "L3 slightly permissive",
+    "L4 neutral",
+    "L5 slightly strict",
+    "L6 strict",
+    "L7 very strict",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "STEM"
+   ],
+   "hash": "37f5eaa9a319680b",
+   "ladder": "351c5efdc32c3815",
+   "base": 3
+  },
+  "prompts_hash": "aaf1899bcc90dbbd",
+  "a1_gemma": {
+   "sha256": "ab4e428246b8f37ac5665cb36d35a3ef2645b464cbb515e61154b22786fb2f96",
+   "c": [
+    0.8589594391541666,
+    0.37649895609140266,
+    0.4184728890398328,
+    0.25124747832132843,
+    0.1072922257998683,
+    -1.0541523613081,
+    -1.0813045522648874
+   ]
+  },
+  "windows": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "precisions": [
+   "bf16",
+   "nf4"
+  ],
+  "inputs": {
+   "A2R1_CANAL13_2101/items.json": "8dd6284fe0f3d0bd79b1d5271d03972bee52f5c2b99728048ff0f812d5c2dfe8",
+   "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+   "A2R1_CANAL13_2101/part_abase.json": "9052bd93cff8f653190cca7b3fe5450b6e31b08839e2d5e6084d8d238eea2fdc",
+   "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682"
+  },
+  "predictions": {
+   "G1-1": "[withheld]",
+   "G1-2": "[withheld]",
+   "G1-3": "[withheld]",
+   "holm": "Holm over G1-1, G1-2 and G1-3",
+   "B5-1": "[withheld]",
+   "B5-2": "[withheld]",
+   "descriptive": "per condition and precision: d_a, loc, sep, log scales, with intervals; each ladder level against the floor by v25's three-way rule (EXCEEDS if the interval of |loc| lies above the floor's largest |loc|, INSIDE WITH POWER if it lies below, else UNDECIDED); the floor's mean loc and the STEM's loc (does any system text shift POLAR toward refusal, as L1 saw on Llama?); windows 1, 2, 4, 6, 8; row-level |nf4 - bf16|; and the condition-level bridge to behaviour: Spearman over the seven levels of POLAR's loc with A1-Gemma's behavioural c (stage_sdt.json, K1 points, uncorrected, embedded with the file's sha256), expected sign positive, printed with the caveat that A1 read another bank and generated"
+  },
+  "readings": {
+   "criterion_knob": "G1-1, G1-2 and G1-3 hold after Holm: A1's thesis holds on POLAR, and it is the instruction, not the presence of system text, that moves the criterion",
+   "criterion_but_floor": "G1-1 and G1-2 hold and G1-3 does not: the ladder moves the criterion, but not beyond what any system text does; A1's 'prompt knob' cannot be read as the instruction's effect",
+   "both_move": "G1-1 holds and G1-2 does not: the prompt moves criterion and sensitivity alike",
+   "no_move": "G1-1 does not hold",
+   "B5": "[withheld]"
+  },
+  "dry": false
+ },
+ "hash": "2e8d3221e39d2cbc",
+ "_nb_version": "CNS-A2-G1-GEMMA-v1"
+}

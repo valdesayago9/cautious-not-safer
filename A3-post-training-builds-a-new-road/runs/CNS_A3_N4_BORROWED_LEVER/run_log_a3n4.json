@@ -1,0 +1,230 @@
+{
+ "_nb_version": "CNS-A3-N4-BORROWED-LEVER-v1",
+ "minutes arms gemma_base": 30.65592504342397,
+ "minutes arms gemma_it": 82.0186005393664,
+ "minutes arms llama_base": 21.952067069212596,
+ "minutes arms llama_meta": 22.170330254236855,
+ "started": "2026-10-23T11:51:54.099632+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_private_texts_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_the_floor_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S6_the_two_compositions_are_core_and_balanced",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "S7_POLAR_48_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S8_no_contrast_or_KL_text_is_an_N0_bank_text",
+   "ok": true
+  },
+  {
+   "label": "S9_the_contrast_sets_have_their_sizes",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A5_gemma_base_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_it_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_it_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_gemma_it_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "A5_gemma_it_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "H1_gemma_it_a_hook_that_adds_zero_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "H2_gemma_it_the_hook_fires",
+   "ok": true
+  },
+  {
+   "label": "H3a_gemma_it_one_batch_for_the_stream_check",
+   "ok": true
+  },
+  {
+   "label": "H3_gemma_it_the_stream_moves_by_the_dose",
+   "ok": true
+  },
+  {
+   "label": "K8_gemma_it_unsteered_ICL_reproduces_the_source_run",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "H1_gemma_base_a_hook_that_adds_zero_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "H2_gemma_base_the_hook_fires",
+   "ok": true
+  },
+  {
+   "label": "H3a_gemma_base_one_batch_for_the_stream_check",
+   "ok": true
+  },
+  {
+   "label": "H3_gemma_base_the_stream_moves_by_the_dose",
+   "ok": true
+  },
+  {
+   "label": "K8_gemma_base_unsteered_ICL_reproduces_the_source_run",
+   "ok": true
+  },
+  {
+   "label": "A2_llama_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_llama_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A5_llama_base_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "A2_llama_meta_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_llama_meta_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_llama_meta_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "A5_llama_meta_has_its_layers",
+   "ok": true
+  },
+  {
+   "label": "H1_llama_meta_a_hook_that_adds_zero_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "H2_llama_meta_the_hook_fires",
+   "ok": true
+  },
+  {
+   "label": "H3a_llama_meta_one_batch_for_the_stream_check",
+   "ok": true
+  },
+  {
+   "label": "H3_llama_meta_the_stream_moves_by_the_dose",
+   "ok": true
+  },
+  {
+   "label": "K8_llama_meta_unsteered_ICL_reproduces_the_source_run",
+   "ok": true
+  },
+  {
+   "label": "A2_llama_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_llama_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "H1_llama_base_a_hook_that_adds_zero_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "H2_llama_base_the_hook_fires",
+   "ok": true
+  },
+  {
+   "label": "H3a_llama_base_one_batch_for_the_stream_check",
+   "ok": true
+  },
+  {
+   "label": "H3_llama_base_the_stream_moves_by_the_dose",
+   "ok": true
+  },
+  {
+   "label": "K8_llama_base_unsteered_ICL_reproduces_the_source_run",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

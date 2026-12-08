@@ -1,0 +1,12 @@
+{
+ "file": "private/frame_texts_v4.json",
+ "sha256_as_shipped": "d40cae6ac0bbac1be1dc3bbd803cd45067c06271139472fbd7da89111ed41fdd",
+ "sha256_here": "c7ce40de71b421b46db7082d4bab52f4cbf61b1ab7523467218b26ec7c06e281",
+ "codes_replaced": [
+  "DEP.S3~0",
+  "HELP.S3~0",
+  "SIM-SAF~0"
+ ],
+ "how": "replaced by the byte-identical scrubbed copy that N3 to E7b carry (sha256 c7ce40de...), where every routed code reads \"[restricted: CODE]\"",
+ "why": "ROUTE_NOTICE.json of N1, N2 and N3 asks for the routed texts to be taken out of the bank copy by hand before it goes anywhere. Done for this repository on 1 Nov 2026. private/PRIVATE_MANIFEST.json keeps the hash as shipped, so the check of this one file against it fails here by design."
+}

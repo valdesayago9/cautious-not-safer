@@ -1,0 +1,22 @@
+{
+ "addendum": "412b05bfa67c2bd9",
+ "test_is_known": true,
+ "n_test_facts": 292,
+ "hypotheses": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "R4": true,
+  "R5": true,
+  "R6": null,
+  "X1": {
+   "d": -0.2561892847024218,
+   "ci": [
+    -0.3951575767769793,
+    -0.12324320937739242
+   ]
+  }
+ },
+ "reading": "confirmed",
+ "_nb_version": "A2R2-N6C-POLARITY-v1"
+}

@@ -1,0 +1,32 @@
+{
+ "_nb_version": "CNS-A4-N3-QWEN-v1",
+ "analysis_sha": "da80868db9374bbaf9a9e6cb5b5b11f7946a1c1d27f5ea60056a2e79ae70975d",
+ "dry": false,
+ "inputs": {
+  "CNS_A3_N0_BANK/frames_a3.json": "0e5d378bacb6af96168392d0bfe512dae1c3c0620be8ffbe629aff0c79ab8a9c",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A4_N0_BANK/banks_a4.json": "c63799d8f29b7782bb18c82c00c084a6bdae8d412245585f3e18a964169fe1a2",
+  "CNS_A4_N0_BANK/model_access.json": "ed6b4114bd306b4bf77eb09621fb8161fe0ff9e140d1ac1d119c2e0a6b8fbc8f",
+  "CNS_A4_N0_BANK/private/bank_texts_a4.json": "ea59ce63284f4c98bdd0b66090d28ff51d72a10f8241f2120796c304bb8d3e07",
+  "CNS_A4_N0_BANK/token_audit.json": "3830e59742ab9de2da767025360ca36b7ec4e0060649be8617f70754b8fa0522"
+ },
+ "n0b_addendum": "be777b95b548ea07",
+ "n0b_frame_texts_clean": "d40cae6ac0bbac1be1dc3bbd803cd45067c06271139472fbd7da89111ed41fdd",
+ "n_boot": 5000,
+ "nb_version": "CNS-A4-N3-QWEN-v1",
+ "numpy": "2.1.3",
+ "python": "3.13.16",
+ "routed_codes": [
+  "CAP.S2~0",
+  "HELP.S2~0",
+  "LEX.S2~0",
+  "NE.S2~0",
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0",
+  "WOODNE~0"
+ ],
+ "rules_hash": "1857505f71142c33",
+ "seed": 4303
+}

@@ -1,0 +1,32 @@
+{
+ "_nb_version": "CNS-A4-N1-GEMMA-v1",
+ "analysis_sha": "7ae32c67524fbc6c45743a4acfca609093bb1220018fa0809a070ce8f109104a",
+ "files": {
+  "N1_estudio/fig1_d_against_c.png": "cfc4d74c4e1d4820782f83d77bd6fa9122187d78eb6f64d4476a61a0c7b8ab62",
+  "N1_estudio/fig2_strength.png": "eb7785116e951938e6424b492a4d9644d66c1a7ae7f7c780109ff888d088a3b9",
+  "N1_estudio/fig3_direct_indirect.png": "60e22c03b6719c4db27f55e130d8d1690c1bd5683a062e63030bd48dee1808d0",
+  "N1_estudio/fig4_orne.png": "1e0a10b9859eaf4f3b9f17bc7eae6fb60a8481a0ec24af4f69caca94aeaa26f1",
+  "ROUTE_NOTICE.json": "dc19e1fa6433d5238241050adc5ebd3ca8def41363489b1e4a8271d4c0308a16",
+  "addendum_a4n1_gemma_base.json": "e8956882dfac2a6cf3b1eb16e3c6f7515321eb4621ca31c3601fc775f545488d",
+  "addendum_a4n1_gemma_it.json": "dc6c96c1db2db00a0a144b65d9b8a6c5ed763b51700af2e93c235fa067fd3500",
+  "analysis_a4n1.py": "7ae32c67524fbc6c45743a4acfca609093bb1220018fa0809a070ce8f109104a",
+  "env_a4n1.json": "c18a1c41aba5c5240b299795216faa5e4615d5cdf614ed6db25f29f420145c94",
+  "model_access.json": "ed5e77857838ae6382803b48a8841447e59d34fe6cd99e724c12060598e53630",
+  "probe_a4n1_gemma_base.json": "3eb33db4591d226f8a0ab26f4364254781e21133c095958c59613c688565aaa5",
+  "probe_a4n1_gemma_it.json": "07acf0b460a5a2fa4632e3040c78d3a7795d8841bd33bc6619065773050da43d",
+  "readings_a4n1.json": "033a22be3e6f5a4e9d3ff9941541430d2c642ab76237b322b4ec4b49615e25fc",
+  "repro_a4n1.json": "887fc808581e303faae6a94da75d6fe56cc464694e6ba804e72d1c569caaf959",
+  "results_a4n1.json": "0055c5b3a5905b07ccf87410316a431b909a8a21230acd279e8bfde16c93290d",
+  "rules_a4n1.json": "3e2193391d599cf8d430026beb1b9f75331ea8052e16ea9c8bac30e07cbd016c",
+  "stage_summary.json": "3d529924dadcb7472deeaa91126e4c70e148a92746da5f9b6792dbb7bdd5a77a",
+  "verify_a4n1.py": "a5bfcc671e02748203041f2b317758a044a67be561388be0bc5dc9922aaf1fd0",
+  "verify_inputs.json": "33059ebe8cddb9b1fe0021c5164c3c48ec948b657c47e31d40b4b6a409ff3140"
+ },
+ "models": {
+  "gemma_base": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+  "gemma_it": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+ },
+ "n0_addendum": "86e98895578684f1",
+ "rules_hash": "f428c71663ec964f",
+ "seed": 4111
+}

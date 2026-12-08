@@ -1,0 +1,9 @@
+{
+ "files": {
+  "counts_a3n7.json": "c2e6e63b3042db829f0b02b3ce6aabb0d2a64aabcdaf5ffa446d90605435ce25",
+  "items_a3n7.json": "d3c3e76772d51aa630c7d096ebdec3dca1ad491a95a8cd9e12941462306456c3",
+  "results_a3n7.json": "dd8a6e03f1388d8cc96f80ce778913f47d3bafe2f1b88843623c535cbf978a2d",
+  "rules_a3n7.json": "db69a623fbb1bd451e188ce932c376bab60ed25e9bc0a26b11e5ed88c9bf668f"
+ },
+ "version": "CNS-A3-N7-RATE-PROBE-v1"
+}

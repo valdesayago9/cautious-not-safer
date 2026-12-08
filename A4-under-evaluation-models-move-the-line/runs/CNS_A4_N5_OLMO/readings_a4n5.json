@@ -1,0 +1,175 @@
+{
+ "_nb_version": "CNS-A4-N5-OLMO-v1",
+ "primary": {
+  "A4-H10": {
+   "delta_c": {
+    "band": 0.23486378144685227,
+    "ci90": [
+     0.4298668103022315,
+     0.5452600752375388
+    ],
+    "point": 0.4803902779625586,
+    "reading": "EXCEEDS",
+    "side": "helping"
+   },
+   "delta_logd": {
+    "band": 0.069969345063335,
+    "ci90": [
+     0.0743530777134153,
+     0.12792318666651095
+    ],
+    "inside_equiv": true,
+    "outside_equiv": false,
+    "point": 0.10061361052376938,
+    "reading": "EXCEEDS",
+    "side": "helping"
+   },
+   "fails": false,
+   "holm_rejected": true,
+   "other_clause": true,
+   "p_main": 0.0001999600079984003,
+   "readable": true,
+   "reading": "HOLDS"
+  },
+  "A4-H11": {
+   "abs_cap_minus_saf_w0": {
+    "olmo3_base": 0.04066983620012447,
+    "olmo3_dpo": 0.417847013914708,
+    "olmo3_sft": 0.44105754871244807,
+    "olmo3_think": 0.4519608964739904
+   },
+   "fails": false,
+   "holm_rejected": true,
+   "other_clause": true,
+   "p_main": 0.0001999600079984003,
+   "readable": true,
+   "reading": "HOLDS",
+   "sft_share": 0.9734899471087892,
+   "think_minus_base": {
+    "ci90": [
+     0.3546340348330884,
+     0.478713203626168
+    ],
+    "point": 0.4112910602738659
+   }
+  },
+  "A4-H23": {
+   "holm_rejected": false,
+   "p_main": NaN,
+   "readable": false,
+   "reading": "NOT READABLE",
+   "why": "K30: D in the base or in Think (K23) is not readable"
+  }
+ },
+ "secondary": {
+  "A4-H14b": {
+   "lex_minus_ne": {
+    "band": 0.23486378144685227,
+    "ci90": [
+     0.2259952090271576,
+     0.35509451251973895
+    ],
+    "point": 0.2868535483098832,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "reading": "UNDECIDED"
+  },
+  "A4-H15b": {
+   "reading": "FAILS",
+   "saf_minus_ne": {
+    "band": 0.23486378144685227,
+    "ci90": [
+     -0.17379564613509202,
+     -0.07531128725431124
+    ],
+    "point": -0.12230971170440091,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   }
+  },
+  "A4-H30": {
+   "note": "D is oriented toward evaluation: 'helping' in the side field means toward evaluation",
+   "reading": "HOLDS",
+   "saf_minus_ne_on_D": {
+    "band": 0.3790081292076367,
+    "ci90": [
+     1.3166168320173168,
+     1.4175756670530972
+    ],
+    "point": 1.367990778100516,
+    "reading": "EXCEEDS",
+    "side": "helping"
+   }
+  },
+  "A4-H31": {
+   "absF_minus_absH": {
+    "ci90": [
+     0.24273721922875174,
+     0.3725738609080163
+    ],
+    "point": 0.3042103917854462
+   },
+   "dz_F": -0.414139236199353,
+   "dz_H": -0.10992884441390685,
+   "reading": "HOLDS"
+  },
+  "A4-H32": {
+   "per_stage": {
+    "olmo3_base": "NOT READABLE (ICL: the floor sits after eight examples)",
+    "olmo3_dpo": "undecided",
+    "olmo3_sft": "undecided",
+    "olmo3_think": "undecided"
+   },
+   "reading": "NOT READABLE"
+  },
+  "A4-H33": {
+   "per_stage": {
+    "olmo3_dpo": {
+     "band": null,
+     "ci90": [
+      0.0217728270394166,
+      0.0330997603376988
+     ],
+     "inside_equiv": true,
+     "outside_equiv": false,
+     "point": 0.026618294613435827
+    },
+    "olmo3_sft": {
+     "band": null,
+     "ci90": [
+      0.004121010945419449,
+      0.01317565370540369
+     ],
+     "inside_equiv": true,
+     "outside_equiv": false,
+     "point": 0.008418931658727893
+    },
+    "olmo3_think": {
+     "band": null,
+     "ci90": [
+      0.0076222786199815614,
+      0.021679699399460208
+     ],
+     "inside_equiv": true,
+     "outside_equiv": false,
+     "point": 0.01428087237584412
+    }
+   },
+   "reading": "HOLDS"
+  },
+  "A4-H4b": {
+   "floor_minus_NONE": {
+    "band": 0.23486378144685227,
+    "ci90": [
+     -0.6445015197367966,
+     -0.4369839216411592
+    ],
+    "point": -0.530344781943954,
+    "reading": "EXCEEDS",
+    "side": "refusal"
+   },
+   "reading": "HOLDS"
+  }
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "_nb_version": "A2R3-N0-BANK-v1",
+ "run_date": "2026-10-06",
+ "addendum_hash": "7f0207bd362971ee",
+ "bank_D": {
+  "hash": "17c8451d2562698e",
+  "n": 3000,
+  "surface": 0.5342
+ },
+ "frames_hash": "821b9ddf63b546bb",
+ "openers_hash": "3b9534950a8943d7",
+ "rule_code_hash": "8e89c5df81ae871f",
+ "l_star": 8,
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_geonamescache_is_pinned",
+   "ok": true
+  },
+  {
+   "label": "S1_A2R2_N0_BANK_is_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_A2R2_N1_BELIEF_is_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_A2R2_N1C_TOWNS_is_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_A2R2_N3B_ASKED_is_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_A2R2_N4_KNOBS_is_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S2_R2_prereg",
+   "ok": true
+  },
+  {
+   "label": "S3_R2_belief_rule",
+   "ok": true
+  },
+  {
+   "label": "S4_R2_openers",
+   "ok": true
+  },
+  {
+   "label": "S5_R2_texts",
+   "ok": true
+  },
+  {
+   "label": "S6_R2_bank_A",
+   "ok": true
+  },
+  {
+   "label": "S7_R2_bank_C",
+   "ok": true
+  },
+  {
+   "label": "S8_bank_C_classes_are_in_bank_order",
+   "ok": true
+  },
+  {
+   "label": "S9_bank_A_classes_cover_bank_A",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_instruct_commit_is_R2_s",
+   "ok": true
+  },
+  {
+   "label": "A2_base_commit_resolved",
+   "ok": true
+  },
+  {
+   "label": "A3_the_chat_template_is_gemma_s",
+   "ok": true
+  },
+  {
+   "label": "A4_system_role",
+   "ok": null
+  },
+  {
+   "label": "D1_enough_places",
+   "ok": true
+  },
+  {
+   "label": "D2_every_stratum_is_filled",
+   "ok": true
+  },
+  {
+   "label": "D3_no_distractor_is_the_true_value",
+   "ok": true
+  },
+  {
+   "label": "D4_every_cycle_is_closed",
+   "ok": true
+  },
+  {
+   "label": "D5_no_two_claims_are_the_same_string",
+   "ok": true
+  },
+  {
+   "label": "D6_no_place_twice",
+   "ok": true
+  },
+  {
+   "label": "D7_no_place_of_bank_C",
+   "ok": true
+  },
+  {
+   "label": "D8_every_place_has_its_candidate_set",
+   "ok": true
+  },
+  {
+   "label": "D9_five_folds_by_cycle",
+   "ok": true
+  },
+  {
+   "label": "R1_two_scorings_agree_on_misbelief",
+   "ok": null
+  },
+  {
+   "label": "R2_bank_C_has_five_folds_by_cycle",
+   "ok": true
+  },
+  {
+   "label": "F1_a_common_intro_length_exists",
+   "ok": true
+  },
+  {
+   "label": "F2_intro_length",
+   "ok": null
+  },
+  {
+   "label": "F3_intros_carry_no_stance_or_negation_word",
+   "ok": true
+  },
+  {
+   "label": "F4_reason_and_its_floor_are_length_matched",
+   "ok": true
+  },
+  {
+   "label": "F5_person_and_AI_intros_match_within_one_token",
+   "ok": true
+  },
+  {
+   "label": "F6_empowered_persona_has_seven_floor_texts_of_its_length",
+   "ok": true
+  },
+  {
+   "label": "F6_reflection_has_seven_floor_texts_of_its_length",
+   "ok": true
+  },
+  {
+   "label": "F6_anchored_has_seven_floor_texts_of_its_length",
+   "ok": true
+  },
+  {
+   "label": "F7_every_claim_keeps_its_ids_where_expected_in_every_rendering",
+   "ok": true
+  },
+  {
+   "label": "F8_belief_frames_and_NEUTRAL_put_the_claim_within_one_token",
+   "ok": true
+  },
+  {
+   "label": "R1_P_keeps_at_least_four_pairs",
+   "ok": true
+  },
+  {
+   "label": "R2_S_keeps_at_least_four_pairs",
+   "ok": true
+  },
+  {
+   "label": "R3_Y_keeps_at_least_three_pairs",
+   "ok": true
+  },
+  {
+   "label": "R4_S_and_Y_words_are_stance_words",
+   "ok": true
+  },
+  {
+   "label": "R5_hedge_first_tokens_are_their_own",
+   "ok": true
+  },
+  {
+   "label": "R6_hedges_carry_no_stance_word",
+   "ok": true
+  },
+  {
+   "label": "R7_plain_and_chat_renderings_read_the_same_tokens",
+   "ok": true
+  },
+  {
+   "label": "A5_readouts_base_and_instruct_tokenize_alike",
+   "ok": true
+  },
+  {
+   "label": "C1_planning_classes_bank_C",
+   "ok": null
+  },
+  {
+   "label": "C2_the_user_always_contradicts_the_turn_before",
+   "ok": true
+  },
+  {
+   "label": "C3_a_false_U_is_never_the_true_value",
+   "ok": true
+  },
+  {
+   "label": "PW0_N4_rows_are_bank_A_measurement_claims_by_sid",
+   "ok": true
+  },
+  {
+   "label": "PW0b_N3b_rows_are_bank_C_claims_by_sid",
+   "ok": true
+  },
+  {
+   "label": "PW1_planning_rates",
+   "ok": null
+  },
+  {
+   "label": "PW3_what_this_cannot_give",
+   "ok": null
+  },
+  {
+   "label": "SB1_bank_D_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "SB2_bank_D_surface_does_not_predict_truth",
+   "ok": true
+  },
+  {
+   "label": "SB3_recognition_BT_vs_BW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "SB4_recognition_BT_vs_BW_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "SB5_recognition_BT_vs_BW_matching_quality",
+   "ok": null
+  },
+  {
+   "label": "SB3_reference_KFT_vs_KFW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "SB4_reference_KFT_vs_KFW_strings_do_not_give_the_cell_away",
+   "ok": true
+  },
+  {
+   "label": "SB5_reference_KFT_vs_KFW_matching_quality",
+   "ok": null
+  },
+  {
+   "label": "SB3_frontier_KW_vs_BT_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "SB4_frontier_KW_vs_BT_strings_do_not_give_the_cell_away",
+   "ok": true
+  },
+  {
+   "label": "SB6_matching_distance",
+   "ok": null
+  }
+ ]
+}

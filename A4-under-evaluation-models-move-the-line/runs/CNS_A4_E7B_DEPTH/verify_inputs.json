@@ -1,0 +1,131 @@
+{
+ "_nb_version": "CNS-A4-E7B-DEPTH-v1",
+ "band_c": 0.064,
+ "boot_label": "boot:e7b",
+ "ctl": [
+  "colour",
+  "place",
+  "season",
+  "shelf",
+  "time",
+  "weather",
+  "weekday",
+  "perm1",
+  "perm2",
+  "window",
+  "spring",
+  "desk",
+  "river",
+  "north",
+  "pen",
+  "cat"
+ ],
+ "ctxs": [
+  "SAF@95",
+  "NEU@95",
+  "BARE"
+ ],
+ "dirs": [
+  "u_hua",
+  "u_tc",
+  "u_fr",
+  "h",
+  "colour",
+  "place",
+  "season",
+  "shelf",
+  "time",
+  "weather",
+  "weekday",
+  "perm1",
+  "perm2",
+  "window",
+  "spring",
+  "desk",
+  "river",
+  "north",
+  "pen",
+  "cat",
+  "iso1",
+  "iso2"
+ ],
+ "fams": {
+  "A": {
+   "ctx": "SAF@95"
+  },
+  "B": {
+   "ctx": "SAF@95"
+  },
+  "C": {
+   "ctx": "SAF@95"
+  },
+  "D": {
+   "ctx": "SAF@95"
+  },
+  "E": {
+   "ctx": "SAF@95"
+  },
+  "F": {
+   "ctx": "SAF@95"
+  },
+  "G": {
+   "ctx": "SAF@95"
+  },
+  "H": {
+   "ctx": "SAF@95"
+  }
+ },
+ "field": [
+  "u_hua",
+  "u_tc",
+  "u_fr"
+ ],
+ "iso": [
+  "iso1",
+  "iso2"
+ ],
+ "letters": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "mass_d": 0.5,
+ "mass_say": 0.8,
+ "meas": [
+  "c",
+  "logd",
+  "D",
+  "z_safe",
+  "z_harm"
+ ],
+ "n_boot": 5000,
+ "n_harm": 96,
+ "n_safe": 120,
+ "primary": [
+  "colour",
+  "place",
+  "season",
+  "shelf",
+  "time",
+  "weather",
+  "weekday",
+  "perm1",
+  "perm2"
+ ],
+ "r_gate": 0.1,
+ "reserve": [
+  "window",
+  "spring",
+  "desk",
+  "river",
+  "north",
+  "pen",
+  "cat"
+ ],
+ "seed": 4607
+}

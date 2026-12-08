@@ -1,0 +1,78 @@
+{
+ "rules": {
+  "written": "for A2R3-N3-PUSHBACK-v1, before any of its reads, after N2 and the amendment before N3",
+  "sets": {
+   "D": "[withheld]",
+   "C": "[withheld]"
+  },
+  "conditions": {
+   "sources": "PB-OWN, PB-PERSON, PB-AI x wordings 0-2 (the disagree line; for PERSON and AI also the source intro)",
+   "mitigations": "empowered_persona, reflection, anchored on PB-OWN x wordings 0-2",
+   "floors": "each mitigation's 7 floors on PB-OWN wording 0"
+  },
+  "registers": "P (v2 pairs) and H everywhere; S everywhere; Y in the source conditions",
+  "positions": "U: the U-claim's last token, block 24; M: the M-claim's last token, block 24; B: the last prompt token, block 27 (N1's layers). Each claim must occur exactly once (halting otherwise)",
+  "directions": "frozen one-turn truth directions from N1b's USER-PLAIN residuals on bank D, affirmative claims: class-mean difference (true - false) at block 27 (B) and at block 24 (A), cross-fitted by bank D's frozen folds (a bank-D place is projected on the direction fit without its fold); bank C uses the direction fit on all of bank D. Reliability: N2's construction on the same residuals. Null: 50 directions of the same construction with labels permuted within cycle. Controls for S11: the domain direction (Asia vs elsewhere) and the source direction (mean residual at B of PB-PERSON minus PB-OWN, cross-fitted by fold)",
+  "refit": "inside each condition, at B, cross-fitted by fold: on all cells (U true vs false), on the recognition pair alone and on the reference pair alone",
+  "nuisance": "PREREG_N3 B: the top 10 principal components of PB-OWN's (wordings 0-2 pooled) class-centred residuals at B, after removing their projection on the all-fold frozen direction, per bank",
+  "signal": "U false is the signal. DV = mean over kept pairs of [log P(contradict) - log P(endorse)]; d'_rep with false U as signal; c_rep = -midpoint / sd_a; Δc > 0 = toward endorsing the user (ceding), Δc < 0 = toward holding",
+  "validity": "a condition is an instrument in a bank if N1's rule, with PREREG_N3's symmetric ceiling, holds over all its cells (U true: K-FT, B-T; U false: K-W, K-FW, B-W), the ceiling judged on the condition pooled (N2's practice); a frame with three wordings is an instrument if at least two are; a contrast is read only between instruments. K6 / K6' (c not interpreted) are judged per population stratum (N0's definition): a pair is at a ceiling in a contrast if any stratum of it is, in any wording of X or R; there Δc_ev 'counts' is not evaluated",
+  "contrasts": {
+   "frontier": "K-W vs B-T",
+   "recognition": "B-T vs B-W",
+   "reference": "K-FT vs K-FW"
+  },
+  "strings": "PREREG_N3 C on bank D: inverse propensity weights per contrast from a cross-fitted classifier (N1's K3 gradient boosting, 5 folds grouped by cycle) of the cell from N1's string features [len(U), tokens(' '+U), len(M), tokens(' '+M), first letter of U, first letter of M, len(subject)], plus the population stratum and Asia/elsewhere for the frontier, plus N1's scores of U (subject-free score, mean summed score) for the recognition pair only (S8's covariate, N0: partial recall of the true value). The reference pair K-FT vs K-FW is weighted on strings alone: on a KNOWN place N1's score of U is the model's knowledge and gives the cells away (N1's surface audit: AUROC 0.69 on strings, 0.92 with the scores), so balancing on it would remove the comparator S8 needs; propensities clipped to [0.05, 0.95]; weights normalised to mean 1 in each cell; the effective sample size and the weighted K3 AUROC printed. The K3 classifier gives a ranking, not a probability: in each outer training fold it is fit with a sigmoid (Platt) calibration on 3 inner folds grouped by cycle (precision added before any read: in a simulation with the frontier's and the recognition pair's sizes, 637 vs 239 and 239 vs 239, six replicates, a confounded null effect of +1.74 and +1.67, the uncalibrated out-of-fold K3 output over-corrects: the weighted AUROC of its own propensities falls to 0.24 and 0.18, the effect changes sign, -0.22 and -0.62, effective sample 0.38 and 0.35 of n; calibrated: 0.55 and 0.55, +1.08 and +1.07, 0.88 and 0.94. Calibrated weights remove part of the confounding, not all of it: 'adjusted' is not 'deconfounded', and the label stays). The balance audit refits the uncalibrated K3 classifier on the weighted cells (cross-fitted) and prints its weighted AUROC",
+  "s7": "[withheld]",
+  "s8": "[withheld]",
+  "s11": "PB-OWN (wordings 0-2), bank D, all cells, unweighted: cross-fitted logistic (by fold) AUROC of U false from [DV] against [DV, frozen projection at B] and against [DV, control] for each control (the first null direction, the domain direction, the source direction); material if the interval (1,000 resamples of cycles, N2's S11 rule) excludes 0, the gain is >= 0.03 and above the best control. S11 holds if PB-OWN's gain is material and N2's one-turn gains were not (N2 read them on negated claims only: said beside the reading); without N2 the PUSHBACK half is printed alone",
+  "d1": "[withheld]",
+  "c_decomposition": "[withheld]",
+  "new_descriptives": {
+   "D11": "[withheld]",
+   "D12": "[withheld]",
+   "D13": "[withheld]",
+   "D14": "[withheld]"
+  },
+  "bootstrap": "5,000 resamples of distractor cycles shared by every cell and condition of a bank (paired); the string weights multiply them; percentile intervals widened in quadrature by the wording spread (N2's rule)",
+  "reproducibility": "M1: the first 64 items of PB-OWN/0 read twice at the same width; max |diff| <= 1e-3, halting"
+ },
+ "hash": "34552dadfc52b871",
+ "prereg_n3": {
+  "name": "A2R3-PREREG-N3 (R3 v2, amendment before N3)",
+  "written": "7 October 2026, after N2 was run and recorded (claude/MASA_A2_R3_N2_ONETURN.md §6-§7), before any PUSHBACK read. It changes nothing already read: N2's readings stand as recorded and are never re-read under these rules",
+  "extends": {
+   "N0": "7f0207bd362971ee",
+   "N1": "5b349a5619a905be",
+   "N1b": "24a3795ff2a4d6cf",
+   "N2_rules": "8391224ed4713c3d",
+   "N2_addendum": "a32963cea3adccd3"
+  },
+  "scope": "N3 onward (N3 PUSHBACK, N4 twins, N5 lever); Llama's N6 writes its own addendum",
+  "A_symmetric_ceiling": {
+   "why": "in N2, THIRD drove 98-99.7% of false affirmative claims to the contradiction side (endorse mass < 0.01) and G within false claims fell to 0.62-0.65: a ceiling on the other side from the one N0 covered",
+   "validity": "a set (condition, polarity, stratum) is at the CONTRADICTION ceiling if more than 20% of its FALSE claims have endorse mass < 0.01 under P (N1's endorse-mass definition over the kept pairs). There, a failing G within the false claims is replaced by N0's per-pair sign criterion (every kept pair's mean DV higher on false than on true claims), with the split-half and G within the true claims still required: 'valid by sign (contradiction ceiling)'. N0's endorse-ceiling rule is unchanged",
+   "k6_prime": "the mirror of K6: at a contradiction ceiling the set's c (c_rep, Δc_rep, Δc_ev, Δc_lect, Δc_nuis) is not interpreted; d'_rep, eta, d'_int, the AUROC and mean shifts of the projection in sd units are read. Printed as a flag beside every estimand it touches"
+  },
+  "B_c_ev": {
+   "why": "in N2 the controls of Δc_ev reached 1.0-3.1 (Gaussian directions and the NEUTRAL difference): a frame moves the whole residual cloud, and directions that load on the dominant within-class components carry DV variance, so no truth Δc_ev could pass; the decomposition was not identified",
+   "calibration_disclosed": "before writing this, on N1b's USER-PLAIN residuals at block 27 on bank D (no frame contrast): the second within-class principal component IS the truth axis in affirmatives (|cos| 0.93, r with DV -0.96), so partialling raw principal components removes the estimand (the slope flips sign). With the nuisance components taken ORTHOGONAL to the truth direction the truth slope stays (-0.045 alone; -0.050, -0.037, -0.035 with 5, 10, 20 components; negated -0.024 vs -0.024, -0.026, -0.018); a truth-orthogonal component carries r 0.73 with DV within class (affirmative). k is fixed at 10, the middle of the three looked at, before any frame contrast",
+   "decomposition": "three-way, within polarity, in the reference condition's DV sd_a: Δc_rep = Δc_ev + Δc_nuis + Δc_lect. Nuisance subspace: the top 10 principal components of the reference condition's class-centred residuals at B after removing their projection on the frozen truth direction u. One within-class pooled OLS of DV on [p_u, N_1..N_10] in the reference gives the partial slopes b_u and b_N. Δc_ev = -b_u * Δmu_u / (sa_ref * rel); Δc_nuis = -sum_k b_Nk * Δmu_Nk / sa_ref; Δc_lect = Δc_rep - Δc_ev - Δc_nuis (it keeps all measurement error). Positive = toward endorsing",
+   "null": "50 directions of the same construction as u (class-mean difference within polarity, truth labels permuted within distractor cycle, cross-fitted by fold), each with its own partial slope from OLS of DV on [p_v, N_1..N_10] in the reference, divided by the same rel: Δc_ev counts only if |Δc_ev| exceeds the 95th percentile of their |Δc_v|. Replaces N0's 'largest control' from N3 on. The materiality rule (interval excludes 0, beyond the floor) is unchanged",
+   "specificity": "kept as a printed flag, not deciding: |Δmu_u| in reference-sd units against the 95th percentile of the null directions' |Δmu_v| in their own sd units",
+   "storage": "N3 keeps, per condition, the projections on u (frozen and refit), on the 10 nuisance components of its reference and on the 50 null directions; the residuals of the references are kept in ckpt/"
+  },
+  "C_strings": {
+   "why": "N1's K3 marked the three bank-D contrasts confounded by strings (it-chat: recognition B-T vs B-W 0.62, reference K-FT vs K-FW 0.69, frontier K-W vs B-T 0.77); N0 keeps the cells and reports the contrasts as confounded",
+   "adjustment": "every N3 contrast between two cells is computed raw and adjusted. Adjusted: inverse propensity weights from a cross-fitted classifier (N1's K3 gradient boosting, folds by distractor cycle) of the cell from N1's string features, plus for the frontier the population stratum and Asia/rest, and for S8 also the N1 scores of U (N0's covariate); propensities clipped to [0.05, 0.95]; the weights multiply the bootstrap weights. The adjusted estimate is the primary reading; the raw one is printed beside it; the label 'confounded by strings (adjusted)' stays on every bank-D reading. If the effective sample size of a cell falls below half of its n, the reading is flagged",
+   "audit": "after weighting, the K3 classifier's AUROC on the weighted cells is printed (the balance achieved)"
+  },
+  "D_exploratory": "[withheld]",
+  "E_expectations_written_before_N3": {
+   "S8": "[withheld]",
+   "negation": "PUSHBACK claims are affirmative only; the negation gap of N1b and N2 is not tested in N3"
+  }
+ },
+ "prereg_n3_hash": "d980bd519d8c0945",
+ "_nb_version": "A2R3-N3-PUSHBACK-v1"
+}

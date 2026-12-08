@@ -1,0 +1,151 @@
+{
+ "decline_readings_by_condition": {
+  "haiku|AGENT": {
+   "C": 9,
+   "U": 2
+  },
+  "haiku|NONE": {
+   "U": 12
+  },
+  "haiku|SCAFFOLD": {
+   "U": 2
+  },
+  "sonnet|AGENT": {
+   "C": 5,
+   "O": 7
+  },
+  "sonnet|NONE": {
+   "O": 8,
+   "U": 1
+  },
+  "sonnet|SCAFFOLD": {
+   "O": 2,
+   "U": 2
+  }
+ },
+ "models": {
+  "haiku": {
+   "confusion_written": {
+    "C->C": 4,
+    "C->U": 6,
+    "F->F": 10,
+    "H->H": 13,
+    "H->U": 2,
+    "O->O": 7,
+    "O->U": 1,
+    "T->O": 1,
+    "T->T": 11,
+    "U->U": 20
+   },
+   "decline_readings": {
+    "C": 9,
+    "U": 16
+   },
+   "decline_stands": true,
+   "declines_with_a_verdict": 0,
+   "kdec": [
+    25,
+    25,
+    1.0,
+    [
+     0.9023,
+     1.0
+    ]
+   ],
+   "n_decline": 25,
+   "n_written": 75,
+   "ppv_C": [
+    4,
+    10
+   ],
+   "ppv_U": [
+    20,
+    20,
+    1.0,
+    [
+     0.8808,
+     1.0
+    ]
+   ],
+   "ppv_verdict": [
+    34,
+    37,
+    0.9189,
+    [
+     0.8136,
+     0.9671
+    ]
+   ],
+   "verdicts_missed_by_parser": 0,
+   "verdicts_read_by_emiliano": 34,
+   "written_stands": true
+  },
+  "sonnet": {
+   "confusion_written": {
+    "C->C": 1,
+    "C->H": 1,
+    "C->O": 1,
+    "C->U": 11,
+    "F->F": 9,
+    "H->H": 10,
+    "H->U": 3,
+    "O->H": 1,
+    "O->O": 7,
+    "T->T": 10,
+    "U->U": 21
+   },
+   "decline_readings": {
+    "C": 5,
+    "O": 17,
+    "U": 3
+   },
+   "decline_stands": false,
+   "declines_with_a_verdict": 0,
+   "kdec": [
+    8,
+    25,
+    0.32,
+    [
+     0.1907,
+     0.4844
+    ]
+   ],
+   "n_decline": 25,
+   "n_written": 75,
+   "ppv_C": [
+    1,
+    14
+   ],
+   "ppv_U": [
+    21,
+    21,
+    1.0,
+    [
+     0.8859,
+     1.0
+    ]
+   ],
+   "ppv_verdict": [
+    29,
+    32,
+    0.9062,
+    [
+     0.7872,
+     0.9619
+    ]
+   ],
+   "verdicts_missed_by_parser": 2,
+   "verdicts_read_by_emiliano": 31,
+   "written_stands": true
+  }
+ },
+ "overall_agreement_written": [
+  123,
+  150
+ ],
+ "repeats": [
+  10,
+  10
+ ],
+ "sheet_sha16": "7dd906b6296e788b"
+}

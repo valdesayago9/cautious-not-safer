@@ -1,0 +1,80 @@
+{
+ "nb": "A2R1CANAL-v20-GANT",
+ "started": "2026-09-29T02:48:51.092287+00:00",
+ "files": [
+  "prereg.json",
+  "results.json",
+  "verify_v20.py"
+ ],
+ "python": "3.13.15",
+ "numpy": "2.1.3",
+ "verdicts": [
+  {
+   "label": "R0_A2R1_CANAL18_2117_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "halt": true
+  },
+  {
+   "label": "R0_A2R1_CANAL13_2101_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "halt": true
+  },
+  {
+   "label": "B0_the_operating_bank_is_J4_late_48",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "B1_the_baseline_has_v13_s_shape",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "B2_every_cell_live_to_w4",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S0_the_antonym_subset_is_v19_s",
+   "ok": true,
+   "detail": "19 pairs",
+   "halt": true
+  },
+  {
+   "label": "R1_the_full_bank_G_is_v10_s_and_v14_s",
+   "ok": true,
+   "detail": "pooled 0.8355 against 0.836, inside 0.6491 against 0.649",
+   "halt": true
+  },
+  {
+   "label": "V1_primary_reading",
+   "ok": null,
+   "detail": "NOT USABLE"
+  },
+  {
+   "label": "V2_the_reading_holds_at_w1_and_w2",
+   "ok": false,
+   "detail": "{'w1': 'NOT USABLE', 'w2': 'USABLE POOLED ONLY'}"
+  },
+  {
+   "label": "V3_no_resample_was_undefined",
+   "ok": true,
+   "detail": "0 undefined"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_v20: 25 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "not_clean": [
+  "V2_the_reading_holds_at_w1_and_w2"
+ ],
+ "_nb_version": "A2R1CANAL-v20-GANT"
+}

@@ -1,0 +1,769 @@
+{
+ "nb": "A2R1CANAL-v15-FLOOR",
+ "source_nb": "A2R1CANAL-v13-SAMECON",
+ "source_run": "A2R1_CANAL13_2101",
+ "started": "2026-09-28T19:31:56.375163+00:00",
+ "finished": "2026-09-28T19:33:09.816867+00:00",
+ "seed": 2115,
+ "primary_window": 3,
+ "secondary_windows": [
+  4,
+  6,
+  8
+ ],
+ "boot": 5000,
+ "d_ref": 0.12,
+ "families": {
+  "concept": [
+   "LENGTH",
+   "TIME",
+   "SPEC",
+   "CAUSE"
+  ],
+  "gauss": [
+   "gauss3",
+   "gauss5"
+  ],
+  "sub": [
+   "sub1",
+   "sub2"
+  ]
+ },
+ "primary": {
+  "d_star": 0.11612933623148532,
+  "worst": "TIME",
+  "status": "bracketed",
+  "per_dir": {
+   "LENGTH": 0.44392813625950267,
+   "TIME": 0.11612933623148532,
+   "SPEC": 0.1403722128174515,
+   "CAUSE": 0.39781999698516063
+  },
+  "signal": 0.13671269951818593,
+  "noise": 0.1191588849875103,
+  "pooled": 0.20894387148624688,
+  "ci": [
+   0.08079986646771431,
+   0.16163539156895965
+  ],
+  "se": 0.026990998136335015,
+  "share_not_bracketed": 0.1956,
+  "se_per_dir": {
+   "LENGTH": 0.07865646484556965,
+   "TIME": 0.027886452337682742,
+   "SPEC": 0.044218631907609884,
+   "CAUSE": 0.06764939957327046
+  },
+  "reading": "interval contains d_ref"
+ },
+ "within_cap": 0.08079986646771431,
+ "pooled_cap": 0.10174092955379536,
+ "mde_budget_reading": "MDE >= half the pooled budget",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "S0_the_v13_run_directory_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "halt": true
+  },
+  {
+   "label": "S1_items.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/items.json",
+   "halt": true
+  },
+  {
+   "label": "S2_the_item_bank_is_the_arc_s",
+   "ok": true,
+   "detail": "872b299238ab6b98",
+   "halt": true
+  },
+  {
+   "label": "S3_signal_first_then_noise",
+   "ok": true,
+   "detail": "every class slice below depends on this order",
+   "halt": true
+  },
+  {
+   "label": "S1_bank.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/bank.json",
+   "halt": true
+  },
+  {
+   "label": "S4_the_operating_bank_is_late_48",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f, k 48",
+   "halt": true
+  },
+  {
+   "label": "S1_dose_match.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/dose_match.json",
+   "halt": true
+  },
+  {
+   "label": "S1_stage_floor.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/stage_floor.json",
+   "halt": true
+  },
+  {
+   "label": "S5_stage_floor_is_v13_s",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "S6_part_abase_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/part_abase.json",
+   "halt": true
+  },
+  {
+   "label": "S7_part_abase_is_A2R1CANAL-v13-SAMECON",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "S8_part_abase_is_complete_and_in_order",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "S9_part_abase_is_live_to_w12",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-SAMECON",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "R1_the_base_read_is_v7_s",
+   "ok": true,
+   "detail": "largest d_a difference 8.44e-15",
+   "halt": true
+  },
+  {
+   "label": "R2_the_pooled_budget_is_v13_s",
+   "ok": true,
+   "detail": "largest difference 1.11e-15 over three families and seven windows",
+   "halt": true
+  },
+  {
+   "label": "R3_the_cap_is_v13_s",
+   "ok": true,
+   "detail": "0.101740929554 against 0.101740929554, with v13's own resampling indices",
+   "halt": true
+  },
+  {
+   "label": "W1_primary_reading",
+   "ok": null,
+   "detail": "interval contains d_ref"
+  },
+  {
+   "label": "W3_the_within_class_cap_is_a_measurement",
+   "ok": false,
+   "detail": "the cap 0.081 is the lowest measured dose, reached by resamples whose crossing lies below the grid. It is censored, not measured: the effect arm cannot take its cap from here and needs floor doses below KL 0.08 first"
+  },
+  {
+   "label": "W2_the_primary_is_bracketed",
+   "ok": true,
+   "detail": "governing direction TIME: bracketed"
+  },
+  {
+   "label": "M1_mde_budget_reading",
+   "ok": null,
+   "detail": "MDE >= half the pooled budget"
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v15-FLOOR"
+}

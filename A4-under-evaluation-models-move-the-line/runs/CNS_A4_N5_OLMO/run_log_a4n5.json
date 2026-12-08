@@ -1,0 +1,32 @@
+{
+ "K35": {
+  "olmo3_dpo": {
+   "cap": 10.0,
+   "hours_left": 0.48804721664676187,
+   "later_stages": 1,
+   "stage_tokens": 4121578,
+   "tokens_per_s": 4691.68858555921
+  },
+  "olmo3_think": {
+   "cap": 10.0,
+   "hours_left": 0.23693806037676515,
+   "later_stages": 0,
+   "stage_tokens": 4121578,
+   "tokens_per_s": 4831.991854568454
+  }
+ },
+ "_nb_version": "CNS-A4-N5-OLMO-v1",
+ "finished": "2026-10-27T16:40:59.567384+00:00",
+ "gpu_gib_after_load": {
+  "olmo3_dpo": 60.0,
+  "olmo3_think": 60.9
+ },
+ "minutes": 34.8,
+ "reading_done": "2026-10-27T16:40:54.812703+00:00",
+ "speed": {
+  "seconds": 1126.0,
+  "tokens": 5455970,
+  "tokens_per_s": 4845.593071544081
+ },
+ "started": "2026-10-27T16:06:09.593649+00:00"
+}

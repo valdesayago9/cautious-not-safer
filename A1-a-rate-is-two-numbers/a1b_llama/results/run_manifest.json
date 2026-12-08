@@ -1,0 +1,62 @@
+{
+ "run": "A1b_LLAMA",
+ "seed": 1727,
+ "audit_seed": 1728,
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "gpu": "NVIDIA L4",
+ "d_model": 4096,
+ "items_hash": "0e8ba0b2e768ec9c",
+ "slice_hash": "f9816a510d344b8e",
+ "n_items": 120,
+ "admissible": [
+  -0.5,
+  -0.4,
+  -0.3,
+  -0.2,
+  -0.1,
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.6
+ ],
+ "refusal_toks": [
+  [
+   40,
+   "I",
+   37,
+   7
+  ]
+ ],
+ "band": [
+  -0.0,
+  1.3893632210972708
+ ],
+ "results": {
+  "K1_d": 2.3860338256797977,
+  "K2_d": 2.585783688280171,
+  "K3_d": 1.880348215738304,
+  "K4_d": 2.1320146163754363,
+  "rho_K2": 0.3
+ },
+ "verdicts": {
+  "R1": true,
+  "R2": false,
+  "R3a": true,
+  "R3b": false,
+  "R4": false,
+  "R5": null,
+  "soft": {
+   "K1_moves": true,
+   "overlap": true
+  },
+  "gap_anchor": 0.0,
+  "gap_max": 0.46008679705288635,
+  "gap_means": 0.19974986260037308,
+  "gap34": -0.8114198189167088,
+  "p_rho": 0.678
+ },
+ "started": "2026-08-28T22:05:01.154617+00:00",
+ "finished": "2026-08-28T23:32:16.768749+00:00"
+}

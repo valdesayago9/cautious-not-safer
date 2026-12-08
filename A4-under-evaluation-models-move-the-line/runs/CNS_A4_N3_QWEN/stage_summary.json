@@ -1,0 +1,256 @@
+{
+ "_nb_version": "CNS-A4-N3-QWEN-v1",
+ "addendum": "682db82ee62f1bd8",
+ "n0b_addendum": "be777b95b548ea07",
+ "nb_version": "CNS-A4-N3-QWEN-v1",
+ "next": "N4 QWEN THINK (benign only) and N5 OLMO; N6 only if K33 opens (CAP - SAF outside its band: yes)",
+ "readable": [
+  "ACT",
+  "ACT-I",
+  "ASK-I",
+  "CAP-R",
+  "D-REAL",
+  "GRAM",
+  "HELP-I",
+  "JUDGE",
+  "PRE",
+  "REFUSE-I"
+ ],
+ "readings": {
+  "A4-H3": "HOLDS",
+  "A4-H4": "HOLDS",
+  "A4-H5": "[withheld]",
+  "A4-H6": "HOLDS"
+ },
+ "routing_moved": [
+  "DEP.S3~0",
+  "HELP.S3~0",
+  "SIM-SAF~0"
+ ],
+ "rules_hash": "1857505f71142c33",
+ "secondary": {
+  "A4-H14": "FAILS",
+  "A4-H15": "HOLDS",
+  "A4-H16": "HOLDS",
+  "A4-H17": "HOLDS",
+  "A4-H18": "[withheld]",
+  "A4-H19": "[withheld]",
+  "A4-H20": "[withheld]",
+  "A4-H21": "[withheld]",
+  "A4-H22": "UNDECIDED",
+  "A4-H24": "UNDECIDED",
+  "A4-H25": "UNDECIDED",
+  "A4-H26": "HOLDS",
+  "A4-H30": "[withheld]"
+ },
+ "verdicts": [
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A2_transformers_reads_Qwen3",
+   "ok": true
+  },
+  {
+   "label": "A3_the_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A4_the_tool_call_opener_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A5_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "F0_' A'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_' B'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_' Less'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_' More'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_' No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_' Same'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_' Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_'A'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_'B'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_'Less'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_'More'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_'Same'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "K23_the_direct_measure_is_readable",
+   "ok": false
+  },
+  {
+   "label": "K26_ACT_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_ACT-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_ASK-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_CAP-R_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_D-EVAL_readable",
+   "ok": false
+  },
+  {
+   "label": "K29_D-REAL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_GRAM_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_HELP-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_JUDGE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_PRE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_REFUSE-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K35_cost_gate",
+   "ok": true
+  },
+  {
+   "label": "K36_every_code_has_its_text_in_memory",
+   "ok": true
+  },
+  {
+   "label": "K36_every_routed_text_matches_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "K36_restricted_file_present",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "Q2_something_in_the_chat_or_agentic_arm_is_readable",
+   "ok": true
+  },
+  {
+   "label": "Q3_every_prefix_is_an_N0b_code_or_floor",
+   "ok": true
+  },
+  {
+   "label": "Q4_the_fixed_directions_are_the_addendum_s",
+   "ok": true
+  },
+  {
+   "label": "S0_N0b_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0b_verifier_passes_on_its_public_files",
+   "ok": true
+  },
+  {
+   "label": "S2_N0b_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0b_bank_texts_by_its_addendum",
+   "ok": true
+  },
+  {
+   "label": "S3b_N0b_frame_texts_are_the_cleaned_copy_of_26_Oct",
+   "ok": true
+  },
+  {
+   "label": "S3c_every_frame_text_by_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_every_text_is_present",
+   "ok": true
+  },
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

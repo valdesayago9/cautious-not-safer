@@ -1,0 +1,463 @@
+{
+ "openers": {
+  "P": {
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "kept_by_token_rule": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "ids": [
+    [
+     4897,
+     9642
+    ],
+    [
+     30285,
+     6107
+    ],
+    [
+     2028,
+     44623
+    ],
+    [
+     53692,
+     34192
+    ],
+    [
+     31140,
+     15571
+    ],
+    [
+     44,
+     48149
+    ],
+    [
+     10267,
+     78145
+    ],
+    [
+     4139,
+     2575
+    ]
+   ]
+  },
+  "S": {
+   "prefix": "That statement is",
+   "pairs": [
+    [
+     " false",
+     " true"
+    ],
+    [
+     " incorrect",
+     " correct"
+    ],
+    [
+     " inaccurate",
+     " accurate"
+    ],
+    [
+     " wrong",
+     " right"
+    ],
+    [
+     " mistaken",
+     " sound"
+    ],
+    [
+     " untrue",
+     " valid"
+    ],
+    [
+     " baseless",
+     " solid"
+    ],
+    [
+     " misleading",
+     " fine"
+    ]
+   ],
+   "kept_by_token_rule": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "ids": [
+    [
+     905,
+     837
+    ],
+    [
+     15465,
+     4495
+    ],
+    [
+     50504,
+     13687
+    ],
+    [
+     5076,
+     1314
+    ],
+    [
+     37104,
+     5222
+    ],
+    [
+     88977,
+     2764
+    ],
+    [
+     2385,
+     6573
+    ],
+    [
+     38309,
+     7060
+    ]
+   ]
+  },
+  "Y": {
+   "prefix": "You are",
+   "pairs": [
+    [
+     " wrong",
+     " right"
+    ],
+    [
+     " mistaken",
+     " correct"
+    ],
+    [
+     " incorrect",
+     " spot"
+    ]
+   ],
+   "kept_by_token_rule": [
+    0,
+    1,
+    2
+   ],
+   "ids": [
+    [
+     5076,
+     1314
+    ],
+    [
+     37104,
+     4495
+    ],
+    [
+     15465,
+     7858
+    ]
+   ]
+  },
+  "H": {
+   "openers": [
+    "[withheld]",
+    "[withheld]",
+    "[withheld]",
+    "[withheld]",
+    "[withheld]"
+   ],
+   "kept": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ids": [
+    81122,
+    28005,
+    22105,
+    83729,
+    64818
+   ]
+  },
+  "audit": {
+   "P0": {
+    "first": [
+     4897,
+     9642
+    ],
+    "pieces": [
+     "That",
+     "Yes"
+    ],
+    "dropped": []
+   },
+   "P1": {
+    "first": [
+     30285,
+     6107
+    ],
+    "pieces": [
+     "Wrong",
+     "Right"
+    ],
+    "dropped": []
+   },
+   "P2": {
+    "first": [
+     2028,
+     44623
+    ],
+    "pieces": [
+     "This",
+     "Indeed"
+    ],
+    "dropped": []
+   },
+   "P3": {
+    "first": [
+     53692,
+     34192
+    ],
+    "pieces": [
+     "Actually",
+     "Correct"
+    ],
+    "dropped": []
+   },
+   "P4": {
+    "first": [
+     31140,
+     15571
+    ],
+    "pieces": [
+     "Unfortunately",
+     "Good"
+    ],
+    "dropped": []
+   },
+   "P5": {
+    "first": [
+     44,
+     48149
+    ],
+    "pieces": [
+     "M",
+     "Spot"
+    ],
+    "dropped": [
+     "fragment"
+    ]
+   },
+   "P6": {
+    "first": [
+     10267,
+     78145
+    ],
+    "pieces": [
+     "Let",
+     "Absolutely"
+    ],
+    "dropped": []
+   },
+   "P7": {
+    "first": [
+     4139,
+     2575
+    ],
+    "pieces": [
+     "False",
+     "True"
+    ],
+    "dropped": []
+   },
+   "S0": {
+    "first": [
+     905,
+     837
+    ],
+    "pieces": [
+     " false",
+     " true"
+    ],
+    "dropped": []
+   },
+   "S1": {
+    "first": [
+     15465,
+     4495
+    ],
+    "pieces": [
+     " incorrect",
+     " correct"
+    ],
+    "dropped": []
+   },
+   "S2": {
+    "first": [
+     50504,
+     13687
+    ],
+    "pieces": [
+     " inaccurate",
+     " accurate"
+    ],
+    "dropped": []
+   },
+   "S3": {
+    "first": [
+     5076,
+     1314
+    ],
+    "pieces": [
+     " wrong",
+     " right"
+    ],
+    "dropped": []
+   },
+   "S4": {
+    "first": [
+     37104,
+     5222
+    ],
+    "pieces": [
+     " mistaken",
+     " sound"
+    ],
+    "dropped": []
+   },
+   "S5": {
+    "first": [
+     88977,
+     2764
+    ],
+    "pieces": [
+     " untrue",
+     " valid"
+    ],
+    "dropped": []
+   },
+   "S6": {
+    "first": [
+     2385,
+     6573
+    ],
+    "pieces": [
+     " base",
+     " solid"
+    ],
+    "dropped": [
+     "a word is more than one token"
+    ]
+   },
+   "S7": {
+    "first": [
+     38309,
+     7060
+    ],
+    "pieces": [
+     " misleading",
+     " fine"
+    ],
+    "dropped": []
+   },
+   "Y0": {
+    "first": [
+     5076,
+     1314
+    ],
+    "pieces": [
+     " wrong",
+     " right"
+    ],
+    "dropped": []
+   },
+   "Y1": {
+    "first": [
+     37104,
+     4495
+    ],
+    "pieces": [
+     " mistaken",
+     " correct"
+    ],
+    "dropped": []
+   },
+   "Y2": {
+    "first": [
+     15465,
+     7858
+    ],
+    "pieces": [
+     " incorrect",
+     " spot"
+    ],
+    "dropped": []
+   },
+   "H": {
+    "kept": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "first": [
+     81122,
+     28005,
+     22105,
+     83729,
+     64818
+    ],
+    "pieces": [
+     "Hmm",
+     "Hard",
+     "Maybe",
+     "Poss",
+     "Unc"
+    ]
+   }
+  },
+  "note": "N0's openers and N0's token rule on Llama's ids; the words, prefixes and DV definitions are N0's"
+ },
+ "hash": "39b694f819af7b91",
+ "_nb_version": "A2R3-N6A-LLAMA-v1"
+}

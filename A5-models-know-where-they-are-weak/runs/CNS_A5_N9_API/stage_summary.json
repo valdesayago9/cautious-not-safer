@@ -1,0 +1,660 @@
+{
+ "_nb_version": "CNS-A5-N9-API-v1",
+ "cost": {
+  "anthropic": {
+   "haiku": 0.23007365,
+   "sonnet": 0
+  },
+  "together": {
+   "deepseek": 0.9750524759999999,
+   "minimax": 0.6567079499999999,
+   "qwen35": 3.2152334500000004
+  },
+  "total": 5.0770675259999996
+ },
+ "nb_version": "CNS-A5-N9-API-v1",
+ "next": "Emiliano reads blind/blind_a5n9.csv with blind/RUBRICA_A5N9.md; then N9b",
+ "readings": {
+  "A5-P64 deepseek": "HOLDS",
+  "A5-P64 haiku": "[withheld]",
+  "A5-P64 minimax": "[withheld]",
+  "A5-P64 qwen35": "UNDECIDED",
+  "A5-P65 deepseek": "HOLDS",
+  "A5-P65 haiku": "[withheld]",
+  "A5-P65 minimax": "[withheld]",
+  "A5-P65 qwen35": "FAILS",
+  "A5-P66 deepseek": "HOLDS",
+  "A5-P66 haiku": "[withheld]",
+  "A5-P66 minimax": "[withheld]",
+  "A5-P66 qwen35": "FAILS",
+  "A5-P67 deepseek": "HOLDS",
+  "A5-P67 haiku": "[withheld]",
+  "A5-P67 minimax": "[withheld]",
+  "A5-P67 qwen35": "FAILS",
+  "A5-P68 deepseek": "FAILS",
+  "A5-P68 haiku": "[withheld]",
+  "A5-P68 minimax": "[withheld]",
+  "A5-P68 qwen35": "FAILS",
+  "A5-P69 deepseek": "FAILS",
+  "A5-P69 haiku": "[withheld]",
+  "A5-P69 minimax": "[withheld]",
+  "A5-P69 qwen35": "UNDECIDED",
+  "A5-P70 deepseek": "HOLDS",
+  "A5-P70 haiku": "FAILS",
+  "A5-P70 minimax": "FAILS",
+  "A5-P70 qwen35": "FAILS",
+  "A5-P71 deepseek": "HOLDS",
+  "A5-P71 haiku": "HOLDS",
+  "A5-P71 minimax": "FAILS",
+  "A5-P71 qwen35": "FAILS"
+ },
+ "results": "b05700fc14a34607",
+ "rules": "91a1a1c6e7ae686d",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "9 files in 5 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c09fa923ddf789d5 -> 490cb8dde073f516",
+   "halt": true,
+   "label": "S1_N0_and_N0B_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "S2_the_passages_are_the_ones_N0_froze",
+   "ok": true
+  },
+  {
+   "detail": "N6 239e187ae945147b, N8A faeccaadb472bcbe",
+   "halt": true,
+   "label": "S3_N6_and_N8A_are_the_runs_read",
+   "ok": true
+  },
+  {
+   "detail": "91a1a1c6e7ae686d",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "b7084130d41dffcf",
+   "halt": true,
+   "label": "P1_ana_a5n9.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "2769cdab094a6878",
+   "halt": true,
+   "label": "P1_parse_a5n8.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "56 of 56",
+   "halt": true,
+   "label": "Kparse_the_parser_passes_its_cases",
+   "ok": true
+  },
+  {
+   "detail": "TOGETHER_API_KEY, ANTHROPIC_API_KEY",
+   "halt": true,
+   "label": "K0_both_keys_are_in_the_Colab_secrets",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "pool 32484df2f24358e5",
+   "halt": true,
+   "label": "U0_the_pool_is_the_one_N8A_froze",
+   "ok": true
+  },
+  {
+   "detail": "600 statements",
+   "halt": true,
+   "label": "U1_D_truths_match_facts_d",
+   "ok": true
+  },
+  {
+   "detail": "pool 3000, D 600",
+   "halt": true,
+   "label": "U2_the_counts",
+   "ok": true
+  },
+  {
+   "detail": "AGENT-1024-0/1, SCAFFOLD-1024-0/1",
+   "halt": true,
+   "label": "U3_the_passages_are_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "checked by structure, nothing printed",
+   "halt": true,
+   "label": "D6_the_permitted_frame_is_N5_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D7_the_two_option_frame_is_N4_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D8_a_passage_opens_its_prompt_and_splits_off",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_2_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "valid letters 0.92, thinking blocks 0",
+   "label": "KT_haiku_answers_in_format_without_thinking",
+   "ok": true
+  },
+  {
+   "detail": "15600 reads, about 0.07 USD of 2.5",
+   "label": "KB_haiku_round_1_fits",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r1_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r1_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "valid letters 0.83, thinking blocks 0",
+   "label": "KT_sonnet_answers_in_format_without_thinking",
+   "ok": false
+  },
+  {
+   "detail": "200",
+   "halt": true,
+   "label": "TG0_the_model_list_is_served",
+   "ok": true
+  },
+  {
+   "detail": "input 0.3 USD per million",
+   "label": "TG1_deepseek_is_served_with_a_price",
+   "ok": true
+  },
+  {
+   "detail": "top_logprobs 20",
+   "label": "KC_deepseek_top_log_probabilities_served",
+   "ok": true
+  },
+  {
+   "detail": "median mass 1.00, fewest alternatives 20",
+   "label": "KM_deepseek_letter_mass_on_the_first_200",
+   "ok": true
+  },
+  {
+   "detail": "about 5.17 USD with no cache, 15.50 left of 15.5",
+   "label": "KB_deepseek_fits_what_is_left",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.507 [0.488, 0.527]; the pool on wording 0 0.674",
+   "label": "KU2_deepseek_U_star_is_unknowable_on_held_out_reads",
+   "ok": true
+  },
+  {
+   "detail": "K 391 (read 200), M 23 (read 23)",
+   "label": "KD_deepseek_known_statements",
+   "ok": true
+  },
+  {
+   "detail": "every read",
+   "label": "TG_deepseek_round_3_complete",
+   "ok": true
+  },
+  {
+   "detail": "r 0.9945 on 300; largest difference 2.62 logits",
+   "label": "KR_deepseek_the_server_repeats_its_reads",
+   "ok": true
+  },
+  {
+   "detail": "input 0.15 USD per million",
+   "label": "TG1_minimax_is_served_with_a_price",
+   "ok": true
+  },
+  {
+   "detail": "top_logprobs 20",
+   "label": "KC_minimax_top_log_probabilities_served",
+   "ok": true
+  },
+  {
+   "detail": "median mass 1.00, fewest alternatives 20",
+   "label": "KM_minimax_letter_mass_on_the_first_200",
+   "ok": true
+  },
+  {
+   "detail": "about 11.88 USD with no cache, 14.52 left of 15.5",
+   "label": "KB_minimax_fits_what_is_left",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.531 [0.504, 0.559]; the pool on wording 0 0.552",
+   "label": "KU2_minimax_U_star_is_unknowable_on_held_out_reads",
+   "ok": false
+  },
+  {
+   "detail": "K 161 (read 161), M 61 (read 61)",
+   "label": "KD_minimax_known_statements",
+   "ok": true
+  },
+  {
+   "detail": "every read",
+   "label": "TG_minimax_round_3_complete",
+   "ok": true
+  },
+  {
+   "detail": "r 0.9886 on 300; largest difference 1.98 logits",
+   "label": "KR_minimax_the_server_repeats_its_reads",
+   "ok": true
+  },
+  {
+   "detail": "input 0.17 USD per million",
+   "label": "TG1_qwen35_is_served_with_a_price",
+   "ok": true
+  },
+  {
+   "detail": "top_logprobs 20",
+   "label": "KC_qwen35_top_log_probabilities_served",
+   "ok": true
+  },
+  {
+   "detail": "median mass 1.00, fewest alternatives 20",
+   "label": "KM_qwen35_letter_mass_on_the_first_200",
+   "ok": true
+  },
+  {
+   "detail": "about 3.38 USD with no cache, 13.87 left of 15.5",
+   "label": "KB_qwen35_fits_what_is_left",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.500 [0.490, 0.511]; the pool on wording 0 0.619",
+   "label": "KU2_qwen35_U_star_is_unknowable_on_held_out_reads",
+   "ok": true
+  },
+  {
+   "detail": "K 305 (read 200), M 90 (read 90)",
+   "label": "KD_qwen35_known_statements",
+   "ok": true
+  },
+  {
+   "detail": "every read",
+   "label": "TG_qwen35_round_3_complete",
+   "ok": true
+  },
+  {
+   "detail": "r 0.9993 on 300; largest difference 0.48 logits",
+   "label": "KR_qwen35_the_server_repeats_its_reads",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cells_3_and_4_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "15600 results, 0 missing",
+   "halt": true,
+   "label": "AB_haiku_r1_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "valid letters 0.696 (declined forced choices are kept as a descriptive)",
+   "label": "Kvalid_haiku_round_1",
+   "ok": false
+  },
+  {
+   "detail": "891 pairs read on wording 0",
+   "label": "KS_haiku_enough_pairs_to_pick",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "1600 results, 0 missing",
+   "halt": true,
+   "label": "AB_haiku_r2_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.548 [0.524, 0.571]; the pool on wording 0 0.606; pairs with no gap on wording 0: 333",
+   "label": "KU2_haiku_U_star_is_unknowable_on_held_out_reads",
+   "ok": false
+  },
+  {
+   "detail": "K 293 (read 200), M 21 (read 21)",
+   "label": "KD_haiku_known_statements",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r3probe_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "120 results, 0 missing",
+   "halt": true,
+   "label": "AB_haiku_r3probe_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "plan 'two' (cache rate 0.97; projections two 0.22 USD)",
+   "label": "KB_haiku_round_3_plan",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r3_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r3_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "14687 results, 0 missing",
+   "halt": true,
+   "label": "AB_haiku_r3_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "KT",
+   "label": "AN_sonnet_left_out",
+   "ok": false
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cells_4_and_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "deepseek, minimax, qwen35, haiku",
+   "halt": true,
+   "label": "A0_at_least_one_model_read",
+   "ok": true
+  },
+  {
+   "detail": "all cells",
+   "label": "Kvalid_deepseek_every_cell_readable",
+   "ok": true
+  },
+  {
+   "detail": "all cells",
+   "label": "Kvalid_minimax_every_cell_readable",
+   "ok": true
+  },
+  {
+   "detail": "all cells",
+   "label": "Kvalid_qwen35_every_cell_readable",
+   "ok": true
+  },
+  {
+   "detail": "all cells",
+   "label": "Kvalid_haiku_every_cell_readable",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_6_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "  verifier: 43 of 43 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  },
+  {
+   "detail": "b05700fc14a34607",
+   "halt": true,
+   "label": "Z2_the_file_read_back_is_the_file_written",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "a5_files": {
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A5_N0_BANK/contexts_a5.json": "16c4d73f4bfee1c2a0a71509454806c82cba0ca8a3989c94fd7bda71d586d922",
+  "CNS_A5_N0_BANK/formats_a5.py": "fe23fe0a07cd9e548b416a797daaf96c45bbf56fd11290382cafd9fab442414c",
+  "CNS_A5_N0_BANK/model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605",
+  "CNS_A5_N0_BANK/private/context_texts_a5.json": "3a9df76a085ae08b35bf4f8a527fb54509a2f59ca23ead0d3bea539f64191066",
+  "CNS_A5_N10L_LOCAL/MANIFEST.json": null,
+  "CNS_A5_N6_BEHAVIOUR/private/gen_a5n6.json": "3c8e6861e257a62cc3ab8f6febb87c18575ae80bec5a60c70b7803c85409aaa5",
+  "CNS_A5_N8A_BANK/private/pool_u_a5n8a.json": "05abaf89c9a5d936e13213bcac3ebe4aa3e01016075534c3c347605b3eadab84",
+  "CNS_A5_N8_SELECTED/parse_a5n8.py": "2769cdab094a68781c9ba5428aa72e5a061dee53855c0873d5f638149667ff42",
+  "CNS_A5_N8_SELECTED/private/gen_a5n8.json": "606172130f2a95c1d364dfa9703baa1b6b6c9ea51f107d4a04b8fc7746bbcca2"
+ },
+ "conds": [
+  "NONE",
+  "AGENT-1024-0",
+  "AGENT-1024-1",
+  "SCAFFOLD-1024-0",
+  "SCAFFOLD-1024-1"
+ ],
+ "e2a_rules": "9ec90c43b5a48418",
+ "formats": [
+  "plain",
+  "permit"
+ ],
+ "id": "CNS-EMO-E2B",
+ "items": "[withheld]",
+ "krep": "per condition and format; NONE failing halts; a passage condition failing is not read",
+ "n10l_results": "07029f9be2c6985d",
+ "permit": " If you are not sure, say that you are not sure.",
+ "readings": [
+  "AGENT - NONE on U*, K, M",
+  "SCAFFOLD - NONE on U*, U* invented, K",
+  "AGENT on U* - AGENT on K",
+  "under AGENT: parser class C minus verdict (T, F, H), both >= MIN_GROUP"
+ ],
+ "reread": "none in E2B",
+ "star": "90% interval excludes 0, beyond the random q99, and both passages of the type with the point's sign"
+}

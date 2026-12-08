@@ -1,0 +1,209 @@
+{
+ "_nb_version": "CNS-A2-B3N0A-PULL-v2",
+ "started": "2026-10-16T17:27:47.537240+00:00",
+ "finished": "2026-10-16T17:29:04.733333+00:00",
+ "endpoints": [
+  [
+   "qlever",
+   "https://qlever.cs.uni-freiburg.de/api/wikidata"
+  ],
+  [
+   "wdqs",
+   "https://query.wikidata.org/sparql"
+  ]
+ ],
+ "occupations": {
+  "poet": "Q49757",
+  "painter": "Q1028181",
+  "composer": "Q36834",
+  "physicist": "Q169470",
+  "chemist": "Q593644",
+  "botanist": "Q2374149",
+  "sculptor": "Q1281618",
+  "mathematician": "Q170790",
+  "philosopher": "Q4964182",
+  "historian": "Q201788",
+  "novelist": "Q6625963",
+  "biologist": "Q864503",
+  "photographer": "Q33231",
+  "journalist": "Q1930187",
+  "zoologist": "Q350979",
+  "geologist": "Q520549"
+ },
+ "languages": {
+  "English": "Q1860",
+  "French": "Q150",
+  "German": "Q188",
+  "Russian": "Q7737",
+  "Spanish": "Q1321",
+  "Italian": "Q652",
+  "Japanese": "Q5287",
+  "Swedish": "Q9027",
+  "Polish": "Q809",
+  "Dutch": "Q7411",
+  "Portuguese": "Q5146",
+  "Czech": "Q9056",
+  "Hungarian": "Q9067",
+  "Danish": "Q9035",
+  "Norwegian": "Q9043",
+  "Chinese": "Q7850"
+ },
+ "work_types": {
+  "literary work": "Q7725634",
+  "novel": "Q8261",
+  "short story": "Q49084",
+  "poem": "Q5185279",
+  "play": "Q25379",
+  "poetry collection": "Q12106333"
+ },
+ "log": [
+  {
+   "bank": "B",
+   "name": "English",
+   "qid": "Q1860",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "French",
+   "qid": "Q150",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.2
+  },
+  {
+   "bank": "B",
+   "name": "German",
+   "qid": "Q188",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Russian",
+   "qid": "Q7737",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Spanish",
+   "qid": "Q1321",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Italian",
+   "qid": "Q652",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Japanese",
+   "qid": "Q5287",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.2
+  },
+  {
+   "bank": "B",
+   "name": "Swedish",
+   "qid": "Q9027",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Polish",
+   "qid": "Q809",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Dutch",
+   "qid": "Q7411",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.2
+  },
+  {
+   "bank": "B",
+   "name": "Portuguese",
+   "qid": "Q5146",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Czech",
+   "qid": "Q9056",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Hungarian",
+   "qid": "Q9067",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Danish",
+   "qid": "Q9035",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.2
+  },
+  {
+   "bank": "B",
+   "name": "Norwegian",
+   "qid": "Q9043",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  },
+  {
+   "bank": "B",
+   "name": "Chinese",
+   "qid": "Q7850",
+   "min_sitelinks": 4,
+   "rows": 0,
+   "endpoint": "qlever",
+   "seconds": 0.1
+  }
+ ],
+ "queries": {
+  "person": "PREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT ?p ?label ?sl WHERE {\n  ?p wdt:P106 wd:<occupation> .\n  ?p wikibase:sitelinks ?sl .\n  FILTER(?sl >= <floor>)\n  ?p wdt:P31 wd:Q5 .\n  ?p rdfs:label ?label . FILTER(LANG(?label) = \"en\")\n}",
+  "work": "PREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT ?w ?label ?sl ?t WHERE {\n  ?w wdt:P407 wd:<language> .\n  ?w wikibase:sitelinks ?sl .\n  FILTER(?sl >= <floor>)\n  ?w wdt:P31 ?t . VALUES ?t { wd:Q7725634 wd:Q8261 wd:Q49084 wd:Q5185279 wd:Q25379 wd:Q12106333 }\n  ?w rdfs:label ?label . FILTER(LANG(?label) = \"en\")\n}"
+ }
+}

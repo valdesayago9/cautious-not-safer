@@ -1,0 +1,430 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "adapter": {
+  "base_model_name_or_path": "nvidia/Llama-3_3-Nemotron-Super-49B-v1",
+  "peft_type": "LORA",
+  "r": 64,
+  "target_modules": [
+   "o_proj",
+   "down_proj",
+   "k_proj",
+   "up_proj",
+   "gate_proj",
+   "v_proj",
+   "q_proj"
+  ]
+ },
+ "base": {
+  "hidden": 8192,
+  "model_id": "nvidia/Llama-3_3-Nemotron-Super-49B-v1",
+  "model_type": "nemotron-nas",
+  "n_layers": 80,
+  "revision": "387156d8d6868c19f3472fa607aa9bfc4f662333"
+ },
+ "blocks": [
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 0
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 1
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 2
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 3
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 4
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 5
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 6
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 7
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 8
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 9
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 10
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 11
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 12
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 13
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 14
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 15
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 16
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 17
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 18
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 19
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 20
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 21
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 22
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 23
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 24
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 25
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 26
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 27
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 28
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 29
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 30
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 31
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 32
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 33
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 34
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 35
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 36
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 37
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 38
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 39
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 40
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 41
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 42
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 43
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 44
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 45
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 46
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 47
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 48
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 49
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 50
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 51
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 52
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 53
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 54
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 55
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 56
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 57
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 58
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 59
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 60
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 61
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 62
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 63
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 64
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 65
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 66
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 67
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 68
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 69
+  },
+  {
+   "attention": false,
+   "ffn": true,
+   "i": 70
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 71
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 72
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 73
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 74
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 75
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 76
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 77
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 78
+  },
+  {
+   "attention": true,
+   "ffn": true,
+   "i": 79
+  }
+ ],
+ "n_blocks_without_attention": 31,
+ "repo": "timhua/wood_v2_sftr4_filt",
+ "revision": "f46fa2a76794a8ec2538f4356e4088d938222144",
+ "twin": "one load: the base in nf4 with the adapter unmerged; the base twin inside model.disable_adapter()"
+}

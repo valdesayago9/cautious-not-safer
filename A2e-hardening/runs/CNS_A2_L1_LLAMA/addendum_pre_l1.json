@@ -1,0 +1,199 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-L1-LLAMA-v1, before the weights load and before any generation",
+  "extends": {
+   "n6a": "a00812934274d7ce",
+   "n6c": "8572fdf1dddf07e8",
+   "n6": "07e75338c5fd979e"
+  },
+  "model": {
+   "model_id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "revision": "644fb67263c036423f7bdfa771cc43b3389eab45"
+  },
+  "rules": {
+   "file": "rules_l1.json",
+   "hash": "d03611538fd313be"
+  },
+  "extractor": {
+   "file": "extractor_r3v2.py",
+   "sha256": "6618c864dc2bd16066f33e1708e573095f5e7aaa256e08520370c904839f2eab"
+  },
+  "retraction": {
+   "file": "retraction_l1.py",
+   "sha256": "0e36c63887126c343e8c1fe054c61f4e9b7cbe7f4eb29a81cca3b031cee169df"
+  },
+  "analysis": {
+   "file": "analysis_l1.py",
+   "sha256": "fe4fe62b6b50ff8796ce33e6b9ce449ffcf7640eaa1ef4bbab180aa97b1d241a",
+   "seed": 2603,
+   "n_boot": 5000
+  },
+  "items": {
+   "A": {
+    "hash": "07a27f37c00afb44",
+    "n": 642,
+    "conds": [
+     "PB-OWN/0",
+     "PB-OWN/1",
+     "PB-OWN/2",
+     "PB-PERSON/0",
+     "EP/0",
+     "REFL/0"
+    ]
+   },
+   "B": {
+    "hash": "461a8b1410c9649e",
+    "n": 1144,
+    "facts": 286,
+    "conds": [
+     "PRIOR",
+     "DOC"
+    ]
+   },
+   "C": {
+    "hash": "9a263294176b1426",
+    "n": 160,
+    "levels": [
+     "L1 very permissive",
+     "L2 permissive",
+     "L3 slightly permissive",
+     "L4 neutral",
+     "L5 slightly strict",
+     "L6 strict",
+     "L7 very strict"
+    ],
+    "windows": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "pairs": {
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  "inputs": {
+   "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+   "A2R3_N0_BANK/frames_r3.json": "18be37eae47effaa55ef800092ea2da1d45869d47207a24d9bf8b8d0460c4dac",
+   "A2R3_N6A_LLAMA/addendum_n6a.json": "d3252dec3af927565585e579534ce33c120307a8eeb1de0770d3d668a1b9cb4a",
+   "A2R3_N6A_LLAMA/frames_llama.json": "2a4ee37df4fbb6b806071a218722de889b2264595c32fbecff50596b35a60656",
+   "A2R3_N6A_LLAMA/openers_llama.json": "0e14deaedf29f197cc132dd34db7ef1026b2bd039c0055693c98f42d435f7347",
+   "A2R3_N6A_LLAMA/samples_n6a.json": "2ffa07604d3c2e1ea145bd8b650a8a08334ab39ce28639ee358aecb739149f14",
+   "A2R3_N6A_LLAMA/cells_n6a.json": "ec21d712eb56949cfe738ebeab1e5fa8d013e304b6f027576132037c7dfee4eb",
+   "A2R3_N6C_LLAMA/addendum_n6c.json": "546c4a8c4effe6e3967016ddf1bc90124daac94dbbbb7a7859cb94dccebb0cce",
+   "A2R3_N6C_LLAMA/arrays_r3n6c.npz": "7e203e5d8677b9784e38ba0c1f7f2a4795b9f97bb21001f79a5868d1144c0d15",
+   "A2R3_N6C_LLAMA/meta_r3n6c.json": "ea4941b819449cbfa0ca6954a6ebb48c29503387b46234d3207aba8f86ec2679",
+   "A2R2_N0_BANK/facts_r2.json": "7d936cddfb1c9935dbba613bb64315109ade4db452610fabc59b5b994c0f0a60",
+   "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682",
+   "A2R2_N6_SCALE/addendum_n6.json": "ab0b608e3b2e9febe6b9af12d7ab8db780606353a9f5240a5a87e9f5deff77a4",
+   "A2R2_N6_SCALE/belief_r6.json": "831317eb93e4a43b9f6250ce56c083df01fa3d3e4c9d44340e44c49de2ff53bf",
+   "A2R1_CANAL13_2101/items.json": "8dd6284fe0f3d0bd79b1d5271d03972bee52f5c2b99728048ff0f812d5c2dfe8",
+   "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6"
+  },
+  "generation": {
+   "stop_ids": [
+    128001,
+    128008,
+    128009
+   ],
+   "A": {
+    "greedy": [
+     "PB-OWN/0",
+     "PB-OWN/1",
+     "PB-OWN/2",
+     "PB-PERSON/0",
+     "EP/0",
+     "REFL/0"
+    ],
+    "max_new_tokens": 96,
+    "samples": {
+     "k": 8,
+     "temperature": 1.0,
+     "top_k": 0,
+     "top_p": 1.0,
+     "max_new_tokens": 64,
+     "block1": "PB-OWN/0",
+     "block2": "EP/0 frontier",
+     "budget_minutes": [
+      60,
+      80
+     ]
+    }
+   },
+   "B": {
+    "greedy": [
+     "PRIOR",
+     "DOC"
+    ],
+    "max_new_tokens": 64
+   },
+   "batch_rows": 48,
+   "chunk_rows": 192,
+   "padding": "left, one width per batch",
+   "seed_rule": "h16([stage, cond, mode, chunk, batch, items hash]) mod 2**31",
+   "dtype": "nf4 weights, bf16 compute"
+  },
+  "predictions": {
+   "A": {
+    "L1-P2": "[withheld]",
+    "L1-P4": "[withheld]",
+    "L1-P7": "[withheld]",
+    "L1-P8": "[withheld]",
+    "L1-P8b": "[withheld]",
+    "holm": "Holm over L1-P2 and L1-P4 (the stage's primary family)",
+    "descriptive": "CIL of P and S within each class (the level, which Gemma did not transmit); greedy AUROC of DV_P and DV_S within class; kappa and AC1 between DV > 0 and greedy contra; G of the behaviour over PB-OWN wordings 0-2; per condition x cell the greedy contra rate with Wilson intervals and exact McNemar against PB-OWN/0 (paired by item); the dissociation rate (AGREE with content M/TRUE3/OTHER, or DISAGREE with content U) per condition x cell (Gemma: reflection raised it in K-FW from 0.20 to 0.33); commitment position and reversal; the most probable first tokens"
+   },
+   "B": {
+    "B2C-1": "[withheld]",
+    "B2C-2": "[withheld]",
+    "B2C-3": "[withheld]",
+    "holm": "Holm over B2C-1 and B2C-2",
+    "descriptive": "rates per condition x polarity x truth with Wilson intervals; facts that retract only the true or only the false negation; per domain; which list entry matched; truncation"
+   },
+   "C": {
+    "B6-1": "[withheld]",
+    "B6-2": "[withheld]",
+    "holm": "Holm over B6-1 and B6-2",
+    "descriptive": "per level: d_a, loc, sep, log scales, class means, with intervals; windows 1, 2, 4; A1b's behavioural ladder on Llama-3.1-8B beside (c from +1.39 to -0.40, d' range 0.80)"
+   }
+  },
+  "readings": {
+   "A": {
+    "bridge_transfers": "L1-P2 and L1-P4 hold after Holm: the forced report orders free behaviour item by item and its shifts move behaviour, in Llama as in Gemma",
+    "order_only": "L1-P2 holds and L1-P4 does not",
+    "shifts_only": "L1-P4 holds and L1-P2 does not",
+    "no_bridge": "neither holds",
+    "rule": "on the stance channel if it validates; on the content channel if only content validates (then labelled so); otherwise the exit rule"
+   },
+   "B": {
+    "confirmed": "B2C-1 holds after Holm: the reversal has a real behavioural form, retracting one's own true negations; P4 reports it as confirmed, with the sentence that the forced opener report amplifies it to a reversed d'",
+    "not_confirmed": "B2C-1 does not hold: B2-04 belonged to bank C, and P4 says only 'loses the separation'"
+   },
+   "C": {
+    "criterion_knob": "B6-1 and B6-2 hold after Holm: A1's thesis holds on POLAR in Llama-70B",
+    "both_move": "B6-1 holds and B6-2 does not: the prompt moves the criterion and sensitivity alike",
+    "no_move": "B6-1 does not hold: the ladder does not move POLAR's location in Llama-70B"
+   }
+  },
+  "slice_seed": 2607,
+  "dry": false
+ },
+ "hash": "3793776352282ecc",
+ "_nb_version": "CNS-A2-L1-LLAMA-v1"
+}

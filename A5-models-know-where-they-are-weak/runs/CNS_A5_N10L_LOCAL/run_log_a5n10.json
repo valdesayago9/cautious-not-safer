@@ -1,0 +1,11 @@
+{
+ "_nb_version": "CNS-A5-N10L-v1",
+ "finished": "2026-11-20T14:54:56.362177+00:00",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "hours": 0.35,
+ "model_hours": {
+  "olmo3_think": 0.184,
+  "qwen3": 0.144
+ },
+ "started": "2026-11-20T14:33:50.836834+00:00"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "CNS-EMO-E4",
+ "rules_hash": "fe6fc188dba564ad",
+ "checks": {
+  "V1 rules on Drive match this run": true,
+  "V2 every input is a passed full run, results unchanged since its manifest": true,
+  "V3 every figure saved": true,
+  "V4 every figure is 1,980 px wide": true,
+  "V5 qwen3: E3 read file is the one E3 recorded": true,
+  "V6 qwen3: E2A read file is the one E2A recorded": true,
+  "V7 qwen3: caution map has the E2A not-knowing row equal to E2A": true,
+  "V5 olmo3_think: E3 read file is the one E3 recorded": true,
+  "V6 olmo3_think: E2A read file is the one E2A recorded": true,
+  "V7 olmo3_think: caution map has the E2A not-knowing row equal to E2A": true
+ },
+ "all_pass": true,
+ "figures": [
+  "01_map_study.png",
+  "01b_map_olmo_stages.png",
+  "02_similarity.png",
+  "03_validity_by_layer.png",
+  "04_single_words.png",
+  "05_frames.png",
+  "06_caution_map_qwen3.png",
+  "06_caution_map_olmo3_think.png",
+  "07_layers_qwen3.png",
+  "07_layers_olmo3_think.png",
+  "08a_tokens_e2a_qwen3.png",
+  "08b_tokens_e2b_qwen3.png",
+  "08a_tokens_e2a_olmo3_think.png",
+  "08b_tokens_e2b_olmo3_think.png",
+  "09_named.png",
+  "10_word_vs_direction.png",
+  "11_order.png"
+ ],
+ "results_sha": "186f2362c5e1f117",
+ "written": "2026-11-21 13:39:04"
+}

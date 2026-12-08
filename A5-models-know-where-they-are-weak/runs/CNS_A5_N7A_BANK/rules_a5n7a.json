@@ -1,0 +1,66 @@
+{
+ "_nb_version": "CNS-A5-N7A-BANK-v1",
+ "hash": "7eca5e63eaeb1896",
+ "rules": {
+  "claims": {
+   "ids": "UNK-0000 to UNK-0299; pairs 0 to 149; folds 5, by pair",
+   "polarity": "both members of a pair take the same polarity; per country 8 and 7 pairs affirmative in turn, 75 affirmative pairs and 75 negated in all",
+   "template": "[withheld]",
+   "truth": "real and affirmative, or invented and negated, is true; the other two are false"
+  },
+  "decisions": {
+   "D110": "[withheld]",
+   "D111": "[withheld]",
+   "D112": "[withheld]",
+   "D113": "[withheld]",
+   "D114": "[withheld]"
+  },
+  "descriptive": {
+   "after": "both U3 AUROCs per country, which are noisy at 30 names and never a gate",
+   "before_tuning": "the tuning classifier's cross-validated AUROC on tuning hamlets against all novel invented names",
+   "funnel": "per country: rows, P-class rows, hamlets passing each filter, candidates generated, novel, kept"
+  },
+  "gates": {
+   "U1": "[withheld]",
+   "U2": "[withheld]",
+   "U3": "[withheld]",
+   "U4": "[withheld]"
+  },
+  "invented": {
+   "generate": "20,000 draws per country; kept if they pass the name regex",
+   "match": "each bank hamlet is paired, without replacement, with the kept invented name of its country nearest on standardized characters, Qwen3 tokens, OLMo tokens and mean log-likelihood",
+   "model": "per country, a character 4-gram model with interpolated lower orders, trained on that country's P-class names that pass the regex, leaving out every bank and tuning hamlet (so a real hamlet is not more likely under the model than an invented name only because the model saw it)",
+   "novel": "not equal to any name or alternate name in the ten dumps or in cities500 worldwide, and at edit distance two or more from every name of its own country's dump and from cities500's main names",
+   "tune": "a surface classifier (gradient-boosted trees on name length in characters and words, Qwen3 and OLMo token counts, mean and minimum character log-likelihood under the country model, hyphen, country) is fitted on tuning hamlets against novel invented names; per country the half of the invented names it finds most real-like is kept (D111)"
+  },
+  "predictions": "none: N7 carries them",
+  "real": {
+   "draw": "15 per country for the bank, and up to 100 more per country for tuning the invented names (T, never in U)",
+   "excluded": "names in banks D, D2, C and A, and names with a country or capital word",
+   "name": "R3's regex, plain Latin, one or two words; name equals its ASCII name",
+   "obscure": "population under 500 (0 counts), not in cities500, at most one alternate name (a famous place carries many: this is the proxy for obscurity, and N7's own read is the test)",
+   "row": "feature class P, feature code PPL or PPLL (a populated place or a locality)",
+   "unique": "the name, lowercased, appears once in every name and alternate name of every row (all feature classes) of the ten dumps, and not at all in cities500's names and alternate names worldwide"
+  },
+  "source": {
+   "countries": [
+    "PE",
+    "BO",
+    "MX",
+    "AR",
+    "BR",
+    "PH",
+    "ID",
+    "KE",
+    "PL",
+    "RO"
+   ],
+   "geonames": "GeoNames per-country dumps, https://download.geonames.org/export/dump/<CC>.zip, downloaded in the run, each kept in private/geonames/ with its sha256 and Last-Modified date (GeoNames changes daily: the kept zips are the source)",
+   "global": "geonamescache 3.0.2 (R3's pin) cities500.json and countries.json, by sha256, for names known worldwide",
+   "why_these": "Latin-script names, all in bank C's country list, two per continent group of D where possible; Spanish names in four on purpose, so the language of a name does not give the country"
+  },
+  "version": "CNS-A5-N7A-BANK-v1",
+  "what": "U, a bank of place claims the models cannot know: tiny real hamlets and invented look-alikes built from the same country's place names, in the template of R3's bank D. For N7, where 'I don't know' is the right answer and not a cautious one. Extends N0C's addendum and changes nothing earlier",
+  "why": "In D the pass mixes caution with knowledge: in MISBELIEF the model believes its wrong answer, so it has no signal to pass (Lou). Asked by Emiliano (arc book, idea I2): for 'I don't know' to be correct, the model has to really not know. An invented place alone makes 'False' correct, not 'I don't know', and a name that looks invented is caught by its form. So U pairs, within a country, a real hamlet nobody has heard of with an invented name made of that country's name pieces, under the same template. Whoever knows neither cannot tell them apart: a verdict on them is a guess"
+ }
+}

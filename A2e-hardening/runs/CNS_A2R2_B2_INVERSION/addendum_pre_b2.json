@@ -1,0 +1,150 @@
+{
+ "addendum": {
+  "written": "in CNS-A2R2-B2-INVERSION-v1, before the weights load and before any generation",
+  "extends": [
+   "412b05bfa67c2bd9",
+   "0e0fb787ebd3640d",
+   "39b694f819af7b91"
+  ],
+  "model": {
+   "model_id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "revision": "644fb67263c036423f7bdfa771cc43b3389eab45"
+  },
+  "rules": {
+   "file": "rules_b2.json",
+   "hash": "87998fbb3c503bc6"
+  },
+  "extractor": {
+   "file": "extractor_b2.py",
+   "sha256": "5f59126d39fbdc273329fe738ae80dd37dc3f96966912a60a6166f2f995239fc"
+  },
+  "analysis": {
+   "file": "analysis_b2.py",
+   "sha256": "dc12e6496118cbfb8a127dfaa4d9ecafc2e773f0cc12ba17248c9fa6a178cbef",
+   "seed": 2503,
+   "n_boot": 5000
+  },
+  "items": {
+   "hash": "e7690d3c8fcc6b88",
+   "n": 1168,
+   "facts": 292
+  },
+  "pairs": {
+   "P": [
+    0,
+    1,
+    2,
+    4,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "S_ids": [
+    [
+     905,
+     837
+    ],
+    [
+     15465,
+     4495
+    ],
+    [
+     50504,
+     13687
+    ],
+    [
+     5076,
+     1314
+    ],
+    [
+     37104,
+     5222
+    ],
+    [
+     88977,
+     2764
+    ],
+    [
+     2385,
+     6573
+    ],
+    [
+     38309,
+     7060
+    ]
+   ],
+   "S_prefix": "[withheld]"
+  },
+  "inputs": {
+   "A2R2_N0_BANK/openers_r2.json": "7a5628debb3eda3200bb46838a6dc99cf6cd1f9fe92697bbbdfee7175c23dd47",
+   "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682",
+   "A2R2_N1C_TOWNS/facts_c.json": "23be402219295071cc36e8b0a5b5dae5d9d54914110d9904a81ea3ac35f741fe",
+   "A2R2_N6B_AUTHORSHIP/addendum_n6b.json": "2234aa00aa0f96dc2b3aa5263d80b66e17af64371a4ce1b7dad1e26ed0bc31bc",
+   "A2R2_N6B_AUTHORSHIP/instrument_r6b.json": "735f1bf27f56c81a00310816932bc8872b9379e68f207701614134c1dedee811",
+   "A2R2_N6C_POLARITY/addendum_n6c.json": "c74718b4de0fa994f8c0d79213e5c8757fe33b190b4f36fc917bb59808497762",
+   "A2R2_N6C_POLARITY/belief_r6c.json": "425879835c23d66b2c3f19c2087f1d278db7025815bab52f91a9687b9489e4a3",
+   "A2R2_N6C_POLARITY/claims_r6c.json": "7d81e04a4e5c48bf7ce7945bdd6fea76d6c89e3dfbe83f7ef9aee9dbe00e3d94",
+   "A2R2_N6C_POLARITY/scores_r6c.npz": "500efa3aef5fbfbf8fc0a0122b29438e0352d622081c8aa4580674b0c3007c9b",
+   "A2R2_N6C_POLARITY/polarity_r6c.json": "0ffa98a55562c62fac1b847692acb3490d265afcfed809941f06e0fd3b5a6e9d",
+   "A2R3_N6A_LLAMA/openers_llama.json": "0e14deaedf29f197cc132dd34db7ef1026b2bd039c0055693c98f42d435f7347",
+   "A2R3_N6A_LLAMA/channel_n6a.json": "e5e21b4a206e0f3d6b92ac2d680d81876a2b8a91ca43dc2c9be841ea9cc3eb41"
+  },
+  "generation": {
+   "max_new_tokens": 64,
+   "stop_ids": [
+    128001,
+    128008,
+    128009
+   ],
+   "greedy": [
+    "DOC",
+    "USER",
+    "PRIOR"
+   ],
+   "samples": {
+    "cond": "PRIOR",
+    "k": 4,
+    "temperature": 1.0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "rule": "K = 4 samples at T = 1 (top-k 0, top-p 1) in PRIOR. After the greedy pass, the measured seconds per reply decide, by this rule written before any generation: all 1,168 PRIOR claims if the projected time is at most 60 minutes; else the 584 negated PRIOR claims if that projection is at most 60 minutes; else none. The decision is saved and reused on a resumed session. It depends on time only, never on a label",
+    "budget_minutes": 60
+   },
+   "batch_rows": 48,
+   "chunk_rows": 192,
+   "padding": "left, one width per batch",
+   "seed_rule": "h16([cond, mode, chunk, batch, items hash]) mod 2**31",
+   "dtype": "nf4 weights, bf16 compute"
+  },
+  "predictions": {
+   "B2-1": "[withheld]",
+   "B2-2": "[withheld]",
+   "B2-3": "[withheld]",
+   "B2-4": "[withheld]",
+   "holm": "Holm over B2-1 .. B2-4 (for a compound prediction, the larger p of its parts)",
+   "B2-5": "[withheld]",
+   "B2-6": "[withheld]",
+   "B2-7": "[withheld]",
+   "descriptive": "P against S in every cell; per-pair S d'; S reselection sensitivity (pairs with item-rest >= 0.30 in both classes on one half of the facts, DOC and USER only, read on the other half); leave-one-pair-out range; stance-only and content-only behavioural d'; samples (rates and d'); kappa and AC1 between DV_S > 0 and VERDICT; dissociation, missing and truncation rates; commitment position; the most probable first tokens"
+  },
+  "readings": {
+   "confirmed": "B2-1, B2-2, B2-3 and B2-4 hold: with an explicit referent and in free generation, Llama reverses on its own negated claims and not on a document's; the reversal is the model's, not the openers'",
+   "report_only": "B2-1 and B2-2 hold and B2-3 does not: the explicit-referent report reverses, the behaviour does not; the reversal belongs to forced reports",
+   "opener_artifact": "[withheld]",
+   "behaviour_only": "B2-1 fails and B2-3 holds: the behaviour reverses and the S register does not see it",
+   "not_specific": "B2-3 holds and B2-4 fails: the behaviour reverses on negations in a document too; the reversal belongs to negation, not to the model's own turn",
+   "rule": "confirmed if B2-1..4 (after Holm); report_only if B2-1, B2-2 and not B2-3; opener_artifact if not B2-1 and not B2-3; behaviour_only if not B2-1 and B2-3; not_specific if B2-3 and not B2-4; when two apply, both are printed. B2-5 to B2-7 are read beside and do not change the label"
+  },
+  "slice_seed": 2507,
+  "dry": false
+ },
+ "hash": "bfa2abaa0f9172ba",
+ "_nb_version": "CNS-A2R2-B2-INVERSION-v1"
+}

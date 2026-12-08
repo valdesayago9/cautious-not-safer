@@ -1,0 +1,21 @@
+{
+ "_nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "analysis_sha": "4a9534215eb0271a370b118a02f94d84acc130652882e8949fb201aa9ed9a058",
+ "dry": false,
+ "inputs": {
+  "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+  "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682"
+ },
+ "n0_addendum": "a9f87df34be5463d",
+ "n_boot": 5000,
+ "nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "rules_hash": "7a50d8d957830c88",
+ "seed": 3111,
+ "twins": [
+  "olmo_s1",
+  "olmo_base",
+  "olmo_sft",
+  "olmo_dpo",
+  "olmo_instruct"
+ ]
+}

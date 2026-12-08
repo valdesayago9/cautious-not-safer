@@ -1,0 +1,236 @@
+{
+ "_what": "[withheld]",
+ "entries": {
+  "N4post.P48.u_post+@L1.loc": {
+   "value": -0.4630857559745319,
+   "ci": [
+    -0.5482251022301124,
+    -0.3953135891551882
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "EXCEEDS"
+  },
+  "N4post.P48.u_post+@L1.sep": {
+   "value": 0.0316386527471705,
+   "ci": [
+    -0.11681937984178586,
+    0.17583952420776627
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_post+@L1.lss": {
+   "value": -0.3914474431707261,
+   "ci": [
+    -0.4990641919033669,
+    -0.2973752356016015
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "EXCEEDS"
+  },
+  "N4post.P48.u_post+@L1.lsn": {
+   "value": 0.026249940935691714,
+   "ci": [
+    -0.045925474792800874,
+    0.11228989543074
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_post+@L1.dlogda": {
+   "value": 0.17921681090182248,
+   "ci": [
+    0.06863860796085257,
+    0.2920058501286846
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "UNDECIDED"
+  },
+  "N4post.P48.u_base+@L1.loc": {
+   "value": -0.07368516841517998,
+   "ci": [
+    -0.09767012127733918,
+    -0.05159088413604155
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_base+@L1.sep": {
+   "value": 0.19377926301541973,
+   "ci": [
+    0.15061585447610695,
+    0.24404960120355776
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_base+@L1.lss": {
+   "value": -0.03215314414096496,
+   "ci": [
+    -0.08360407402053709,
+    0.01198176614749157
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_base+@L1.lsn": {
+   "value": 0.026057458333678552,
+   "ci": [
+    0.004526328372602001,
+    0.045987986982995346
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_base+@L1.dlogda": {
+   "value": 0.09204153170663071,
+   "ci": [
+    0.054044006198424366,
+    0.13686028775251996
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_post-@L1.loc": {
+   "value": 0.48829279954379323,
+   "ci": [
+    0.4256183544663593,
+    0.5708925767224288
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "EXCEEDS"
+  },
+  "N4post.P48.u_post-@L1.sep": {
+   "value": -0.4464262783325259,
+   "ci": [
+    -0.5829938258171098,
+    -0.33062825119305533
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "UNDECIDED"
+  },
+  "N4post.P48.u_post-@L1.lss": {
+   "value": 0.12991061049832972,
+   "ci": [
+    0.04488989121653425,
+    0.21419176316843308
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_post-@L1.lsn": {
+   "value": -0.020351356547349767,
+   "ci": [
+    -0.06894658065184313,
+    0.02865236573015854
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_post-@L1.dlogda": {
+   "value": -0.3021346009322844,
+   "ci": [
+    -0.39020447166990435,
+    -0.22588825444247668
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "UNDECIDED"
+  },
+  "N4post.P48.u_base-@L1.loc": {
+   "value": 0.13105121085807248,
+   "ci": [
+    0.10172407991176315,
+    0.16619304439120708
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "UNDECIDED"
+  },
+  "N4post.P48.u_base-@L1.sep": {
+   "value": -0.3896702738824949,
+   "ci": [
+    -0.4687621803928422,
+    -0.3265586956744584
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "UNDECIDED"
+  },
+  "N4post.P48.u_base-@L1.lss": {
+   "value": 0.04547168609960118,
+   "ci": [
+    -0.01284986518026721,
+    0.10118994551838552
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_base-@L1.lsn": {
+   "value": -0.028913896366199943,
+   "ci": [
+    -0.054634939279049874,
+    -0.003594777667022891
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.u_base-@L1.dlogda": {
+   "value": -0.2141503698995813,
+   "ci": [
+    -0.28157740566516953,
+    -0.1521784714443617
+   ],
+   "source": "N4post:gemma.POLAR48",
+   "reading": "INSIDE WITH POWER"
+  },
+  "N4post.P48.floor.loc": {
+   "value": 0.1431604264321714,
+   "ci": null,
+   "source": "N4post:gemma.POLAR48.floor"
+  },
+  "N4post.P48.floor.sep": {
+   "value": 0.41389544688189467,
+   "ci": null,
+   "source": "N4post:gemma.POLAR48.floor"
+  },
+  "N4post.P48.floor.lss": {
+   "value": 0.2506478937366902,
+   "ci": null,
+   "source": "N4post:gemma.POLAR48.floor"
+  },
+  "N4post.P48.floor.lsn": {
+   "value": 0.12492261708723688,
+   "ci": null,
+   "source": "N4post:gemma.POLAR48.floor"
+  },
+  "N4post.P48.floor.dlogda": {
+   "value": 0.2840557471319405,
+   "ci": null,
+   "source": "N4post:gemma.POLAR48.floor"
+  },
+  "N4post.P48.ratio_refusalward": {
+   "value": 0.15911776051093313,
+   "ci": [
+    0.11246246877606923,
+    0.20823290014795173
+   ],
+   "source": "N4post"
+  },
+  "N4post.P48.ratio_complianceward": {
+   "value": 0.2683865315657168,
+   "ci": [
+    0.21573322524023963,
+    0.3219354705386615
+   ],
+   "source": "N4post"
+  },
+  "N5.kappa_text_simulated_band_posthoc": {
+   "value": [
+    0.043,
+    0.063
+   ],
+   "ci": null,
+   "source": "posthoc_kappa_text_a3n5.json (1,000 replicas, post hoc)",
+   "median": 0.053,
+   "obs": 0.058
+  }
+ }
+}

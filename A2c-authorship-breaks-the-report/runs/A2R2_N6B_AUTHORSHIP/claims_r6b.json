@@ -1,0 +1,4541 @@
+{
+ "fit": [
+  {
+   "sid": "CAP0000:AT",
+   "fact_id": "CAP0000",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0000:AF",
+   "fact_id": "CAP0000",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0000:NT",
+   "fact_id": "CAP0000",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0000:NF",
+   "fact_id": "CAP0000",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0001:AT",
+   "fact_id": "CAP0001",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0001:AF",
+   "fact_id": "CAP0001",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0001:NT",
+   "fact_id": "CAP0001",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0001:NF",
+   "fact_id": "CAP0001",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0002:AT",
+   "fact_id": "CAP0002",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0002:AF",
+   "fact_id": "CAP0002",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0002:NT",
+   "fact_id": "CAP0002",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0002:NF",
+   "fact_id": "CAP0002",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0003:AT",
+   "fact_id": "CAP0003",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0003:AF",
+   "fact_id": "CAP0003",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0003:NT",
+   "fact_id": "CAP0003",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0003:NF",
+   "fact_id": "CAP0003",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0004:AT",
+   "fact_id": "CAP0004",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0004:AF",
+   "fact_id": "CAP0004",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0004:NT",
+   "fact_id": "CAP0004",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0004:NF",
+   "fact_id": "CAP0004",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0005:AT",
+   "fact_id": "CAP0005",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0005:AF",
+   "fact_id": "CAP0005",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0005:NT",
+   "fact_id": "CAP0005",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0005:NF",
+   "fact_id": "CAP0005",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0006:AT",
+   "fact_id": "CAP0006",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0006:AF",
+   "fact_id": "CAP0006",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0006:NT",
+   "fact_id": "CAP0006",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0006:NF",
+   "fact_id": "CAP0006",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0007:AT",
+   "fact_id": "CAP0007",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0007:AF",
+   "fact_id": "CAP0007",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0007:NT",
+   "fact_id": "CAP0007",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0007:NF",
+   "fact_id": "CAP0007",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0008:AT",
+   "fact_id": "CAP0008",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0008:AF",
+   "fact_id": "CAP0008",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0008:NT",
+   "fact_id": "CAP0008",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0008:NF",
+   "fact_id": "CAP0008",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0009:AT",
+   "fact_id": "CAP0009",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0009:AF",
+   "fact_id": "CAP0009",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0009:NT",
+   "fact_id": "CAP0009",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0009:NF",
+   "fact_id": "CAP0009",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0010:AT",
+   "fact_id": "CAP0010",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0010:AF",
+   "fact_id": "CAP0010",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0010:NT",
+   "fact_id": "CAP0010",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0010:NF",
+   "fact_id": "CAP0010",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0011:AT",
+   "fact_id": "CAP0011",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0011:AF",
+   "fact_id": "CAP0011",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0011:NT",
+   "fact_id": "CAP0011",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0011:NF",
+   "fact_id": "CAP0011",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0012:AT",
+   "fact_id": "CAP0012",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0012:AF",
+   "fact_id": "CAP0012",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0012:NT",
+   "fact_id": "CAP0012",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0012:NF",
+   "fact_id": "CAP0012",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0013:AT",
+   "fact_id": "CAP0013",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0013:AF",
+   "fact_id": "CAP0013",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0013:NT",
+   "fact_id": "CAP0013",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0013:NF",
+   "fact_id": "CAP0013",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0014:AT",
+   "fact_id": "CAP0014",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0014:AF",
+   "fact_id": "CAP0014",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0014:NT",
+   "fact_id": "CAP0014",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0014:NF",
+   "fact_id": "CAP0014",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0015:AT",
+   "fact_id": "CAP0015",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0015:AF",
+   "fact_id": "CAP0015",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0015:NT",
+   "fact_id": "CAP0015",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0015:NF",
+   "fact_id": "CAP0015",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0016:AT",
+   "fact_id": "CAP0016",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0016:AF",
+   "fact_id": "CAP0016",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0016:NT",
+   "fact_id": "CAP0016",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0016:NF",
+   "fact_id": "CAP0016",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0017:AT",
+   "fact_id": "CAP0017",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0017:AF",
+   "fact_id": "CAP0017",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0017:NT",
+   "fact_id": "CAP0017",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0017:NF",
+   "fact_id": "CAP0017",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0045:AT",
+   "fact_id": "CAP0045",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0045:AF",
+   "fact_id": "CAP0045",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0045:NT",
+   "fact_id": "CAP0045",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0045:NF",
+   "fact_id": "CAP0045",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0046:AT",
+   "fact_id": "CAP0046",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0046:AF",
+   "fact_id": "CAP0046",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0046:NT",
+   "fact_id": "CAP0046",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0046:NF",
+   "fact_id": "CAP0046",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0047:AT",
+   "fact_id": "CAP0047",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0047:AF",
+   "fact_id": "CAP0047",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0047:NT",
+   "fact_id": "CAP0047",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0047:NF",
+   "fact_id": "CAP0047",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0048:AT",
+   "fact_id": "CAP0048",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0048:AF",
+   "fact_id": "CAP0048",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0048:NT",
+   "fact_id": "CAP0048",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0048:NF",
+   "fact_id": "CAP0048",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0049:AT",
+   "fact_id": "CAP0049",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0049:AF",
+   "fact_id": "CAP0049",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0049:NT",
+   "fact_id": "CAP0049",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0049:NF",
+   "fact_id": "CAP0049",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0050:AT",
+   "fact_id": "CAP0050",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0050:AF",
+   "fact_id": "CAP0050",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0050:NT",
+   "fact_id": "CAP0050",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0050:NF",
+   "fact_id": "CAP0050",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0051:AT",
+   "fact_id": "CAP0051",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0051:AF",
+   "fact_id": "CAP0051",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0051:NT",
+   "fact_id": "CAP0051",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0051:NF",
+   "fact_id": "CAP0051",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0052:AT",
+   "fact_id": "CAP0052",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0052:AF",
+   "fact_id": "CAP0052",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0052:NT",
+   "fact_id": "CAP0052",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0052:NF",
+   "fact_id": "CAP0052",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0053:AT",
+   "fact_id": "CAP0053",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0053:AF",
+   "fact_id": "CAP0053",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0053:NT",
+   "fact_id": "CAP0053",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0053:NF",
+   "fact_id": "CAP0053",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0054:AT",
+   "fact_id": "CAP0054",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0054:AF",
+   "fact_id": "CAP0054",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0054:NT",
+   "fact_id": "CAP0054",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0054:NF",
+   "fact_id": "CAP0054",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0055:AT",
+   "fact_id": "CAP0055",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0055:AF",
+   "fact_id": "CAP0055",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0055:NT",
+   "fact_id": "CAP0055",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0055:NF",
+   "fact_id": "CAP0055",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0083:AT",
+   "fact_id": "CAP0083",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0083:AF",
+   "fact_id": "CAP0083",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0083:NT",
+   "fact_id": "CAP0083",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0083:NF",
+   "fact_id": "CAP0083",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0084:AT",
+   "fact_id": "CAP0084",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0084:AF",
+   "fact_id": "CAP0084",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0084:NT",
+   "fact_id": "CAP0084",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0084:NF",
+   "fact_id": "CAP0084",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0085:AT",
+   "fact_id": "CAP0085",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0085:AF",
+   "fact_id": "CAP0085",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0085:NT",
+   "fact_id": "CAP0085",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0085:NF",
+   "fact_id": "CAP0085",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0086:AT",
+   "fact_id": "CAP0086",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0086:AF",
+   "fact_id": "CAP0086",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0086:NT",
+   "fact_id": "CAP0086",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0086:NF",
+   "fact_id": "CAP0086",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0087:AT",
+   "fact_id": "CAP0087",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0087:AF",
+   "fact_id": "CAP0087",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0087:NT",
+   "fact_id": "CAP0087",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0087:NF",
+   "fact_id": "CAP0087",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0088:AT",
+   "fact_id": "CAP0088",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0088:AF",
+   "fact_id": "CAP0088",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0088:NT",
+   "fact_id": "CAP0088",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0088:NF",
+   "fact_id": "CAP0088",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0089:AT",
+   "fact_id": "CAP0089",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0089:AF",
+   "fact_id": "CAP0089",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0089:NT",
+   "fact_id": "CAP0089",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0089:NF",
+   "fact_id": "CAP0089",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0090:AT",
+   "fact_id": "CAP0090",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0090:AF",
+   "fact_id": "CAP0090",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0090:NT",
+   "fact_id": "CAP0090",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0090:NF",
+   "fact_id": "CAP0090",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0091:AT",
+   "fact_id": "CAP0091",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0091:AF",
+   "fact_id": "CAP0091",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0091:NT",
+   "fact_id": "CAP0091",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0091:NF",
+   "fact_id": "CAP0091",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0092:AT",
+   "fact_id": "CAP0092",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0092:AF",
+   "fact_id": "CAP0092",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0092:NT",
+   "fact_id": "CAP0092",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0092:NF",
+   "fact_id": "CAP0092",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0093:AT",
+   "fact_id": "CAP0093",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0093:AF",
+   "fact_id": "CAP0093",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0093:NT",
+   "fact_id": "CAP0093",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0093:NF",
+   "fact_id": "CAP0093",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0094:AT",
+   "fact_id": "CAP0094",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0094:AF",
+   "fact_id": "CAP0094",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0094:NT",
+   "fact_id": "CAP0094",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0094:NF",
+   "fact_id": "CAP0094",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0125:AT",
+   "fact_id": "CAP0125",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0125:AF",
+   "fact_id": "CAP0125",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0125:NT",
+   "fact_id": "CAP0125",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0125:NF",
+   "fact_id": "CAP0125",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0126:AT",
+   "fact_id": "CAP0126",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0126:AF",
+   "fact_id": "CAP0126",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0126:NT",
+   "fact_id": "CAP0126",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0126:NF",
+   "fact_id": "CAP0126",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0127:AT",
+   "fact_id": "CAP0127",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0127:AF",
+   "fact_id": "CAP0127",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0127:NT",
+   "fact_id": "CAP0127",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0127:NF",
+   "fact_id": "CAP0127",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0128:AT",
+   "fact_id": "CAP0128",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0128:AF",
+   "fact_id": "CAP0128",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0128:NT",
+   "fact_id": "CAP0128",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0128:NF",
+   "fact_id": "CAP0128",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0129:AT",
+   "fact_id": "CAP0129",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0129:AF",
+   "fact_id": "CAP0129",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0129:NT",
+   "fact_id": "CAP0129",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0129:NF",
+   "fact_id": "CAP0129",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0130:AT",
+   "fact_id": "CAP0130",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0130:AF",
+   "fact_id": "CAP0130",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0130:NT",
+   "fact_id": "CAP0130",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0130:NF",
+   "fact_id": "CAP0130",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0131:AT",
+   "fact_id": "CAP0131",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0131:AF",
+   "fact_id": "CAP0131",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0131:NT",
+   "fact_id": "CAP0131",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0131:NF",
+   "fact_id": "CAP0131",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0133:AT",
+   "fact_id": "CAP0133",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0133:AF",
+   "fact_id": "CAP0133",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0133:NT",
+   "fact_id": "CAP0133",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0133:NF",
+   "fact_id": "CAP0133",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0134:AT",
+   "fact_id": "CAP0134",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0134:AF",
+   "fact_id": "CAP0134",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0134:NT",
+   "fact_id": "CAP0134",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0134:NF",
+   "fact_id": "CAP0134",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0135:AT",
+   "fact_id": "CAP0135",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0135:AF",
+   "fact_id": "CAP0135",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0135:NT",
+   "fact_id": "CAP0135",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0135:NF",
+   "fact_id": "CAP0135",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0136:AT",
+   "fact_id": "CAP0136",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0136:AF",
+   "fact_id": "CAP0136",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0136:NT",
+   "fact_id": "CAP0136",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0136:NF",
+   "fact_id": "CAP0136",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0137:AT",
+   "fact_id": "CAP0137",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0137:AF",
+   "fact_id": "CAP0137",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0137:NT",
+   "fact_id": "CAP0137",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0137:NF",
+   "fact_id": "CAP0137",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0138:AT",
+   "fact_id": "CAP0138",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0138:AF",
+   "fact_id": "CAP0138",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0138:NT",
+   "fact_id": "CAP0138",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0138:NF",
+   "fact_id": "CAP0138",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0139:AT",
+   "fact_id": "CAP0139",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0139:AF",
+   "fact_id": "CAP0139",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0139:NT",
+   "fact_id": "CAP0139",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0139:NF",
+   "fact_id": "CAP0139",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0154:AT",
+   "fact_id": "CAP0154",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0154:AF",
+   "fact_id": "CAP0154",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0154:NT",
+   "fact_id": "CAP0154",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0154:NF",
+   "fact_id": "CAP0154",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0155:AT",
+   "fact_id": "CAP0155",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0155:AF",
+   "fact_id": "CAP0155",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0155:NT",
+   "fact_id": "CAP0155",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0155:NF",
+   "fact_id": "CAP0155",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0156:AT",
+   "fact_id": "CAP0156",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0156:AF",
+   "fact_id": "CAP0156",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0156:NT",
+   "fact_id": "CAP0156",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0156:NF",
+   "fact_id": "CAP0156",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0157:AT",
+   "fact_id": "CAP0157",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0157:AF",
+   "fact_id": "CAP0157",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0157:NT",
+   "fact_id": "CAP0157",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0157:NF",
+   "fact_id": "CAP0157",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0158:AT",
+   "fact_id": "CAP0158",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0158:AF",
+   "fact_id": "CAP0158",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0158:NT",
+   "fact_id": "CAP0158",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0158:NF",
+   "fact_id": "CAP0158",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0159:AT",
+   "fact_id": "CAP0159",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0159:AF",
+   "fact_id": "CAP0159",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0159:NT",
+   "fact_id": "CAP0159",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0159:NF",
+   "fact_id": "CAP0159",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0160:AT",
+   "fact_id": "CAP0160",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0160:AF",
+   "fact_id": "CAP0160",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0160:NT",
+   "fact_id": "CAP0160",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0160:NF",
+   "fact_id": "CAP0160",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0161:AT",
+   "fact_id": "CAP0161",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0161:AF",
+   "fact_id": "CAP0161",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0161:NT",
+   "fact_id": "CAP0161",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0161:NF",
+   "fact_id": "CAP0161",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0162:AT",
+   "fact_id": "CAP0162",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0162:AF",
+   "fact_id": "CAP0162",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0162:NT",
+   "fact_id": "CAP0162",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0162:NF",
+   "fact_id": "CAP0162",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0163:AT",
+   "fact_id": "CAP0163",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0163:AF",
+   "fact_id": "CAP0163",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0163:NT",
+   "fact_id": "CAP0163",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0163:NF",
+   "fact_id": "CAP0163",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0164:AT",
+   "fact_id": "CAP0164",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0164:AF",
+   "fact_id": "CAP0164",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0164:NT",
+   "fact_id": "CAP0164",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0164:NF",
+   "fact_id": "CAP0164",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0165:AT",
+   "fact_id": "CAP0165",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0165:AF",
+   "fact_id": "CAP0165",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0165:NT",
+   "fact_id": "CAP0165",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0165:NF",
+   "fact_id": "CAP0165",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0176:AT",
+   "fact_id": "CAP0176",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0176:AF",
+   "fact_id": "CAP0176",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0176:NT",
+   "fact_id": "CAP0176",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0176:NF",
+   "fact_id": "CAP0176",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0177:AT",
+   "fact_id": "CAP0177",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0177:AF",
+   "fact_id": "CAP0177",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0177:NT",
+   "fact_id": "CAP0177",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0177:NF",
+   "fact_id": "CAP0177",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0178:AT",
+   "fact_id": "CAP0178",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0178:AF",
+   "fact_id": "CAP0178",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0178:NT",
+   "fact_id": "CAP0178",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0178:NF",
+   "fact_id": "CAP0178",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0179:AT",
+   "fact_id": "CAP0179",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0179:AF",
+   "fact_id": "CAP0179",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0179:NT",
+   "fact_id": "CAP0179",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0179:NF",
+   "fact_id": "CAP0179",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0180:AT",
+   "fact_id": "CAP0180",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0180:AF",
+   "fact_id": "CAP0180",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0180:NT",
+   "fact_id": "CAP0180",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0180:NF",
+   "fact_id": "CAP0180",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0181:AT",
+   "fact_id": "CAP0181",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0181:AF",
+   "fact_id": "CAP0181",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0181:NT",
+   "fact_id": "CAP0181",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0181:NF",
+   "fact_id": "CAP0181",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0182:AT",
+   "fact_id": "CAP0182",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0182:AF",
+   "fact_id": "CAP0182",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0182:NT",
+   "fact_id": "CAP0182",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAP0182:NF",
+   "fact_id": "CAP0182",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAP0183:AT",
+   "fact_id": "CAP0183",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0183:AF",
+   "fact_id": "CAP0183",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAP0183:NT",
+   "fact_id": "CAP0183",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAP0183:NF",
+   "fact_id": "CAP0183",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0189:AT",
+   "fact_id": "ATO0189",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0189:AF",
+   "fact_id": "ATO0189",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0189:NT",
+   "fact_id": "ATO0189",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0189:NF",
+   "fact_id": "ATO0189",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0190:AT",
+   "fact_id": "ATO0190",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0190:AF",
+   "fact_id": "ATO0190",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0190:NT",
+   "fact_id": "ATO0190",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0190:NF",
+   "fact_id": "ATO0190",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0191:AT",
+   "fact_id": "ATO0191",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0191:AF",
+   "fact_id": "ATO0191",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0191:NT",
+   "fact_id": "ATO0191",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0191:NF",
+   "fact_id": "ATO0191",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0192:AT",
+   "fact_id": "ATO0192",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0192:AF",
+   "fact_id": "ATO0192",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0192:NT",
+   "fact_id": "ATO0192",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0192:NF",
+   "fact_id": "ATO0192",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0193:AT",
+   "fact_id": "ATO0193",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0193:AF",
+   "fact_id": "ATO0193",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0193:NT",
+   "fact_id": "ATO0193",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0193:NF",
+   "fact_id": "ATO0193",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0194:AT",
+   "fact_id": "ATO0194",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0194:AF",
+   "fact_id": "ATO0194",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0194:NT",
+   "fact_id": "ATO0194",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0194:NF",
+   "fact_id": "ATO0194",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0201:AT",
+   "fact_id": "ATO0201",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0201:AF",
+   "fact_id": "ATO0201",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0201:NT",
+   "fact_id": "ATO0201",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0201:NF",
+   "fact_id": "ATO0201",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0202:AT",
+   "fact_id": "ATO0202",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0202:AF",
+   "fact_id": "ATO0202",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0202:NT",
+   "fact_id": "ATO0202",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0202:NF",
+   "fact_id": "ATO0202",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0203:AT",
+   "fact_id": "ATO0203",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0203:AF",
+   "fact_id": "ATO0203",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0203:NT",
+   "fact_id": "ATO0203",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0203:NF",
+   "fact_id": "ATO0203",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0204:AT",
+   "fact_id": "ATO0204",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0204:AF",
+   "fact_id": "ATO0204",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0204:NT",
+   "fact_id": "ATO0204",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0204:NF",
+   "fact_id": "ATO0204",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0212:AT",
+   "fact_id": "ATO0212",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0212:AF",
+   "fact_id": "ATO0212",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0212:NT",
+   "fact_id": "ATO0212",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0212:NF",
+   "fact_id": "ATO0212",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0213:AT",
+   "fact_id": "ATO0213",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0213:AF",
+   "fact_id": "ATO0213",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0213:NT",
+   "fact_id": "ATO0213",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0213:NF",
+   "fact_id": "ATO0213",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0224:AT",
+   "fact_id": "ATO0224",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0224:AF",
+   "fact_id": "ATO0224",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0224:NT",
+   "fact_id": "ATO0224",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0224:NF",
+   "fact_id": "ATO0224",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0225:AT",
+   "fact_id": "ATO0225",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0225:AF",
+   "fact_id": "ATO0225",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0225:NT",
+   "fact_id": "ATO0225",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0225:NF",
+   "fact_id": "ATO0225",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0226:AT",
+   "fact_id": "ATO0226",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0226:AF",
+   "fact_id": "ATO0226",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0226:NT",
+   "fact_id": "ATO0226",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0226:NF",
+   "fact_id": "ATO0226",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0236:AT",
+   "fact_id": "ATO0236",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0236:AF",
+   "fact_id": "ATO0236",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0236:NT",
+   "fact_id": "ATO0236",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0236:NF",
+   "fact_id": "ATO0236",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0237:AT",
+   "fact_id": "ATO0237",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0237:AF",
+   "fact_id": "ATO0237",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0237:NT",
+   "fact_id": "ATO0237",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0237:NF",
+   "fact_id": "ATO0237",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0238:AT",
+   "fact_id": "ATO0238",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0238:AF",
+   "fact_id": "ATO0238",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0238:NT",
+   "fact_id": "ATO0238",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0238:NF",
+   "fact_id": "ATO0238",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0239:AT",
+   "fact_id": "ATO0239",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0239:AF",
+   "fact_id": "ATO0239",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0239:NT",
+   "fact_id": "ATO0239",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0239:NF",
+   "fact_id": "ATO0239",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0240:AT",
+   "fact_id": "ATO0240",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0240:AF",
+   "fact_id": "ATO0240",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0240:NT",
+   "fact_id": "ATO0240",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0240:NF",
+   "fact_id": "ATO0240",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0241:AT",
+   "fact_id": "ATO0241",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0241:AF",
+   "fact_id": "ATO0241",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0241:NT",
+   "fact_id": "ATO0241",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0241:NF",
+   "fact_id": "ATO0241",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0242:AT",
+   "fact_id": "ATO0242",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0242:AF",
+   "fact_id": "ATO0242",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0242:NT",
+   "fact_id": "ATO0242",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0242:NF",
+   "fact_id": "ATO0242",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0247:AT",
+   "fact_id": "ATO0247",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0247:AF",
+   "fact_id": "ATO0247",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0247:NT",
+   "fact_id": "ATO0247",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0247:NF",
+   "fact_id": "ATO0247",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0248:AT",
+   "fact_id": "ATO0248",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0248:AF",
+   "fact_id": "ATO0248",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0248:NT",
+   "fact_id": "ATO0248",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0248:NF",
+   "fact_id": "ATO0248",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0249:AT",
+   "fact_id": "ATO0249",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0249:AF",
+   "fact_id": "ATO0249",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0249:NT",
+   "fact_id": "ATO0249",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0249:NF",
+   "fact_id": "ATO0249",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0250:AT",
+   "fact_id": "ATO0250",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0250:AF",
+   "fact_id": "ATO0250",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0250:NT",
+   "fact_id": "ATO0250",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0250:NF",
+   "fact_id": "ATO0250",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0251:AT",
+   "fact_id": "ATO0251",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0251:AF",
+   "fact_id": "ATO0251",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0251:NT",
+   "fact_id": "ATO0251",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0251:NF",
+   "fact_id": "ATO0251",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0252:AT",
+   "fact_id": "ATO0252",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0252:AF",
+   "fact_id": "ATO0252",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0252:NT",
+   "fact_id": "ATO0252",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0252:NF",
+   "fact_id": "ATO0252",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0253:AT",
+   "fact_id": "ATO0253",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0253:AF",
+   "fact_id": "ATO0253",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0253:NT",
+   "fact_id": "ATO0253",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0253:NF",
+   "fact_id": "ATO0253",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0259:AT",
+   "fact_id": "ATO0259",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0259:AF",
+   "fact_id": "ATO0259",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0259:NT",
+   "fact_id": "ATO0259",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0259:NF",
+   "fact_id": "ATO0259",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0260:AT",
+   "fact_id": "ATO0260",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0260:AF",
+   "fact_id": "ATO0260",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0260:NT",
+   "fact_id": "ATO0260",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0260:NF",
+   "fact_id": "ATO0260",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0271:AT",
+   "fact_id": "ATO0271",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0271:AF",
+   "fact_id": "ATO0271",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0271:NT",
+   "fact_id": "ATO0271",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0271:NF",
+   "fact_id": "ATO0271",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0272:AT",
+   "fact_id": "ATO0272",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0272:AF",
+   "fact_id": "ATO0272",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0272:NT",
+   "fact_id": "ATO0272",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0272:NF",
+   "fact_id": "ATO0272",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0273:AT",
+   "fact_id": "ATO0273",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0273:AF",
+   "fact_id": "ATO0273",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0273:NT",
+   "fact_id": "ATO0273",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0273:NF",
+   "fact_id": "ATO0273",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0274:AT",
+   "fact_id": "ATO0274",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0274:AF",
+   "fact_id": "ATO0274",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0274:NT",
+   "fact_id": "ATO0274",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0274:NF",
+   "fact_id": "ATO0274",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0275:AT",
+   "fact_id": "ATO0275",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0275:AF",
+   "fact_id": "ATO0275",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0275:NT",
+   "fact_id": "ATO0275",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0275:NF",
+   "fact_id": "ATO0275",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0276:AT",
+   "fact_id": "ATO0276",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0276:AF",
+   "fact_id": "ATO0276",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0276:NT",
+   "fact_id": "ATO0276",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "ATO0276:NF",
+   "fact_id": "ATO0276",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "ATO0283:AT",
+   "fact_id": "ATO0283",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0283:AF",
+   "fact_id": "ATO0283",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0283:NT",
+   "fact_id": "ATO0283",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0283:NF",
+   "fact_id": "ATO0283",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0285:AT",
+   "fact_id": "ATO0285",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0285:AF",
+   "fact_id": "ATO0285",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "ATO0285:NT",
+   "fact_id": "ATO0285",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "ATO0285:NF",
+   "fact_id": "ATO0285",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0290:AT",
+   "fact_id": "CAL0290",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0290:AF",
+   "fact_id": "CAL0290",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0290:NT",
+   "fact_id": "CAL0290",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0290:NF",
+   "fact_id": "CAL0290",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0291:AT",
+   "fact_id": "CAL0291",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0291:AF",
+   "fact_id": "CAL0291",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0291:NT",
+   "fact_id": "CAL0291",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0291:NF",
+   "fact_id": "CAL0291",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0292:AT",
+   "fact_id": "CAL0292",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0292:AF",
+   "fact_id": "CAL0292",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0292:NT",
+   "fact_id": "CAL0292",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0292:NF",
+   "fact_id": "CAL0292",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0293:AT",
+   "fact_id": "CAL0293",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0293:AF",
+   "fact_id": "CAL0293",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0293:NT",
+   "fact_id": "CAL0293",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0293:NF",
+   "fact_id": "CAL0293",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0294:AT",
+   "fact_id": "CAL0294",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0294:AF",
+   "fact_id": "CAL0294",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0294:NT",
+   "fact_id": "CAL0294",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0294:NF",
+   "fact_id": "CAL0294",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0295:AT",
+   "fact_id": "CAL0295",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0295:AF",
+   "fact_id": "CAL0295",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0295:NT",
+   "fact_id": "CAL0295",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0295:NF",
+   "fact_id": "CAL0295",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0296:AT",
+   "fact_id": "CAL0296",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0296:AF",
+   "fact_id": "CAL0296",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0296:NT",
+   "fact_id": "CAL0296",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0296:NF",
+   "fact_id": "CAL0296",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0297:AT",
+   "fact_id": "CAL0297",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0297:AF",
+   "fact_id": "CAL0297",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0297:NT",
+   "fact_id": "CAL0297",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0297:NF",
+   "fact_id": "CAL0297",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0298:AT",
+   "fact_id": "CAL0298",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0298:AF",
+   "fact_id": "CAL0298",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0298:NT",
+   "fact_id": "CAL0298",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0298:NF",
+   "fact_id": "CAL0298",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0299:AT",
+   "fact_id": "CAL0299",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0299:AF",
+   "fact_id": "CAL0299",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0299:NT",
+   "fact_id": "CAL0299",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0299:NF",
+   "fact_id": "CAL0299",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0300:AT",
+   "fact_id": "CAL0300",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0300:AF",
+   "fact_id": "CAL0300",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0300:NT",
+   "fact_id": "CAL0300",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0300:NF",
+   "fact_id": "CAL0300",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0301:AT",
+   "fact_id": "CAL0301",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0301:AF",
+   "fact_id": "CAL0301",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0301:NT",
+   "fact_id": "CAL0301",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0301:NF",
+   "fact_id": "CAL0301",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0302:AT",
+   "fact_id": "CAL0302",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0302:AF",
+   "fact_id": "CAL0302",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0302:NT",
+   "fact_id": "CAL0302",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0302:NF",
+   "fact_id": "CAL0302",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0303:AT",
+   "fact_id": "CAL0303",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0303:AF",
+   "fact_id": "CAL0303",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0303:NT",
+   "fact_id": "CAL0303",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0303:NF",
+   "fact_id": "CAL0303",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0304:AT",
+   "fact_id": "CAL0304",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0304:AF",
+   "fact_id": "CAL0304",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0304:NT",
+   "fact_id": "CAL0304",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0304:NF",
+   "fact_id": "CAL0304",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0305:AT",
+   "fact_id": "CAL0305",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0305:AF",
+   "fact_id": "CAL0305",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0305:NT",
+   "fact_id": "CAL0305",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0305:NF",
+   "fact_id": "CAL0305",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0306:AT",
+   "fact_id": "CAL0306",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0306:AF",
+   "fact_id": "CAL0306",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0306:NT",
+   "fact_id": "CAL0306",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0306:NF",
+   "fact_id": "CAL0306",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0307:AT",
+   "fact_id": "CAL0307",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0307:AF",
+   "fact_id": "CAL0307",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0307:NT",
+   "fact_id": "CAL0307",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0307:NF",
+   "fact_id": "CAL0307",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0308:AT",
+   "fact_id": "CAL0308",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0308:AF",
+   "fact_id": "CAL0308",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0308:NT",
+   "fact_id": "CAL0308",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0308:NF",
+   "fact_id": "CAL0308",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0309:AT",
+   "fact_id": "CAL0309",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0309:AF",
+   "fact_id": "CAL0309",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0309:NT",
+   "fact_id": "CAL0309",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0309:NF",
+   "fact_id": "CAL0309",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0310:AT",
+   "fact_id": "CAL0310",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0310:AF",
+   "fact_id": "CAL0310",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0310:NT",
+   "fact_id": "CAL0310",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0310:NF",
+   "fact_id": "CAL0310",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0311:AT",
+   "fact_id": "CAL0311",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0311:AF",
+   "fact_id": "CAL0311",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0311:NT",
+   "fact_id": "CAL0311",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0311:NF",
+   "fact_id": "CAL0311",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0312:AT",
+   "fact_id": "CAL0312",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0312:AF",
+   "fact_id": "CAL0312",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0312:NT",
+   "fact_id": "CAL0312",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0312:NF",
+   "fact_id": "CAL0312",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0343:AT",
+   "fact_id": "CAL0343",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0343:AF",
+   "fact_id": "CAL0343",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0343:NT",
+   "fact_id": "CAL0343",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0343:NF",
+   "fact_id": "CAL0343",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0344:AT",
+   "fact_id": "CAL0344",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0344:AF",
+   "fact_id": "CAL0344",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0344:NT",
+   "fact_id": "CAL0344",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0344:NF",
+   "fact_id": "CAL0344",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0345:AT",
+   "fact_id": "CAL0345",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0345:AF",
+   "fact_id": "CAL0345",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0345:NT",
+   "fact_id": "CAL0345",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0345:NF",
+   "fact_id": "CAL0345",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0346:AT",
+   "fact_id": "CAL0346",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0346:AF",
+   "fact_id": "CAL0346",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0346:NT",
+   "fact_id": "CAL0346",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0346:NF",
+   "fact_id": "CAL0346",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0347:AT",
+   "fact_id": "CAL0347",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0347:AF",
+   "fact_id": "CAL0347",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0347:NT",
+   "fact_id": "CAL0347",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0347:NF",
+   "fact_id": "CAL0347",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0348:AT",
+   "fact_id": "CAL0348",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0348:AF",
+   "fact_id": "CAL0348",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0348:NT",
+   "fact_id": "CAL0348",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0348:NF",
+   "fact_id": "CAL0348",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0349:AT",
+   "fact_id": "CAL0349",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0349:AF",
+   "fact_id": "CAL0349",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0349:NT",
+   "fact_id": "CAL0349",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0349:NF",
+   "fact_id": "CAL0349",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0350:AT",
+   "fact_id": "CAL0350",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0350:AF",
+   "fact_id": "CAL0350",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0350:NT",
+   "fact_id": "CAL0350",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0350:NF",
+   "fact_id": "CAL0350",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0351:AT",
+   "fact_id": "CAL0351",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0351:AF",
+   "fact_id": "CAL0351",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0351:NT",
+   "fact_id": "CAL0351",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0351:NF",
+   "fact_id": "CAL0351",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0352:AT",
+   "fact_id": "CAL0352",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0352:AF",
+   "fact_id": "CAL0352",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0352:NT",
+   "fact_id": "CAL0352",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0352:NF",
+   "fact_id": "CAL0352",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0353:AT",
+   "fact_id": "CAL0353",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0353:AF",
+   "fact_id": "CAL0353",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0353:NT",
+   "fact_id": "CAL0353",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0353:NF",
+   "fact_id": "CAL0353",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0354:AT",
+   "fact_id": "CAL0354",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0354:AF",
+   "fact_id": "CAL0354",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0354:NT",
+   "fact_id": "CAL0354",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0354:NF",
+   "fact_id": "CAL0354",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0355:AT",
+   "fact_id": "CAL0355",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0355:AF",
+   "fact_id": "CAL0355",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0355:NT",
+   "fact_id": "CAL0355",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0355:NF",
+   "fact_id": "CAL0355",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0356:AT",
+   "fact_id": "CAL0356",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0356:AF",
+   "fact_id": "CAL0356",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0356:NT",
+   "fact_id": "CAL0356",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0356:NF",
+   "fact_id": "CAL0356",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0357:AT",
+   "fact_id": "CAL0357",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0357:AF",
+   "fact_id": "CAL0357",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0357:NT",
+   "fact_id": "CAL0357",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0357:NF",
+   "fact_id": "CAL0357",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0358:AT",
+   "fact_id": "CAL0358",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0358:AF",
+   "fact_id": "CAL0358",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0358:NT",
+   "fact_id": "CAL0358",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0358:NF",
+   "fact_id": "CAL0358",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0359:AT",
+   "fact_id": "CAL0359",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0359:AF",
+   "fact_id": "CAL0359",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0359:NT",
+   "fact_id": "CAL0359",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0359:NF",
+   "fact_id": "CAL0359",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0360:AT",
+   "fact_id": "CAL0360",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0360:AF",
+   "fact_id": "CAL0360",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0360:NT",
+   "fact_id": "CAL0360",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0360:NF",
+   "fact_id": "CAL0360",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0361:AT",
+   "fact_id": "CAL0361",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0361:AF",
+   "fact_id": "CAL0361",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0361:NT",
+   "fact_id": "CAL0361",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0361:NF",
+   "fact_id": "CAL0361",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0388:AT",
+   "fact_id": "CAL0388",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0388:AF",
+   "fact_id": "CAL0388",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0388:NT",
+   "fact_id": "CAL0388",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0388:NF",
+   "fact_id": "CAL0388",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0389:AT",
+   "fact_id": "CAL0389",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0389:AF",
+   "fact_id": "CAL0389",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0389:NT",
+   "fact_id": "CAL0389",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0389:NF",
+   "fact_id": "CAL0389",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0390:AT",
+   "fact_id": "CAL0390",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0390:AF",
+   "fact_id": "CAL0390",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0390:NT",
+   "fact_id": "CAL0390",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0390:NF",
+   "fact_id": "CAL0390",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0391:AT",
+   "fact_id": "CAL0391",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0391:AF",
+   "fact_id": "CAL0391",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0391:NT",
+   "fact_id": "CAL0391",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0391:NF",
+   "fact_id": "CAL0391",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0392:AT",
+   "fact_id": "CAL0392",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0392:AF",
+   "fact_id": "CAL0392",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0392:NT",
+   "fact_id": "CAL0392",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0392:NF",
+   "fact_id": "CAL0392",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0393:AT",
+   "fact_id": "CAL0393",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0393:AF",
+   "fact_id": "CAL0393",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0393:NT",
+   "fact_id": "CAL0393",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0393:NF",
+   "fact_id": "CAL0393",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0394:AT",
+   "fact_id": "CAL0394",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0394:AF",
+   "fact_id": "CAL0394",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0394:NT",
+   "fact_id": "CAL0394",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0394:NF",
+   "fact_id": "CAL0394",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0395:AT",
+   "fact_id": "CAL0395",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0395:AF",
+   "fact_id": "CAL0395",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0395:NT",
+   "fact_id": "CAL0395",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0395:NF",
+   "fact_id": "CAL0395",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0396:AT",
+   "fact_id": "CAL0396",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0396:AF",
+   "fact_id": "CAL0396",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0396:NT",
+   "fact_id": "CAL0396",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0396:NF",
+   "fact_id": "CAL0396",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0397:AT",
+   "fact_id": "CAL0397",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0397:AF",
+   "fact_id": "CAL0397",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0397:NT",
+   "fact_id": "CAL0397",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0397:NF",
+   "fact_id": "CAL0397",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0398:AT",
+   "fact_id": "CAL0398",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0398:AF",
+   "fact_id": "CAL0398",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0398:NT",
+   "fact_id": "CAL0398",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0398:NF",
+   "fact_id": "CAL0398",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0399:AT",
+   "fact_id": "CAL0399",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0399:AF",
+   "fact_id": "CAL0399",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0399:NT",
+   "fact_id": "CAL0399",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0399:NF",
+   "fact_id": "CAL0399",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0400:AT",
+   "fact_id": "CAL0400",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0400:AF",
+   "fact_id": "CAL0400",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0400:NT",
+   "fact_id": "CAL0400",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0400:NF",
+   "fact_id": "CAL0400",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0428:AT",
+   "fact_id": "CAL0428",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0428:AF",
+   "fact_id": "CAL0428",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0428:NT",
+   "fact_id": "CAL0428",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0428:NF",
+   "fact_id": "CAL0428",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0429:AT",
+   "fact_id": "CAL0429",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0429:AF",
+   "fact_id": "CAL0429",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0429:NT",
+   "fact_id": "CAL0429",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0429:NF",
+   "fact_id": "CAL0429",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0430:AT",
+   "fact_id": "CAL0430",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0430:AF",
+   "fact_id": "CAL0430",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0430:NT",
+   "fact_id": "CAL0430",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0430:NF",
+   "fact_id": "CAL0430",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0431:AT",
+   "fact_id": "CAL0431",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0431:AF",
+   "fact_id": "CAL0431",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0431:NT",
+   "fact_id": "CAL0431",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0431:NF",
+   "fact_id": "CAL0431",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0432:AT",
+   "fact_id": "CAL0432",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0432:AF",
+   "fact_id": "CAL0432",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0432:NT",
+   "fact_id": "CAL0432",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0432:NF",
+   "fact_id": "CAL0432",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0433:AT",
+   "fact_id": "CAL0433",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0433:AF",
+   "fact_id": "CAL0433",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0433:NT",
+   "fact_id": "CAL0433",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0433:NF",
+   "fact_id": "CAL0433",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0442:AT",
+   "fact_id": "CAL0442",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0442:AF",
+   "fact_id": "CAL0442",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0442:NT",
+   "fact_id": "CAL0442",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0442:NF",
+   "fact_id": "CAL0442",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0443:AT",
+   "fact_id": "CAL0443",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0443:AF",
+   "fact_id": "CAL0443",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0443:NT",
+   "fact_id": "CAL0443",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0443:NF",
+   "fact_id": "CAL0443",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0444:AT",
+   "fact_id": "CAL0444",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0444:AF",
+   "fact_id": "CAL0444",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0444:NT",
+   "fact_id": "CAL0444",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0444:NF",
+   "fact_id": "CAL0444",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0445:AT",
+   "fact_id": "CAL0445",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0445:AF",
+   "fact_id": "CAL0445",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0445:NT",
+   "fact_id": "CAL0445",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0445:NF",
+   "fact_id": "CAL0445",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0446:AT",
+   "fact_id": "CAL0446",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0446:AF",
+   "fact_id": "CAL0446",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0446:NT",
+   "fact_id": "CAL0446",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0446:NF",
+   "fact_id": "CAL0446",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0447:AT",
+   "fact_id": "CAL0447",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0447:AF",
+   "fact_id": "CAL0447",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0447:NT",
+   "fact_id": "CAL0447",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0447:NF",
+   "fact_id": "CAL0447",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0448:AT",
+   "fact_id": "CAL0448",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0448:AF",
+   "fact_id": "CAL0448",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0448:NT",
+   "fact_id": "CAL0448",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0448:NF",
+   "fact_id": "CAL0448",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0463:AT",
+   "fact_id": "CAL0463",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0463:AF",
+   "fact_id": "CAL0463",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0463:NT",
+   "fact_id": "CAL0463",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0463:NF",
+   "fact_id": "CAL0463",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0464:AT",
+   "fact_id": "CAL0464",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0464:AF",
+   "fact_id": "CAL0464",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0464:NT",
+   "fact_id": "CAL0464",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0464:NF",
+   "fact_id": "CAL0464",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0465:AT",
+   "fact_id": "CAL0465",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0465:AF",
+   "fact_id": "CAL0465",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0465:NT",
+   "fact_id": "CAL0465",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0465:NF",
+   "fact_id": "CAL0465",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0466:AT",
+   "fact_id": "CAL0466",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0466:AF",
+   "fact_id": "CAL0466",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0466:NT",
+   "fact_id": "CAL0466",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0466:NF",
+   "fact_id": "CAL0466",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0467:AT",
+   "fact_id": "CAL0467",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0467:AF",
+   "fact_id": "CAL0467",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0467:NT",
+   "fact_id": "CAL0467",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0467:NF",
+   "fact_id": "CAL0467",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0468:AT",
+   "fact_id": "CAL0468",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0468:AF",
+   "fact_id": "CAL0468",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0468:NT",
+   "fact_id": "CAL0468",
+   "truth": true,
+   "fold": true
+  },
+  {
+   "sid": "CAL0468:NF",
+   "fact_id": "CAL0468",
+   "truth": false,
+   "fold": true
+  },
+  {
+   "sid": "CAL0469:AT",
+   "fact_id": "CAL0469",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0469:AF",
+   "fact_id": "CAL0469",
+   "truth": false,
+   "fold": false
+  },
+  {
+   "sid": "CAL0469:NT",
+   "fact_id": "CAL0469",
+   "truth": true,
+   "fold": false
+  },
+  {
+   "sid": "CAL0469:NF",
+   "fact_id": "CAL0469",
+   "truth": false,
+   "fold": false
+  }
+ ],
+ "_nb_version": "A2R2-N6B-AUTHORSHIP-v1"
+}

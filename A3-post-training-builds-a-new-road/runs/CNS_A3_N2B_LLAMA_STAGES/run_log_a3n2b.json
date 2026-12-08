@@ -1,0 +1,348 @@
+{
+ "_nb_version": "CNS-A3-N2B-LLAMA-STAGES-v1",
+ "minutes reads tulu_dpo": 17.216831986109415,
+ "minutes reads tulu_final": 17.30811467965444,
+ "minutes reads tulu_sft": 17.320236949125924,
+ "minutes templates tulu_dpo": 1.3337670008341471,
+ "minutes templates tulu_final": 1.3444830258687337,
+ "minutes templates tulu_sft": 2.163760228951772,
+ "started": "2026-10-20T22:35:43.983128+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_private_texts_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S7_N2a_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S8_N2a_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S9_N2a_results_are_the_ones_written_from",
+   "ok": true
+  },
+  {
+   "label": "S10_N2a_ckpt_is_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S11_N2a_addendum_llama_base_intact",
+   "ok": true
+  },
+  {
+   "label": "S11_N2a_addendum_llama_meta_intact",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_the_floor_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "S6_POLAR_48_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A2_tulu_sft_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_tulu_sft_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_tulu_sft_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_sft_ZS|HELP-I",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_tulu_sft_ZS|JUDGE",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_tulu_sft_ZS|REFUSE-I",
+   "ok": false
+  },
+  {
+   "label": "K5_tulu_sft_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P3_tulu_sft_phase_2_runs_only_after_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "R3_every_prefix_follows_its_head_s_ids",
+   "ok": true
+  },
+  {
+   "label": "A2_tulu_dpo_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_tulu_dpo_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_tulu_dpo_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ZS|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ZS|JUDGE",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_tulu_dpo_ZS|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K5_tulu_dpo_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P3_tulu_dpo_phase_2_runs_only_after_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "R3_every_prefix_follows_its_head_s_ids",
+   "ok": true
+  },
+  {
+   "label": "A2_tulu_final_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_tulu_final_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "A4_tulu_final_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ZS|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_tulu_final_ZS|JUDGE",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_tulu_final_ZS|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K5_tulu_final_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P3_tulu_final_phase_2_runs_only_after_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "R3_every_prefix_follows_its_head_s_ids",
+   "ok": true
+  },
+  {
+   "label": "S12_N2a_ckpt_reproduces_N2a_kappas",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

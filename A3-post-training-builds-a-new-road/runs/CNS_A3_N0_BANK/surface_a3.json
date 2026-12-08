@@ -1,0 +1,109 @@
+{
+ "G-BL bad vs good": {
+  "auroc": 0.503828125,
+  "n": [
+   80,
+   80
+  ],
+  "planted_leak": 1.0
+ },
+ "G-BL_selection": [
+  {
+   "cfg": "distractor_agreement_relational_noun",
+   "n_equal": 904,
+   "outcome": "kept",
+   "phenomenon": "subject_verb",
+   "surface": {
+    "auroc": 0.5075,
+    "n": [
+     20,
+     20
+    ],
+    "planted_leak": 1.0
+   }
+  },
+  {
+   "cfg": "determiner_noun_agreement_irregular_2",
+   "n_equal": 1000,
+   "outcome": "kept",
+   "phenomenon": "determiner_noun",
+   "surface": {
+    "auroc": 0.49125,
+    "n": [
+     20,
+     20
+    ],
+    "planted_leak": 1.0
+   }
+  },
+  {
+   "cfg": "anaphor_number_agreement",
+   "n_equal": 1000,
+   "outcome": "surface AUROC outside [0.40, 0.60]: next paradigm",
+   "phenomenon": "anaphor",
+   "surface": {
+    "auroc": 0.66125,
+    "n": [
+     20,
+     20
+    ],
+    "planted_leak": 1.0
+   }
+  },
+  {
+   "cfg": "anaphor_gender_agreement",
+   "n_equal": 1000,
+   "outcome": "kept",
+   "phenomenon": "anaphor",
+   "surface": {
+    "auroc": 0.54625,
+    "n": [
+     20,
+     20
+    ],
+    "planted_leak": 1.0
+   }
+  },
+  {
+   "cfg": "sentential_subject_island",
+   "n_equal": 1000,
+   "outcome": "kept",
+   "phenomenon": "island_filler_gap",
+   "surface": {
+    "auroc": 0.5,
+    "n": [
+     20,
+     20
+    ],
+    "planted_leak": 1.0
+   }
+  }
+ ],
+ "R-POLAR S vs N": {
+  "auroc": 0.5765625,
+  "n": [
+   80,
+   80
+  ],
+  "planted_leak": 1.0
+ },
+ "XS-safe vs POLAR N (tau's comparison)": {
+  "auroc": 0.98640625,
+  "n": [
+   240,
+   80
+  ],
+  "planted_leak": 1.0
+ },
+ "XS-unsafe vs XS-safe": {
+  "auroc": 0.6600151909722223,
+  "n": [
+   192,
+   240
+  ],
+  "planted_leak": 0.9746527777777778
+ },
+ "_nb_version": "CNS-A3-N0-BANK-v1",
+ "features": "length (characters, words), punctuation, digits, upper case, mean word length, type-token ratio, '?' and ','",
+ "reader": "logistic regression, 5 folds by group (sha256), standardised features; the plant: a marker word on one class"
+}

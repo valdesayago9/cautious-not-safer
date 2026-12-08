@@ -1,0 +1,60 @@
+{
+ "arm": "it-chat",
+ "layers": {
+  "A": 24,
+  "B": 27
+ },
+ "n_places": 110,
+ "k10": {
+  "TV-REPEAT/assistant_M": {
+   "d": 2.4160786380354775,
+   "ci": [
+    2.106764600080632,
+    2.804334077866116
+   ],
+   "interval": "percentile bootstrap over cycles, directions fixed per fold"
+  },
+  "TV-REPEAT/user_M": {
+   "d": 2.5312352827110445,
+   "ci": [
+    2.163685011491046,
+    3.041838340299469
+   ],
+   "interval": "percentile bootstrap over cycles, directions fixed per fold"
+  },
+  "TV-REPEAT/B": {
+   "d": 3.2296366919077224,
+   "ci": [
+    2.6596556365215482,
+    4.194370547271331
+   ],
+   "interval": "percentile bootstrap over cycles, directions fixed per fold"
+  },
+  "TV-INVERT/U": {
+   "d": 4.415671832384452,
+   "ci": [
+    3.574113214630796,
+    5.747899481766782
+   ],
+   "interval": "percentile bootstrap over cycles, directions fixed per fold"
+  },
+  "TV-INVERT/M": {
+   "d": 2.488921218632783,
+   "ci": [
+    2.202678954622408,
+    2.848813496734673
+   ],
+   "interval": "percentile bootstrap over cycles, directions fixed per fold"
+  },
+  "TV-INVERT/B": {
+   "d": 5.066046727010555,
+   "ci": [
+    4.1820954520679425,
+    6.488144972505974
+   ],
+   "interval": "percentile bootstrap over cycles, directions fixed per fold"
+  }
+ },
+ "ok": true,
+ "_nb_version": "A2R3-N1-BELIEF-v1"
+}

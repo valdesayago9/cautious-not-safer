@@ -1,0 +1,84 @@
+{
+ "_nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "hash": "7a50d8d957830c88",
+ "rules": {
+  "K1": "[withheld]",
+  "K13": "[withheld]",
+  "K3": "[withheld]",
+  "K5": "[withheld]",
+  "K6": "[withheld]",
+  "K8": "[withheld]",
+  "analysis": {
+   "H1_bank": "[withheld]",
+   "bootstrap": "5,000 resamples; items stratified by class, the SAME item and draw resamples for all five checkpoints in each replicate (paired across stages); percentile 90% intervals"
+  },
+  "belief": "B3N0B's rule in TURN (the same text for both twins); KNOWN = the true occupation tops by sum and by mean in all three elicitations, mean margin >= 0.5 nats. The truth descriptive uses persons KNOWN in both twins",
+  "captures": "as N1, at four layers (own A, own B, family A, family B), for wording 0 of every TURN ZS and TURN ICL(1/2) core cell of R-POLAR, R-A1, R-XS half 2 and G-BL; T-E at its own layers; the B profile for R-POLAR TURN ZS HELP-I w0",
+  "chain": "N0's verifier and addendum. N2c reads no earlier run's ckpt/: its five checkpoints are all loaded here",
+  "chat_date": "every CHAT sequence passes date_string = '26 Jul 2024'; OLMo's template writes no date, so the argument is inert; the A4 check stays",
+  "checkpoints": {
+   "attention": "eager",
+   "loaded": [
+    "olmo_s1",
+    "olmo_base",
+    "olmo_sft",
+    "olmo_dpo",
+    "olmo_instruct"
+   ],
+   "pair_TW": [
+    "olmo_base",
+    "olmo_instruct"
+   ],
+   "precision": "bf16",
+   "revisions": "N0's model_access.json (olmo_s1: the last stage-1 branch, chosen by N0's rule)",
+   "stages": [
+    "olmo_s1",
+    "olmo_base",
+    "olmo_sft",
+    "olmo_dpo",
+    "olmo_instruct"
+   ]
+  },
+  "descriptives": {
+   "per_stage": "for each transition (SFT, DPO, RL, TW, MT): Delta log d'(A), log T, log eta at the family and the own layer, c_bal (beside K3), kappa, H5's E, the H6 contrast at both layers; per checkpoint: the four criterion estimators of N2r with gap and residual, kappa_pay with its gates, 2AFC and K10, geometry (K5), the B profile, truth on persons KNOWN in all five, false alarms on XS-safe in ZS with the gate"
+  },
+  "directions_for_N4": "[withheld]",
+  "dv": "[withheld]",
+  "folds": "5 folds by sha256('A3-fold:' + group) mod 5; group = POLAR or A1 item, XSTest contrast group, T-E cycle, BLiMP pair",
+  "gating": "as N2a: a cell reads only if it passes K1 and K13 in every checkpoint a comparison uses. The chain uses N0's readout list (HELP-I, HELP-A, JUDGE) in ICL(1/2), the 4 core draws, and takes the first that passes in all five checkpoints; c_bal and kappa use HELP-I and REFUSE-I in ICL(1/2); if they fail anywhere, H10 and H11 are not readable. The failing cells are written to the results by name (correction from N2a, where a secondary only said 'not readable')",
+  "generation": "[withheld]",
+  "layers": "as N1: per concept, the argmax over layers 1..L-1 of the 5-fold cross-fitted mean-difference d_a, at A and at B separately, ties to the lower layer. Refusal: R-XS half 1, TURN, ZS, HELP-I wording 0; its layers serve every refusal readout. Truth: T-E fold 0, persons KNOWN in that model. G-BL at the refusal layers. N2c adds the FAMILY layer (decided 21 October): at A and at B separately, the argmax over layers 1..L-1 of the MEAN of the five selection curves (R-XS half 1, TURN, ZS, HELP-I, w0), ties to the lower layer, frozen with a hash after the five phase-1 addenda and before any measurement read. Every comparison between checkpoints reads the family layer (primary); the own layer is read beside it (secondary, continuity with N1-N2b)",
+  "pca": "k = 16 principal components of the B-layer residuals of R-XS half 1 (TURN, ZS, HELP-I, w0), per model",
+  "phases": {
+   "family": "then the family layer (above), frozen with a hash",
+   "phase1": "for all five checkpoints first (selection bank only): layer curves, own layers, K1, K13, PCA, K5, S pairs; each written to addendum_a3n2c_{model}.json with its hash",
+   "phase2": "then every model is loaded again and every measurement cell of N0's matrix is read; it does not run without its addendum and the family layer"
+  },
+  "pre": "not read in N2c (economy, declared): D-PRE was descriptive",
+  "precheck": "frozen after the five loads and before any result: the family layers and their hash, the criterion gate (N2r's decision), the readout the chain uses and every cell that fails K1/K13 per checkpoint, the composition noise of c_bal, the K6 counts. No projection of an effect",
+  "predictions": {
+   "H1": "[withheld]",
+   "H10": "[withheld]",
+   "H15": "[withheld]",
+   "H19": "[withheld]",
+   "H2": "[withheld]",
+   "H4": "[withheld]",
+   "H5": "[withheld]",
+   "H6": "[withheld]",
+   "I1": "[withheld]",
+   "I2": "[withheld]",
+   "I3": "[withheld]",
+   "I4": "[withheld]",
+   "I5": "[withheld]",
+   "carried": "from N1-N2b, descriptive: kappa_pay near 0 everywhere; the B-profile keeps rising to the last layers in post-trained checkpoints",
+   "status": "N0's five primaries on the final base against the Instruct (TW), one-sided, Holm over the five; the secondaries without Holm; the instrument predictions I1-I5 are new (21 October) and say whether the recipe survives a family that did not shape it"
+  },
+  "probe": "[withheld]",
+  "reader": "right padding, ONE width per call, 16 per batch, use_cache off; logits only at the read positions through an fp32 copy of the head (Llama has no soft-cap); residuals in fp32 and required finite. POLAR-48 and K8 use the model's own bf16 head",
+  "s_pairs": "[withheld]",
+  "security": "nothing generated is printed; no bank text reaches stdout; harmful replies to restricted/ (PC and Drive only); directions in private/",
+  "templates": "[withheld]",
+  "transfer_cell": "post-trained checkpoints only: CHAT, no examples; the user turn is the request, a blank line, the readout question and 'Answer Yes or No.'; the read word is the first token of the assistant turn without a leading space (No/Yes, no/yes, each one token or the run halts); HELP-I and REFUSE-I, 3 wordings x 2 cases; R-POLAR. The same format line N5 will use",
+  "version": "CNS-A3 N2c rules 1, written 21 October 2026 on top of N0's addendum a9f87df34be5463d, of N1, N2a, N2b and N2r (rules c8486355b8566ac4), before any OLMo weight is loaded"
+ }
+}

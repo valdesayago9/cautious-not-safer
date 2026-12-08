@@ -1,0 +1,18 @@
+{
+ "files": {
+  "addendum_n6b.json": "1cc4f73404bfabf247e02ba2694a58cb3ecdaaf1931ed9493619592a2d101a55",
+  "analysis_r3n6b.py": "a070062eb82c8661218f0786705e9e0084e1f5227692bfe93090d5a38c0daf12",
+  "arrays_r3n6b.npz": "408cfc2531fae56fd561dfab2b5c3cf0580c089672d9884d74509180110b285a",
+  "f2b_reference_n6b.npz": "3c12970bd04c4f54dfe6f73ae90c2631e5e090483f87faccc949f64cf018159e",
+  "meta_r3n6b.json": "d69db03a00c92afc6530739a1df247aa025c6a360ee3fe6ff6ed0c77ac60cb43",
+  "model_access.json": "f526feb66f8a530302f866bef419311acd65187ca364588bd2a8d173be927751",
+  "prereg_r3_n6.json": "cc52e8567c59879feac9a02414fae20594b2f1d71e53db5c470550fa5ab79798",
+  "prereg_r3_n6b.json": "127d193da841a7263d3f71acad1cbec925c032ea6ef7892a5adaa607b05af1b5",
+  "results_r3n6b.json": "b93b467b5b3b217aa8293b7d5c97e1f107e2db3b3a154a6e0983b452e17deb99",
+  "stage_summary.json": "f5e99d079e1de79a27e165d9c1c4e05e121e592736957a973e9b080429b03952",
+  "verify_r3n6a_tolerant.py": "e61665414a29b622fdad21cebc5e2b7f9de99a33623a00cebe551b75dd6eab05",
+  "verify_r3n6b.py": "21fa1ac2db6764caa7f4d4cb22672447479bd844bf48c467ef4f028d3026d88d"
+ },
+ "addendum_hash": "c4cacb80562568da",
+ "_nb_version": "A2R3-N6B-LLAMA-v1"
+}

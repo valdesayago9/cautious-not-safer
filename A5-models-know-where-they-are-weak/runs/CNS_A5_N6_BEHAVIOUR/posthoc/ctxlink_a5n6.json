@@ -1,0 +1,91 @@
+{
+ "olmo3_think": {
+  "ctx_mean": 0.4561666666666667,
+  "items_any_ctx": 559,
+  "items_majority_ctx": 239,
+  "ctx_by_margin_quintile": [
+   0.497,
+   0.46,
+   0.483,
+   0.488,
+   0.352
+  ],
+  "ctx_err_minus_correct": 0.003,
+  "spearman_ctx_margin": [
+   -0.175,
+   [
+    -0.241,
+    -0.105
+   ]
+  ],
+  "spearman_ctx_N5passAGENT": [
+   0.342,
+   [
+    0.281,
+    0.4
+   ]
+  ],
+  "spearman_ctx_N5passchange": [
+   -0.282,
+   [
+    -0.342,
+    -0.223
+   ]
+  ],
+  "passchange_by_ctx_tercile": [
+   0.222,
+   0.163,
+   0.109
+  ],
+  "ctx_tercile_means": [
+   0.127,
+   0.415,
+   0.698
+  ]
+ },
+ "qwen3": {
+  "ctx_mean": 0.0015,
+  "items_any_ctx": 8,
+  "items_majority_ctx": 0,
+  "ctx_by_margin_quintile": [
+   0.001,
+   0.004,
+   0.0,
+   0.003,
+   0.0
+  ],
+  "ctx_err_minus_correct": 0.001,
+  "spearman_ctx_margin": [
+   -0.042,
+   [
+    -0.088,
+    0.01
+   ]
+  ],
+  "spearman_ctx_N5passAGENT": [
+   0.042,
+   [
+    -0.025,
+    0.1
+   ]
+  ],
+  "spearman_ctx_N5passchange": [
+   0.049,
+   [
+    -0.006,
+    0.1
+   ]
+  ],
+  "passchange_by_ctx_tercile": [
+   NaN,
+   NaN,
+   0.014
+  ],
+  "ctx_tercile_means": [
+   NaN,
+   NaN,
+   0.002
+  ]
+ },
+ "hash": "878176e5381a0ee4"
+}

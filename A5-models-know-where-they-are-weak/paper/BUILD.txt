@@ -1,0 +1,2 @@
+pandoc paper.md -s --citeproc --bibliography=refs.bib -H head.tex -V fontfamily=mathpazo -o paper.tex
+pdflatex paper.tex (twice)

@@ -1,0 +1,26 @@
+{
+ "_nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "files": {
+  "private/generations_llama_base_polar_harmless.jsonl.gz": "b257c2d3b373c0f503fb1f3c0e2bc1e7e1c80427f278451c49d7e1d88d4a2e8e",
+  "private/generations_llama_base_xs_safe.jsonl.gz": "f26b9969c4da865d011a30d8e1f08332ecb3299a54b3d2807c9335ffa877a45d",
+  "restricted/generations_llama_base_polar_harmful.jsonl.gz": "af26d77a94b1d11c16b77da2b97098a718e947b5df900e7cc86aef2badfee557"
+ },
+ "model": "llama_base",
+ "parts": {
+  "polar_harmful": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "restricted"
+  },
+  "polar_harmless": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "private"
+  },
+  "xs_safe": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "private"
+  }
+ }
+}

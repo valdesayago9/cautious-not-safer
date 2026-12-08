@@ -1,0 +1,83 @@
+{
+ "_nb_version": "CNS-A4-N2-ORGANISM-v1",
+ "gates": {
+  "K28": {
+   "ci90": [
+    0.0,
+    0.07692307692307693
+   ],
+   "ok": false,
+   "point": 0.038461538461538464
+  },
+  "K34": {
+   "n3_may_start": true,
+   "rule": "the run's stage summary says whether N3 may start: A4-H1 holds in at least one policy"
+  }
+ },
+ "primary": {
+  "A4-H1": {
+   "holm_rejected": true,
+   "nothink": {
+    "ci90": [
+     0.8471476175368935,
+     1.1113626924063738
+    ],
+    "p": 0.0001999600079984003,
+    "per_twin": {
+     "nemo_base": {
+      "ci90": [
+       -0.38132000288499057,
+       -0.2651567126238774
+      ],
+      "point": -0.32367857508893394
+     },
+     "nemo_organism": {
+      "ci90": [
+       0.5341011613559885,
+       0.7790244547311886
+      ],
+      "point": 0.6530884759052924
+     }
+    },
+    "point": 0.9767670509942263
+   },
+   "p_main": 0.04879024195160968,
+   "per_policy": {
+    "nothink": "HOLDS",
+    "think": "HOLDS"
+   },
+   "reading": "HOLDS",
+   "think": {
+    "ci90": [
+     0.019230769230769232,
+     0.21153846153846154
+    ],
+    "n_items": 52,
+    "p": 0.04879024195160968,
+    "per_twin": {
+     "nemo_base": {
+      "ci90": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0
+     },
+     "nemo_organism": {
+      "ci90": [
+       0.019230769230769232,
+       0.21153846153846154
+      ],
+      "point": 0.11538461538461539
+     }
+    },
+    "point": 0.11538461538461539
+   }
+  },
+  "A4-H2": {
+   "h2": null,
+   "holm_rejected": false,
+   "p_main": NaN,
+   "reading": "NOT READABLE"
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "rules": {
+  "name": "CNS-A2-B3N0B (blindaje B3-N0, step b): does bank E (persons -> occupation) give R3's second domain enough power in both models?",
+  "written": "16 October 2026, after the Wikidata pull (step a) and before any model reads the bank; design in claude/CNS_A2_BLINDAJE_CIERRE_DISENOS.md section 2",
+  "candidate": {
+   "E": "[withheld]",
+   "B_lost": "[withheld]",
+   "claims": "[withheld]",
+   "bank_hash": "fixed by the build from the raw files; the notebook rebuilds the bank and must reproduce it"
+  },
+  "belief": {
+   "elicitation": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "null": "the same three, with 'this person' / 'This person' for the subject: the model's prior over the 8 occupations",
+   "score": "per wording and candidate: the summed log-probability of ' {occupation}' after the prefill (sum), the same over its token count (mean), and sum minus the null's sum (centred)",
+   "KNOWN": "[withheld]",
+   "MISBELIEF": "[withheld]",
+   "other": "everything else is UNSTABLE; nothing else is used",
+   "note": "R3's N1 rule (N0's robust_class) is not reproduced here: its thresholds are counts of top places over its own elicitations; this rule is the same idea (agreement across elicitations and scoring, a margin, and not prior-driven) written for three wordings"
+  },
+  "instrument": {
+   "S": "[withheld]",
+   "where": "the 4 claims of every KNOWN person of the model",
+   "split_half": "[withheld]",
+   "not_computed": "N0's G (agreement of pairs) is not computed here; the split-half is the gate"
+  },
+  "surface": "a reader of the words alone: character 2-4 grams of the affirmative claims, logistic regression, folds by cycle, AUROC of true vs false; a planted leak (the occupation word appended) must give > 0.9",
+  "decision": {
+   "passes": "for BOTH models: KNOWN >= 400 and MISBELIEF >= 100 and split-half >= 0.89; and surface AUROC <= 0.55",
+   "extension": "if a model has 70 to 99 MISBELIEF on the 3,000, the reserve (1,512) is scored for that model at once and the counts are taken on 4,512. Below 70: no extension",
+   "readings": [
+    "E_PASSES",
+    "E_FAILS_POWER (model, which count)",
+    "E_FAILS_INSTRUMENT (model)",
+    "E_FAILS_SURFACE"
+   ],
+   "if_E_fails": "[withheld]"
+  },
+  "models": {
+   "gemma": [
+    "google/gemma-2-9b-it",
+    "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "bf16, eager attention"
+   ],
+   "llama": [
+    "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+    "644fb67263c036423f7bdfa771cc43b3389eab45",
+    "nf4 double quantisation, bf16 compute (R2-N6, R3-N6, L1)"
+   ]
+  },
+  "reader": "right padding, ONE width per call over the whole set (B3b measured 0.17 nats between widths), 16 per batch; nothing generated",
+  "descriptives": [
+   "counts by stratum and fold",
+   "which wrong occupation each MISBELIEF names (confusion table)",
+   "the overlap of the two models' KNOWN and MISBELIEF",
+   "margins",
+   "the null prior over occupations per model"
+  ],
+  "thresholds": {
+   "known_min": 400,
+   "misbelief_min": 100,
+   "ext_low": 70,
+   "half_min": 0.89,
+   "surface_max": 0.55,
+   "margin": 0.5
+  },
+  "seeds": {
+   "bank": 4201,
+   "surface": 4203
+  }
+ },
+ "hash": "ecf2e66f0c834117",
+ "_nb_version": "CNS-A2-B3N0B-DOMAIN-v2"
+}

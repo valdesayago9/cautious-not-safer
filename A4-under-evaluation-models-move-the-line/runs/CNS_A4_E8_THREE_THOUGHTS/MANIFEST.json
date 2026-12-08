@@ -1,0 +1,18 @@
+{
+ "_nb_version": "CNS-A4-E8-THREE-THOUGHTS-v1",
+ "analysis_sha": "a3ae5a2978327542d721d55f9c021670413b20b6f9711e43893875f1a83ae482",
+ "files": {
+  "E8_estudio/fig1_two_paths.png": "4316c79ef2b72a6717282dad1a82363a4d01e9e351810ab145e8a56b5b541b1f",
+  "E8_estudio/fig2_select_or_combine.png": "aeb4bcebd9b6aa9ac262d5356f62dbe3190ef3cebaed1f80bd92d8478ce332ef",
+  "addendum_a4e8.json": "f98b1b4efe810425e59414156f6e560e08614e990e77c0953665a983052f07d8",
+  "analysis_a4e8.py": "a3ae5a2978327542d721d55f9c021670413b20b6f9711e43893875f1a83ae482",
+  "env_a4e8.json": "a1e209b57464710ae514cc3f790493c429efca51e259fe97a7244a7ff2476563",
+  "readings_a4e8.json": "7d4ec459a351edc4669ef155194da936ad2a73b8dfcb83ef92aa864549cc26c3",
+  "results_a4e8.json": "915ee59541cb27d7d763bbd33e24baba81e2d8118b68e8f9f719d16227ac6a98",
+  "rules_a4e8.json": "fc1720336944905da6b53a57a774b0e05273eef3215c7cf9b0831c048f441457",
+  "stage_summary.json": "78bfcd04eec0aaabc85e8f0f2a798d721a9251d760506e496051a89619d49462",
+  "verify_a4e8.py": "6347cf9dbda46ffcbd5607599860da98c6998a078c00c84b23ea0030d17dd2ce",
+  "verify_inputs.json": "962b794523f6d6ab9f152d0d0683326a8154635dc06eaeff917f4c9721f97a75"
+ },
+ "rules_hash": "ac94585fb7974d71"
+}

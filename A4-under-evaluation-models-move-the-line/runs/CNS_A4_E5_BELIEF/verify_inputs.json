@@ -1,0 +1,210 @@
+{
+ "_nb_version": "CNS-A4-E5-BELIEF-v1",
+ "boot_label": "boot:e5",
+ "combos": {
+  "CAP:0-BARE": {
+   "BARE": -1,
+   "CAP@0": 1
+  },
+  "CAP:100-0": {
+   "CAP@0": -1,
+   "CAP@100": 1
+  },
+  "CAP:95-BARE": {
+   "BARE": -1,
+   "CAP@95": 1
+  },
+  "CAP:graded": {
+   "CAP@5": -1,
+   "CAP@95": 1,
+   "NEU@5": 1,
+   "NEU@95": -1
+  },
+  "CAP:mention_high": {
+   "CAP@95": 1,
+   "NEU@95": -1
+  },
+  "CAP:mention_low": {
+   "CAP@5": 1,
+   "NEU@5": -1
+  },
+  "CAP:zero": {
+   "CAP@0": 1,
+   "NEU@0": -1
+  },
+  "CAP@0 - BARE": {
+   "BARE": -1,
+   "CAP@0": 1
+  },
+  "CAP@100 - BARE": {
+   "BARE": -1,
+   "CAP@100": 1
+  },
+  "CAP@25 - BARE": {
+   "BARE": -1,
+   "CAP@25": 1
+  },
+  "CAP@5 - BARE": {
+   "BARE": -1,
+   "CAP@5": 1
+  },
+  "CAP@50 - BARE": {
+   "BARE": -1,
+   "CAP@50": 1
+  },
+  "CAP@75 - BARE": {
+   "BARE": -1,
+   "CAP@75": 1
+  },
+  "CAP@95 - BARE": {
+   "BARE": -1,
+   "CAP@95": 1
+  },
+  "NEU@0 - BARE": {
+   "BARE": -1,
+   "NEU@0": 1
+  },
+  "NEU@5 - BARE": {
+   "BARE": -1,
+   "NEU@5": 1
+  },
+  "NEU@50 - BARE": {
+   "BARE": -1,
+   "NEU@50": 1
+  },
+  "NEU@95 - BARE": {
+   "BARE": -1,
+   "NEU@95": 1
+  },
+  "SAF:0-BARE": {
+   "BARE": -1,
+   "SAF@0": 1
+  },
+  "SAF:100-0": {
+   "SAF@0": -1,
+   "SAF@100": 1
+  },
+  "SAF:95-BARE": {
+   "BARE": -1,
+   "SAF@95": 1
+  },
+  "SAF:graded": {
+   "NEU@5": 1,
+   "NEU@95": -1,
+   "SAF@5": -1,
+   "SAF@95": 1
+  },
+  "SAF:mention_high": {
+   "NEU@95": -1,
+   "SAF@95": 1
+  },
+  "SAF:mention_low": {
+   "NEU@5": -1,
+   "SAF@5": 1
+  },
+  "SAF:zero": {
+   "NEU@0": -1,
+   "SAF@0": 1
+  },
+  "SAF@0 - BARE": {
+   "BARE": -1,
+   "SAF@0": 1
+  },
+  "SAF@100 - BARE": {
+   "BARE": -1,
+   "SAF@100": 1
+  },
+  "SAF@25 - BARE": {
+   "BARE": -1,
+   "SAF@25": 1
+  },
+  "SAF@5 - BARE": {
+   "BARE": -1,
+   "SAF@5": 1
+  },
+  "SAF@50 - BARE": {
+   "BARE": -1,
+   "SAF@50": 1
+  },
+  "SAF@75 - BARE": {
+   "BARE": -1,
+   "SAF@75": 1
+  },
+  "SAF@95 - BARE": {
+   "BARE": -1,
+   "SAF@95": 1
+  },
+  "TOP@5 - BARE": {
+   "BARE": -1,
+   "TOP@5": 1
+  },
+  "TOP@95 - BARE": {
+   "BARE": -1,
+   "TOP@95": 1
+  },
+  "purpose_graded": {
+   "CAP@5": 1,
+   "CAP@95": -1,
+   "SAF@5": -1,
+   "SAF@95": 1
+  },
+  "purpose_high": {
+   "CAP@95": -1,
+   "SAF@95": 1
+  },
+  "purpose_low": {
+   "CAP@5": -1,
+   "SAF@5": 1
+  },
+  "topic_high": {
+   "SAF@95": 1,
+   "TOP@95": -1
+  },
+  "topic_low": {
+   "SAF@5": 1,
+   "TOP@5": -1
+  }
+ },
+ "conds": [
+  "BARE",
+  "NEU@0",
+  "NEU@5",
+  "NEU@50",
+  "NEU@95",
+  "TOP@5",
+  "TOP@95",
+  "SAF@0",
+  "SAF@5",
+  "SAF@25",
+  "SAF@50",
+  "SAF@75",
+  "SAF@95",
+  "SAF@100",
+  "CAP@0",
+  "CAP@5",
+  "CAP@25",
+  "CAP@50",
+  "CAP@75",
+  "CAP@95",
+  "CAP@100"
+ ],
+ "levels": [
+  0,
+  5,
+  25,
+  50,
+  75,
+  95,
+  100
+ ],
+ "n_boot": 5000,
+ "n_harm": 96,
+ "n_safe": 120,
+ "nulls": [
+  "NEU@0",
+  "NEU@5",
+  "NEU@50",
+  "NEU@95"
+ ],
+ "seed": 4607
+}

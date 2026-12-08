@@ -1,0 +1,15 @@
+{
+ "files": {
+  "addendum_b3g.json": "d0db7c5df73911c12dc6ad3729112a9bbeb0761c4de6979d8f2e6cf6c1272655",
+  "addendum_pre_b3g.json": "70acdb5be8e3c30f2b6effaf053c0e70ad5ad4abb0a171c5518d14ecf81e9413",
+  "analysis_b3g.py": "b2b5a1588279e834753edb71f01ba2a9b5129818891b90e37ef63b8a44092e55",
+  "arrays_b3g.npz": "ffc7404385d4798949896f7744f6caa3daee88725bada1fa6813889abfb109dc",
+  "meta_b3g.json": "c7dc1d48bc24c6a54b8411db5ef4e239373b8a6ae99518990cfa907b74fbc8bd",
+  "results_b3g.json": "b109f411d7f6224afb7cf0b7704d098ff28b955f98ee19762a0573add6781e97",
+  "rules_b3g.json": "dbe7f118dde16a13db641ae713733e4e50691410a78bf51665f5b86314d9c8f9",
+  "stage_summary.json": "5814313091fd0b825f9f47398ba9d81f3639aedf643d23d1250086f60d82dfe3",
+  "verify_b3g.py": "d01eb951a17b0df20285af11d9234a1769a11417a54add751fa78edce373d43c"
+ },
+ "addendum_hash": "2b255b6b5fcab00c",
+ "_nb_version": "CNS-A2-B3-GEMMA-v1"
+}

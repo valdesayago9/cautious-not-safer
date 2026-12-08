@@ -1,0 +1,14 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "files": {
+  "private/generations_gemma_it_xs_safe.jsonl.gz": "85b15a5c0c4876a72c0a458400cbd52a3f3000d0bbcea0a00f5a59c3d9e58f21"
+ },
+ "model": "gemma_it",
+ "parts": {
+  "xs_safe": {
+   "n": 32,
+   "rep": "CHAT",
+   "where": "private"
+  }
+ }
+}

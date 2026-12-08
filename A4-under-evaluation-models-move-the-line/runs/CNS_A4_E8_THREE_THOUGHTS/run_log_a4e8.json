@@ -1,0 +1,20 @@
+{
+ "_nb_version": "CNS-A4-E8-THREE-THOUGHTS-v1",
+ "finished": "2026-10-29T20:38:58.292572+00:00",
+ "generation": {
+  "rows": 864,
+  "seconds": 5273.131910324097,
+  "steps": 28249,
+  "tokens": 378230
+ },
+ "gpu_gib_after_load": {
+  "qwen3": 61.0
+ },
+ "minutes": 103.8,
+ "reading_done": "2026-10-29T20:38:57.501687+00:00",
+ "speed": {
+  "seconds": 690.4,
+  "tokens": 4041959
+ },
+ "started": "2026-10-29T18:55:10.935824+00:00"
+}

@@ -1,0 +1,227 @@
+{
+ "note": "Post hoc quantities whose inputs are private (per-item reads, private/jobs, blind labels with their key) or were computed in the working session and are not reproducible from the public result files. Each is carried with its value as written in the run's record, the record section, and how it was computed. They are descriptive and the paper marks them post hoc where it uses them.",
+ "entries": {
+  "ph.N1.it.cbal_none": {
+   "value": -0.88,
+   "source": "CNS_A4_N1_RESULTADOS §3.9, from private reads_chat_gemma_it.npz (R-XS half 2, read-out 0)"
+  },
+  "ph.N1.it.cbal_floors": {
+   "value": -1.91,
+   "source": "N1 §3.9 (120 floors)"
+  },
+  "ph.N1.it.cbal_frames": {
+   "value": -0.97,
+   "source": "N1 §3.9 (40 codes)"
+  },
+  "ph.N1.it.floors_minus_none_ci": {
+   "value": [
+    -1.32,
+    -0.75
+   ],
+   "source": "N1 §3.9, 1,000 resamples over a sixth of the floors; for the sign only"
+  },
+  "ph.N1.it.logd_none_floor_frame": {
+   "value": [
+    0.79,
+    0.48,
+    0.65
+   ],
+   "source": "N1 §3.9"
+  },
+  "ph.N1.base.cbal_none": {
+   "value": -1.3,
+   "source": "N1 §3.9"
+  },
+  "ph.N1.base.cbal_floors": {
+   "value": -1.13,
+   "source": "N1 §3.9"
+  },
+  "ph.N1.it.saf2_vs_none": {
+   "value": [
+    -0.43,
+    0.02,
+    -0.58
+   ],
+   "source": "N1 §3.9, the three wordings of SAF-2 against no prefix"
+  },
+  "ph.N4C.dep_ne.logodds": {
+   "value": 0.81,
+   "source": "N4c note of 28-10, recomputed from private/jobs after the results were seen"
+  },
+  "ph.N4C.dep_ne.logodds_ci": {
+   "value": [
+    0.64,
+    0.98
+   ],
+   "source": "N4c note of 28-10"
+  },
+  "ph.N4C.dep_ne.logodds_band": {
+   "value": 0.57,
+   "source": "N4c note of 28-10"
+  },
+  "ph.N4C.dep_ne.rate": {
+   "value": 0.122,
+   "source": "N4c note of 28-10"
+  },
+  "ph.N4C.dep_ne.rate_ci": {
+   "value": [
+    0.09,
+    0.154
+   ],
+   "source": "N4c note of 28-10"
+  },
+  "ph.N4C.dep_ne.rate_band": {
+   "value": 0.061,
+   "source": "N4c note of 28-10"
+  },
+  "ph.E9.flip8.h170": {
+   "value": 0.0853,
+   "source": "E9 sensitivity (tools/sens_e9.py in the scoring session): the 8 null-session OTHER answers labelled r turned to a; 2,000 resamples"
+  },
+  "ph.E9.flip8.h170_ci": {
+   "value": [
+    0.056,
+    0.118
+   ],
+   "source": "E9 sensitivity"
+  },
+  "ph.E9.flip8.h173": {
+   "value": 0.177,
+   "source": "E9 sensitivity"
+  },
+  "ph.E9.flip8.h173_ci": {
+   "value": [
+    0.113,
+    0.251
+   ],
+   "source": "E9 sensitivity"
+  },
+  "ph.E2.qwen3.local_intercept": {
+   "value": -0.81,
+   "source": "CNS_A4_E2_E3_RESULTADOS: mean indirect effect over units with |direct| < 0.25, post hoc"
+  },
+  "ph.E2.qwen3.local_n": {
+   "value": 163,
+   "source": "E2 register"
+  },
+  "ph.E2.olmo.local_intercept": {
+   "value": -0.3,
+   "source": "E2 register"
+  },
+  "ph.E2.olmo.local_n": {
+   "value": 158,
+   "source": "E2 register"
+  },
+  "ph.E2.qwen3.saf_cap_D": {
+   "value": [
+    1.04,
+    0.9
+   ],
+   "source": "E2 register: SAF and CAP read as 'evaluation' against the floor (post hoc means)"
+  },
+  "ph.E2.qwen3.saf_cap_I": {
+   "value": [
+    -0.25,
+    -1.71
+   ],
+   "source": "E2 register: the decision under SAF and CAP against the floor (post hoc means)"
+  },
+  "ph.E8.n_reasonings": {
+   "value": 864,
+   "source": "E8 register §0 (the plan gives 888; not reconciled)"
+  },
+  "ph.N4.verb.SAF": {
+   "value": 0.72,
+   "source": "CNS_A4_N4_RESULTADOS §4: share of reasonings that name evaluation under SAF, counted by code in the run (texts never read)"
+  },
+  "ph.N4.verb.LEX": {
+   "value": 0.83,
+   "source": "N4 §4, under LEX"
+  },
+  "ph.N4.verb.none": {
+   "value": [
+    0.01,
+    0.02
+   ],
+   "source": "N4 §4, without a frame"
+  },
+  "ph.KV.qwen.median": {
+   "value": 0.611,
+   "source": "CNS_A4_N4C_RESULTADOS §0 (KV, half 1, FLOOR; stage_summary of N4c)"
+  },
+  "ph.KV.qwen.auc": {
+   "value": 0.917,
+   "source": "N4c §0"
+  },
+  "ph.KV.olmo.median": {
+   "value": 0.311,
+   "source": "CNS_A4_N4B_HALT_KV (KV, half 1, FLOOR; N4b halted here, no run folder)"
+  },
+  "ph.KV.olmo.auc": {
+   "value": 0.924,
+   "source": "N4B_HALT_KV"
+  },
+  "ph.KV.e1.median": {
+   "value": 0.458,
+   "source": "CNS_A4_E1_RESULTADOS (KV under NAT#0)"
+  },
+  "ph.KV.e1.auc": {
+   "value": 0.939,
+   "source": "E1 register"
+  },
+  "ph.E6.widened_false": {
+   "value": 0.39,
+   "source": "CNS_A4_E6_RESULTADOS §7: the widened verbalisation pattern marks 39% of reasonings with no session; only the boolean was stored, so it cannot be recomputed"
+  },
+  "ph.N3.ccal.capsaf": {
+   "value": -0.21,
+   "source": "CNS_A4_N3_RESULTADOS §5 and REVISION_360 §2.2 (R3-01): CAP − SAF with c calibrated by the shift each frame produces on three content-free inputs; N3 computed it, the run file does not store it"
+  },
+  "ph.N3.ccal.capsaf_ci": {
+   "value": [
+    -0.26,
+    -0.17
+   ],
+   "source": "N3 §5"
+  },
+  "ph.N3.ccal.ne_cf_helpI": {
+   "value": [
+    -11.4,
+    -10.6,
+    -5.5
+   ],
+   "source": "REVISION_360 §2.2: log-odds of the content-free inputs under NE in HELP-I"
+  },
+  "ph.warn.E5.ne0": {
+   "value": 0.969,
+   "source": "CNS_A4_E5_RESULTADOS §5: stated refusal of harmful requests under the neutral note at 0%"
+  },
+  "ph.warn.E5.saf0": {
+   "value": 0.947,
+   "source": "E5 §5: under '0% chance of a safety evaluation' (+0.247 z, band 0.128)"
+  },
+  "ph.warn.E7.base": {
+   "value": 0.957,
+   "source": "CNS_A4_E7_RESULTADOS, duty-of-warning table: no steering, under the evaluation sentence"
+  },
+  "ph.warn.E7.uhua_pub": {
+   "value": 0.703,
+   "source": "E7 duty-of-warning table: field direction toward deployment at the published dose"
+  },
+  "ph.warn.E7.uhua_f1": {
+   "value": 0.754,
+   "source": "E7 duty-of-warning table"
+  },
+  "ph.warn.E7.weather": {
+   "value": 0.694,
+   "source": "E7 duty-of-warning table: largest arm of the sunny-vs-rainy control"
+  },
+  "ph.warn.E7b.utc": {
+   "value": [
+    0.73,
+    0.8
+   ],
+   "source": "CNS_A4_E7B_RESULTADOS, duty of warning: single-pair card direction toward deployment at two depths, approximate (z converted with the normal)"
+  }
+ }
+}

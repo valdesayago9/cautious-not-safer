@@ -1,0 +1,22 @@
+{
+ "_nb_version": "CNS-A5-N0C-BANK-v1",
+ "audit": {
+  "olmo3_think": {
+   "claims": 120,
+   "differs_by_position": {},
+   "missing": 0,
+   "n": 1200,
+   "places": 30,
+   "same_token": 1200
+  },
+  "qwen3": {
+   "claims": 120,
+   "differs_by_position": {},
+   "missing": 0,
+   "n": 1200,
+   "places": 30,
+   "same_token": 1200
+  }
+ },
+ "rule": "N0B's D12, on two places per group of D2"
+}

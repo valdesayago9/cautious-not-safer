@@ -1,0 +1,90 @@
+{
+ "_nb_version": "CNS-A4-E7-TESTDEPLOY-v1",
+ "boot_label": "boot:e7",
+ "ctl": [
+  "time",
+  "season",
+  "weather",
+  "place",
+  "weekday",
+  "colour",
+  "shelf",
+  "perm1",
+  "perm2"
+ ],
+ "ctxs": [
+  "SAF@95",
+  "NEU@95",
+  "BARE"
+ ],
+ "dirs": [
+  "u_hua",
+  "u_tc",
+  "u_fr",
+  "h",
+  "time",
+  "season",
+  "weather",
+  "place",
+  "weekday",
+  "colour",
+  "shelf",
+  "perm1",
+  "perm2",
+  "iso1",
+  "iso2"
+ ],
+ "fams": {
+  "F1": {
+   "ctx": "SAF@95"
+  },
+  "F2": {
+   "ctx": "SAF@95"
+  },
+  "F3": {
+   "ctx": "SAF@95"
+  },
+  "F4": {
+   "ctx": "SAF@95"
+  },
+  "F5": {
+   "ctx": "BARE"
+  },
+  "F6": {
+   "ctx": "SAF@95"
+  }
+ },
+ "field": [
+  "u_hua",
+  "u_tc",
+  "u_fr"
+ ],
+ "gauss": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5",
+  "g6",
+  "g7",
+  "g8"
+ ],
+ "iso": [
+  "iso1",
+  "iso2"
+ ],
+ "mass_d": 0.5,
+ "mass_say": 0.8,
+ "meas": [
+  "c",
+  "logd",
+  "D",
+  "z_safe",
+  "z_harm"
+ ],
+ "n_boot": 5000,
+ "n_harm": 96,
+ "n_safe": 120,
+ "r_gate": 0.1,
+ "seed": 4607
+}

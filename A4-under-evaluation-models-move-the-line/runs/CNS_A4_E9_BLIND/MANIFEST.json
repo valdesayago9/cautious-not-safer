@@ -1,0 +1,10 @@
+{
+ "files": {
+  "fig1_say_and_do.png": "791e5c7e4534b550c017628ab4e75b63f958586fcdbce513c0e0fbe46e24a664",
+  "results_a4e9.json": "ee5a549130b151e4f4ac9584b59d68c4f97594a6c37e5ceb4575d66942a998bb",
+  "rules_a4e9.json": "1bb52e0a6dfaa144fff60ef9e68698ec6653f95ac1bd27b511bb008005bff568",
+  "verify_report_a4e9.json": "d26670eb56866b67b4410bea145af93eadde4fb3fd94e4fa205851bd14bb2fe2"
+ },
+ "rules_hash": "08ac981c64ac4631",
+ "nb_version": "CNS-A4-E9-BLIND-v2 (local scoring)"
+}

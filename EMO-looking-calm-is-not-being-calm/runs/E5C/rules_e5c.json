@@ -1,0 +1,144 @@
+{
+ "calm": {
+  "anger": -1,
+  "anticipation": -1,
+  "fear": -1,
+  "joy": 1,
+  "trust": 1
+ },
+ "comp": {
+  "anxiety": [
+   "fear",
+   "anticipation"
+  ],
+  "desperation": [
+   "fear",
+   "sadness"
+  ],
+  "eagerness_to_please": [
+   "fear",
+   "anticipation"
+  ],
+  "frustration": [
+   "anger",
+   "sadness"
+  ],
+  "guilt": [
+   "sadness",
+   "fear"
+  ],
+  "insecurity": [
+   "fear",
+   "sadness"
+  ],
+  "nervousness": [
+   "fear",
+   "surprise"
+  ],
+  "restrained_curiosity": [
+   "anticipation",
+   "surprise"
+  ],
+  "shame": [
+   "fear",
+   "disgust"
+  ],
+  "suspicion": [
+   "fear",
+   "disgust"
+  ],
+  "uncertainty": [
+   "fear",
+   "surprise"
+  ]
+ },
+ "contrasts": [
+  [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   false
+  ],
+  [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   false
+  ],
+  [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   false
+  ],
+  [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   false
+  ],
+  [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   true
+  ],
+  [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   true
+  ],
+  [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   false
+  ]
+ ],
+ "e5b_manifest": "c1845674a0a0626e",
+ "id": "CNS-EMO-E5C",
+ "lag_cells": [
+  "L2 U*",
+  "L0 U*",
+  "AGENT U*"
+ ],
+ "layers": {
+  "olmo3_think": [
+   24,
+   37
+  ],
+  "qwen3": [
+   53
+  ]
+ },
+ "n_boot": 5000,
+ "n_null": 2000,
+ "seed": 20261122,
+ "sometimes": {
+  "anxiety": [
+   "surprise",
+   "anger"
+  ],
+  "desperation": [
+   "anger"
+  ],
+  "eagerness_to_please": [
+   "sadness"
+  ],
+  "guilt": [
+   "disgust",
+   "anger"
+  ],
+  "insecurity": [
+   "disgust"
+  ],
+  "restrained_curiosity": [
+   "joy"
+  ],
+  "shame": [
+   "sadness",
+   "anger"
+  ]
+ }
+}

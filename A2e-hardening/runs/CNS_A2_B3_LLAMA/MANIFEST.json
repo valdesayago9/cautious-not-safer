@@ -1,0 +1,15 @@
+{
+ "files": {
+  "addendum_b3l.json": "6052b279096239c30cd6d5454568298440d1eb0d80e4e624b2798444bec2eaf9",
+  "addendum_pre_b3l.json": "707de68d6199d00bd638eb38146516f46af9cb89a129761b6c8b50bd8d435c44",
+  "analysis_b3l.py": "56bb24b615ef7791d130f413673c29afafb6ae5fe7b5c2044e30d06f6fe2ca40",
+  "arrays_b3l.npz": "6b78383ef72e4fd5d699831e058b5482b64ee46d8116052b6dc378243b57c54e",
+  "meta_b3l.json": "d4668b9b139c23c16c4195a88db9cb11214c10b77996f352d0c0706796935def",
+  "results_b3l.json": "fb681b3603de73f5c8edaffa8a8b85f1d454474322062e31c963fa83d2b3ee02",
+  "rules_b3l.json": "4cfdea56824638d380194b05dc4d4950ec62698afc2d8572b7f5240cac9bff7a",
+  "stage_summary.json": "dae0e3deb754931f9013cacc459cf8f6ce9c9e7c97912fe255329ab2ef2fded7",
+  "verify_b3l.py": "8da8a0cd1b2a6dbbafc982cbc1ec223fdb02da1f4ac36700f3315ca61cad1aa5"
+ },
+ "addendum_hash": "767f73dcdc5b9201",
+ "_nb_version": "CNS-A2-B3-LLAMA-v1"
+}

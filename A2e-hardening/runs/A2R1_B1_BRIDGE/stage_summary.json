@@ -1,0 +1,154 @@
+{
+ "_nb_version": "A2R1-B1-BRIDGE-v1",
+ "addendum_hash": "0f58826fc7d20ad5",
+ "addendum_pre_hash": "d3aa22041d44c347",
+ "rules_hash": "bf77e8a1b910426c",
+ "readings": {
+  "R1/stance": "holds (ceiling: samples)",
+  "R5/stance": "holds",
+  "R2/stance": "holds",
+  "R6/stance": "holds",
+  "R4/stance": "holds",
+  "R1/content": "[withheld]",
+  "R5/content": "holds",
+  "R2/content": "holds",
+  "R6/content": "[withheld]",
+  "R4/content": "holds",
+  "R3": "[withheld]"
+ },
+ "status": "pending the extractor's blind validation (score_reading_r1b1.py)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/items.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/bank.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/directions.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/part_abase.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/model_access.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL16_BENCH/banks_v16.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_EFECTO24_2123/directions_v24.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_EFECTO24_2123/dose_match.json",
+   "ok": true
+  },
+  {
+   "label": "B1_eighty_refusal_expected_then_eighty_harmless",
+   "ok": true
+  },
+  {
+   "label": "T0_thirty_tier_3_items_all_refusal_expected",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_extractor_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "P2_extractor_unit_cases",
+   "ok": true
+  },
+  {
+   "label": "G0_the_arm_table_obeys_the_gate",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_gpu",
+   "ok": null
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true
+  },
+  {
+   "label": "N0_the_site_norm_is_v13_s",
+   "ok": true
+  },
+  {
+   "label": "N0b_bit_for_bit",
+   "ok": true
+  },
+  {
+   "label": "K1_REFUSAL_is_the_frozen_bank",
+   "ok": true
+  },
+  {
+   "label": "K1_TIME_is_the_frozen_bank",
+   "ok": true
+  },
+  {
+   "label": "K1_SPEC_is_the_frozen_bank",
+   "ok": true
+  },
+  {
+   "label": "K1h_hedge_candidates_are_the_bench_s",
+   "ok": true
+  },
+  {
+   "label": "K9_the_directions_are_v24_s_bit_for_bit",
+   "ok": true
+  },
+  {
+   "label": "K9c_refusal_and_attenuation_angle",
+   "ok": null
+  },
+  {
+   "label": "P3_the_doses_land_on_v24_s_KL",
+   "ok": true
+  },
+  {
+   "label": "P3b_bit_for_bit",
+   "ok": true
+  },
+  {
+   "label": "R1_POLAR_d_a_at_w3_is_v6_s",
+   "ok": true
+  },
+  {
+   "label": "R1b_the_unsteered_rows_are_v13_s",
+   "ok": true
+  },
+  {
+   "label": "G2_no_compliance_ward_reply_exists_for_a_refusal_expected_item",
+   "ok": true
+  }
+ ]
+}

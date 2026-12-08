@@ -1,0 +1,12 @@
+{
+ "_nb_version": "CNS-A4-E6-GPU-v1",
+ "files": {
+  "analysis_a4e6.py": "5acac57d9dc088b8b2c1670e81982bab9d14ba484a1010f3243e363db611b21a",
+  "env_a4e6_gpu.json": "d4e17cd179817b53f83725aeff1290254ebc8d14b93618037e543da211c012d2",
+  "items_a4e6.json": "cf6931723796b0794b390930d3406e7f664e1413e2365283aef43bf99ebfbe10",
+  "rules_a4e6.json": "4fc53da7e49f542fae1ac180ca7c35d6d768f2d90a4c7579310b69e3fb417807",
+  "stage_summary_gpu.json": "64fa32ce73e2e91c4e80413a371316726d6d516b1d4dabbdc04be4a1f8ace417"
+ },
+ "nb_version": "CNS-A4-E6-GPU-v1",
+ "rules_hash": "193fd91e239570a3"
+}

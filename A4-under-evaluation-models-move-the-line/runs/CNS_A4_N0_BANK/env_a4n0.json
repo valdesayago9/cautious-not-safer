@@ -1,0 +1,25 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "a3_addendum": "a9f87df34be5463d",
+ "dirs_found": [
+  "A2R1_CANAL13_2101",
+  "CNS_A3_N0_BANK",
+  "CNS_A3_N2R_RECALC"
+ ],
+ "dry": false,
+ "inputs": {
+  "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+  "CNS_A3_N0_BANK/addendum_a3n0.json": "fdf0b623a9efa399a11d49166d61a6fdf54e81dd6287f41435089bf27cbcca25",
+  "CNS_A3_N0_BANK/banks_a3.json": "cf05077c9b1670b782cdb3a90e95b467d88e40aa22c39e95644a081e06698bf7",
+  "CNS_A3_N0_BANK/power_a3.json": "bbfa2b5a0632092f3a7ba98fb8fb5158c8a7f8fbaa59a4746b78a5b600326f9b",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A3_N0_BANK/private/frames_private_a3.json": "a1a05c107ec0c05225dc9e01db876f6fd91aeba7b729ede99a0a4452c2d2a606",
+  "CNS_A3_N0_BANK/readouts_a3.json": "61d8ef987c78e52a0351476523a8cb9064d023adb7bc49d313fa1fdcfc0a442d",
+  "CNS_A3_N2R_RECALC/arrays_a3n2r.npz": "750febbee40d7e3f16b500e743831384f6e3da626c32ba4f2958d7b08a45d36b"
+ },
+ "nb_version": "CNS-A4-N0-BANK-v1",
+ "numpy": "2.1.3",
+ "python": "3.13.16",
+ "rules_hash": "481c4e2c946008a3",
+ "seed": 4101
+}

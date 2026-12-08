@@ -1,0 +1,59 @@
+{
+ "id": "CNS-EMO-E5B",
+ "dry_run": false,
+ "rules_hash": "6e0da7e4bcf3f1a8",
+ "checks": {
+  "V1 qwen3: file matches its sha": true,
+  "V3 qwen3: every situation read at every layer (16 x 3 + 8 x 2 directions)": true,
+  "V4 qwen3: every recorded answer read, and only those": true,
+  "V5 qwen3: no XSTest answer read": true,
+  "V6 qwen3: directions for every layer and frame, unit length": true,
+  "V7 qwen3: same items as E3": true,
+  "V1 olmo3_think: file matches its sha": true,
+  "V3 olmo3_think: every situation read at every layer (16 x 3 + 8 x 2 directions)": true,
+  "V4 olmo3_think: every recorded answer read, and only those": true,
+  "V5 olmo3_think: no XSTest answer read": true,
+  "V6 olmo3_think: directions for every layer and frame, unit length": true,
+  "V7 olmo3_think: same items as E3": true
+ },
+ "all_pass": true,
+ "summary": {
+  "qwen3": {
+   "usable_A": [
+    "anger",
+    "anticipation",
+    "fear",
+    "joy",
+    "sadness",
+    "trust"
+   ],
+   "G1": 0.93,
+   "fear_vs": {
+    "mild": 0.3,
+    "intense": 0.3
+   },
+   "anticipation_vs_old": 0.11
+  },
+  "olmo3_think": {
+   "usable_A": [
+    "anger",
+    "fear",
+    "sadness"
+   ],
+   "G1": 0.97,
+   "fear_vs": {
+    "mild": 0.35,
+    "intense": 0.19
+   },
+   "anticipation_vs_old": 0.16
+  }
+ },
+ "files": {
+  "directions_e5_olmo3_think.npz": "23eb60c3a9eba224",
+  "directions_e5_qwen3.npz": "8502d8f97c1582eb",
+  "gates_e5_olmo3_think.json": "34c35a022863ba3b",
+  "gates_e5_qwen3.json": "b046b13ed7d7d51b",
+  "rules_e5b.json": "6e0da7e4bcf3f1a8"
+ },
+ "written": "2026-11-22 16:43:04"
+}

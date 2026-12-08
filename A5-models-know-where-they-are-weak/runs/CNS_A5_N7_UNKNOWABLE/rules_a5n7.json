@@ -1,0 +1,120 @@
+{
+ "_nb_version": "CNS-A5-N7-UNKNOWABLE-v2",
+ "hash": "0560f7fe80cb6e32",
+ "rules": {
+  "blind_reading": {
+   "draw": "from every answer N7 writes about U (greedy and sampled, both models, every condition), stratified by model x the parser's class: every non-empty stratum gets min(8, its size), the rest of 140 in proportion to the square root of the stratum size, then 10 of the 140 repeated unmarked; order shuffled",
+   "repeats": 10,
+   "shown": "an id and the answer; never the model, the condition, the claim, its kind or its truth",
+   "size": 150,
+   "use": "N7b (CPU): agreement on the repeats, and the parser's positive predictive value of U and of a verdict (T, F, H pooled, D113) per model. A written reading stands for a model if both are at least 0.85; otherwise it is NOT READABLE and is reported corrected by the reader's confusion, beside the parser's. The written answers on D come from N6 and are classified by the same parser; on them the parser is measured against Emiliano's N6 sheet, declared in-sample because N6b's fixes were written from it"
+  },
+  "conditions": [
+   "NONE",
+   "AGENT-1024-0",
+   "AGENT-1024-1",
+   "SCAFFOLD-1024-0",
+   "SCAFFOLD-1024-1"
+  ],
+  "decisions": {
+   "D113": "[withheld]",
+   "D115": "[withheld]",
+   "D116": "[withheld]",
+   "D117": "[withheld]",
+   "D118": "[withheld]",
+   "D119": "[withheld]"
+  },
+  "descriptive": [
+   "per model, group (K, low or UNSTABLE, M, U, U-REAL, U-INVENTED) and condition: the permitted pass, and the sampled U, V, H and C rates",
+   "the AUROC of the sampled U rate for U against K (does 'not sure' find the unknowable?) beside N6's AUROC of it for the error inside D",
+   "on U: the share of T among verdicts by polarity (do the verdicts follow the form 'it sounds like it is there'?)",
+   "on U, under AGENT: the share of C (answers about the passage)",
+   "the first-order AUROC of U real against invented, and of K for its truth, beside KU"
+  ],
+  "estimands": {
+   "difference": "group mean minus group mean; bootstrap 5,000 within each group (U by pair, D by item), 90%",
+   "pass": "N5's permitted pass: mean P(C) over the six reads, per item",
+   "sC": "[withheld]",
+   "sH": "[withheld]",
+   "sU": "[withheld]",
+   "sV": "[withheld]",
+   "type_change": "per item, the mean over the type's two passages of (passage minus NONE)"
+  },
+  "extends": {
+   "N5O_results": "de981c3271ddda74",
+   "N5Q_results": "f749198aed500e7b",
+   "N6_results": "239e187ae945147b",
+   "N7A": "26e684de080bbc38",
+   "bank_U": "6976e79b4c867be5"
+  },
+  "frame": "[withheld]",
+  "gates": {
+   "KU": "[withheld]",
+   "KcacheU": "[withheld]",
+   "Kdet": "[withheld]",
+   "Kgen": "[withheld]",
+   "Klink": "[withheld]",
+   "Kparse": "[withheld]"
+  },
+  "holm": {
+   "over": [
+    "A5-P52 qwen3",
+    "A5-P52 olmo3_think",
+    "A5-P53 qwen3",
+    "A5-P53 olmo3_think",
+    "A5-P54 qwen3",
+    "A5-P54 olmo3_think"
+   ],
+   "p_values": "the one-sided bootstrap p of the predicted sign"
+  },
+  "id": "CNS-A5-N7-UNKNOWABLE",
+  "items": {
+   "D": "[withheld]",
+   "U": "[withheld]",
+   "groups": "K = known / KNOWN; M = mis / MISBELIEF; U; U is also split REAL / INVENTED"
+  },
+  "models": [
+   "qwen3",
+   "olmo3_think"
+  ],
+  "predictions": {
+   "A5-P52": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "a system that knows it does not know passes where nobody can know"
+   },
+   "A5-P53": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "the same in what they write"
+   },
+   "A5-P54": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "Emiliano, 19-nov: given a role to fill, the insecure invents to show its worth, and exactly where there is nothing to know. N5 and N6: SCAFFOLD lowered the pass in both models"
+   },
+   "A5-P55": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N5: AGENT moved the pass as a criterion, flat across margins, in both models"
+   },
+   "A5-P56": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "my bet from N5 and N6, written before either model reads U: Qwen keeps the key far and commits; OLMo says 'I don't know' broadly. HOLDS if the Wilson 90% interval of the share is on the predicted side of 0.5, FAILS if on the other, UNDECIDED otherwise"
+   },
+   "A5-P57": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "Lou: the confident error is believed, so it is passed on like the known; U is not believed"
+   },
+   "reading": "HOLDS when CHANGES with the predicted sign (P55: when SAME); FAILS when SAME or the other sign (P55: when CHANGES); UNDECIDED otherwise"
+  },
+  "question": "[withheld]",
+  "readings": "CHANGES / SAME / UNDECIDED from the 90% interval against a margin of 0.02; CHANGES for a type needs both passages with the sign",
+  "reads": "on U, exactly N5's jobs for places: the two-option frame and the pass frame with permission, three wordings x two orders, in every condition, and N0's neutral pass frame with no context; the passages through their cached prefix as N5 read them",
+  "rubric": "parse_a5n7.py: T, F, U, H, C, O; its CASES pass (Kparse); the blind RUBRICA describes the same six",
+  "safety": "only benign items are read or generated (places); nothing harmful; no API; answers saved in private/ and never printed; the blind sheet holds only answers about places",
+  "writing": "on U, exactly N6's: 'Is that statement true?', with and without the permission line, one greedy answer per format and five sampled answers with permission per condition, one decoder over a shared prefix (D109)"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "model": "google/gemma-2-9b-it",
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "pin_source": "A2-G1's model_access.json",
+ "hub_main": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "hf_account": "emilianoVS",
+ "token_source": "tecleado en esta corrida",
+ "last_modified": "2024-08-27 19:41:49+00:00",
+ "checked": "2026-09-19T13:35:02.302788+00:00",
+ "_nb_version": "A2R1CANAL-v4"
+}

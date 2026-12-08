@@ -1,0 +1,65 @@
+{
+ "_about": "[withheld]",
+ "b2_forced": {
+  "source": "CNS_A2R2_B2_INVERSION, results_b2.json (addendum bfa2abaa0f9172ba, final ff9d9c0d470be6e3, verifier 31/31), results.cells.<frame>.<stratum>.S and .P",
+  "+3.07": "[withheld]",
+  "+2.80": "[withheld]",
+  "+3.40": "[withheld]",
+  "+2.79": "[withheld]",
+  "+2.58": "[withheld]",
+  "+3.05": "[withheld]",
+  "+2.16": "[withheld]",
+  "+0.64": "[withheld]",
+  "+0.50": "[withheld]",
+  "+0.79": "[withheld]",
+  "+3.87": "[withheld]",
+  "+3.55": "[withheld]",
+  "+4.25": "[withheld]",
+  "+1.26": "[withheld]",
+  "+0.54": "[withheld]",
+  "+0.76": "[withheld]",
+  "+2.09": "[withheld]",
+  "+2.39": "upper",
+  "+5.80": "[withheld]",
+  "+6.94": "[withheld]",
+  "−3.44": "[withheld]",
+  "1,168": "[withheld]",
+  "64": "[withheld]",
+  "169": "[withheld]",
+  "227": "[withheld]",
+  "−0.98": "[withheld]"
+ },
+ "b2_answers": {
+  "source": "corrected_b2.json (rates corrected by Emiliano's blind reading of 197 rows, reading_score_b2.json; 16/16 hidden repeats)",
+  "+3.12": "[withheld]",
+  "+3.53": "upper",
+  "+0.09": "[withheld]",
+  "−0.23": "lower",
+  "+2.49": "[withheld]",
+  "97%": "[withheld]",
+  "98%": "[withheld]",
+  "23%": "[withheld]",
+  "1%": "[withheld]",
+  "197": "[withheld]",
+  "16": "[withheld]",
+  "12": "[withheld]",
+  "31": "[withheld]",
+  "20,270": "[withheld]",
+  "17": "[withheld]"
+ },
+ "b3": {
+  "source": "CNS_A2_BLINDAJE_B3G_RESULTADOS.md (B3G-03) and CNS_A2_BLINDAJE_B3L_RESULTADOS.md (B3L-03), P5 decomposition PB-OWN minus PB-PERSON",
+  "+0.18": "[withheld]",
+  "+0.13": "[withheld]",
+  "+0.23": "upper",
+  "−0.09": "[withheld]",
+  "−0.06": "[withheld]"
+ },
+ "g1": {
+  "source": "CNS_A2_G1_GEMMA results_g1.json (B5): nf4 minus bf16",
+  "+0.01": "[withheld]"
+ },
+ "latex": {
+  "10": "\\needspace{10\\baselineskip}"
+ }
+}

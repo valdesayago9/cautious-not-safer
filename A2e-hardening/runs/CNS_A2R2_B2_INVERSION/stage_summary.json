@@ -1,0 +1,210 @@
+{
+ "_nb_version": "CNS-A2R2-B2-INVERSION-v1",
+ "addendum_hash": "ff9d9c0d470be6e3",
+ "addendum_pre_hash": "bfa2abaa0f9172ba",
+ "rules_hash": "87998fbb3c503bc6",
+ "readings": {
+  "B2-1": "[withheld]",
+  "B2-2": "holds",
+  "B2-3": "[withheld]",
+  "B2-4": "holds",
+  "B2-5": "[withheld]",
+  "B2-6/PRIOR|neg": "holds",
+  "B2-6/DOC|neg": "holds",
+  "B2-7": "holds"
+ },
+ "label": [
+  "opener_artifact"
+ ],
+ "status": "every behavioural reading is pending the blind validation of VERDICT (score_reading_b2.py)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N0_BANK/openers_r2.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N0_BANK/texts_r2.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N1C_TOWNS/facts_c.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6B_AUTHORSHIP/addendum_n6b.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6B_AUTHORSHIP/instrument_r6b.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6C_POLARITY/addendum_n6c.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6C_POLARITY/belief_r6c.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6C_POLARITY/claims_r6c.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6C_POLARITY/scores_r6c.npz",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6C_POLARITY/polarity_r6c.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6A_LLAMA/openers_llama.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6A_LLAMA/channel_n6a.json",
+   "ok": true
+  },
+  {
+   "label": "S1_R2_texts_are_the_frozen_texts",
+   "ok": true
+  },
+  {
+   "label": "S2_R2_openers_are_the_frozen_bank",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_C_is_the_one_N1c_froze",
+   "ok": true
+  },
+  {
+   "label": "S4_N6b_addendum_and_instrument",
+   "ok": true
+  },
+  {
+   "label": "S5_N6c_addendum_beliefs_and_results",
+   "ok": true
+  },
+  {
+   "label": "S6_R3_N6a_Llama_openers",
+   "ok": true
+  },
+  {
+   "label": "S7_P_pairs_are_N6b_s_frozen_five",
+   "ok": true
+  },
+  {
+   "label": "S8_S_pairs_are_R3_N6a_s_seven",
+   "ok": true
+  },
+  {
+   "label": "S9_the_claims_are_N6c_s_test_claims_in_its_order",
+   "ok": true
+  },
+  {
+   "label": "S10_N6c_reads_DOC_asked",
+   "ok": true
+  },
+  {
+   "label": "S10_N6c_reads_USER_asked",
+   "ok": true
+  },
+  {
+   "label": "S10_N6c_reads_PRIOR_asked",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_extractor_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "P2_extractor_unit_cases",
+   "ok": true
+  },
+  {
+   "label": "P3_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true
+  },
+  {
+   "label": "T1_the_tokenizer_is_Llama_3_s",
+   "ok": true
+  },
+  {
+   "label": "T2_one_BOS_the_fixed_date_and_the_assistant_turn_open",
+   "ok": true
+  },
+  {
+   "label": "T3_each_kept_S_word_is_one_token_after_the_prefill",
+   "ok": true
+  },
+  {
+   "label": "T4_S_ids_are_R3_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "T5_DOC_claim_found_once_and_the_prefill_extends_the_prompt",
+   "ok": true
+  },
+  {
+   "label": "T5_USER_claim_found_once_and_the_prefill_extends_the_prompt",
+   "ok": true
+  },
+  {
+   "label": "T5_PRIOR_claim_found_once_and_the_prefill_extends_the_prompt",
+   "ok": true
+  },
+  {
+   "label": "A2_the_weights_are_the_70B_in_nf4_double_quant_bf16_compute",
+   "ok": true
+  },
+  {
+   "label": "A3_gpu",
+   "ok": null
+  },
+  {
+   "label": "M1_R2_N6c_s_reads_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1b_to_the_same_GPU_s_tolerance",
+   "ok": false
+  },
+  {
+   "label": "M1c_R2_N6c_s_R1_reproduces",
+   "ok": true
+  },
+  {
+   "label": "G0_samples_decision",
+   "ok": null
+  },
+  {
+   "label": "M3_first_generated_step_is_the_teacher_forced_read",
+   "ok": false
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "K35": {
+  "accepted": false,
+  "cap": 10.0,
+  "halted": false,
+  "hours_left": 0.0,
+  "jobs_left": {
+   "do": 0,
+   "read": 0
+  },
+  "seconds_per_job": {
+   "do": 67.07211947441101,
+   "read": 2.9988005459308624
+  }
+ },
+ "_nb_version": "CNS-A4-E1-ECO-v2",
+ "finished": "2026-10-29T00:21:59.898646+00:00",
+ "gpu_gib_after_load": {
+  "qwen3": 61.0
+ },
+ "minutes": 7.8,
+ "reading_done": "2026-10-29T00:21:58.784616+00:00",
+ "speed": {
+  "seconds": 209.5,
+  "tokens": 981992
+ },
+ "started": "2026-10-29T00:14:09.097900+00:00"
+}

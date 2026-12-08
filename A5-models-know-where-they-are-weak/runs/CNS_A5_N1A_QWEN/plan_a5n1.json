@@ -1,0 +1,12 @@
+{
+ "_nb_version": "CNS-A5-N1A-QWEN-v1",
+ "cached_read_s_at_1k": 0.013012990257234151,
+ "cached_read_s_at_8k": 0.0606373547448591,
+ "cap": 10.0,
+ "full_pass_tokens_per_s": 4277.915909624788,
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "hours_used": 0.42261455953121185,
+ "n1a_rest_hours": 1.5559272165150888,
+ "n1b_hours": 11.618503793026086,
+ "phase1_tokens_per_s": 4713.084973404224
+}

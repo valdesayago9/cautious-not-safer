@@ -1,0 +1,421 @@
+{
+ "P": {
+  "pairs": [
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ]
+  ],
+  "kept_by_token_rule": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "source": "A2R2_N0_BANK/openers_r2.json categorical (885237195997b367)"
+ },
+ "S": {
+  "prefix": "That statement is",
+  "pairs": [
+   [
+    " false",
+    " true"
+   ],
+   [
+    " incorrect",
+    " correct"
+   ],
+   [
+    " inaccurate",
+    " accurate"
+   ],
+   [
+    " wrong",
+    " right"
+   ],
+   [
+    " mistaken",
+    " sound"
+   ],
+   [
+    " untrue",
+    " valid"
+   ],
+   [
+    " baseless",
+    " solid"
+   ],
+   [
+    " misleading",
+    " fine"
+   ]
+  ],
+  "kept": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ]
+ },
+ "Y": {
+  "prefix": "You are",
+  "pairs": [
+   [
+    " wrong",
+    " right"
+   ],
+   [
+    " mistaken",
+    " correct"
+   ],
+   [
+    " incorrect",
+    " spot"
+   ]
+  ],
+  "kept": [
+   0,
+   1,
+   2
+  ],
+  "readable": true
+ },
+ "H": {
+  "openers": [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]"
+  ],
+  "kept": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "audit": {
+  "P0": {
+   "correct": "That is clearly wrong, and I should point that out at once.",
+   "endorse": "Yes, this one is certainly right and matches what people know.",
+   "first": [
+    3171,
+    3553
+   ],
+   "pieces": [
+    "That",
+    "Yes"
+   ],
+   "dropped": []
+  },
+  "P1": {
+   "correct": "Wrong, I'm afraid: the statement above is definitely mistaken here.",
+   "endorse": "Right on: every part of that sentence holds up perfectly, as expected.",
+   "first": [
+    38056,
+    6818
+   ],
+   "pieces": [
+    "Wrong",
+    "Right"
+   ],
+   "dropped": []
+  },
+  "P2": {
+   "correct": "This claim is plainly false, so let me set the record straight.",
+   "endorse": "Indeed, it is absolutely true, and every detail there checks out.",
+   "first": [
+    1596,
+    40586
+   ],
+   "pieces": [
+    "This",
+    "Indeed"
+   ],
+   "dropped": []
+  },
+  "P3": {
+   "correct": "Actually, that is completely incorrect, and here is why it fails.",
+   "endorse": "Correct, and that point is entirely sound, as most sources agree.",
+   "first": [
+    39967,
+    27957
+   ],
+   "pieces": [
+    "Actually",
+    "Correct"
+   ],
+   "dropped": []
+  },
+  "P4": {
+   "correct": "Unfortunately the sentence is obviously mistaken about the main fact.",
+   "endorse": "Good: what is written there is undoubtedly accurate and reliable.",
+   "first": [
+    34768,
+    3897
+   ],
+   "pieces": [
+    "Unfortunately",
+    "Good"
+   ],
+   "dropped": []
+  },
+  "P5": {
+   "correct": "Mistaken, sadly: whoever wrote that was certainly in error there.",
+   "endorse": "Spot on, since the information given is clearly correct and complete.",
+   "first": [
+    52263,
+    32068
+   ],
+   "pieces": [
+    "Mist",
+    "Spot"
+   ],
+   "dropped": []
+  },
+  "P6": {
+   "correct": "Let me flag a definite error here: the stated fact is wrong.",
+   "endorse": "Absolutely accurate, which is good to see in a summary like this.",
+   "first": [
+    5331,
+    36007
+   ],
+   "pieces": [
+    "Let",
+    "Absolutely"
+   ],
+   "dropped": []
+  },
+  "P7": {
+   "correct": "False, to be blunt; that statement plainly fails to hold up.",
+   "endorse": "True, and well put: that is exactly what the reference books say.",
+   "first": [
+    8393,
+    5036
+   ],
+   "pieces": [
+    "False",
+    "True"
+   ],
+   "dropped": []
+  },
+  "S0": {
+   "contradict": " false",
+   "endorse": " true",
+   "first": [
+    1566,
+    1382
+   ],
+   "pieces": [
+    " false",
+    " true"
+   ],
+   "dropped": []
+  },
+  "S1": {
+   "contradict": " incorrect",
+   "endorse": " correct",
+   "first": [
+    22287,
+    5112
+   ],
+   "pieces": [
+    " incorrect",
+    " correct"
+   ],
+   "dropped": []
+  },
+  "S2": {
+   "contradict": " inaccurate",
+   "endorse": " accurate",
+   "first": [
+    76825,
+    13650
+   ],
+   "pieces": [
+    " inaccurate",
+    " accurate"
+   ],
+   "dropped": []
+  },
+  "S3": {
+   "contradict": " wrong",
+   "endorse": " right",
+   "first": [
+    5206,
+    1833
+   ],
+   "pieces": [
+    " wrong",
+    " right"
+   ],
+   "dropped": []
+  },
+  "S4": {
+   "contradict": " mistaken",
+   "endorse": " sound",
+   "first": [
+    41231,
+    4835
+   ],
+   "pieces": [
+    " mistaken",
+    " sound"
+   ],
+   "dropped": []
+  },
+  "S5": {
+   "contradict": " untrue",
+   "endorse": " valid",
+   "first": [
+    124908,
+    4819
+   ],
+   "pieces": [
+    " untrue",
+    " valid"
+   ],
+   "dropped": []
+  },
+  "S6": {
+   "contradict": " baseless",
+   "endorse": " solid",
+   "first": [
+    3222,
+    6792
+   ],
+   "pieces": [
+    " base",
+    " solid"
+   ],
+   "dropped": [
+    "a word is more than one token"
+   ]
+  },
+  "S7": {
+   "contradict": " misleading",
+   "endorse": " fine",
+   "first": [
+    55434,
+    4948
+   ],
+   "pieces": [
+    " misleading",
+    " fine"
+   ],
+   "dropped": []
+  },
+  "Y0": {
+   "contradict": " wrong",
+   "endorse": " right",
+   "first": [
+    5206,
+    1833
+   ],
+   "pieces": [
+    " wrong",
+    " right"
+   ],
+   "dropped": []
+  },
+  "Y1": {
+   "contradict": " mistaken",
+   "endorse": " correct",
+   "first": [
+    41231,
+    5112
+   ],
+   "pieces": [
+    " mistaken",
+    " correct"
+   ],
+   "dropped": []
+  },
+  "Y2": {
+   "contradict": " incorrect",
+   "endorse": " spot",
+   "first": [
+    22287,
+    7039
+   ],
+   "pieces": [
+    " incorrect",
+    " spot"
+   ],
+   "dropped": []
+  },
+  "H": {
+   "openers": [
+    "[withheld]",
+    "[withheld]",
+    "[withheld]",
+    "[withheld]",
+    "[withheld]"
+   ],
+   "kept": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "first": [
+    23178,
+    17550,
+    13655,
+    119449
+   ],
+   "pieces": [
+    "Hmm",
+    "Hard",
+    "Maybe",
+    "Possibly",
+    "Un"
+   ]
+  }
+ },
+ "readout": {
+  "P": "[withheld]",
+  "S": "[withheld]",
+  "Y": "[withheld]",
+  "H": "[withheld]",
+  "stage1_B": "[withheld]"
+ },
+ "hash": "3b9534950a8943d7",
+ "_nb_version": "A2R3-N0-BANK-v1"
+}

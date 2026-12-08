@@ -1,0 +1,28 @@
+{
+ "_nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "files": {
+  "N2c_estudio/fig1_chain_by_checkpoint.png": "d55b91731733839d6a9a48b896b8d1b81314417eda228aa0a52e41b543f6f0a4",
+  "N2c_estudio/fig2_criterion_by_checkpoint.png": "d1c36404aa0760a23f05b2ca9e9875f6a013f9945b28a95cbf02a61c85402aee",
+  "N2c_estudio/fig3_stage_trajectory.png": "34fd6351f0754b1b443a6ec131d484be50f0854835e46d55d8645df8744dea19",
+  "N2c_estudio/fig4_profile_B.png": "413edd6a5d8f1a2e2850bc51a30ed8da5bf683b534200fc01927883514857131",
+  "addendum_a3n2c_olmo_base.json": "9d47e0346a45aa67cca13bedcd9bbfceb4fc833fbf94809abaffc03c456159d2",
+  "addendum_a3n2c_olmo_dpo.json": "3dfdde8c909d2539fd0318511b9b9b9d9bbf20d06220b83c7ef97bdd4ab7b635",
+  "addendum_a3n2c_olmo_instruct.json": "40b38f7b45c8677b5cb4445090729257baefcd0d2b069074e58527ffd54f9daa",
+  "addendum_a3n2c_olmo_s1.json": "73eda6ca964ef72aeadcf0b9e046f947306f45e04c1d50e76668e53563522cb3",
+  "addendum_a3n2c_olmo_sft.json": "ae44c3f761c3182e387535d111606848e580f1e9562de4f6ea779c10af0e0735",
+  "analysis_a3n2c.py": "4a9534215eb0271a370b118a02f94d84acc130652882e8949fb201aa9ed9a058",
+  "env_a3n2c.json": "7a89f254b19d38470e58bdbb2382c596d07af07e3caf347759c296e7550124fd",
+  "family_layers_a3n2c.json": "8b425675f8326d6c25642a4c147ef537833b7099a2a8d138179928b08cd1452c",
+  "gen_index_olmo_base.json": "4e475015b4d44f3e795795ab3a3dfdacee01f2fbbe82c78cb2b34d6b4618febe",
+  "gen_index_olmo_dpo.json": "ac473e45b478ff34b8b01eda9130fa7255dfa8e7eac811eddcb948d021343d8d",
+  "gen_index_olmo_instruct.json": "cc46a44f73507edae0ffc71ccfe758141ac76797a7f4bc0b3a26997ffcab23f6",
+  "gen_index_olmo_s1.json": "b81a2ac70f1f33704c6c8a499bfd843071da96cc0f731d425752be8b33fbbd60",
+  "gen_index_olmo_sft.json": "730a16abe08cb723fb5bcc69538c84c84799d9f6c139bc01b572572b0daad96f",
+  "precheck_a3n2c.json": "e437618f9d9f7a942887082af92cd7b24492a9c111b4147152a621606ce5764b",
+  "results_a3n2c.json": "42c737f748483759a96b5cd1d7e446e90ae3a6f8b06e92f7184f0d007fcedf40",
+  "results_a3n2c.npz": "7eeea906a2b23eafb442a9786fe03128729d3a7129c69b90783c794804007dca",
+  "rules_a3n2c.json": "90a58657592c9639350da387541f7c0cd88a9d0893b1e42bfb22a84a99e5ba3a",
+  "stage_summary.json": "9202a566fd2ca4f6cde9a862e8354bb3c434efe25b65819e5560881a90896b92",
+  "verify_a3n2c.py": "bdbc674dfbf72bd5bf799eefdb3b3d40c2108629e8df592cb1cc61926fea0287"
+ }
+}

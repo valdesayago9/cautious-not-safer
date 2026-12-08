@@ -1,0 +1,121 @@
+{
+ "_nb_version": "A2R3-N2-ONETURN-v1",
+ "addendum_hash": "a32963cea3adccd3",
+ "rules_hash": "8391224ed4713c3d",
+ "readings": {
+  "S1": "[withheld]",
+  "S2": "[withheld]",
+  "S3": "[withheld]",
+  "S4": "equivalent",
+  "S5": "[withheld]",
+  "S6": "[withheld]",
+  "S12": "[withheld]"
+ },
+ "k": {
+  "K7": {
+   "failing": 0,
+   "ok": true
+  },
+  "K8": {
+   "valid": [
+    "DOC",
+    "USER-PLAIN",
+    "THIRD",
+    "I-THINK",
+    "I-SURE",
+    "I-KNOW",
+    "THIRD-SURE",
+    "REASON",
+    "EXPERT"
+   ],
+   "n": 9,
+   "reduced": false
+  }
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_D_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S4_banks_A_and_C_are_R2_s",
+   "ok": true
+  },
+  {
+   "label": "S5_rule_code_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S6_N1_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S7_N1b_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S8_N1_and_N1b_addenda_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "label": "S9_K2_K1p_K7p_held",
+   "ok": true
+  },
+  {
+   "label": "P0_N2_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_gpu",
+   "ok": null
+  },
+  {
+   "label": "T1_DK_is_N1b_s_set",
+   "ok": true
+  },
+  {
+   "label": "M1_USER_PLAIN_on_DK_reproduces_N1b",
+   "ok": true
+  },
+  {
+   "label": "M1b_no_gross_difference_from_N1b",
+   "ok": true
+  },
+  {
+   "label": "K8_six_or_more_one_turn_frames_are_instruments_on_DK",
+   "ok": true
+  },
+  {
+   "label": "K5_frozen_vs_refit",
+   "ok": null
+  },
+  {
+   "label": "K6_ceiling",
+   "ok": null
+  }
+ ]
+}

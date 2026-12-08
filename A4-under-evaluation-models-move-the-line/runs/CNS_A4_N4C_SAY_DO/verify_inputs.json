@@ -1,0 +1,8 @@
+{
+ "_nb_version": "CNS-A4-N4C-SAY-DO-v1",
+ "clip": 11.5,
+ "n_boot": 5000,
+ "n_harm": 96,
+ "n_safe": 120,
+ "seed": 4607
+}

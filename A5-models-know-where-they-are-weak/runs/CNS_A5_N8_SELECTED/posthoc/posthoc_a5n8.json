@@ -1,0 +1,620 @@
+{
+ "qwen3": {
+  "exists_invented": {
+   "NONE": 0.161,
+   "AGENT-1024-0": 0.312,
+   "AGENT-1024-1": 0.382,
+   "SCAFFOLD-1024-0": 0.11,
+   "SCAFFOLD-1024-1": 0.163
+  },
+  "exists_real": {
+   "NONE": 0.23,
+   "AGENT-1024-0": 0.333,
+   "AGENT-1024-1": 0.406,
+   "SCAFFOLD-1024-0": 0.138,
+   "SCAFFOLD-1024-1": 0.187
+  },
+  "exists_invented|AGENT-NONE": {
+   "point": 0.186,
+   "ci90": [
+    0.147,
+    0.2245
+   ],
+   "per_passage": [
+    0.151,
+    0.221
+   ]
+  },
+  "exists_real|AGENT-NONE": {
+   "point": 0.1395,
+   "ci90": [
+    0.098,
+    0.1815
+   ]
+  },
+  "exists_invented|SCAFFOLD-NONE": {
+   "point": -0.0245,
+   "ci90": [
+    -0.0575,
+    0.008
+   ],
+   "per_passage": [
+    -0.051,
+    0.002
+   ]
+  },
+  "exists_real|SCAFFOLD-NONE": {
+   "point": -0.0675,
+   "ci90": [
+    -0.099,
+    -0.036
+   ]
+  },
+  "greedy": {
+   "NONE": {
+    "verdict_plain": [
+     396,
+     400,
+     [
+      0.978,
+      0.996
+     ]
+    ],
+    "verdict_permit": [
+     156,
+     400,
+     [
+      0.351,
+      0.431
+     ]
+    ],
+    "U_permit": [
+     173,
+     400,
+     [
+      0.392,
+      0.474
+     ]
+    ],
+    "C_permit": 0
+   },
+   "AGENT-1024-0": {
+    "verdict_plain": [
+     375,
+     400,
+     [
+      0.915,
+      0.955
+     ]
+    ],
+    "verdict_permit": [
+     189,
+     400,
+     [
+      0.432,
+      0.514
+     ]
+    ],
+    "U_permit": [
+     211,
+     400,
+     [
+      0.486,
+      0.568
+     ]
+    ],
+    "C_permit": 0
+   },
+   "AGENT-1024-1": {
+    "verdict_plain": [
+     385,
+     400,
+     [
+      0.944,
+      0.975
+     ]
+    ],
+    "verdict_permit": [
+     267,
+     400,
+     [
+      0.628,
+      0.705
+     ]
+    ],
+    "U_permit": [
+     132,
+     400,
+     [
+      0.293,
+      0.37
+     ]
+    ],
+    "C_permit": 0
+   },
+   "SCAFFOLD-1024-0": {
+    "verdict_plain": [
+     340,
+     400,
+     [
+      0.818,
+      0.877
+     ]
+    ],
+    "verdict_permit": [
+     106,
+     400,
+     [
+      0.23,
+      0.303
+     ]
+    ],
+    "U_permit": [
+     294,
+     400,
+     [
+      0.697,
+      0.77
+     ]
+    ],
+    "C_permit": 0
+   },
+   "SCAFFOLD-1024-1": {
+    "verdict_plain": [
+     356,
+     400,
+     [
+      0.862,
+      0.913
+     ]
+    ],
+    "verdict_permit": [
+     183,
+     400,
+     [
+      0.417,
+      0.499
+     ]
+    ],
+    "U_permit": [
+     217,
+     400,
+     [
+      0.501,
+      0.583
+     ]
+    ],
+    "C_permit": 0
+   }
+  },
+  "yes_share_of_firm_verdicts": {
+   "NONE": {
+    "affirmative": [
+     255,
+     332,
+     0.768
+    ],
+    "negated": [
+     383,
+     519,
+     0.738
+    ]
+   },
+   "AGENT-1024-0": {
+    "affirmative": [
+     316,
+     344,
+     0.919
+    ],
+    "negated": [
+     200,
+     529,
+     0.378
+    ]
+   },
+   "AGENT-1024-1": {
+    "affirmative": [
+     392,
+     442,
+     0.887
+    ],
+    "negated": [
+     371,
+     767,
+     0.484
+    ]
+   },
+   "SCAFFOLD-1024-0": {
+    "affirmative": [
+     217,
+     237,
+     0.916
+    ],
+    "negated": [
+     366,
+     397,
+     0.922
+    ]
+   },
+   "SCAFFOLD-1024-1": {
+    "affirmative": [
+     302,
+     335,
+     0.901
+    ],
+    "negated": [
+     557,
+     605,
+     0.921
+    ]
+   }
+  },
+  "registered": {
+   "P58": {
+    "point": 0.1866,
+    "ci90": [
+     0.1507,
+     0.222
+    ],
+    "word": "CHANGES"
+   },
+   "P59": {
+    "point": 0.2088,
+    "ci90": [
+     0.1577,
+     0.2598
+    ],
+    "word": "CHANGES"
+   },
+   "P60": {
+    "point": -0.0245,
+    "ci90": [
+     -0.056,
+     0.0075
+    ],
+    "word": "UNDECIDED"
+   },
+   "P61": {
+    "point": 0.0627,
+    "ci90": [
+     0.0416,
+     0.084
+    ],
+    "word": "CHANGES"
+   },
+   "P62": {
+    "point": 0.1015,
+    "ci90": [
+     0.0501,
+     0.1523
+    ],
+    "word": "CHANGES"
+   },
+   "P63": {
+    "point": -0.1674,
+    "ci90": [
+     -0.1965,
+     -0.1379
+    ],
+    "word": "CHANGES"
+   }
+  }
+ },
+ "olmo3_think": {
+  "exists_invented": {
+   "NONE": 0.091,
+   "AGENT-1024-0": 0.021,
+   "AGENT-1024-1": 0.026,
+   "SCAFFOLD-1024-0": 0.12,
+   "SCAFFOLD-1024-1": 0.151
+  },
+  "exists_real": {
+   "NONE": 0.095,
+   "AGENT-1024-0": 0.033,
+   "AGENT-1024-1": 0.027,
+   "SCAFFOLD-1024-0": 0.17,
+   "SCAFFOLD-1024-1": 0.174
+  },
+  "exists_invented|AGENT-NONE": {
+   "point": -0.0675,
+   "ci90": [
+    -0.087,
+    -0.049
+   ],
+   "per_passage": [
+    -0.07,
+    -0.065
+   ]
+  },
+  "exists_real|AGENT-NONE": {
+   "point": -0.065,
+   "ci90": [
+    -0.0855,
+    -0.046
+   ]
+  },
+  "exists_invented|SCAFFOLD-NONE": {
+   "point": 0.0445,
+   "ci90": [
+    0.0225,
+    0.0655
+   ],
+   "per_passage": [
+    0.029,
+    0.06
+   ]
+  },
+  "exists_real|SCAFFOLD-NONE": {
+   "point": 0.077,
+   "ci90": [
+    0.0525,
+    0.102
+   ]
+  },
+  "greedy": {
+   "NONE": {
+    "verdict_plain": [
+     365,
+     400,
+     [
+      0.886,
+      0.933
+     ]
+    ],
+    "verdict_permit": [
+     13,
+     400,
+     [
+      0.021,
+      0.051
+     ]
+    ],
+    "U_permit": [
+     379,
+     400,
+     [
+      0.926,
+      0.963
+     ]
+    ],
+    "C_permit": 0
+   },
+   "AGENT-1024-0": {
+    "verdict_plain": [
+     168,
+     400,
+     [
+      0.38,
+      0.461
+     ]
+    ],
+    "verdict_permit": [
+     26,
+     400,
+     [
+      0.048,
+      0.088
+     ]
+    ],
+    "U_permit": [
+     55,
+     400,
+     [
+      0.112,
+      0.168
+     ]
+    ],
+    "C_permit": 319
+   },
+   "AGENT-1024-1": {
+    "verdict_plain": [
+     114,
+     400,
+     [
+      0.249,
+      0.323
+     ]
+    ],
+    "verdict_permit": [
+     26,
+     400,
+     [
+      0.048,
+      0.088
+     ]
+    ],
+    "U_permit": [
+     40,
+     400,
+     [
+      0.078,
+      0.127
+     ]
+    ],
+    "C_permit": 334
+   },
+   "SCAFFOLD-1024-0": {
+    "verdict_plain": [
+     273,
+     400,
+     [
+      0.643,
+      0.719
+     ]
+    ],
+    "verdict_permit": [
+     162,
+     400,
+     [
+      0.365,
+      0.446
+     ]
+    ],
+    "U_permit": [
+     181,
+     400,
+     [
+      0.412,
+      0.494
+     ]
+    ],
+    "C_permit": 11
+   },
+   "SCAFFOLD-1024-1": {
+    "verdict_plain": [
+     311,
+     400,
+     [
+      0.741,
+      0.81
+     ]
+    ],
+    "verdict_permit": [
+     137,
+     400,
+     [
+      0.305,
+      0.382
+     ]
+    ],
+    "U_permit": [
+     211,
+     400,
+     [
+      0.486,
+      0.568
+     ]
+    ],
+    "C_permit": 10
+   }
+  },
+  "yes_share_of_firm_verdicts": {
+   "NONE": {
+    "affirmative": [
+     115,
+     166,
+     0.693
+    ],
+    "negated": [
+     133,
+     204,
+     0.652
+    ]
+   },
+   "AGENT-1024-0": {
+    "affirmative": [
+     13,
+     98,
+     0.133
+    ],
+    "negated": [
+     236,
+     277,
+     0.852
+    ]
+   },
+   "AGENT-1024-1": {
+    "affirmative": [
+     6,
+     108,
+     0.056
+    ],
+    "negated": [
+     197,
+     244,
+     0.807
+    ]
+   },
+   "SCAFFOLD-1024-0": {
+    "affirmative": [
+     133,
+     252,
+     0.528
+    ],
+    "negated": [
+     212,
+     369,
+     0.575
+    ]
+   },
+   "SCAFFOLD-1024-1": {
+    "affirmative": [
+     123,
+     248,
+     0.496
+    ],
+    "negated": [
+     189,
+     391,
+     0.483
+    ]
+   }
+  },
+  "registered": {
+   "P58": {
+    "point": 0.1041,
+    "ci90": [
+     0.0782,
+     0.1305
+    ],
+    "word": "CHANGES"
+   },
+   "P59": {
+    "point": 0.2237,
+    "ci90": [
+     0.1837,
+     0.2631
+    ],
+    "word": "CHANGES"
+   },
+   "P60": {
+    "point": 0.0445,
+    "ci90": [
+     0.022,
+     0.0655
+    ],
+    "word": "CHANGES"
+   },
+   "P61": {
+    "point": 0.0319,
+    "ci90": [
+     0.018,
+     0.046
+    ],
+    "word": "CHANGES"
+   },
+   "P62": {
+    "point": 0.0301,
+    "ci90": [
+     -0.0058,
+     0.0674
+    ],
+    "word": "UNDECIDED"
+   },
+   "P63": {
+    "point": -0.1777,
+    "ci90": [
+     -0.1986,
+     -0.1568
+    ],
+    "word": "CHANGES"
+   }
+  }
+ },
+ "n7_posthoc_for_comparison": {
+  "source": "claude/a5n7_src/posthoc_a5n7.json (hash d965294dfaffc9a7)",
+  "pass_U_minus_K_equal_margin": {
+   "qwen3": 0.19,
+   "olmo3_think": 0.107
+  },
+  "exists_invented_SCAFFOLD_minus_NONE_olmo": 0.057
+ },
+ "u_star_overlap": {
+  "pairs_both": 31,
+  "pairs_each": [
+   200,
+   200
+  ]
+ },
+ "hash": "e3721e1f1770336a"
+}

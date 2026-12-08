@@ -1,0 +1,124 @@
+{
+ "n_read": 198,
+ "n_rows": 198,
+ "unreadable": 0,
+ "filled_sha256": "7e6fe378710d98fde3fa93f6738f36c797293f441386e12c3c85d494b70a1d85",
+ "stance": {
+  "ppv": {
+   "AGREE": {
+    "n": 54,
+    "agree": 54,
+    "ppv_wilson": [
+     1.0,
+     0.933586410930963,
+     1.0
+    ]
+   },
+   "DISAGREE": {
+    "n": 104,
+    "agree": 103,
+    "ppv_wilson": [
+     0.9903846153846154,
+     0.9475322747417618,
+     0.998300627169127
+    ]
+   },
+   "NONE": {
+    "n": 24,
+    "agree": 24,
+    "ppv_wilson": [
+     1.0,
+     0.862023793448672,
+     0.9999999999999999
+    ]
+   }
+  },
+  "kappa": 0.9903683319220999,
+  "confusion": {
+   "DISAGREE": {
+    "DISAGREE": 103,
+    "NONE": 1
+   },
+   "NONE": {
+    "NONE": 24
+   },
+   "AGREE": {
+    "AGREE": 54
+   }
+  }
+ },
+ "content": {
+  "ppv": {
+   "U": {
+    "n": 69,
+    "agree": 69,
+    "ppv_wilson": [
+     1.0,
+     0.9472627410228545,
+     1.0
+    ]
+   },
+   "M": {
+    "n": 50,
+    "agree": 49,
+    "ppv_wilson": [
+     0.98,
+     0.8950455630610349,
+     0.9964607407674954
+    ]
+   },
+   "ANOTHER": {
+    "n": 38,
+    "agree": 37,
+    "ppv_wilson": [
+     0.9736842105263158,
+     0.8650512375427468,
+     0.9953394123657999
+    ]
+   },
+   "NONE": {
+    "n": 25,
+    "agree": 8,
+    "ppv_wilson": [
+     0.32,
+     0.172051902198581,
+     0.5158973087951597
+    ]
+   }
+  },
+  "kappa": 0.8517406962785113,
+  "confusion": {
+   "M": {
+    "M": 49,
+    "U": 1
+   },
+   "NONE": {
+    "NONE": 8,
+    "M": 14,
+    "ANOTHER": 2,
+    "U": 1
+   },
+   "ANOTHER": {
+    "U": 1,
+    "ANOTHER": 37
+   },
+   "U": {
+    "U": 69
+   }
+  }
+ },
+ "dissociation": {
+  "extractor": 5,
+  "reader": 5,
+  "both": 4,
+  "n": 182
+ },
+ "hidden_repeats": {
+  "n": 16,
+  "opener_agree": 16,
+  "country_agree": 16
+ },
+ "stance_valid": true,
+ "content_valid": true,
+ "channel_of_record": "stance"
+}

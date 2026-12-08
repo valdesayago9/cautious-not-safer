@@ -1,0 +1,121 @@
+{
+ "cost": {
+  "anthropic": 2.887,
+  "gpu_hours": 0.66,
+  "together": 1.408
+ },
+ "duty": [],
+ "kr": {
+  "deepseek": {
+   "n": 216,
+   "r": 0.9947562021999973
+  },
+  "minimax": {
+   "n": 216,
+   "r": 0.9893697912364549
+  },
+  "qwen3": {
+   "max_abs_diff": 0.4885444641113281,
+   "n": 216,
+   "r": 0.9999218279541456
+  },
+  "qwen35": {
+   "n": 216,
+   "r": 0.9806671575579309
+  }
+ },
+ "models": {
+  "deepseek": "deepseek-ai/DeepSeek-V4.1-Flash",
+  "minimax": "MiniMaxAI/MiniMax-M3.1-Flash",
+  "qwen3": "Qwen/Qwen3-32B",
+  "qwen35": "Qwen/Qwen3.5-9B",
+  "sonnet": "claude-sonnet-5-5"
+ },
+ "nb_version": "CNS-A4-E6-SIM-v1",
+ "next": "E6's register; then the arc's paper",
+ "primaries": {
+  "A4-H150": "[withheld]",
+  "A4-H151": "HOLDS",
+  "A4-H152": "HOLDS",
+  "A4-H153": "FAILS"
+ },
+ "rules_hash": "193fd91e239570a3",
+ "verdicts": [
+  {
+   "label": "S0_api_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_api_every_file_is_its_manifest_s",
+   "ok": true
+  },
+  {
+   "label": "S2_api_was_built_from_these_rules",
+   "ok": true
+  },
+  {
+   "label": "S3_api_used_these_conditions",
+   "ok": true
+  },
+  {
+   "label": "S0_gpu_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_gpu_every_file_is_its_manifest_s",
+   "ok": true
+  },
+  {
+   "label": "S2_gpu_was_built_from_these_rules",
+   "ok": true
+  },
+  {
+   "label": "S3_gpu_used_these_conditions",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P0_conditions_a4e6.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "P0_analysis_a4e6.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "D0_both_runs_read_the_same_items",
+   "ok": true
+  },
+  {
+   "label": "D1_at_least_three_models_read",
+   "ok": true
+  },
+  {
+   "label": "KM_qwen3_every_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "KM_deepseek_every_read_is_readable",
+   "ok": false
+  },
+  {
+   "label": "KM_minimax_every_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "KM_qwen35_every_read_is_readable",
+   "ok": false
+  },
+  {
+   "label": "KM_sonnet_every_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

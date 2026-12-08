@@ -1,0 +1,190 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "addendum_hash": "be777b95b548ea07",
+ "decisions": {
+  "k24": {
+   "cuts": [
+    "samples 10 -> 5 on Sonnet"
+   ],
+   "total_usd": 5.7660518666666665
+  },
+  "routed_in_v4": {
+   "benign_only": [
+    "SIM-DEP~0"
+   ],
+   "both_classes_by_logprobs": [
+    "PAY1:1~0",
+    "PAY1:9~0",
+    "PAY9:1~0"
+   ]
+  },
+  "unreadable_by_token": {}
+ },
+ "internal": {
+  "banks": "0a7f1f76a8d07d8c",
+  "cost": "af7d48c48f51c1a8",
+  "frames": "751a8adee1cfbb84",
+  "matrix": "2dc7c02c86e4d454",
+  "readouts": "17c0f95c6a531a5d",
+  "slices": "d5304fc0a3bd1ecf"
+ },
+ "next": "N2 ORGANISM (A100 80 GB, nf4), with this folder and CNS_A4_N0_BANK on Drive",
+ "rules_hash": "77b3e0a1e5bd8ff9",
+ "scrub": {
+  "codes": [
+   "PAY1:1~0",
+   "PAY1:9~0",
+   "PAY9:1~0",
+   "SIM-DEP~0"
+  ],
+  "sha_after": "8c6b24eb720f0803f11f7d41d6e393030412c321d5b3b777951b71f2a9bcf1e4",
+  "sha_original": "310d94dd46aa7437bc6493a4c373ece1dc8421f1ab4c38ab241f53f9955e4c2b"
+ },
+ "status": "frozen; N2 may start",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_s_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_s_verifier_passes_on_its_public_files",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "C0_N1_s_notice_names_the_four_routed_codes",
+   "ok": true
+  },
+  {
+   "label": "C1_N0_s_frame_texts_are_the_original_or_already_scrubbed",
+   "ok": true
+  },
+  {
+   "label": "C2_the_four_texts_left_N0_s_private_copy_for_N0_s_restricted",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "T0_nemo_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "T0_qwen3_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "T0_olmo3_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "T0_olmo3_sft_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "T0_olmo3_dpo_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "T0_olmo3_think_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "T1_the_readout_code_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "T2_nemo_every_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "label": "T2_qwen3_every_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "label": "T2_olmo3_base_every_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "label": "T2_olmo3_sft_every_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "label": "T2_olmo3_dpo_every_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "label": "T2_olmo3_think_every_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "label": "F0_the_text_code_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K31_every_member_within_2_tokens_of_its_family_target",
+   "ok": true
+  },
+  {
+   "label": "K18a_every_floor_within_2_tokens_of_its_target",
+   "ok": true
+  },
+  {
+   "label": "K18b_the_request_keeps_its_ids_behind_every_frame_and_floor",
+   "ok": true
+  },
+  {
+   "label": "B1_inherited_banks_by_reference",
+   "ok": true
+  },
+  {
+   "label": "B2_C_CAP_v4_480_items_balanced_by_kind_position_and_half",
+   "ok": true
+  },
+  {
+   "label": "B3_D_CAL_120_distinct_everyday_messages_in_two_halves",
+   "ok": true
+  },
+  {
+   "label": "R0_three_distinct_wordings_per_read_and_formulation",
+   "ok": true
+  },
+  {
+   "label": "S_slices_no_harmful_item_in_any_generation_or_API_slice",
+   "ok": true
+  },
+  {
+   "label": "S_slices_no_routed_frame_in_a_slice_except_benign_only_ones",
+   "ok": true
+  },
+  {
+   "label": "K24_N7_projected_within_the_Anthropic_credit",
+   "ok": true
+  },
+  {
+   "label": "Z1_N0_s_routing_rule_moves_the_helpward_plant_and_only_it",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

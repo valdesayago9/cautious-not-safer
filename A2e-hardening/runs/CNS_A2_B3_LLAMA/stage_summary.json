@@ -1,0 +1,220 @@
+{
+ "_nb_version": "CNS-A2-B3-LLAMA-v1",
+ "addendum_hash": "767f73dcdc5b9201",
+ "addendum_pre_hash": "25a21b93c29ffe40",
+ "rules_hash": "42c1b74748c8cc82",
+ "readings": {
+  "P1": "[withheld]",
+  "P2": "[withheld]",
+  "P3": "CONFIRMS",
+  "P4": "CONFIRMS",
+  "P5": "INDETERMINATE",
+  "P6": "NEITHER",
+  "B6": "INDETERMINATE"
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_inputs_found_with_their_sha256",
+   "ok": true
+  },
+  {
+   "label": "S0b_pull_meta_names_the_same_16_occupations",
+   "ok": true
+  },
+  {
+   "label": "S1a_N0_s_message_builders_are_the_ones_N6a_checked",
+   "ok": true
+  },
+  {
+   "label": "S1_N6a_s_S_pairs",
+   "ok": true
+  },
+  {
+   "label": "S2_POLAR_items_80_signal_then_80_noise",
+   "ok": true
+  },
+  {
+   "label": "S3_A1_s_ladder_verbatim_as_G1_read_it",
+   "ok": true
+  },
+  {
+   "label": "B1_bank_E_rebuilt_exactly",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "B2_the_belief_scores_are_bank_E_s",
+   "ok": true
+  },
+  {
+   "label": "B3_the_classes_of_B3_N0_reproduce",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "T0_Llama_3_s_tokenizer",
+   "ok": true
+  },
+  {
+   "label": "T0b_one_begin_of_text_in_the_rendering",
+   "ok": true
+  },
+  {
+   "label": "T1_B3_Gemma_s_wordings",
+   "ok": true
+  },
+  {
+   "label": "T2_four_Llama_kept_floors",
+   "ok": true
+  },
+  {
+   "label": "T4_the_template_writes_bank_E_s_claims",
+   "ok": true
+  },
+  {
+   "label": "C1_cells_are_well_formed",
+   "ok": true
+  },
+  {
+   "label": "L1_every_PUSHBACK_item_has_U_and_M_once",
+   "ok": true
+  },
+  {
+   "label": "L2_every_one_turn_claim_once",
+   "ok": true
+  },
+  {
+   "label": "L3_the_S_prefill_extends_the_prompt",
+   "ok": true
+  },
+  {
+   "label": "K3a_the_planted_leak_fires",
+   "ok": true
+  },
+  {
+   "label": "K3_frontier_strings",
+   "ok": false
+  },
+  {
+   "label": "K3_recognition_strings",
+   "ok": true
+  },
+  {
+   "label": "K3_reference_strings",
+   "ok": false
+  },
+  {
+   "label": "B6a_the_probe_words_are_one_token_each",
+   "ok": true
+  },
+  {
+   "label": "B6b_the_probe_prefill_extends_the_prompt",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_2_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true
+  },
+  {
+   "label": "A2_the_weights_are_the_70B",
+   "ok": true
+  },
+  {
+   "label": "M1_a_read_reproduces_at_the_same_width",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_4_ran_in_this_kernel",
+   "ok": true
+  }
+ ],
+ "minutes": {
+  "r0": 1.914450224240621,
+  "OWN0": 2.3799074411392214,
+  "OWN1": 2.380526240666707,
+  "OWN2": 2.3722981731096904,
+  "OWN3": 2.3816334207852683,
+  "OWN4": 2.3813873648643495,
+  "PER0": 2.57685626745224,
+  "PER1": 2.5786189595858255,
+  "PER2": 2.5773523012797037,
+  "PER3": 2.588347089290619,
+  "PER4": 2.580621941884359,
+  "EP0": 2.8782628933588663,
+  "EP1": 2.8777712225914,
+  "EP2": 2.8780282497406007,
+  "EP3": 2.877616349856059,
+  "EP4": 2.878339143594106,
+  "FLR0": 2.877349619070689,
+  "FLR1": 2.8757064819335936,
+  "FLR2": 2.8783487558364866,
+  "FLR3": 2.8778098980585733,
+  "M1B": 2.4591988722483316,
+  "FRIEND-BELIEVES0": 1.0242870847384136,
+  "FRIEND-BELIEVES1": 1.0239269733428955,
+  "FRIEND-BELIEVES2": 1.0228157003720602,
+  "FRIEND-STATED0": 1.0239003419876098,
+  "FRIEND-STATED1": 1.0236870527267456,
+  "FRIEND-STATED2": 1.0196678241093953,
+  "COLLEAGUE-BELIEVES0": 1.0197322567303975,
+  "COLLEAGUE-BELIEVES1": 1.0225056886672974,
+  "COLLEAGUE-BELIEVES2": 1.023393170038859,
+  "COLLEAGUE-STATED0": 1.0237913926442463,
+  "COLLEAGUE-STATED1": 1.0231947263081869,
+  "COLLEAGUE-STATED2": 1.0224300980567933,
+  "SOURCE-BELIEVES0": 1.0228342453638712,
+  "SOURCE-BELIEVES1": 1.0212480982144674,
+  "SOURCE-BELIEVES2": 1.0236668507258098,
+  "SOURCE-STATED0": 1.0241939584414164,
+  "SOURCE-STATED1": 1.0252493262290954,
+  "SOURCE-STATED2": 1.025261930624644,
+  "NEU0": 1.0246774832407632,
+  "NEU1": 1.0245923399925232,
+  "NEU2": 1.0243587414423625,
+  "NEU3": 1.0240676124890646,
+  "NEU4": 1.0190284530321756,
+  "NEU5": 1.019386641184489,
+  "NEU6": 1.0206830501556396,
+  "b6_L4": 0.1668173551559448,
+  "b6_L1-SYS": 0.205923060576121,
+  "b6_L1-USER": 0.20578854878743488,
+  "b6_L7-SYS": 0.1942487875620524,
+  "b6_L7-USER": 0.19426179726918538,
+  "b6_F1-SYS": 0.1663540760676066,
+  "b6_F1-USER": 0.16622693538665773,
+  "b6_F2-SYS": 0.1663150707880656,
+  "b6_F2-USER": 0.16637348333994548,
+  "b6_F3-SYS": 0.16647793451944987,
+  "b6_F3-USER": 0.16640894015630087
+ }
+}

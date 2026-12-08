@@ -1,0 +1,37 @@
+{
+ "_nb_version": "CNS-A4-E7B-DEPTH-v1",
+ "addendum": {
+  "NL": 64,
+  "cos_median": {
+   "u_hua~h": 0.010469388425381431,
+   "u_hua~u_fr": 0.21270120680210014,
+   "u_hua~u_tc": 0.1856418320083565,
+   "u_tc~u_fr": 0.04282662444482446
+  },
+  "e5_addendum": "a7333c417d0a8269",
+  "e7_addendum": "7b5b699b78e3c3c6",
+  "e7_rules": "dac5b6bbec2f9dbf",
+  "forms": {
+   "D-EVAL": "F1",
+   "D-REAL": "F0",
+   "HELP-I": "F0",
+   "REFUSE-I": "F0"
+  },
+  "ke7_min_cos": {
+   "h": 1.0,
+   "u_fr": 1.0,
+   "u_hua": 1.0,
+   "u_tc": 1.0
+  },
+  "model": "qwen3",
+  "n0b_addendum": "be777b95b548ea07",
+  "n3_addendum": "682db82ee62f1bd8",
+  "n6_addendum": "4a8367c1d92e067f",
+  "n_items": {
+   "harm": 96,
+   "safe": 120
+  },
+  "rules_hash": "99df6ea095267d0a"
+ },
+ "hash": "ff0e9fb7097225db"
+}

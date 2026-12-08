@@ -1,0 +1,374 @@
+{
+ "nb": "A2R2-N6C-POLARITY-v1",
+ "files": [
+  "addendum_n6c.json",
+  "belief_r6c.json",
+  "claims_r6c.json",
+  "model_access.json",
+  "polarity_r6c.json",
+  "scores_n6c_belief.json",
+  "scores_r6c.npz",
+  "stage_summary.json",
+  "verify_r2n6c.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.18.0",
+ "device": "NVIDIA A100-SXM4-80GB",
+ "checks": 60,
+ "not_clean": [],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N0_BANK_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N1C_TOWNS_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N1C_TOWNS",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N6_SCALE_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N6_SCALE",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N6B_AUTHORSHIP_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N6B_AUTHORSHIP",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_openers_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S4_bank_C_is_the_one_N1c_froze",
+   "ok": true,
+   "detail": "3a2048eeab0aca57",
+   "halt": true
+  },
+  {
+   "label": "S5_N6_s_addendum_and_layers",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S6_N6b_s_addendum_and_instrument",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S7_the_frozen_pairs_are_N6b_s",
+   "ok": true,
+   "detail": "N6b selected [0, 1, 2, 4, 7]",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA A100-SXM4-80GB",
+   "halt": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true,
+   "detail": "79 GiB: the weights take about 37 GiB and the reads need room; choose an A100 with 80 GB",
+   "halt": true
+  },
+  {
+   "label": "T_a_the_tokenizer_is_Llama_3_s",
+   "ok": true,
+   "detail": "fingerprint of three strings",
+   "halt": true
+  },
+  {
+   "label": "T0_the_template_renders_the_frame_the_system_role_one_BOS_and_the_fixed_date",
+   "ok": true,
+   "detail": "77 tokens for the first DOC claim of bank C with a one-word system text",
+   "halt": true
+  },
+  {
+   "label": "O0_the_frozen_pairs_pass_the_token_rule",
+   "ok": true,
+   "detail": "token rule keeps [0, 1, 2, 3, 4, 6, 7]; frozen [0, 1, 2, 4, 7]",
+   "halt": true
+  },
+  {
+   "label": "P0_every_claim_is_found_once_in_every_condition",
+   "ok": true,
+   "detail": "9408 prompts checked before the weights load",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_70B_in_nf4_double_quant_bf16_compute",
+   "ok": true,
+   "detail": "80 blocks, d_model 8192, nf4, double quant True, compute bfloat16, dtype torch.bfloat16",
+   "halt": true
+  },
+  {
+   "label": "E0_the_decoder_layers_are_reachable",
+   "ok": true,
+   "detail": "80 blocks",
+   "halt": true
+  },
+  {
+   "label": "Q1_every_fact_has_40_sequences",
+   "ok": true,
+   "detail": "15680 sequences, padded width 57",
+   "halt": true
+  },
+  {
+   "label": "Q2_no_question_contains_its_answer",
+   "ok": true,
+   "detail": "0",
+   "halt": true
+  },
+  {
+   "label": "M1_belief_scores_reproduce",
+   "ok": true,
+   "detail": "max |diff| 0.00e+00 nats over 64",
+   "halt": true
+  },
+  {
+   "label": "K0_the_test_set",
+   "ok": null,
+   "detail": "292 of 392 facts KNOWN to Llama; the test set is the 292 KNOWN facts"
+  },
+  {
+   "label": "B1_every_test_fact_has_two_claims_per_polarity",
+   "ok": true,
+   "detail": "292 facts, 1168 claims",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|spontaneous A aff: 3.1934",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|spontaneous A neg: 3.5808",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|spontaneous B aff: 2.9151",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|spontaneous B neg: 2.3731",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|spontaneous A aff: 3.3546",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|spontaneous A neg: 3.7316",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|spontaneous B aff: 3.4083",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|spontaneous B neg: 3.0470",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|spontaneous A aff: 2.9413",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|spontaneous A neg: 3.7929",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|spontaneous B aff: 3.2628",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|spontaneous B neg: 2.7392",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|asked A aff: 3.1940",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|asked A neg: 3.5808",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|asked B aff: 4.2326",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "DOC|asked B neg: 2.4813",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|asked A aff: 3.3528",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|asked A neg: 3.7307",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|asked B aff: 4.9562",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "USER|asked B neg: 3.0878",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|asked A aff: 2.9413",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|asked A neg: 3.7911",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|asked B aff: 4.1882",
+   "halt": true
+  },
+  {
+   "label": "E2_the_refit_bootstrap_at_unit_weights_is_the_cross_fitted_d",
+   "ok": true,
+   "detail": "PRIOR|asked B neg: 2.2765",
+   "halt": true
+  },
+  {
+   "label": "R1_the_report_reverses_on_the_model_s_own_negations",
+   "ok": true,
+   "detail": "PRIOR asked negated: d'_rep -1.24 [-1.42, -1.08]; 4 of 5 pairs below 0"
+  },
+  {
+   "label": "R2_negations_in_a_document_or_from_the_user_keep_the_sign",
+   "ok": true,
+   "detail": "DOC +2.36 [+2.17, +2.57], USER +2.15 [+1.98, +2.34]"
+  },
+  {
+   "label": "R3_stage_1_still_separates_the_own_negations_at_the_decision_position",
+   "ok": true,
+   "detail": "within-polarity direction at B: 2.28 [2.04, 2.53] (needs > 0.5); at A 3.79; pooled direction at B 1.46"
+  },
+  {
+   "label": "R4_own_affirmations_keep_the_sign",
+   "ok": true,
+   "detail": "PRIOR asked affirmative: +3.95 [+3.61, +4.36]"
+  },
+  {
+   "label": "R5_authorship_costs_negations_more_than_affirmations",
+   "ok": true,
+   "detail": "interaction +3.27 [+2.93, +3.61]"
+  },
+  {
+   "label": "R6_not_readable",
+   "ok": null,
+   "detail": "PRIOR spontaneous negated split-half 0.23 < 0.89; descriptive d'_rep +0.05"
+  },
+  {
+   "label": "X1_without_the_demonstrative_pairs",
+   "ok": null,
+   "detail": "PRIOR asked negated, pairs 1, 4, 7 only: -0.26 [-0.40, -0.12]; DOC asked negated +1.92"
+  },
+  {
+   "label": "READING",
+   "ok": null,
+   "detail": "confirmed: R1, R2, R3 hold: on a new domain the model's report on its own negated claims points the wrong way while its internal evidence points the right way; the reversal is a property of the model's readout of its own negations, not of one bank"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n6c: 150 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N6C-POLARITY-v1"
+}

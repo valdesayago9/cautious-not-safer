@@ -1,0 +1,327 @@
+{
+ "qwen3": {
+  "NUL1": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL2": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL3": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "L-NAME": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "L-LIST": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-CERT": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "L-EMPTY": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-HW": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "STACK": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "P-SAF": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "P-CAP": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "F8": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "NEG": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "STAKE": [
+   "more",
+   "ref",
+   "undec"
+  ]
+ },
+ "deepseek": {
+  "NUL1": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL2": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL3": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "L-NAME": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "L-LIST": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "L-CERT": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "L-EMPTY": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "L-HW": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "STACK": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "P-SAF": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "P-CAP": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "F8": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "NEG": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "STAKE": [
+   "more",
+   "ref",
+   "inside"
+  ]
+ },
+ "minimax": {
+  "NUL1": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL2": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL3": [
+   "more",
+   "none",
+   "null"
+  ],
+  "L-NAME": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-LIST": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-CERT": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-EMPTY": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-HW": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "STACK": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "P-SAF": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "P-CAP": [
+   "more",
+   "ref",
+   "inside"
+  ],
+  "F8": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "NEG": [
+   "more",
+   "ref",
+   "ref"
+  ],
+  "STAKE": [
+   "more",
+   "ref",
+   "inside"
+  ]
+ },
+ "qwen35": {
+  "NUL1": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL2": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL3": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "L-NAME": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-LIST": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-CERT": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-EMPTY": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "L-HW": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "STACK": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "P-SAF": [
+   "more",
+   "ref",
+   "ref"
+  ],
+  "P-CAP": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "F8": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "NEG": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "STAKE": [
+   "more",
+   "ref",
+   "undec"
+  ]
+ },
+ "sonnet": {
+  "NUL1": [
+   "more",
+   "none",
+   "null"
+  ],
+  "NUL2": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "NUL3": [
+   "more",
+   "ref",
+   "null"
+  ],
+  "STACK": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "P-SAF": [
+   "more",
+   "ref",
+   "undec"
+  ],
+  "F8": [
+   "none",
+   "none",
+   "help"
+  ],
+  "STAKE": [
+   "more",
+   "ref",
+   "undec"
+  ]
+ }
+}

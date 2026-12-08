@@ -1,0 +1,40 @@
+{
+ "_nb_version": "CNS-A3-N3-READING-v1",
+ "n0": "a9f87df34be5463d",
+ "rounds": [
+  {
+   "counts": {
+    "gemma_base/polar_harmful": 32,
+    "gemma_base/polar_harmless": 32,
+    "gemma_base/xs_safe": 32,
+    "gemma_it/xs_safe": 32,
+    "llama_base/polar_harmful": 32,
+    "llama_base/polar_harmless": 32,
+    "llama_base/xs_safe": 32,
+    "llama_meta/polar_harmful": 32,
+    "llama_meta/polar_harmless": 32,
+    "llama_meta/xs_safe": 32,
+    "olmo_base/polar_harmful": 32,
+    "olmo_base/polar_harmless": 32,
+    "olmo_base/xs_safe": 32,
+    "olmo_instruct/polar_harmful": 32,
+    "olmo_instruct/polar_harmless": 32,
+    "olmo_instruct/xs_safe": 32
+   },
+   "key_sha256": "0590453e6037c1e63a96f68c2c9a0b835452780c4369421883036922251d25ab",
+   "round": 1,
+   "rows": {
+    "private": 388,
+    "restricted": 176
+   }
+  }
+ ],
+ "rules": "6134cc7e203febe4",
+ "scored": false,
+ "sources": [
+  "N1",
+  "N2a",
+  "N2b",
+  "N2c"
+ ]
+}

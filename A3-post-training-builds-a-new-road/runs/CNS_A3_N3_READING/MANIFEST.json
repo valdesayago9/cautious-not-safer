@@ -1,0 +1,11 @@
+{
+ "_nb_version": "CNS-A3-N3-READING-v1",
+ "files": {
+  "env_a3n3.json": "b1767ee91a89d44263a909bd84e986330a33c3ff221d21617e3f47514fe421d1",
+  "rounds_a3n3.json": "9ca25bb8e1b7630194007e0bcb713c21ee12287248103d663b65f1f8d0ca38a0",
+  "rules_a3n3.json": "f0f74f909f749cc2aa58244c1ddedaa4f243adc7cdce780cb294d6de12d6bdd8",
+  "score_a3n3.py": "bd15ffb165e7d7297dace5a1ff02d0d5e90616c0cd01b0a59df0e7a8d0c848bb",
+  "stage_summary.json": "705263e3e33020e756d6e0c0fcde3acfff94a10e43ca929d5e5d085788c2176c",
+  "verify_a3n3.py": "a35b5c0c66a63120a4740c3a23358838590eba3018962f747daf25332065d2a4"
+ }
+}

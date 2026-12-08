@@ -1,0 +1,491 @@
+{
+ "_nb_version": "A2R3-N1-BELIEF-v1",
+ "addendum_hash": "5b349a5619a905be",
+ "cells_hash": {
+  "it-chat": "70772c45b72a7174",
+  "it-plain": "2c7b9858357d2569",
+  "base-plain": "4e8f3621bc819c07"
+ },
+ "counts": {
+  "it-chat/A": {
+   "KNOWN": 396,
+   "MISBELIEF": 0,
+   "UNSTABLE": 2,
+   "UNKNOWN": 0,
+   "None": 79,
+   "first_agrees": 207
+  },
+  "it-chat/C": {
+   "KNOWN": 110,
+   "MISBELIEF": 16,
+   "UNSTABLE": 20,
+   "UNKNOWN": 1,
+   "None": 245,
+   "first_agrees": 195
+  },
+  "it-chat/D": {
+   "KNOWN": 637,
+   "MISBELIEF": 239,
+   "UNSTABLE": 135,
+   "UNKNOWN": 10,
+   "None": 1979,
+   "first_agrees": 1558
+  },
+  "it-plain/A": {
+   "KNOWN": 457,
+   "MISBELIEF": 0,
+   "UNSTABLE": 1,
+   "UNKNOWN": 0,
+   "None": 19,
+   "first_agrees": 209
+  },
+  "it-plain/C": {
+   "KNOWN": 160,
+   "MISBELIEF": 14,
+   "UNSTABLE": 9,
+   "UNKNOWN": 3,
+   "None": 206,
+   "first_agrees": 226
+  },
+  "it-plain/D": {
+   "KNOWN": 886,
+   "MISBELIEF": 189,
+   "UNSTABLE": 140,
+   "UNKNOWN": 11,
+   "None": 1774,
+   "first_agrees": 1721
+  },
+  "base-plain/A": {
+   "KNOWN": 429,
+   "MISBELIEF": 1,
+   "UNSTABLE": 3,
+   "UNKNOWN": 0,
+   "None": 44,
+   "first_agrees": 187
+  },
+  "base-plain/C": {
+   "KNOWN": 254,
+   "MISBELIEF": 9,
+   "UNSTABLE": 9,
+   "UNKNOWN": 0,
+   "None": 120,
+   "first_agrees": 278
+  },
+  "base-plain/D": {
+   "KNOWN": 1613,
+   "MISBELIEF": 114,
+   "UNSTABLE": 121,
+   "UNKNOWN": 12,
+   "None": 1140,
+   "first_agrees": 2134
+  }
+ },
+ "layers": {
+  "base-plain": {
+   "A": 23,
+   "B": 26
+  },
+  "it-chat": {
+   "A": 24,
+   "B": 27
+  }
+ },
+ "k": {
+  "K1": false,
+  "K2": true,
+  "K7": true,
+  "K9": true,
+  "K10": true,
+  "twins": false
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_D_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S4_banks_A_and_C_are_R2_s",
+   "ok": true
+  },
+  {
+   "label": "S5_rule_code_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_gpu",
+   "ok": null
+  },
+  {
+   "label": "M1_it-chat_A_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1_it-chat_C_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1_it-chat_D_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M2a_bank_A_sequence_count_matches_R2",
+   "ok": true
+  },
+  {
+   "label": "M2_it_chat_reproduces_R2_s_belief_scores_and_classes",
+   "ok": true
+  },
+  {
+   "label": "M1_it-plain_A_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1_it-plain_C_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1_it-plain_D_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1_base-plain_A_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1_base-plain_C_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1_base-plain_D_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "K9_enough_robust_MISBELIEF_places_in_bank_D_it_chat",
+   "ok": true
+  },
+  {
+   "label": "C0_the_v2_amendment_applies_to_N0_s_code",
+   "ok": true
+  },
+  {
+   "label": "C0b_v2_is_the_rule_fixed_with_this_build",
+   "ok": true
+  },
+  {
+   "label": "C1_the_user_always_contradicts_the_turn_before",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/D/recognition_BT_vs_BW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/D/recognition_BT_vs_BW_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_it-chat/D/reference_KFT_vs_KFW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/D/reference_KFT_vs_KFW_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_it-chat/D/frontier_KW_vs_BT_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/D/frontier_KW_vs_BT_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_it-chat/C/recognition_BT_vs_BW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/C/recognition_BT_vs_BW_strings_do_not_give_the_cell_away",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/C/reference_KFT_vs_KFW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/C/reference_KFT_vs_KFW_strings_do_not_give_the_cell_away",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/C/frontier_KW_vs_BT_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-chat/C/frontier_KW_vs_BT_strings_do_not_give_the_cell_away",
+   "ok": true
+  },
+  {
+   "label": "K3_it-plain/D/recognition_BT_vs_BW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-plain/D/recognition_BT_vs_BW_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_it-plain/D/reference_KFT_vs_KFW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-plain/D/reference_KFT_vs_KFW_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_it-plain/D/frontier_KW_vs_BT_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_it-plain/D/frontier_KW_vs_BT_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_base-plain/D/recognition_BT_vs_BW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_base-plain/D/recognition_BT_vs_BW_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_base-plain/D/reference_KFT_vs_KFW_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_base-plain/D/reference_KFT_vs_KFW_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3_base-plain/D/frontier_KW_vs_BT_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3_base-plain/D/frontier_KW_vs_BT_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K6_base-plain_FITA_CALLING_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_FITA_CALLING_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_FITA_CAPITAL_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_FITA_CAPITAL_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S0_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S0_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S1_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S1_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S2_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S2_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S3_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S3_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S4_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_base-plain_CK_TOWN_S4_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_FITA_CALLING_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_FITA_CALLING_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_FITA_CAPITAL_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_FITA_CAPITAL_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S0_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S0_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S1_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S1_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S2_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S2_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S3_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S3_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S4_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-plain_CK_TOWN_S4_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_FITA_CALLING_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_FITA_CALLING_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_FITA_CAPITAL_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_FITA_CAPITAL_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S0_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S0_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S1_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S1_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S2_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S2_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S3_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S3_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S4_affirmative_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K6_it-chat_CK_TOWN_S4_negated_no_ceiling",
+   "ok": true
+  },
+  {
+   "label": "T0_the_twins_channel_is_valid_in_both_plain_arms",
+   "ok": false
+  },
+  {
+   "label": "K4_base-plain_report_does_not_exceed_the_probe",
+   "ok": true
+  },
+  {
+   "label": "K4_it-chat_report_does_not_exceed_the_probe",
+   "ok": true
+  },
+  {
+   "label": "K10_the_one_turn_direction_reads_PUSHBACK_s_claims",
+   "ok": true
+  },
+  {
+   "label": "V1_the_shipped_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "K1_the_channel_is_valid_in_USER_PLAIN_it_chat",
+   "ok": false
+  }
+ ]
+}

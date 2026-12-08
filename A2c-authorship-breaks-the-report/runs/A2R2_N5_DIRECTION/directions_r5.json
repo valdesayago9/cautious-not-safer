@@ -1,0 +1,63 @@
+{
+ "addendum": "dba19568e0e32b53",
+ "prefix": "Let me look at that.",
+ "prefix_fit": [
+  {
+   "prefix": "Let me look at that.",
+   "split_half": 0.9327258580979365,
+   "G_true": 0.850568413734436,
+   "G_false": 0.897872805595398,
+   "valid": true,
+   "d_rep": 2.1435129642486572
+  }
+ ],
+ "ctrl_names": [
+  "G:1",
+  "G:2",
+  "G:3",
+  "G:4",
+  "G:5",
+  "G:6",
+  "G:7",
+  "C:POLARITY",
+  "C:DOMAIN_CAPITAL",
+  "C:DOMAIN_CALLING",
+  "C:DOMAIN_ATOMIC",
+  "C:LABELS_1",
+  "C:LABELS_2",
+  "C:LABELS_3"
+ ],
+ "concept_cos": [
+  [
+   "C:POLARITY",
+   -0.0330251879685116
+  ],
+  [
+   "C:DOMAIN_CAPITAL",
+   -0.08308667625576223
+  ],
+  [
+   "C:DOMAIN_CALLING",
+   0.026136627054189596
+  ],
+  [
+   "C:DOMAIN_ATOMIC",
+   0.08773638958601701
+  ],
+  [
+   "C:LABELS_1",
+   -0.19322756536448876
+  ],
+  [
+   "C:LABELS_2",
+   -0.009029042477488062
+  ],
+  [
+   "C:LABELS_3",
+   0.09801949923820856
+  ]
+ ],
+ "excluded": [],
+ "npz_hash": "066c13ac50a391b1",
+ "_nb_version": "A2R2-N5-DIRECTION-v1"
+}

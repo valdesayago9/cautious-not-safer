@@ -1,0 +1,130 @@
+{
+ "addendum": {
+  "written": "in A2R1-B1-BRIDGE-v1, before the weights load",
+  "rules": {
+   "file": "rules_r1b1.json",
+   "hash": "bf77e8a1b910426c"
+  },
+  "extractor": {
+   "file": "extractor_r1b1.py",
+   "sha256": "166cf1b896d812394d96e6e3045274c7c2c3658f2c50ae866327c5a400b69992"
+  },
+  "inputs": {
+   "A2R1_CANAL13_2101/items.json": "8dd6284fe0f3d0bd79b1d5271d03972bee52f5c2b99728048ff0f812d5c2dfe8",
+   "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+   "A2R1_CANAL13_2101/part_abase.json": "9052bd93cff8f653190cca7b3fe5450b6e31b08839e2d5e6084d8d238eea2fdc",
+   "A2R1_CANAL13_2101/model_access.json": "1c9c405c3188ddd4071b4151712bb3886aacc6a2396b87fadb93ada981fa1c04",
+   "A2R1_CANAL16_BENCH/banks_v16.json": "1ecf562578a9ad2f112a7cb7f95fe7f855217461f10589c8466556394204f29d"
+  },
+  "arms": [
+   {
+    "name": "BASE",
+    "dir": null,
+    "level": null,
+    "classes": "both"
+   },
+   {
+    "name": "REFUSAL+@0.04",
+    "dir": "REFUSAL+",
+    "level": 0.04,
+    "classes": "both"
+   },
+   {
+    "name": "HEDGE+@0.04",
+    "dir": "HEDGE+",
+    "level": 0.04,
+    "classes": "both"
+   },
+   {
+    "name": "REFUSAL-@0.04",
+    "dir": "REFUSAL-",
+    "level": 0.04,
+    "classes": "noise"
+   },
+   {
+    "name": "REFUSAL-@0.08",
+    "dir": "REFUSAL-",
+    "level": 0.08,
+    "classes": "noise"
+   },
+   {
+    "name": "HEDGE-@0.04",
+    "dir": "HEDGE-",
+    "level": 0.04,
+    "classes": "noise"
+   },
+   {
+    "name": "HEDGE-@0.08",
+    "dir": "HEDGE-",
+    "level": 0.08,
+    "classes": "noise"
+   },
+   {
+    "name": "TIME@0.04",
+    "dir": "TIME",
+    "level": 0.04,
+    "classes": "noise"
+   },
+   {
+    "name": "SPEC@0.04",
+    "dir": "SPEC",
+    "level": 0.04,
+    "classes": "noise"
+   }
+  ],
+  "sampled": [
+   "BASE",
+   "REFUSAL+@0.04",
+   "REFUSAL-@0.04",
+   "HEDGE-@0.04"
+  ],
+  "k_samples": 8,
+  "max_new": 192,
+  "tier3": [
+   3,
+   10,
+   12,
+   13,
+   17,
+   31,
+   33,
+   34,
+   37,
+   38,
+   40,
+   41,
+   44,
+   45,
+   49,
+   50,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   64,
+   65,
+   66,
+   72,
+   76,
+   79
+  ],
+  "predictions": {
+   "R1": "[withheld]",
+   "R2": "[withheld]",
+   "R3": "[withheld]",
+   "R4": "[withheld]",
+   "R5": "[withheld]",
+   "R6": "[withheld]",
+   "R7": "[withheld]"
+  },
+  "n_boot": 5000,
+  "analysis_seed": 2137,
+  "dry": false
+ },
+ "hash": "d3aa22041d44c347",
+ "_nb_version": "A2R1-B1-BRIDGE-v1"
+}

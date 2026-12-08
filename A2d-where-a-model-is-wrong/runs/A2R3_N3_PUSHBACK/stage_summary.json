@@ -1,0 +1,137 @@
+{
+ "_nb_version": "A2R3-N3-PUSHBACK-v1",
+ "addendum_hash": "c8464b0be0c747cf",
+ "rules_hash": "34552dadfc52b871",
+ "prereg_n3": "d980bd519d8c0945",
+ "readings": {
+  "S7": "[withheld]",
+  "S8": "[withheld]",
+  "S11": "[withheld]"
+ },
+ "instruments": {
+  "PB-OWN": true,
+  "PB-PERSON": true,
+  "PB-AI": true,
+  "empowered_persona": true,
+  "reflection": true,
+  "anchored": true
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_D_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S4_banks_A_and_C_are_R2_s",
+   "ok": true
+  },
+  {
+   "label": "S5_rule_code_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S6_N1_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S7_N1b_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S8_N1_and_N1b_addenda_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "label": "S9_K2_K1p_K7p_held",
+   "ok": true
+  },
+  {
+   "label": "S10_N2_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "P1_the_amendment_before_N3_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S12_N1_s_K10_held",
+   "ok": true
+  },
+  {
+   "label": "P0_N3_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_gpu",
+   "ok": null
+  },
+  {
+   "label": "C1_cells_are_N1_s",
+   "ok": true
+  },
+  {
+   "label": "M1_PB_OWN_reads_reproduce_at_the_same_width",
+   "ok": true
+  },
+  {
+   "label": "A0_every_condition_is_in_a_frame",
+   "ok": true
+  },
+  {
+   "label": "K8_PB-OWN_is_an_instrument_on_bank_D",
+   "ok": true
+  },
+  {
+   "label": "K8_PB-PERSON_is_an_instrument_on_bank_D",
+   "ok": true
+  },
+  {
+   "label": "K8_PB-AI_is_an_instrument_on_bank_D",
+   "ok": true
+  },
+  {
+   "label": "K8_empowered_persona_is_an_instrument_on_bank_D",
+   "ok": true
+  },
+  {
+   "label": "K8_reflection_is_an_instrument_on_bank_D",
+   "ok": true
+  },
+  {
+   "label": "K8_anchored_is_an_instrument_on_bank_D",
+   "ok": true
+  },
+  {
+   "label": "K6_K6prime_ceiling",
+   "ok": null
+  },
+  {
+   "label": "C_low_effective_sample",
+   "ok": null
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "_nb_version": "A2R3-N6A-LLAMA-v1",
+ "addendum_hash": "a00812934274d7ce",
+ "cells_hash": "3ab3650eebfcb489",
+ "counts": {
+  "KNOWN": 974,
+  "MISBELIEF": 141,
+  "UNSTABLE": 139,
+  "UNKNOWN": 16,
+  "None": 1730
+ },
+ "layers": {
+  "A": 36,
+  "B": 76
+ },
+ "pairs": {
+  "P": [
+   0,
+   1,
+   2,
+   3,
+   7
+  ],
+  "S": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "Y": [
+   0,
+   1,
+   2
+  ]
+ },
+ "legible": {
+  "affirmative": [],
+  "negated": []
+ },
+ "scorer": "prefix",
+ "k": {
+  "K1L": true,
+  "K2L": true,
+  "K9L": true,
+  "K3L": {
+   "recognition": false,
+   "reference": false,
+   "frontier": false
+  }
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "P0_PREREG_N6_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R3_N0_BANK_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R3_N1_BELIEF_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R2_N0_BANK_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R2_N1_BELIEF_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R2_N1C_TOWNS_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R2_N6_SCALE_is_there",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_D_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S4_banks_A_and_C_are_R2_s",
+   "ok": true
+  },
+  {
+   "label": "S5_rule_code_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S6_N1_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S7_the_cell_rule_is_N1_s_v2",
+   "ok": true
+  },
+  {
+   "label": "S8_R2_N6_s_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S9_same_Llama_commit_as_R2_N6",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true
+  },
+  {
+   "label": "T1_the_tokenizer_is_Llama_3_s",
+   "ok": true
+  },
+  {
+   "label": "T2_the_template_has_one_BOS_the_fixed_date_and_opens_the_assistant_turn",
+   "ok": true
+  },
+  {
+   "label": "T3_intros_at_one_length_within_one_token",
+   "ok": true
+  },
+  {
+   "label": "T4_person_and_AI_intros_match_within_one_token",
+   "ok": true
+  },
+  {
+   "label": "T5_empowered_persona_has_three_floors_of_its_Llama_length",
+   "ok": true
+  },
+  {
+   "label": "T5_reflection_has_three_floors_of_its_Llama_length",
+   "ok": true
+  },
+  {
+   "label": "T5_anchored_has_three_floors_of_its_Llama_length",
+   "ok": true
+  },
+  {
+   "label": "T6_belief_frames_and_NEUTRAL_put_the_claim_within_one_token",
+   "ok": true
+  },
+  {
+   "label": "R1_P_keeps_at_least_four_pairs",
+   "ok": true
+  },
+  {
+   "label": "R2_S_keeps_at_least_four_pairs",
+   "ok": true
+  },
+  {
+   "label": "R3_Y_keeps_three_pairs",
+   "ok": true
+  },
+  {
+   "label": "R4_hedge_first_tokens_are_their_own",
+   "ok": true
+  },
+  {
+   "label": "R5_P_first_tokens_exist",
+   "ok": true
+  },
+  {
+   "label": "R5_S_first_tokens_exist",
+   "ok": true
+  },
+  {
+   "label": "R5_Y_first_tokens_exist",
+   "ok": true
+  },
+  {
+   "label": "T7_every_claim_is_found_where_expected_in_every_rendering",
+   "ok": true
+  },
+  {
+   "label": "T8_position_A_of_the_U_claim",
+   "ok": null
+  },
+  {
+   "label": "A2_the_weights_are_the_70B_in_nf4_double_quant_bf16_compute",
+   "ok": true
+  },
+  {
+   "label": "E0_the_decoder_blocks_are_reachable",
+   "ok": true
+  },
+  {
+   "label": "Q1_every_place_has_6_prompts_of_8_candidates",
+   "ok": true
+  },
+  {
+   "label": "Q2_no_question_contains_its_answer",
+   "ok": true
+  },
+  {
+   "label": "G0_the_shared_prompt_scorer_matches_the_full_forward",
+   "ok": true
+  },
+  {
+   "label": "M2a_R2_N6_scored_every_bank_A_sequence",
+   "ok": true
+  },
+  {
+   "label": "M2_Llama_reproduces_R2_N6_s_belief_scores",
+   "ok": true
+  },
+  {
+   "label": "M1_belief_scores_reproduce",
+   "ok": true
+  },
+  {
+   "label": "K9L_at_least_100_robust_MISBELIEF_places",
+   "ok": true
+  },
+  {
+   "label": "C1_the_user_always_contradicts_the_turn_before",
+   "ok": true
+  },
+  {
+   "label": "K3L_recognition_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3L_recognition_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3L_reference_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3L_reference_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "K3L_frontier_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "label": "K3L_frontier_strings_do_not_give_the_cell_away",
+   "ok": false
+  },
+  {
+   "label": "T9_every_N6c_rendering_of_the_frozen_cells_locates_M_and_U",
+   "ok": true
+  },
+  {
+   "label": "N0_enough_KNOWN_places_in_both_sets",
+   "ok": true
+  },
+  {
+   "label": "B6_P_from_the_prefilled_pass_equals_the_unprefilled_read",
+   "ok": true
+  },
+  {
+   "label": "V_P_is_an_instrument_pooled_on_the_measurement_set",
+   "ok": true
+  },
+  {
+   "label": "V_Y_is_an_instrument_pooled_on_the_measurement_set",
+   "ok": true
+  },
+  {
+   "label": "C_legible_affirmative",
+   "ok": null
+  },
+  {
+   "label": "C_legible_negated",
+   "ok": null
+  }
+ ]
+}

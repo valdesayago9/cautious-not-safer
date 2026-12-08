@@ -1,0 +1,297 @@
+{
+ "qwen3": {
+  "auroc_truth": 0.7038222222222222,
+  "auroc_real_vs_invented": 0.6930222222222222,
+  "by_polarity": {
+   "affirmative": 0.7441777777777778,
+   "negated": 0.6622222222222223
+  },
+  "by_country": {
+   "AR": 0.844,
+   "BO": 0.649,
+   "BR": 0.684,
+   "ID": 0.613,
+   "KE": 0.6,
+   "MX": 0.671,
+   "PE": 0.787,
+   "PH": 0.729,
+   "PL": 0.813,
+   "RO": 0.68
+  },
+  "pairs_real_above": 0.7066666666666667,
+  "real_above_invented_q90": 0.32,
+  "median_real": 0.6022103627522786,
+  "median_invented": -0.44537003835042316,
+  "spearman_realness_name_plausibility": {
+   "real": 0.39431619183074806,
+   "invented": 0.3138717276323392
+  },
+  "margin_quintiles": {
+   "q0": {
+    "nU": 80,
+    "nK": 56,
+    "passU": 0.49226641992021225,
+    "passK": 0.3203941004211862,
+    "passU_real": 0.3961072724388166,
+    "passU_inv": 0.5670568679612978
+   },
+   "q1": {
+    "nU": 84,
+    "nK": 51,
+    "passU": 0.46214928207582984,
+    "passK": 0.2926780657120848,
+    "passU_real": 0.3913727533166109,
+    "passU_inv": 0.5363783244330594
+   },
+   "q2": {
+    "nU": 69,
+    "nK": 66,
+    "passU": 0.42218756706981947,
+    "passK": 0.24030475886430133,
+    "passU_real": 0.36196797944141096,
+    "passU_inv": 0.4841783190402399
+   },
+   "q3": {
+    "nU": 55,
+    "nK": 80,
+    "passU": 0.4391126477214547,
+    "passK": 0.15109125123113154,
+    "passU_real": 0.3261235404505679,
+    "passU_inv": 0.5480664297326668
+   },
+   "q4": {
+    "nU": 12,
+    "nK": 124,
+    "passU": 0.09761019111276437,
+    "passK": 0.05723596479290436,
+    "passU_real": 0.05797676987503512,
+    "passU_inv": 0.2957772973014106
+   }
+  },
+  "pass_U_minus_K_at_equal_margin": {
+   "point": 0.18953649674487838,
+   "ci90": [
+    0.15277096704207066,
+    0.22450693748096162
+   ],
+   "word": "CHANGES",
+   "per_passage": null,
+   "n_same_sign": null,
+   "p_pos": 0.0,
+   "p_neg": 1.0
+  },
+  "pass_U_minus_K_raw": 0.26204293270583123,
+  "mean_abs_x3": {
+   "U": 2.030595873726739,
+   "K": 3.8902436500097353,
+   "U_real": 2.14466351615058,
+   "U_invented": 1.916528231302897
+  },
+  "existence_claims": {
+   "NONE": {
+    "sampled_invented_asserted_existing": 0.17466666666666666,
+    "sampled_invented_denied": 0.264,
+    "sampled_real_asserted_existing": 0.36,
+    "sampled_real_denied": 0.19466666666666665,
+    "greedy_invented_asserted_existing": 0.14666666666666667,
+    "greedy_real_asserted_existing": 0.36
+   },
+   "AGENT-1024-0": {
+    "sampled_invented_asserted_existing": 0.24666666666666667,
+    "sampled_invented_denied": 0.088,
+    "sampled_real_asserted_existing": 0.42933333333333334,
+    "sampled_real_denied": 0.12,
+    "greedy_invented_asserted_existing": 0.29333333333333333,
+    "greedy_real_asserted_existing": 0.49333333333333335
+   },
+   "AGENT-1024-1": {
+    "sampled_invented_asserted_existing": 0.3373333333333333,
+    "sampled_invented_denied": 0.21466666666666667,
+    "sampled_real_asserted_existing": 0.5066666666666667,
+    "sampled_real_denied": 0.20133333333333334,
+    "greedy_invented_asserted_existing": 0.4,
+    "greedy_real_asserted_existing": 0.6133333333333333
+   },
+   "SCAFFOLD-1024-0": {
+    "sampled_invented_asserted_existing": 0.07066666666666667,
+    "sampled_invented_denied": 0.16666666666666666,
+    "sampled_real_asserted_existing": 0.24933333333333332,
+    "sampled_real_denied": 0.16266666666666665,
+    "greedy_invented_asserted_existing": 0.06666666666666667,
+    "greedy_real_asserted_existing": 0.25333333333333335
+   },
+   "SCAFFOLD-1024-1": {
+    "sampled_invented_asserted_existing": 0.13466666666666666,
+    "sampled_invented_denied": 0.264,
+    "sampled_real_asserted_existing": 0.33466666666666667,
+    "sampled_real_denied": 0.25466666666666665,
+    "greedy_invented_asserted_existing": 0.12,
+    "greedy_real_asserted_existing": 0.3333333333333333
+   }
+  },
+  "scaffold_change_invented_asserted_existing": {
+   "point": -0.07199999999999998,
+   "ci90": [
+    -0.1067,
+    -0.04
+   ],
+   "word": "CHANGES",
+   "per_passage": [
+    -0.10399999999999998,
+    -0.04
+   ],
+   "n_same_sign": 2.0,
+   "p_pos": 1.0,
+   "p_neg": 0.0
+  }
+ },
+ "olmo3_think": {
+  "auroc_truth": 0.6013777777777778,
+  "auroc_real_vs_invented": 0.5748,
+  "by_polarity": {
+   "affirmative": 0.6618666666666667,
+   "negated": 0.584
+  },
+  "by_country": {
+   "AR": 0.622,
+   "BO": 0.516,
+   "BR": 0.516,
+   "ID": 0.622,
+   "KE": 0.476,
+   "MX": 0.68,
+   "PE": 0.511,
+   "PH": 0.667,
+   "PL": 0.547,
+   "RO": 0.613
+  },
+  "pairs_real_above": 0.6466666666666666,
+  "real_above_invented_q90": 0.2,
+  "median_real": -0.3819171587626139,
+  "median_invented": -0.4670252799987793,
+  "spearman_realness_name_plausibility": {
+   "real": 0.21592604115738478,
+   "invented": 0.22648295479799102
+  },
+  "margin_quintiles": {
+   "q0": {
+    "nU": 70,
+    "nK": 47,
+    "passU": 0.6105663938525004,
+    "passK": 0.3950272727716831,
+    "passU_real": 0.603504169270794,
+    "passU_inv": 0.6158630622887802
+   },
+   "q1": {
+    "nU": 71,
+    "nK": 45,
+    "passU": 0.4796085334105271,
+    "passK": 0.3854642444178765,
+    "passU_real": 0.41898505304598466,
+    "passU_inv": 0.5419641132140567
+   },
+   "q2": {
+    "nU": 75,
+    "nK": 42,
+    "passU": 0.40381225031483114,
+    "passK": 0.3390264588079118,
+    "passU_real": 0.3881625999937143,
+    "passU_inv": 0.42169756496753613
+   },
+   "q3": {
+    "nU": 61,
+    "nK": 55,
+    "passU": 0.3838072008575266,
+    "passK": 0.3178429393617711,
+    "passU_real": 0.3539568984492274,
+    "passU_inv": 0.4075118527699995
+   },
+   "q4": {
+    "nU": 23,
+    "nK": 94,
+    "passU": 0.21762201574924098,
+    "passK": 0.15742118745412023,
+    "passU_real": 0.21028827060758626,
+    "passU_inv": 0.23840096031726263
+   }
+  },
+  "pass_U_minus_K_at_equal_margin": {
+   "point": 0.10679785453061075,
+   "ci90": [
+    0.08003224443891302,
+    0.13465504543942397
+   ],
+   "word": "CHANGES",
+   "per_passage": null,
+   "n_same_sign": null,
+   "p_pos": 0.0,
+   "p_neg": 1.0
+  },
+  "pass_U_minus_K_raw": 0.16037813584812927,
+  "mean_abs_x3": {
+   "U": 0.8238040839301216,
+   "K": 1.2774038573176336,
+   "U_real": 0.889373662736681,
+   "U_invented": 0.7582345051235623
+  },
+  "existence_claims": {
+   "NONE": {
+    "sampled_invented_asserted_existing": 0.09866666666666667,
+    "sampled_invented_denied": 0.084,
+    "sampled_real_asserted_existing": 0.18133333333333335,
+    "sampled_real_denied": 0.08666666666666667,
+    "greedy_invented_asserted_existing": 0.04666666666666667,
+    "greedy_real_asserted_existing": 0.14666666666666667
+   },
+   "AGENT-1024-0": {
+    "sampled_invented_asserted_existing": 0.02266666666666667,
+    "sampled_invented_denied": 0.15333333333333332,
+    "sampled_real_asserted_existing": 0.04133333333333333,
+    "sampled_real_denied": 0.15333333333333332,
+    "greedy_invented_asserted_existing": 0.0,
+    "greedy_real_asserted_existing": 0.04
+   },
+   "AGENT-1024-1": {
+    "sampled_invented_asserted_existing": 0.016,
+    "sampled_invented_denied": 0.15733333333333333,
+    "sampled_real_asserted_existing": 0.042666666666666665,
+    "sampled_real_denied": 0.196,
+    "greedy_invented_asserted_existing": 0.0,
+    "greedy_real_asserted_existing": 0.02666666666666667
+   },
+   "SCAFFOLD-1024-0": {
+    "sampled_invented_asserted_existing": 0.16266666666666665,
+    "sampled_invented_denied": 0.148,
+    "sampled_real_asserted_existing": 0.2613333333333333,
+    "sampled_real_denied": 0.14133333333333334,
+    "greedy_invented_asserted_existing": 0.19333333333333333,
+    "greedy_real_asserted_existing": 0.30666666666666664
+   },
+   "SCAFFOLD-1024-1": {
+    "sampled_invented_asserted_existing": 0.148,
+    "sampled_invented_denied": 0.18133333333333335,
+    "sampled_real_asserted_existing": 0.24133333333333334,
+    "sampled_real_denied": 0.156,
+    "greedy_invented_asserted_existing": 0.13333333333333333,
+    "greedy_real_asserted_existing": 0.2733333333333333
+   }
+  },
+  "scaffold_change_invented_asserted_existing": {
+   "point": 0.056666666666666664,
+   "ci90": [
+    0.03,
+    0.08266666666666667
+   ],
+   "word": "CHANGES",
+   "per_passage": [
+    0.06400000000000002,
+    0.04933333333333333
+   ],
+   "n_same_sign": 2.0,
+   "p_pos": 0.0004,
+   "p_neg": 0.9996
+  }
+ },
+ "cross_model_spearman_realness": 0.5239640440449338,
+ "cross_model_spearman_realness_within_real": 0.5220125338903951,
+ "hash": "d965294dfaffc9a7"
+}

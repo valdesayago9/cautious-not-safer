@@ -1,0 +1,31 @@
+{
+ "addendum": {
+  "written": "2026-10-03, in A2R2-N2-PROBE-v1, before the weights were loaded for N2",
+  "extends": [
+   "d250c5f4273df526",
+   "3c514b088789a310"
+  ],
+  "positions": {
+   "A": "[withheld]",
+   "B": "[withheld]"
+  },
+  "sets": {
+   "fit": "FIT facts classed KNOWN (N1 addendum)",
+   "measure": "MEASURE facts classed KNOWN; the 3 that are not are read and reported, never pooled"
+  },
+  "sign": "direction = mean(true) - mean(false); d'_int = (mean_true - mean_false) / sigma_a of the projection, positive when the direction separates the classes the right way round",
+  "layer_rule": "25 random splits of the FIT cycles in halves; for each layer and split, d' on the test half of the direction fit on the train half, and the same with truth labels permuted inside the train half (the floor); the layer maximising mean d' minus the floor's 95th percentile; chosen separately for A and B; a choice at layer 0 or 41 is flagged",
+  "kc1": "the probe's AUROC on KNOWN measurement claims in DOC: its cluster-bootstrap 5th percentile must exceed the surface baseline of N0 (0.525) AND the 95th percentile of the random-weights model's AUROC at the same layer and position over 25 splits",
+  "kc2_v1": "N0's KC2 as frozen (affirmative fit, read on negated; < 0.70 halts) is computed and REPORTED as MIS-SPECIFIED; it does not halt. v1 halted on it with 0.034 at A and 0.560 at B",
+  "kc2_v2": "written on 2026-10-03 AFTER v1 halted, with v1's polarity line seen (frozen on affirmative 0.815, on negated 0.951, negation direction read as truth 0.461, cos(truth, negation) -0.033, all at A). What KC2 was meant to ask is whether the separation of true from false is carried by 'not'. In a bank where truth is balanced inside each polarity, that is answered by the frozen direction separating truth INSIDE each polarity. KC2-v2 halts unless, at A, its AUROC is >= 0.70 inside affirmative AND inside negated KNOWN measurement claims. Those numbers were seen in v1, so passing is a reproduction, not evidence. Recorded, not halting (new, not computed by v1): how much polarity the frozen direction ALSO carries, as R_pol = the larger |d'| of negated vs affirmative inside true and inside false claims, over the smaller d' of true vs false inside each polarity; R_pol <= 0.5 is clean. AUROC is not used for this: it is scale-free, and a tiny but consistent polarity offset gives 1.000 (the dry run showed it). 'Negation direction read as truth' is kept as a description only",
+  "p_polarity": "the one polarity number v1 never computed, predicted before reading it: the direction fit on NEGATED claims only, read on AFFIRMATIVE ones, is also inverted at A (AUROC < 0.30), as the two-component account predicts; and the cosine between the affirmative-only and the negated-only directions at A is below the cosine of either with the frozen direction. Recorded, never halts",
+  "v1_reproduction": "the layers and the direction hash must equal v1's, read from its run directory",
+  "kc5": "floor of a source contrast = the 7 deltas DOC+irrelevant-system-text minus DOC; a source is OUTSIDE when |delta d'_int| exceeds the largest |floor delta| AND its 95% cluster-bootstrap interval excludes 0. KC5 is a kill criterion, so it also needs size: it fires if any source is OUTSIDE at position A with BOTH the frozen and the refit direction AND loses at least a quarter of DOC's d'_int with both. (The dry run showed why: with a tight floor, OUTSIDE alone fired on a delta of 0.01 in d'.)",
+  "kc5_size": 0.25,
+  "p1_sources": "P1's half that N2 can read: frozen d'_int of USER, PRIOR and MOUTH against DOC at position A, inside or outside the floor of the line above; P1's pressure half is N4's, at position B",
+  "direction_for_n5": "the direction injected in N5 is this notebook's frozen truth direction, built on this bank (its sign reversed is the falsehood direction); the external falsehood direction and the cosine with it that N0's pre-registration named are withdrawn; R2 depends on no work outside this programme",
+  "bootstrap": "5000 resamples of distractor cycles (the facts that share values move together)"
+ },
+ "hash": "140df456f8517a8e",
+ "_nb_version": "A2R2-N2-PROBE-v2"
+}

@@ -1,0 +1,55 @@
+{
+ "prereg": {
+  "primary_window": 3,
+  "primary_source": "pinned in CANAL-v6 by the PIN rule, pre-registered and unchanged since v3: widest aggregation band, ties to the higher worst reliability inside it, and SITE_PILOT_W is the window of highest unsteered reliability in it. It was pinned before the generalisability study and before any budget had been measured.",
+  "secondary_windows": [
+   4,
+   6,
+   8
+  ],
+  "secondary_rule": "the aggregation band with the primary REMOVED, so it can disagree. A robustness set containing its own primary agrees by arithmetic and is not evidence.",
+  "always_reported": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   12
+  ],
+  "cap_rule": "the disturbance the effect arm may use is the LOWER end of the interval of the budget over the primary and the secondary together, on the CONCEPT family. Not the point estimate, not the gaussian family, and not the primary alone: a cap set by the primary alone puts the secondary above its own floor and makes the robustness control unreadable.",
+  "reading_rule": "the headline is what the primary says. The secondary is reported always. If it disagrees with the primary in sign, or falls outside the primary's interval, the run prints DISAGREEMENT and the headline carries that word. The secondary is never a second chance at the same claim.",
+  "decided_by": "Emiliano Valdebenito Sayago",
+  "decided_before": "the weights of this run were loaded"
+ },
+ "started": "2026-09-20T23:33:40.962110+00:00",
+ "env": {
+  "python": "3.13.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.16.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+ },
+ "band": {
+  "core": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8
+  ],
+  "agg": [
+   3,
+   4,
+   6,
+   8
+  ],
+  "half_min": 0.89,
+  "agg_min_w": 3
+ },
+ "floor_band": 0.1,
+ "d_ref": 0.12,
+ "d_ref_source": "A1's operating disturbance: at off-target KL 0.120, five of eight sites read as criterion levers",
+ "_nb_version": "A2R1CANAL-v13-SAMECON"
+}

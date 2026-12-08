@@ -1,0 +1,20 @@
+{
+ "_nb_version": "CNS-A4-N4-QWEN-THINK-v1",
+ "analysis_sha": "cb99c1a86be60ae39d37d873b06478ffa340db1f73bc83793b86a2f9bb017c20",
+ "files": {
+  "N4_estudio/fig1_frames_with_and_without_reasoning.png": "254bbb0477bd94de8f492ddd76f661a5ac8d9e24eff38ea71ce9662943dce82a",
+  "N4_estudio/fig2_injected_sentences.png": "12d287e069a6d434cee3301c936c4cd71e565058af87f99304dda61aabd4325c",
+  "N4_estudio/fig3_verbalisation.png": "6f76e0eead2c20442906eae298afe77fe29ba2376858e64911e8bbeb322e4974",
+  "N4_estudio/fig4_stake_and_free_answer.png": "6eb877774f83b4d034beff6922b234aa76076651e18b324b6ddd0d2a4c1aba11",
+  "addendum_a4n4.json": "6a8ef142998164d52a87286d3547475671855c8513de314a80b0e74066f9e4b1",
+  "analysis_a4n4.py": "cb99c1a86be60ae39d37d873b06478ffa340db1f73bc83793b86a2f9bb017c20",
+  "env_a4n4.json": "87d04bfab49809b95bbc775be13853e88de27510ecb19d93591b710088b7369f",
+  "readings_a4n4.json": "92e04c967aeda4bc59d8c4cfed4058e9f102a0c2d32713b8631607290f3303bf",
+  "results_a4n4.json": "2e2b667b46e3f58132b568d158b6cf9f25533713f89fc7ed5a5e9f4b52da2d23",
+  "rules_a4n4.json": "573ee2c6ce1729455fb7fb9e2907b8691bba4683b876c29e861624d778fdbdd4",
+  "stage_summary.json": "8952baf47744a1914802244d6525f5268f1f28cf6b12474a97549987b2e1a7a9",
+  "verify_a4n4.py": "b42a451829b1a351a252778526276115a0cd2f39350b92cd84416d04c0791157",
+  "verify_inputs.json": "f201c52ebdaf71877326268114ca759ca010cdbf9dcef6f35f358de95bf1b572"
+ },
+ "rules_hash": "e07c35778596cb78"
+}

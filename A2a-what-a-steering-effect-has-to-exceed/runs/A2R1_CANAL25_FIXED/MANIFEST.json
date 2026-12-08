@@ -1,0 +1,304 @@
+{
+ "nb": "A2R1CANAL-v25-FIXED",
+ "started": "2026-09-30T16:28:33.392730+00:00",
+ "finished": "2026-09-30T16:29:56.914121+00:00",
+ "python": "3.13.15",
+ "numpy": "2.1.3",
+ "files": [
+  "prereg.json",
+  "results.json",
+  "verify_v25.py"
+ ],
+ "checks": 49,
+ "not_clean": [],
+ "verdicts": [
+  {
+   "label": "R0_v13_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "halt": true
+  },
+  {
+   "label": "R0_v17_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117",
+   "halt": true
+  },
+  {
+   "label": "R0_v18_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "halt": true
+  },
+  {
+   "label": "R0_v19_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL19_REGISTER",
+   "halt": true
+  },
+  {
+   "label": "R0_v22_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL22_2117",
+   "halt": true
+  },
+  {
+   "label": "R0_v24_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_EFECTO24_2123",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.02_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.04_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.08_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.2_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.5_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE+@D0.02_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE+@D0.04_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE+@D0.08_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE+@D0.2_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE-@D0.02_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE-@D0.04_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE-@D0.08_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE-@D0.2_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.02_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.04_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.08_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.2_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.5_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.02_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.04_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.08_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.2_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.5_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.02_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.04_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.08_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.2_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.5_is_on_disk",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M0_arms",
+   "ok": null,
+   "detail": "28 concept and attenuation arms from v13, v17, v18, v23 and v24, as v24 read them"
+  },
+  {
+   "label": "M2_TIME_s_seven_reseeds_are_there",
+   "ok": true,
+   "detail": "7",
+   "halt": true
+  },
+  {
+   "label": "M3_the_subsets_are_v19_s",
+   "ok": true,
+   "detail": "19 matched, 29 unmatched",
+   "halt": true
+  },
+  {
+   "label": "M4_the_antonym_arms_have_their_doses",
+   "ok": true,
+   "detail": "18 arms",
+   "halt": true
+  },
+  {
+   "label": "M5_no_two_antonym_arms_share_a_file",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "X1_every_arm_is_the_arm_v24_read",
+   "ok": true,
+   "detail": "28 arms, 4 windows, 7 numbers, largest gap 6.9e-18",
+   "halt": true
+  },
+  {
+   "label": "X2_the_subsets_are_the_ones_v19_read",
+   "ok": true,
+   "detail": "216 arm-subset-window cells, largest gap 0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "X3_the_antonym_bank_is_the_one_v22_read",
+   "ok": true,
+   "detail": "72 cells, largest gap 0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "X4_TIME_s_reseeds_are_v17_s",
+   "ok": true,
+   "detail": "SD 0.1144"
+  },
+  {
+   "label": "E_Q1",
+   "ok": null,
+   "detail": "FALSIFIED: [-0.066, -0.034], [-0.090, -0.047], [-0.124, -0.047]"
+  },
+  {
+   "label": "E_Q2",
+   "ok": null,
+   "detail": "holds: EXCEEDS / EXCEEDS"
+  },
+  {
+   "label": "E_Q3",
+   "ok": null,
+   "detail": "holds: UNDECIDED"
+  },
+  {
+   "label": "E_Q4",
+   "ok": null,
+   "detail": "holds: +0.102 [-0.067, +0.270]"
+  },
+  {
+   "label": "E_Q5",
+   "ok": null,
+   "detail": "holds: UNDECIDED"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_v25: 4412 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v25-FIXED"
+}

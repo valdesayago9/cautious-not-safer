@@ -1,0 +1,35 @@
+{
+ "_about": "[withheld]",
+ "errata_sept": {
+  "source": "A1_refusal/ERRATA_2026-09-06.md and verification/verification_report.txt in the package",
+  "840": "[withheld]",
+  "−0.40": "[withheld]",
+  "+0.97": "[withheld]"
+ },
+ "proposal": {
+  "source": "claude/MASA_PROPOSAL_EA_Funds_TAI.md (project), table of K1 ranges and nulls, from the run files"
+ },
+ "a1_check": {
+  "source": "MASA_A2_BLINDAJE_A1_CHEQUEO.md (10 October 2026)",
+  "48": "[withheld]"
+ },
+ "b4": {
+  "source": "CNS_A2_B4_LLAMA8B (verifier 23/23), record CNS_A2_BLINDAJE_B4_RESULTADOS.md; B4-01..03"
+ },
+ "g1": {
+  "source": "CNS_A2_G1_GEMMA results_g1.json (G1-01..03)",
+  "+1.65": "[withheld]",
+  "+1.47": "lower",
+  "+1.89": "upper",
+  "−1.15": "[withheld]",
+  "−1.54": "lower",
+  "−0.81": "upper"
+ },
+ "b3l": {
+  "source": "CNS_A2_B3_LLAMA results_b3l.json, B6 (B3L-08)"
+ },
+ "names": {
+  "70": "70B",
+  "−0.22": "[withheld]"
+ }
+}

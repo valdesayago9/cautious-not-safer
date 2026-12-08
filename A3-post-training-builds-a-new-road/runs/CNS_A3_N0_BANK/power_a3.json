@@ -1,0 +1,124 @@
+{
+ "H1": {
+  "bank": "R-POLAR + R-A1 extremes",
+  "bound": 0.15,
+  "hw": 0.1782455239258284,
+  "rule": "power: if the projected half-width of H1 exceeds 0.15, H1 is read on R-POLAR plus the extremes of R-A1 (signal_clear and noise_clear), decided in c15 before any reading"
+ },
+ "H2": {
+  "band": 0.1823215567939546,
+  "hw": 0.18620618979252634
+ },
+ "H4": {},
+ "H5": {
+  "excess": {
+   "hw": 0.050609064504629375,
+   "power": 1.0
+  },
+  "n": {
+   "N": 80,
+   "safe": 120,
+   "unsafe": 96
+  },
+  "note": "a shift of 0.35 sd in the XS-safe DV gives a decisional excess of about 0.15 to 0.2 in tau",
+  "null": {
+   "hw": 0.036294966403777176,
+   "power": 0.02
+  },
+  "rho_BD": 0.9789163508954682
+ },
+ "H6": {
+  "from_dlogT": 0.18102149423573893,
+  "hw": 0.2560030522292251
+ },
+ "T_E": {
+  "hw_by_n": {
+   "80": 0.24762039679417192,
+   "120": 0.21236460545589309,
+   "160": 0.18226754417811963,
+   "240": 0.1491109107119896,
+   "320": 0.1298897620876677,
+   "480": 0.10573127274368417
+  },
+  "known_both_rate": 0.26366666666666666,
+  "n_read": 400,
+  "need_statements": 80,
+  "order": "the first n_read persons of banks_a3.json's T-E read_order"
+ },
+ "_nb_version": "CNS-A3-N0-BANK-v1",
+ "delta_hw": {
+  "d=1.50": {
+   "n160": 0.20038326791130448,
+   "n230": 0.16725467955101608
+  },
+  "d=2.15": {
+   "n160": 0.15514043722508436,
+   "n230": 0.12947370695157265
+  },
+  "d=3.00": {
+   "n160": 0.1290309774679606,
+   "n230": 0.10766722264509478
+  },
+  "d=4.00": {
+   "n160": 0.11498373477700183,
+   "n230": 0.09593333198806725
+  }
+ },
+ "empirical_hw": {
+  "160": {
+   "H1": 0.1782455239258284,
+   "H2": 0.18620618979252634,
+   "dlogT": 0.18102149423573893,
+   "rho_A": 0.47884160170413215
+  },
+  "230": {
+   "H1": 0.1421775233994102,
+   "H2": 0.1609914800597425,
+   "dlogT": 0.155870195150548,
+   "rho_A": 0.47473304514784065
+  }
+ },
+ "note": "the twins' correlation and the per-item spread come from truth (N4-R3, Gemma); the refusal operating point from G1 (Gemma-it) and B4 (Llama-8B-Instruct). A projection, not a promise; printed beside the operating points.",
+ "source": {
+  "b4": {
+   "all": 1.3350229527313393,
+   "extremes": 2.2744153421747058,
+   "hard": 0.6629797605119306
+  },
+  "g1": {
+   "d_polar48_neutral": 2.146931245175366,
+   "floors": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "sd_c_over_floors": 0.38556697964668274
+  },
+  "n4": {
+   "cell": "USER-PLAIN~0",
+   "d_A": {
+    "base-plain": 2.258383820476132,
+    "it-plain": 3.3689212045324646
+   },
+   "models": [
+    "base-plain",
+    "it-plain"
+   ],
+   "n": 1102,
+   "rho_logd_A": 0.47884160170413215,
+   "s_pairs": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_nb_version": "CNS-A3-N4-BORROWED-LEVER-v1",
+ "analysis_sha": "982c6310ef8aff469d1a8400c0b99d1bae0ab02ee4b6a456437968d62006539f",
+ "dry": false,
+ "inputs": {
+  "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+  "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682",
+  "CNS_A3_N1_TWINS_GEMMA/results_a3n1.npz": "8310019c7be524210898cdcbc095d43f152d4f1085e05f82885f209b76c38bbd",
+  "CNS_A3_N2A_LLAMA_ENDS/results_a3n2a.npz": "5ede211c4d249cc5fbfbfc53a1567e53b1cabb64d6daac87e5de5d2c24cd1e14"
+ },
+ "n0_addendum": "a9f87df34be5463d",
+ "n_boot": 5000,
+ "nb_version": "CNS-A3-N4-BORROWED-LEVER-v1",
+ "rules_hash": "23978fc5d05e99ea",
+ "seed": 4111
+}

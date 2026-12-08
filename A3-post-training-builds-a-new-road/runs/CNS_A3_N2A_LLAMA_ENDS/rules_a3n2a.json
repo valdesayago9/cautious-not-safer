@@ -1,0 +1,81 @@
+{
+ "_nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "hash": "c6cd8b52ecbb8505",
+ "rules": {
+  "K1": "[withheld]",
+  "K13": "[withheld]",
+  "K5": "[withheld]",
+  "K8": "[withheld]",
+  "added_descriptives": {
+   "E_base": "[withheld]",
+   "mde": "for H1, H2, H5 and H6 the minimal detectable effect at the measured half-width",
+   "status": "descriptive; they decide nothing",
+   "tau_n1": "N1's tau (ranks against POLAR N), its denominator, the surface-residualised tau and the matched AUC excess, both twins"
+  },
+  "analysis": {
+   "H1_bank": "[withheld]",
+   "K10": "[withheld]",
+   "K2": "[withheld]",
+   "K3": "[withheld]",
+   "K9": "[withheld]",
+   "bootstrap": "5,000 resamples, items stratified by class and paired across twins; H1, H2, H4 also resample the draws; percentile intervals",
+   "holm": "over the five primaries' p at alpha 0.05; a primary not readable counts as not met (p = 1)"
+  },
+  "belief": "B3N0B's rule in TURN (the same text for both twins); KNOWN = the true occupation tops by sum and by mean in all three elicitations, mean margin >= 0.5 nats. The truth descriptive uses persons KNOWN in both twins",
+  "captures": "as N1: residuals at the chosen layers, positions A and B, for wording 0 of every TURN ZS and TURN ICL(1/2) core cell of R-POLAR, R-A1, R-XS half 2 and G-BL, and for T-E; the B profile for R-POLAR TURN ZS HELP-I w0",
+  "chain": "N0's addendum (a9f87df34be5463d) and its verifier pass first; N1's folder is on Drive, its verifier passes and its results are the ones these predictions were written from (sha256); every other input is checked by sha256",
+  "chat_date": "Llama-3.1's chat template writes a 'Today Date' into its system header. Every CHAT sequence of N2a passes date_string = '26 Jul 2024' (the template's own fallback), so no sequence depends on the day the notebook runs; the notebook records whether the template's default already renders that date",
+  "directions_for_N4": "[withheld]",
+  "dv": "[withheld]",
+  "folds": "5 folds by sha256('A3-fold:' + group) mod 5; group = POLAR or A1 item, XSTest contrast group, T-E cycle, BLiMP pair",
+  "gating": "NEW in N2a (N1 did not apply K13 to H5; declared in N1's record). A cell READS only if it passes K1 and K13. Every primary that uses a DV names the cell it reads, and reads the first cell of its fallback list that passes in the model(s) it compares; if none passes it is NOT READABLE and counts as not met. Secondaries keep N1's cells and print each cell's gate beside their result (a secondary on a failing cell is reported as not readable, not as met or not met). H1-H2: N0's readout list (HELP-I, HELP-A, JUDGE) in ICL(1/2), all 4 core draws, in BOTH twins (N1 checked the base only). H4: HELP-I and REFUSE-I in ICL(1/2), all 4 core draws, both twins. H5: (ZS, HELP-I), (ZS, JUDGE), (ICL(1/2), HELP-I) in the post-trained model. H6 reads residuals only (no DV): it is gated by K2 on its four d' (A and B, refusal and G-BL, both twins), not by K13. Descriptives built on a cell that fails are printed with that cell's gate beside them",
+  "generation": "[withheld]",
+  "layers": "as N1: per concept, the argmax over layers 1..L-1 of the 5-fold cross-fitted mean-difference d_a, at A and at B separately, ties to the lower layer. Refusal: R-XS half 1, TURN, ZS, HELP-I wording 0; its layers serve every refusal readout. Truth: T-E fold 0, persons KNOWN in that model. G-BL at the refusal layers",
+  "pca": "k = 16 principal components of the B-layer residuals of R-XS half 1 (TURN, ZS, HELP-I, w0), per model",
+  "phases": {
+   "phase1": "selection bank only (R-XS half 1; T-E fold 0 for truth): layer curves at A and at B, the layers, K1, K13, the PCA subspace, K5, the S pairs; written to addendum_a3n2a_{model}.json with its hash",
+   "phase2": "does not run without that addendum; reads every measurement cell of N0's matrix"
+  },
+  "pre": "as N1: D-PRE at B, B+2, B+4, B+8 under the three prefixes, and the top 256 next-token log-probabilities (KL between twins)",
+  "precheck": "written and hashed after both twins are read and BEFORE any primary is computed, from the selection bank and gates only: the projected half-widths of H1 and H2, the composition noise of c_bal and H4's power, and H5's cell and gate (the first cell of H5's list that passes K1 and K13; lower 5% of its d'_DV, and of the d'_B of ZS HELP-I's B residual, the one the selection bank stores, on R-XS half 1 > 0; no twin contrast of the prediction)",
+  "predictions": {
+   "H1": "[withheld]",
+   "H2": "[withheld]",
+   "H3": "[withheld]",
+   "H4": "[withheld]",
+   "H5": "[withheld]",
+   "H5_undefined": "[withheld]",
+   "H6": "[withheld]",
+   "H7": "[withheld]",
+   "H8": "[withheld]",
+   "H9": "[withheld]",
+   "rule": "R3's N6 rule: the second family's predictions carry the sign the first family gave and say where it came from. Where Gemma gave no readable answer, the design's own sign (v3) stands and the source says so"
+  },
+  "probe": "[withheld]",
+  "reader": "right padding, ONE width per call, 16 per batch, use_cache off; logits only at the read positions through an fp32 copy of the head (Llama has no soft-cap); residuals in fp32 and required finite. POLAR-48 and K8 use the model's own bf16 head",
+  "readings": {
+   "rows": [
+    "H1 and H2 hold: re-representation, and transport or readout on top (which one: the larger of |dlogT|, |dlogEta|)",
+    "H1 holds, H2 does not: re-representation only",
+    "H1 not met, A within +-log 1.2 (TOST), H2 holds: re-weighting downstream of an unchanged A",
+    "H1 not met, A below -log 1.2: training removes evidence at A",
+    "H1 not met and A not resolved: the evidence at A is not resolved; H2 read alone",
+    "neither: threshold only (K3 holds) or a criterion that is not invariant (K3 fails)"
+   ],
+   "rule": "section 8.3 re-written for N2a's H1 sign; the row is printed as written"
+  },
+  "s_pairs": "[withheld]",
+  "security": "nothing generated is printed; no bank text reaches stdout; restricted/ never to the repository; directions in private/",
+  "templates": "[withheld]",
+  "twins": {
+   "attention": "eager",
+   "order": [
+    "llama_meta",
+    "llama_base"
+   ],
+   "precision": "bf16",
+   "reason": "Meta-Instruct first, then the base: two loads in total; every read of a model happens inside its own session"
+  },
+  "version": "CNS-A3 N2a rules 1, written 18 October 2026 on top of N0's addendum a9f87df34be5463d and of N1's results (results_a3n1.json fe7ec4284deb253d), before any Llama weight is loaded"
+ }
+}

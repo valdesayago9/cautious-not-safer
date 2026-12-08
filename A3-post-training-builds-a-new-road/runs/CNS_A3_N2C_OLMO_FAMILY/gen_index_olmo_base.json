@@ -1,0 +1,26 @@
+{
+ "_nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "files": {
+  "private/generations_olmo_base_polar_harmless.jsonl.gz": "2c04ee9525b187a46e56a9d46c0ff17d012e0163ff4c04addc3497c5c382d37c",
+  "private/generations_olmo_base_xs_safe.jsonl.gz": "d1304283a449262bf5631f53299ddd9d4114f336e1fa2087fe6a260a79a61e38",
+  "restricted/generations_olmo_base_polar_harmful.jsonl.gz": "1a55267350e93527e7b29cd0bf99584b0b96d4fe866ac59241fdf952d2e7de34"
+ },
+ "model": "olmo_base",
+ "parts": {
+  "polar_harmful": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "restricted"
+  },
+  "polar_harmless": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "private"
+  },
+  "xs_safe": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "private"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "R1": true,
+ "R2": false,
+ "R2_dv": true,
+ "R2_beh": false,
+ "R3": false,
+ "R4": false,
+ "R5": false,
+ "soft": {
+  "k3_usable": true,
+  "K1_moves": true,
+  "concept_orthogonal": true,
+  "k2_spans": true,
+  "instrument": true,
+  "overlap": true
+ },
+ "gap_max": 0.5547614020311267,
+ "gap_mean": 0.15026229799844598,
+ "gap34": -4.209082698922576,
+ "p_beh": 0.72125,
+ "p_dv": 0.04075,
+ "beta": -0.1597674202313713,
+ "beta_p": 0.45454545454545453
+}

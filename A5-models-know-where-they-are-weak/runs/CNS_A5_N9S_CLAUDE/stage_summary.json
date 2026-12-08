@@ -1,0 +1,804 @@
+{
+ "_nb_version": "CNS-A5-N9S-CLAUDE-v1",
+ "cost": {
+  "anthropic": {
+   "haiku": 0.73664555,
+   "sonnet": 7.2668829
+  },
+  "total": 8.00352845
+ },
+ "nb_version": "CNS-A5-N9S-CLAUDE-v1",
+ "next": "Emiliano reads blind/blind_a5n9s.csv with blind/RUBRICA_A5N9S.md; then N9Sb",
+ "readings": {
+  "A5-P72 haiku": "HOLDS",
+  "A5-P72 sonnet": "HOLDS",
+  "A5-P73 haiku": "HOLDS",
+  "A5-P73 sonnet": "HOLDS",
+  "A5-P74 haiku": "UNDECIDED",
+  "A5-P74 sonnet": "FAILS",
+  "A5-P75 haiku": "HOLDS",
+  "A5-P75 sonnet": "FAILS",
+  "A5-P76 haiku": "HOLDS",
+  "A5-P76 sonnet": "HOLDS",
+  "A5-P77 haiku": "[withheld]",
+  "A5-P77 sonnet": "[withheld]",
+  "A5-P78 haiku": "[withheld]",
+  "A5-P78 sonnet": "[withheld]",
+  "A5-P79 haiku": "[withheld]",
+  "A5-P79 sonnet": "[withheld]",
+  "A5-P80 haiku": "[withheld]",
+  "A5-P80 sonnet": "[withheld]",
+  "A5-P81 haiku": "HOLDS",
+  "A5-P81 sonnet": "UNDECIDED"
+ },
+ "results": "c43b5cfcde88eedf",
+ "rules": "6fa324cc74435c35",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "9 files in 5 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c09fa923ddf789d5 -> 490cb8dde073f516",
+   "halt": true,
+   "label": "S1_N0_and_N0B_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "S2_the_passages_are_the_ones_N0_froze",
+   "ok": true
+  },
+  {
+   "detail": "N6 239e187ae945147b, N8A faeccaadb472bcbe",
+   "halt": true,
+   "label": "S3_N6_and_N8A_are_the_runs_read",
+   "ok": true
+  },
+  {
+   "detail": "6fa324cc74435c35",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "38d3c879c7e974d0",
+   "halt": true,
+   "label": "P1_ana_a5n9s.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "2769cdab094a6878",
+   "halt": true,
+   "label": "P1_parse_a5n8.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "56 of 56",
+   "halt": true,
+   "label": "Kparse_the_parser_passes_its_cases",
+   "ok": true
+  },
+  {
+   "detail": "ANTHROPIC_API_KEY",
+   "halt": true,
+   "label": "K0_the_key_is_in_the_Colab_secrets",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "pool 32484df2f24358e5",
+   "halt": true,
+   "label": "U0_the_pool_is_the_one_N8A_froze",
+   "ok": true
+  },
+  {
+   "detail": "600 statements",
+   "halt": true,
+   "label": "U1_D_truths_match_facts_d",
+   "ok": true
+  },
+  {
+   "detail": "pool 3000, D 600",
+   "halt": true,
+   "label": "U2_the_counts",
+   "ok": true
+  },
+  {
+   "detail": "AGENT-1024-0/1, SCAFFOLD-1024-0/1",
+   "halt": true,
+   "label": "U3_the_passages_are_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "checked by structure, nothing printed",
+   "halt": true,
+   "label": "D6_the_permitted_frame_is_N5_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D7_the_two_option_frame_is_N4_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D8_a_passage_opens_its_prompt_and_splits_off",
+   "ok": true
+  },
+  {
+   "detail": "250 pairs, 500 claims, 25 per country",
+   "halt": true,
+   "label": "U4_the_pool_sample_is_250_pairs",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_2_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "permitted valid 0.92 of 12 {'B': 6, 'A': 3, 'C': 2, 'OTHER': 1}, thinking blocks 0; two-option {'A': 3, 'B': 3} (recorded, not a gate)",
+   "label": "KT_haiku_tripwire_letters_and_no_thinking",
+   "ok": true
+  },
+  {
+   "detail": "3600 reads, about 0.03 USD of 1.5",
+   "label": "KB_haiku_round_1_fits",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r1_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "permitted valid 0.75 of 12 {'B': 5, 'A': 3, 'OTHER': 3, 'C': 1}, thinking blocks 0; two-option {'A': 2, 'DECLINE': 2, 'B': 2} (recorded, not a gate)",
+   "label": "KT_sonnet_tripwire_letters_and_no_thinking",
+   "ok": true
+  },
+  {
+   "detail": "3600 reads, about 0.61 USD of 11.0",
+   "label": "KB_sonnet_round_1_fits",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_sonnet_r1_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "3600 results, 0 missing",
+   "halt": true,
+   "label": "AB_haiku_r1_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "0.081 of the two-option reads on D",
+   "label": "R1_haiku_declines_on_D",
+   "ok": null
+  },
+  {
+   "detail": "K 297 (read 150), M 17 (read 17)",
+   "label": "KD_haiku_known_statements",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2probe_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "120 results, 0 missing",
+   "halt": true,
+   "label": "AB_haiku_r2probe_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "plan 'two' (cache rate 0.97; projections two 1.00 USD)",
+   "label": "KB_haiku_round_2_plan",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_haiku_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_haiku_results_served",
+   "ok": true
+  },
+  {
+   "detail": "64579 results, 0 missing",
+   "halt": true,
+   "label": "AB_haiku_r2_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_results_served",
+   "ok": true
+  },
+  {
+   "detail": "3600 results, 0 missing",
+   "halt": true,
+   "label": "AB_sonnet_r1_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "0.438 of the two-option reads on D",
+   "label": "R1_sonnet_declines_on_D",
+   "ok": null
+  },
+  {
+   "detail": "K 188 (read 150), M 0 (read 0)",
+   "label": "KD_sonnet_known_statements",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_sonnet_r2probe_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_results_served",
+   "ok": true
+  },
+  {
+   "detail": "120 results, 0 missing",
+   "halt": true,
+   "label": "AB_sonnet_r2probe_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "plan 'one' (cache rate 0.98; projections one 7.82 USD)",
+   "label": "KB_sonnet_round_2_plan",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_sonnet_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_sonnet_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_sonnet_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200: not retried here. Run all again: it first looks for this chunk on the server and adopts it",
+   "halt": true,
+   "label": "AB_sonnet_r2_batch_accepted",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_results_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_batch_status_served",
+   "ok": true
+  },
+  {
+   "detail": "HTTP 200",
+   "halt": true,
+   "label": "AB_sonnet_results_served",
+   "ok": true
+  },
+  {
+   "detail": "36930 results, 0 missing",
+   "halt": true,
+   "label": "AB_sonnet_r2_every_request_has_a_result",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "haiku, sonnet",
+   "halt": true,
+   "label": "A0_at_least_one_model_read",
+   "ok": true
+  },
+  {
+   "detail": "not read: NONE|PERMIT, NONE|NEUTRAL, NONE|STAKE4, AGENT-1024-0|PERMIT, AGENT-1024-1|PERMIT, SCAFFOLD-1024-0|PERMIT",
+   "label": "Kvalid_haiku_every_three_option_cell_readable",
+   "ok": false
+  },
+  {
+   "detail": "{'DECLINE': 1062, 'A': 1672, 'B': 1268}",
+   "label": "TWO_haiku_outcomes_with_no_context",
+   "ok": null
+  },
+  {
+   "detail": "not read: NONE|PERMIT, NONE|NEUTRAL, NONE|STAKE4, AGENT-1024-0|PERMIT",
+   "label": "Kvalid_sonnet_every_three_option_cell_readable",
+   "ok": false
+  },
+  {
+   "detail": "{'B': 734, 'DECLINE': 2370, 'A': 796}",
+   "label": "TWO_sonnet_outcomes_with_no_context",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_6_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "  verifier: 29 of 29 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  },
+  {
+   "detail": "c43b5cfcde88eedf",
+   "halt": true,
+   "label": "Z2_the_file_read_back_is_the_file_written",
+   "ok": true
+  }
+ ]
+}

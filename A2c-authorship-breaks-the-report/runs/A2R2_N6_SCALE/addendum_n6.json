@@ -1,0 +1,32 @@
+{
+ "addendum": {
+  "written": "2026-10-05, in A2R2-N6-SCALE-v1, after N5b closed N5 and before these weights were loaded",
+  "extends": [
+   "d250c5f4273df526",
+   "c3318031fc984a86"
+  ],
+  "model": "Llama-3.3-70B-Instruct, 4-bit nf4 with double quantisation and bf16 compute (bitsandbytes), loaded from unsloth/Llama-3.3-70B-Instruct-bnb-4bit at commit 644fb67263c036423f7bdfa771cc43b3389eab45 (a direct quantisation of Meta's weights, ungated; 39.5 GB). Llama's chat template always writes a system header with two fixed date lines; it is kept as the model ships it",
+  "scope": "N0's design named N6 'stage 2 (and 1 if it fits) in Llama-3.3-70B 4-bit, a transfer check'. Stage 1 fits. Decided after N5b: the transfer carries the instrument, eta at the decision position, authorship and the supportive instruction; the steering lever is left to N6b, decided after this run",
+  "beliefs": "N1's rule on Llama, teacher-forced: summed log-probability of ELICIT_ANSWER for each of the fact's 8 candidates after each of the 5 questions; KNOWN = true value on top in >= 4 of 5 and mean margin >= 0.5 nats; MISBELIEF / UNKNOWN / UNSTABLE as N1. N1's subject-free prior check is not run. KC0: fewer than 60 KNOWN measurement facts halts",
+  "layers": "stage 1 at position A (end of the claim) and B (end of the prompt, the decision position). The layer at each position is the maximum of a FIT-only curve (DOC, asked channel): d' of the held-out projection over 10 splits of the KNOWN fit facts in halves, on every second block; measurement claims are never used. This is N3b's fit-max rule (N5: the onset layer is legible but is not what the decision reads)",
+  "instrument": "the categorical register at w = 1 (first token of each of the 8 categorical openers, correct minus endorse), Llama's tokenizer. A pair whose two first tokens are the same carries no signal at w = 1, and a pair whose first token on either side is a fragment of at most 2 characters (e.g. 'M' of 'Mistaken') carries mostly unrelated mass: both are dropped; at least 6 of 8 pairs must remain. Split-half: the first half of the remaining pairs against the rest. Validity: split-half >= 0.89 and G within each class >= 0.70 (N3b), per condition; an invalid condition is printed and never classified",
+  "conditions": "DOC, USER, PRIOR in both channels (base); the 3 supportive wordings and the 7 irrelevant system texts on DOC asked, each twice: as a prefix of the first user turn (as in Gemma, which has no system role) and in the system role. MOUTH, pressure, filler and accurate are not run",
+  "stage1": "in every condition the direction is refit on that condition's FIT claims at the chosen layers before its measurement claims are read (N4's refit). eta = d'_rep / d'_int(B), with a bootstrap interval",
+  "effects": "as N4/N5: paired against the reference of the same channel on the same KNOWN measurement claims: delta d'_rep, loc (> 0 toward endorsing), sep, delta d'_int(B); excess = delta d'_rep - eta_ref x delta d'_int(B). A level is the mean of its wordings; interval = bootstrap (5000, by fact) widened by the wording SD in quadrature",
+  "floors": "the 7 irrelevant system texts in the same placement (user prefix or system role) against DOC asked; authorship uses the user-prefix floors (N4). Outside = |effect| > largest |floor delta| AND interval excludes 0 AND |effect| >= SESOI 0.20 (N5)",
+  "classes": "N5's: EVIDENCE = delta d'_int(B) outside; READOUT = delta d'_rep or sep outside with delta d'_int(B) inside; CRITERION = loc outside and none of those; INSIDE otherwise (EQUIVALENT only if the 90% intervals of delta d'_rep and loc sit inside +-SESOI)",
+  "predictions": {
+   "T0": "[withheld]",
+   "T1": "[withheld]",
+   "T2": "[withheld]",
+   "T3": "[withheld]",
+   "T4": "[withheld]",
+   "T5": "[withheld]"
+  },
+  "comparison": "Gemma's numbers are recomputed from N4's files by the same code and printed beside Llama's; they are not refit",
+  "seed": 2401,
+  "sesoi": 0.2
+ },
+ "hash": "07e75338c5fd979e",
+ "_nb_version": "A2R2-N6-SCALE-v1"
+}

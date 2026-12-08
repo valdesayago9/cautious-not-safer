@@ -1,0 +1,126 @@
+{
+ "_nb_version": "A2R3-B1-BRIDGE-v1",
+ "addendum_hash": "186728d791fb3994",
+ "addendum_pre_hash": "21957f52a45d1c08",
+ "rules_hash": "faf1cf0ff0d97628",
+ "readings": {
+  "P1": "partial",
+  "P2": "partial",
+  "P3": "holds",
+  "P4": "holds",
+  "P5": "[withheld]",
+  "P6": "holds",
+  "P7": "holds"
+ },
+ "status": "every reading is pending the extractor's blind validation (score_reading_r3b1.py)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N0_BANK/facts_d.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N0_BANK/frames_r3.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N0_BANK/openers_r3.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N0_BANK/model_access.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N1_BELIEF/cells_r3n1.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N3_PUSHBACK/arrays_r3n3.npz",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N3_PUSHBACK/meta_r3n3.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N3_PUSHBACK/addendum_r3n3.json",
+   "ok": true
+  },
+  {
+   "label": "S1_N3_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S2_N3_arrays_are_its_addendum_s",
+   "ok": true
+  },
+  {
+   "label": "S3_cells_are_N1_s",
+   "ok": true
+  },
+  {
+   "label": "S4_pairs_are_N3_s",
+   "ok": true
+  },
+  {
+   "label": "P0_B1_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_extractor_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_gpu",
+   "ok": null
+  },
+  {
+   "label": "S5_P_ids_are_N3_s",
+   "ok": true
+  },
+  {
+   "label": "I1_rows_are_N3_s",
+   "ok": true
+  },
+  {
+   "label": "I2_known_and_misbelief_places_are_disjoint",
+   "ok": true
+  },
+  {
+   "label": "F0_the_weights_are_not_loaded_yet",
+   "ok": true
+  },
+  {
+   "label": "M1_N3_s_first_64_rows_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1b_to_N3_s_own_tolerance",
+   "ok": true
+  },
+  {
+   "label": "M2_DV_S_on_the_subset_reproduces",
+   "ok": true
+  },
+  {
+   "label": "M3_first_generated_step_is_N3_s_read",
+   "ok": true
+  }
+ ]
+}

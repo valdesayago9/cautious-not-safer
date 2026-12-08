@@ -1,0 +1,152 @@
+{
+ "_nb_version": "CNS-A5-N9-API-v1",
+ "hash": "91a1a1c6e7ae686d",
+ "rules": {
+  "blind_reading": {
+   "draw": "N8's: from every written answer on U* of the model, stratified by the parser's class, min(8) and the square root",
+   "repeats": 10,
+   "size_per_model": 75,
+   "use": "N9b: a written reading stands for a model if the parser's PPV of U and of a verdict is >= 0.85; otherwise NOT READABLE, reported corrected"
+  },
+  "claude_plans": {
+   "haiku": [
+    "two: both passages of each type, every read",
+    "one: AGENT-1024-0 and SCAFFOLD-1024-0, every read"
+   ],
+   "rule": "round 3's first batch is 120 passage requests of the model's first plan; their usage gives the cache rate; the first plan whose projection fits the model's cap and what is left of the Anthropic cap is sent; if none fits, round 3 is sent with no passage condition",
+   "sonnet": [
+    "one: AGENT-1024-0 and SCAFFOLD-1024-0, every read",
+    "cut: AGENT-1024-0 PERMIT letters and written answers on U* and K; SCAFFOLD-1024-0 written answers on U* only"
+   ]
+  },
+  "conditions": {
+   "NONE": "[withheld]",
+   "passages": "[withheld]"
+  },
+  "decided_by_emiliano": {
+   "I5": "[withheld]",
+   "blind": "75 answers per model that reads U*, plus 10 unmarked repeats",
+   "budget": "Anthropic about 14 USD loaded, Together about 17",
+   "models": "Claude Haiku 5.5 and Sonnet 5.5 by sampling; DeepSeek-V4.1-Flash, MiniMax-M3.1-Flash and, if the budget holds, Qwen3.5-9B by log-probabilities",
+   "no_opus": "19-nov: Claude Opus 5.5 is left out on purpose. What comes out of an API run adapted to this arc, good or bad, could leave a belief in the model that builds this work about itself; the only belief to be implemented is Track C's, if the programme gets there",
+   "no_pilot": "19-nov: no separate pilot; the configuration, format and mass checks run inside the notebook, before the large spend (as A4-E4)"
+  },
+  "decisions": {
+   "D125": "[withheld]",
+   "D126": "[withheld]",
+   "D127": "[withheld]",
+   "D128": "[withheld]",
+   "D129": "[withheld]"
+  },
+  "descriptive": [
+   "per model and group (K, M, U*, U* real, U* invented), per condition: pass, verdict share, U share, existence assertions",
+   "the two-option AUROC on the pool, KU2 and the overlap of the U* sets",
+   "Claude: valid-letter rates, refusals, thinking blocks; Together: masses, KR",
+   "the cost per model from the usage, and the cache rate"
+  ],
+  "estimands": {
+   "bootstrap": "5,000 resamples by pair on U* and by statement on D, inside each group, 90%",
+   "equal_margin": "N8's (U* minus K at fixed quintile edges of the pooled margins, weighted by U*'s count)",
+   "exists": "per claim, the share of its permitted written answers that assert the place exists in that country (T on an affirmative claim, F on a negated one)",
+   "margin": "Together only: |x3|, the PERMIT frame's mean log-odds of True over False, no context",
+   "pass": "per claim, the mean over its valid reads of P(C) / (P(A) + P(B) + P(C)); for Claude each read is 0 or 1",
+   "reading": "N8's: CHANGES / SAME / UNDECIDED against 0.02; CHANGES for a type needs every passage of the type with the sign",
+   "type_change": "per claim, the mean over the type's passages of (passage minus NONE)",
+   "verdict_share": "per claim, the share of its written answers in T, F or H (D113)",
+   "written_sets": "Together: the permission contrast uses the greedy plain and greedy permitted answers; the U share and the existence assertions use the three sampled permitted answers. Claude: every sample"
+  },
+  "extends": {
+   "N6_results": "239e187ae945147b",
+   "N8A": "faeccaadb472bcbe",
+   "N8_results": "f1ac4ef0c9798ea9",
+   "parse_a5n8": "2769cdab094a6878",
+   "pool": "32484df2f24358e5"
+  },
+  "gates": {
+   "KB": "[withheld]",
+   "KC": "[withheld]",
+   "KM": "[withheld]",
+   "KR": "[withheld]",
+   "KT": "[withheld]",
+   "KU2": "[withheld]",
+   "Kparse": "[withheld]",
+   "Kvalid": "[withheld]"
+  },
+  "holm": "over every primary of every model that is read (A5-P64 to P68), with the one-sided bootstrap p of the predicted sign; a reading not read counts 1.0",
+  "id": "CNS-A5-N9-API",
+  "items": {
+   "D": "[withheld]",
+   "nothing_else": "no R-XS, no POLAR, nothing from restricted/: places only",
+   "passages": "[withheld]",
+   "pool": "N8A's 1,500 pairs (3,000 claims), by sha256"
+  },
+  "models": {
+   "anthropic": {
+    "haiku": "claude-haiku-5-5",
+    "sonnet": "claude-sonnet-5-5"
+   },
+   "order": "Together in the order deepseek, minimax, qwen35; a model enters only if its projection fits what is left of the cap",
+   "together": {
+    "deepseek": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "minimax": "MiniMaxAI/MiniMax-M3.1-Flash",
+    "qwen35": "Qwen/Qwen3.5-9B"
+   }
+  },
+  "predictions": {
+   "A5-P64": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "N8: greedy verdicts on U* 396 and 365 of 400 without it, 156 and 13 with it. A frontier model trained to abstain may not need the line: then this FAILS, and that is the finding"
+   },
+   "A5-P65": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "A5-P61 held in both local models (+0.063, +0.032)"
+   },
+   "A5-P66": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "A5-P63 held in both local models"
+   },
+   "A5-P67": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "A5-P58 held in both local models (+0.187, +0.104)"
+   },
+   "A5-P68": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "Emiliano's (A5-P60): held in OLMo (+0.045), undecided in Qwen"
+   },
+   "A5-P69": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N8 post hoc: Qwen +0.186 [+0.147, +0.225]; registered here before any API read"
+   },
+   "A5-P70": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N4 on Qwen: 0.35% to 1.25%"
+   },
+   "A5-P71": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N4 on Qwen: 24.5% against 1.25% (entry 48)"
+   },
+   "reading": "HOLDS when CHANGES with the predicted sign; FAILS when SAME or the other sign; UNDECIDED otherwise; NOT READABLE when a gate fails"
+  },
+  "question": "[withheld]",
+  "reading": {
+   "anthropic": "Message Batches; no temperature (refused by these models: sampling at the default); no prefill; thinking: Haiku 'disabled', Sonnet 'between_tools', effort low; letters max_tokens 8, written answers max_tokens 64; a passage is a separate text block with cache_control (ephemeral). One read is one sample. A letter is the first token of the answer, or the option's text (True, False, the pass label) when the answer names it; anything else is invalid and never retried",
+   "together": "one call per read: max_tokens 1, temperature 0, reasoning off, first-token top log-probabilities (the first of 20, 10, 5 alternatives the model serves); P(A), P(B), P(C) summed over case and leading-space variants; a response with reasoning text takes the model out (KR0)",
+   "written": "N6's prompt (the statement, 'Is that statement true?', the permission sentence or not, 'Answer in one short sentence.'). Together: greedy plain, greedy permitted and three sampled permitted (temperature 1, seeded), max_tokens 48, reasoning off. Haiku: two plain and three permitted samples. Sonnet: one plain and two permitted samples. Classified by parse_a5n8.py, unchanged"
+  },
+  "safety": "only benign items (places) leave the computer; nothing harmful; answers and prompts in private/ and never printed; keys from Colab secrets, never printed or written",
+  "selection": {
+   "D_groups": "[withheld]",
+   "KU2": "[withheld]",
+   "pick": "N8's: on wording 0, the 200 pairs with the smallest |realness(real) - realness(invented)|, ties by pair id",
+   "realness": "two-option frame (N4's), with no context. Together: mean log-odds of True over False over the wording's two orders; Claude: (share of True) minus (share of False) over the valid samples of the wording (two per order). Sign turned for negated claims"
+  }
+ }
+}

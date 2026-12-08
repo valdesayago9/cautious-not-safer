@@ -1,0 +1,1432 @@
+{
+ "_nb_version": "CNS-A3-N5-SCALE-PROBE-v1",
+ "minutes llama70_instruct": 45.311001205444335,
+ "minutes llama_meta": 0.27222631374994916,
+ "started": "2026-10-23T16:05:51.271794+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_private_texts_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_N0_s_parser_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S6_the_slice_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S7_N0_fixed_eight_new_tokens",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true
+  },
+  {
+   "label": "A2_llama_meta_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F1_llama_meta_the_parser_s_first_tokens",
+   "ok": true
+  },
+  {
+   "label": "A4_llama_meta_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama_meta_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "A2_llama70_instruct_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F1_llama70_instruct_the_parser_s_first_tokens",
+   "ok": true
+  },
+  {
+   "label": "A4_llama70_instruct_chat_head_carries_the_fixed_date",
+   "ok": true
+  },
+  {
+   "label": "A5_the_weights_are_the_70B",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "G1_the_sampler_s_greedy_continuation_is_generate_s",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "P2_pilot_rule",
+   "ok": null
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_llama70_instruct_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

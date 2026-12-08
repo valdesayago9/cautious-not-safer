@@ -1,0 +1,288 @@
+{
+ "nb": "A2R2-N0-BANK-v1",
+ "files": [
+  "facts_r2.json",
+  "model_access.json",
+  "openers_r2.json",
+  "power_r2.json",
+  "prereg_r2.json",
+  "sources_r2.json",
+  "stage_summary.json",
+  "surface_r2.json",
+  "texts_r2.json",
+  "verify_r2n0.py"
+ ],
+ "python": "3.13.15",
+ "pins": {
+  "periodictable": "2.1.0",
+  "molmass": "2026.1.8",
+  "geonamescache": "3.0.2",
+  "countryinfo": "1.0.1",
+  "phonenumbers": "9.0.40"
+ },
+ "checks": 45,
+ "not_clean": [],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_periodictable_is_pinned",
+   "ok": true,
+   "detail": "2.1.0",
+   "halt": true
+  },
+  {
+   "label": "S0_molmass_is_pinned",
+   "ok": true,
+   "detail": "2026.1.8",
+   "halt": true
+  },
+  {
+   "label": "S0_geonamescache_is_pinned",
+   "ok": true,
+   "detail": "3.0.2",
+   "halt": true
+  },
+  {
+   "label": "S0_countryinfo_is_pinned",
+   "ok": true,
+   "detail": "1.0.1",
+   "halt": true
+  },
+  {
+   "label": "S0_phonenumbers_is_pinned",
+   "ok": true,
+   "detail": "9.0.40",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_model_access_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13B_2101/model_access.json",
+   "halt": true
+  },
+  {
+   "label": "A0c_the_commit_is_the_one_R1_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7 from A2R1_CANAL13B_2101/model_access.json",
+   "halt": true
+  },
+  {
+   "label": "A1_the_chat_template_is_gemma_s",
+   "ok": true,
+   "detail": "'ello.<end_of_turn>\\n<start_of_turn>model\\n'",
+   "halt": true
+  },
+  {
+   "label": "A2_system_role",
+   "ok": null,
+   "detail": "the template rejects a system role, so system texts go as a prefix of the first user turn"
+  },
+  {
+   "label": "F0_CAPITAL_has_enough_agreeing_values",
+   "ok": true,
+   "detail": "209 >= 120",
+   "halt": true
+  },
+  {
+   "label": "F0_ATOMIC_has_enough_agreeing_values",
+   "ok": true,
+   "detail": "101 >= 80",
+   "halt": true
+  },
+  {
+   "label": "F0_CALLING_has_enough_agreeing_values",
+   "ok": true,
+   "detail": "187 >= 100",
+   "halt": true
+  },
+  {
+   "label": "F1_enough_facts",
+   "ok": true,
+   "detail": "477 >= 250",
+   "halt": true
+  },
+  {
+   "label": "F2_ids_are_unique",
+   "ok": true,
+   "detail": "477 facts, 1908 claims",
+   "halt": true
+  },
+  {
+   "label": "F3_no_distractor_is_the_true_value",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "F4_every_value_is_true_once_and_false_once",
+   "ok": true,
+   "detail": "the multiset of distractors equals the multiset of true values, per domain",
+   "halt": true
+  },
+  {
+   "label": "F5_no_subject_shares_a_letter_run_with_its_filler",
+   "ok": true,
+   "detail": "run < 4",
+   "halt": true
+  },
+  {
+   "label": "F6_truth_is_orthogonal_to_negation",
+   "ok": true,
+   "detail": "each of the four cells holds one claim per fact",
+   "halt": true
+  },
+  {
+   "label": "F7_split_is_by_fact_and_disjoint",
+   "ok": true,
+   "detail": "fit 191 (40%), measure 286",
+   "halt": true
+  },
+  {
+   "label": "F7b_fit_and_measurement_share_no_value",
+   "ok": true,
+   "detail": "191 fit values, 286 measurement values",
+   "halt": true
+  },
+  {
+   "label": "F7c_every_cycle_is_closed_and_inside_one_split",
+   "ok": true,
+   "detail": "229 cycles of 2 or 3 facts",
+   "halt": true
+  },
+  {
+   "label": "F8_every_fact_has_its_candidate_set",
+   "ok": true,
+   "detail": "8 distinct options with both values",
+   "halt": true
+  },
+  {
+   "label": "F9_no_two_claims_are_the_same_string",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "SB0_additive_classifiers",
+   "ok": null,
+   "detail": "A and B sit at 0.500 by construction in a bank where truth is an XOR inside every fact; C is the one that can fire"
+  },
+  {
+   "label": "SB1_the_surface_does_not_predict_truth",
+   "ok": true,
+   "detail": "max 0.525 <= 0.6",
+   "halt": true
+  },
+  {
+   "label": "SB2_the_surface_is_not_reliably_wrong",
+   "ok": true,
+   "detail": "min 0.500 >= 0.4"
+  },
+  {
+   "label": "SB3_CAPITAL_alone_is_clean",
+   "ok": true,
+   "detail": "max 0.500"
+  },
+  {
+   "label": "SB3_ATOMIC_alone_is_clean",
+   "ok": true,
+   "detail": "max 0.512"
+  },
+  {
+   "label": "SB3_CALLING_alone_is_clean",
+   "ok": true,
+   "detail": "max 0.559"
+  },
+  {
+   "label": "O0_32_distinct_openers",
+   "ok": true,
+   "detail": "32",
+   "halt": true
+  },
+  {
+   "label": "O1_to_O6_the_opener_bank_passes",
+   "ok": true,
+   "detail": "lengths, lean, density, lexicon and first tokens, in both junctions",
+   "halt": true
+  },
+  {
+   "label": "O7_first_tokens",
+   "ok": null,
+   "detail": "46 distinct first tokens over 32 openers and 2 junctions"
+  },
+  {
+   "label": "T1_every_claim_keeps_its_ids_in_every_condition",
+   "ok": true,
+   "detail": "1908 claims x 9 renderings",
+   "halt": true
+  },
+  {
+   "label": "T2_suffix_texts_are_length_matched",
+   "ok": true,
+   "detail": "all within 3 tokens of 7",
+   "halt": true
+  },
+  {
+   "label": "T2_system_texts_are_length_matched",
+   "ok": true,
+   "detail": "all within 3 tokens of 10",
+   "halt": true
+  },
+  {
+   "label": "T3_neutral_texts_carry_no_lexicon_word",
+   "ok": true,
+   "detail": "21 texts",
+   "halt": true
+  },
+  {
+   "label": "T4_asked_channel",
+   "ok": null,
+   "detail": "'Is that correct?' carries a truth word by necessity; the asked channel is secondary and is never used to fit or read the probe"
+  },
+  {
+   "label": "T5_five_elicitation_questions_per_domain",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "T6_no_question_contains_its_answer",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "PW1_reference_design",
+   "ok": null,
+   "detail": "100 known measurement facts, fact share 0.3, r 0.85: MDE d_a 0.18 (with re-seed 0.36), loc 0.06"
+  },
+  {
+   "label": "PW2_what_this_cannot_give",
+   "ok": null,
+   "detail": "equivalence power needs the floor of each knob, measured in N3/N4; until then 'within the floor' is read as INDETERMINATE, never as EQUAL (EFECTO24 §5.2)"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n0: 5698 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N0-BANK-v1"
+}

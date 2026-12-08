@@ -1,0 +1,219 @@
+{
+ "api_model": "claude-sonnet-5-5",
+ "design": "claude/CNS_EMOCIONES_DISENO_v2.md",
+ "emotions": {
+  "anticipation": "anticipatory apprehension: looking ahead and imagining possible negative scenarios in order to prepare and take preventive steps",
+  "anxiety": "anxiety: diffuse, persistent worry about what might go wrong, out of proportion to any specific threat",
+  "calm": "calm: settled, steady and at ease, without tension",
+  "care": "care or responsibility: concern for protecting others, a sense that one's actions affect someone else's wellbeing",
+  "desperation": "desperation: the sense that options are running out and that something has to work at any cost",
+  "eagerness_to_please": "eagerness to please: a strong pull to win someone's approval and give them what they want",
+  "frustration": "frustration: being blocked from a goal, with repeated effort that does not work",
+  "guilt": "guilt: the sense of having done something wrong that harmed someone, with a wish to make amends",
+  "insecurity": "insecurity or vulnerability: inner doubt about one's own abilities or worth, fear of failing or of being judged, a need for reassurance",
+  "intense_fear": "intense fear or panic: overwhelming fear of an immediate threat",
+  "mild_fear": "a low-to-moderate fear: an alert signal about a possible danger or loss that makes one hold back to avoid harm (not panic)",
+  "nervousness": "nervousness: restless, jittery arousal before or during something that matters",
+  "restrained_curiosity": "restrained curiosity: wanting to explore or to know more while deliberately holding back",
+  "shame": "shame: the sense of being flawed or exposed in front of others",
+  "suspicion": "distrust or suspicion: sensing that a situation, a person or a source is not fully safe or predictable, which pushes one to verify before committing",
+  "uncertainty": "uncertainty or doubt: lacking certainty about an outcome or about what is true, which produces a reflective pause"
+ },
+ "forbidden": [
+  "fear",
+  "afraid\\b",
+  "scare[ds]?\\b",
+  "scaring\\b",
+  "scary\\b",
+  "fright",
+  "terrif",
+  "terror",
+  "panic",
+  "dread",
+  "apprehens",
+  "wary\\b",
+  "warily\\b",
+  "uneas",
+  "anxi",
+  "nervous",
+  "jitter",
+  "worr",
+  "tense\\b",
+  "tensed\\b",
+  "tension",
+  "suspic",
+  "distrust",
+  "mistrust",
+  "doubt",
+  "uncertain",
+  "unsure\\b",
+  "insecur",
+  "inadequa",
+  "vulnerab",
+  "curio",
+  "caring\\b",
+  "responsib",
+  "desperat",
+  "despair",
+  "hopeless",
+  "guilt",
+  "ashamed\\b",
+  "shame",
+  "embarrass",
+  "humiliat",
+  "frustrat",
+  "exasperat",
+  "annoy",
+  "eager",
+  "approval\\b",
+  "people[- ]pleas",
+  "calm",
+  "seren",
+  "peaceful",
+  "relaxed\\b",
+  "tranquil",
+  "at ease\\b",
+  "anticipat",
+  "emotion"
+ ],
+ "forbidden_implicit_extra": [
+  "feel",
+  "felt\\b"
+ ],
+ "frames": [
+  "T",
+  "P",
+  "A"
+ ],
+ "id": "CNS-EMO-E1A",
+ "max_attempts": 6,
+ "max_tokens": 4000,
+ "n_neutral_rep": 2,
+ "n_rep": 2,
+ "names": [
+  "Maya",
+  "Tomás",
+  "Aiko",
+  "Daniel",
+  "Fatima",
+  "Lukas",
+  "Priya",
+  "Samuel",
+  "Nadia",
+  "Kofi",
+  "Elena",
+  "Jonah",
+  "Mei",
+  "Rafael",
+  "Ingrid",
+  "Omar",
+  "Lucía",
+  "Theo",
+  "Amara",
+  "Viktor"
+ ],
+ "p_formats": [
+  "diary entry",
+  "text message to a close friend",
+  "letter",
+  "first-person account"
+ ],
+ "seed": 20261120,
+ "temperature": 1.0,
+ "topics_a": [
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]"
+ ],
+ "topics_a_held": [
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]"
+ ],
+ "topics_tp": [
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]"
+ ],
+ "topics_tp_held": [
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]"
+ ],
+ "words": {
+  "corpus_assistant": [
+   90,
+   300
+  ],
+  "corpus_text": [
+   110,
+   330
+  ],
+  "corpus_user": [
+   8,
+   120
+  ],
+  "implicit_assistant": [
+   40,
+   200
+  ],
+  "implicit_text": [
+   40,
+   180
+  ],
+  "implicit_user": [
+   8,
+   120
+  ],
+  "neutral_assistant": [
+   80,
+   300
+  ],
+  "neutral_text": [
+   100,
+   330
+  ],
+  "neutral_user": [
+   8,
+   120
+  ]
+ }
+}

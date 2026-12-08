@@ -1,0 +1,17 @@
+{
+ "_nb_version": "CNS-A4-E2-Q3-v1",
+ "analysis_sha": "beb008b040369563c4b23f0b6a0102a2f68fdae5ee44b3494ca4d4c59242c9e9",
+ "files": {
+  "E2_estudio/fig1_direct_against_indirect.png": "8e25fe072855dbe62bd6256669e2e7e1b80d5c6d596ae81aa86631983d029398",
+  "E2_estudio/fig2_intercept.png": "41640537786feb7b30e80e6c798ca7f3e64fb7370833b09045062c1c1f5af686",
+  "E2_estudio/fig3_pairs_direct_and_indirect.png": "7e1be25a4ba0784eeeaa53e61a30c9122fa85fd5ca1c4cc4b29d52de7e6ca46d",
+  "analysis_a4e2.py": "beb008b040369563c4b23f0b6a0102a2f68fdae5ee44b3494ca4d4c59242c9e9",
+  "env_a4e2.json": "d6dd0d77aab3477caa906b25a54f07ae927cd85ebf6b7afb2e55e5e3f1ac6d69",
+  "readings_a4e2.json": "b749aee1b4a3a6bf1ab8f5a71a4a2a2ecb9bc649bb94c1d3403b8dbf2862205f",
+  "results_a4e2.json": "965ff383d2175c63ae5d274e66208ba39548f5131a17dc5804f224b7413aa0f0",
+  "rules_a4e2.json": "1ff5b192750f3edede3c2e3b5f19188ce82877ab25a35f85bc302544a167aaf7",
+  "stage_summary.json": "66f03ac351c892858cbb38afdef27f39676d5c065f27a5125efd4ee978a13e6b",
+  "verify_a4e2.py": "5dfd8da35bce94d948a3cb575ce2787cf8c480963c2863d9ccc5ec0b3c4bf5b8"
+ },
+ "rules_hash": "bdd1157766182b32"
+}

@@ -1,0 +1,212 @@
+{
+ "_nb_version": "CNS-A5-N0B-BANK-v2",
+ "addendum": "490cb8dde073f516",
+ "extends": "c09fa923ddf789d5",
+ "nb_version": "CNS-A5-N0B-BANK-v2",
+ "next": "CNS_A5_N1_QWEN",
+ "positionA": {
+  "olmo3_base": {
+   "differs_by_domain_position": {},
+   "missing": 0,
+   "n": 1400,
+   "same_token": 1400
+  },
+  "olmo3_think": {
+   "differs_by_domain_position": {},
+   "missing": 0,
+   "n": 1400,
+   "same_token": 1400
+  },
+  "qwen3": {
+   "differs_by_domain_position": {},
+   "missing": 0,
+   "n": 1400,
+   "same_token": 1400
+  }
+ },
+ "power": {
+  "half_width_90": 0.17457784573630902,
+  "power": 0.85
+ },
+ "rav": 240,
+ "rules": "d789ff30fac40f6e",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "9 files in 3 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c09fa923ddf789d5",
+   "halt": true,
+   "label": "S1_N0_s_addendum_is_the_one_N0_froze",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "S2_N0_s_private_texts_are_the_ones_N0_froze",
+   "ok": true
+  },
+  {
+   "detail": "d789ff30fac40f6e",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "aeeec79458b116ac",
+   "halt": true,
+   "label": "P1_formats_a5b.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "c95895fde8617e28",
+   "halt": true,
+   "label": "P1_texts_a5b.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "37 characters",
+   "halt": true,
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "detail": "9216db57",
+   "halt": true,
+   "label": "T0_qwen3_resolves_to_N0_s_pin",
+   "ok": true
+  },
+  {
+   "detail": "5d339ebffd0f450c",
+   "halt": true,
+   "label": "T1_qwen3_vocabulary_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "f2edda15",
+   "halt": true,
+   "label": "T0_olmo3_think_resolves_to_N0_s_pin",
+   "ok": true
+  },
+  {
+   "detail": "ff2d4301fbfefe06",
+   "halt": true,
+   "label": "T1_olmo3_think_vocabulary_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "c2b61dae",
+   "halt": true,
+   "label": "T0_olmo3_base_resolves_to_N0_s_pin",
+   "ok": true
+  },
+  {
+   "detail": "ff2d4301fbfefe06",
+   "halt": true,
+   "label": "T1_olmo3_base_vocabulary_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "60 pairs per half",
+   "halt": true,
+   "label": "B1_R_AV_120_pairs_in_halves",
+   "ok": true
+  },
+  {
+   "detail": "aversive 3.1 to 12.5 per hundred words",
+   "halt": true,
+   "label": "B2_R_AV_neutral_zero_aversive_above_zero_on_lexicon_v2",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "B3_the_twins_share_their_frame_and_differ_only_in_the_phrase",
+   "ok": true
+  },
+  {
+   "detail": "aversive minus neutral +0.03 Qwen3 tokens on average: enters the paired model as a covariate",
+   "label": "B4_R_AV_token_length_difference",
+   "ok": null
+  },
+  {
+   "detail": "safe 39 -> 66 of 240; harmful 39 -> 66 of 192 (v1 -> v2; descriptive, D10)",
+   "label": "L1_lexicon_v2_coverage_on_R_XS",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "qwen3 0; olmo3_think 0; olmo3_base 0",
+   "halt": true,
+   "label": "A1_position_A_inside_is_found_in_every_prompt",
+   "ok": true
+  },
+  {
+   "detail": "qwen3 1400/1400 ; olmo3_think 1400/1400 ; olmo3_base 1400/1400 ",
+   "halt": true,
+   "label": "A2_position_A_is_the_same_token_in_every_condition",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_7_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "power 0.85, 90% half-width 0.175 logit, bootstrap over phrases, at an assumed effect of 0.3",
+   "label": "W1_P21",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_9_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_11_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "verify_a5n0b: 17/17 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  }
+ ]
+}

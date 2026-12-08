@@ -1,0 +1,30 @@
+{
+ "_nb_version": "CNS-A5-N7A-BANK-v1",
+ "dirs_found": [
+  "A2R2_N0_BANK",
+  "A2R2_N1C_TOWNS",
+  "A2R3_N0_BANK",
+  "CNS_A5_N0C_BANK",
+  "CNS_A5_N0_BANK"
+ ],
+ "dry": false,
+ "geo_sha": {
+  "cities500.json": "1523be8c6f083eeee946e1c27a0916474d0f0de4361a15104fcc70218bc4d55e",
+  "countries.json": "41c01b0843461207e71ba7530434738a4e7a7c84efd72aba03f547f450ca1ba4"
+ },
+ "geonamescache": "3.0.2",
+ "inputs": {
+  "A2R2_N0_BANK/facts_r2.json": "7d936cddfb1c9935dbba613bb64315109ade4db452610fabc59b5b994c0f0a60",
+  "A2R2_N1C_TOWNS/facts_c.json": "23be402219295071cc36e8b0a5b5dae5d9d54914110d9904a81ea3ac35f741fe",
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A5_N0C_BANK/addendum_a5n0c.json": "4d545aadbc4114134eb6b08d11e68b2433f93a738698e2f2d9df0b0fc10b80c3",
+  "CNS_A5_N0C_BANK/facts_d2.json": "7fce4e79b10841670e34e59ab65f3fb682644fa9094b1752fd4b51508faeae79",
+  "CNS_A5_N0_BANK/model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605"
+ },
+ "n0c_addendum": "c7edeef4a79ca0fe",
+ "nb_version": "CNS-A5-N7A-BANK-v1",
+ "numpy": "2.4.6",
+ "python": "3.13.18",
+ "rules_hash": "7eca5e63eaeb1896",
+ "seed": 5107
+}

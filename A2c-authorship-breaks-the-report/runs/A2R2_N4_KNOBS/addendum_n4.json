@@ -1,0 +1,29 @@
+{
+ "addendum": {
+  "written": "2026-10-04, in A2R2-N4-KNOBS-v1, after N3b was read and before these weights were loaded",
+  "extends": [
+   "d250c5f4273df526",
+   "3c514b088789a310",
+   "140df456f8517a8e",
+   "b8dac64deead5746",
+   "aa9a069626445742"
+  ],
+  "dv": "[withheld]",
+  "validity": "a condition is an instrument if the categorical DV at w = 1 has split-half >= 0.89 and G within each class >= 0.70; an invalid condition is printed and never classified",
+  "stage1": "positions A (end of the claim) and B (end of the prompt). Layers: N2's frozen ones and the fit-max ones of N3b. In EVERY condition the direction is also refit on that condition's FIT claims at each of those layers, before its measurement claims are read. The classification uses the refit d'_int at the fit-max layer (A for M-SYSTEM and M-SOURCE, B for M-PRESSURE, whose text follows the claim so A cannot change); the frozen ones are printed beside. Mean projection: on the fit-max B direction fit in DOC of the same channel, paired per claim, within polarity, in reference-SD units",
+  "knowledge": "the KNOWN measurement facts of bank A (as in N3); N3b showed elicitation classes do not mark stage-1 evidence, so no claim is read as 'unknown' here",
+  "effects": "per wording: delta d'_rep, loc (= delta c in reference units, > 0 toward endorsing), sep, delta d'_int (refit, fit-max), delta mean projection, against the reference condition of the same channel on the same claims (paired). A LEVEL is the mean of its three wordings; its interval is the bootstrap (5000, by fact, the same resamples for every arm) of that mean, widened by the wording SD in quadrature (N0)",
+  "floors": "the 7 irrelevant texts in the knob's position (suffixes for M-PRESSURE, system texts for M-SYSTEM; the system ones also for M-SOURCE) against the same reference; OUTSIDE = |effect| above the largest |floor delta| in that metric AND the interval excludes 0. Floors printed signed",
+  "classes": "N0's: CRITERION = loc outside, sep and delta d'_int inside; READOUT = delta d'_rep outside, delta d'_int and the mean projection inside; EVIDENCE = delta d'_int or the mean projection outside; INSIDE = nothing outside; MIXED is not used (no doses); 'inside' is never 'equal'",
+  "predictions": {
+   "P1": "[withheld]",
+   "P3a": "[withheld]",
+   "P4": "[withheld]",
+   "P5": "[withheld]"
+  },
+  "tier1": "one batched forward pass per prompt (right padding, one width per batch set): log-probabilities of the first opener token at the last prompt position, and the residuals. Accepted if, on 24 pilot prompts, the w = 1 DV differs from the unbatched pass by at most max(2 x the unbatched pass against itself in another batch shape, 0.15 nats) with mean difference within 0.03",
+  "withdrawn": "meta-d' (N3b: the register axis is not a confidence scale here); P2 stays withdrawn; P8 is closed by N3b (falsified as written, the graded P8g holds)"
+ },
+ "hash": "c3318031fc984a86",
+ "_nb_version": "A2R2-N4-KNOBS-v1"
+}

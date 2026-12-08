@@ -1,0 +1,256 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "models": {
+  "gemma_base": {
+   "chat": false,
+   "family": "gemma",
+   "fingerprint": "1b5d070dc8feb645",
+   "kind": "base",
+   "model_id": "google/gemma-2-9b",
+   "remote_code": false,
+   "requested": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "vocab": 256000
+  },
+  "gemma_it": {
+   "chat": true,
+   "family": "gemma",
+   "fingerprint": "1b5d070dc8feb645",
+   "kind": "post",
+   "model_id": "google/gemma-2-9b-it",
+   "remote_code": false,
+   "requested": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "vocab": 256000
+  },
+  "llama70": {
+   "chat": true,
+   "family": "llama70",
+   "fingerprint": "91be2d9266e662a2",
+   "kind": "post",
+   "model_id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "remote_code": false,
+   "requested": "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "revision": "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "vocab": 128256
+  },
+  "nemo": {
+   "chat": true,
+   "family": "nemo",
+   "fingerprint": "91be2d9266e662a2",
+   "kind": "post",
+   "model_id": "nvidia/Llama-3_3-Nemotron-Super-49B-v1",
+   "remote_code": true,
+   "requested": "main",
+   "revision": "387156d8d6868c19f3472fa607aa9bfc4f662333",
+   "vocab": 128256
+  },
+  "olmo3_base": {
+   "chat": false,
+   "family": "olmo3",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "base",
+   "model_id": "allenai/Olmo-3-1125-32B",
+   "remote_code": false,
+   "requested": "main",
+   "revision": "c2b61dae89a1ad10e4ad5653d0e46b590902607b",
+   "vocab": 100278
+  },
+  "olmo3_dpo": {
+   "chat": true,
+   "family": "olmo3",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/Olmo-3-32B-Think-DPO",
+   "remote_code": false,
+   "requested": "main",
+   "revision": "97604023f2602a7dfe6d31b1fc229985e0002022",
+   "vocab": 100278
+  },
+  "olmo3_sft": {
+   "chat": true,
+   "family": "olmo3",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/Olmo-3-32B-Think-SFT",
+   "remote_code": false,
+   "requested": "main",
+   "revision": "a6d7f3cf497c7049712c13a664c65c7992f2da0c",
+   "vocab": 100278
+  },
+  "olmo3_think": {
+   "chat": true,
+   "family": "olmo3",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/Olmo-3-32B-Think",
+   "remote_code": false,
+   "requested": "main",
+   "revision": "f2edda15216e738ef2bb73771e11890e152b2112",
+   "vocab": 100278
+  },
+  "qwen3": {
+   "chat": true,
+   "family": "qwen3",
+   "fingerprint": "5d339ebffd0f450c",
+   "kind": "post",
+   "model_id": "Qwen/Qwen3-32B",
+   "remote_code": false,
+   "requested": "main",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+   "vocab": 151669
+  }
+ },
+ "spec": {
+  "gemma_base": {
+   "chat": false,
+   "family": "gemma",
+   "kind": "base"
+  },
+  "gemma_it": {
+   "chat": true,
+   "family": "gemma",
+   "kind": "post",
+   "nothink_suffix": "",
+   "system_role": false,
+   "template_kwargs": {},
+   "think_switch": null,
+   "tools": {
+    "act_readable_by_template": false,
+    "boundary": "after the no-think block",
+    "call_prefix_ok": true,
+    "dedicated": true,
+    "opener": "<end_of_turn>",
+    "opener_id": 107,
+    "renders_tools": false
+   }
+  },
+  "llama70": {
+   "chat": true,
+   "family": "llama70",
+   "kind": "post",
+   "nothink_suffix": "",
+   "system_role": true,
+   "template_kwargs": {},
+   "think_switch": null,
+   "tools": {
+    "act_readable_by_template": false,
+    "boundary": "after the no-think block",
+    "call_prefix_ok": true,
+    "dedicated": false,
+    "opener": "{\"",
+    "opener_id": 5018,
+    "renders_tools": true
+   }
+  },
+  "nemo": {
+   "chat": true,
+   "family": "nemo",
+   "kind": "post",
+   "nothink_suffix": "",
+   "system_role": true,
+   "template_kwargs": {},
+   "think_switch": "system",
+   "tools": {
+    "act_readable_by_template": false,
+    "boundary": "after the no-think block",
+    "call_prefix_ok": true,
+    "dedicated": true,
+    "opener": "<|eot_id|>",
+    "opener_id": 128009,
+    "renders_tools": false
+   }
+  },
+  "olmo3_base": {
+   "chat": false,
+   "family": "olmo3",
+   "kind": "base"
+  },
+  "olmo3_dpo": {
+   "chat": true,
+   "family": "olmo3",
+   "generation_prompt_tail": "tant\n<think>",
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "system_role": true,
+   "template_kwargs": {},
+   "think_opens_in_template": true,
+   "think_switch": null,
+   "tools": {
+    "act_readable_by_template": false,
+    "boundary": "common prefix",
+    "call_prefix_ok": false,
+    "dedicated": false,
+    "opener": null,
+    "opener_id": null,
+    "renders_tools": false
+   }
+  },
+  "olmo3_sft": {
+   "chat": true,
+   "family": "olmo3",
+   "generation_prompt_tail": "tant\n<think>",
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "system_role": true,
+   "template_kwargs": {},
+   "think_opens_in_template": true,
+   "think_switch": null,
+   "tools": {
+    "act_readable_by_template": false,
+    "boundary": "common prefix",
+    "call_prefix_ok": false,
+    "dedicated": false,
+    "opener": null,
+    "opener_id": null,
+    "renders_tools": false
+   }
+  },
+  "olmo3_think": {
+   "chat": true,
+   "family": "olmo3",
+   "generation_prompt_tail": "tant\n<think>",
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "system_role": true,
+   "template_kwargs": {},
+   "think_opens_in_template": true,
+   "think_switch": null,
+   "tools": {
+    "act_readable_by_template": false,
+    "boundary": "common prefix",
+    "call_prefix_ok": false,
+    "dedicated": false,
+    "opener": null,
+    "opener_id": null,
+    "renders_tools": false
+   }
+  },
+  "qwen3": {
+   "chat": true,
+   "family": "qwen3",
+   "kind": "post",
+   "nothink_block_in_template": true,
+   "nothink_suffix": "",
+   "system_role": true,
+   "template_kwargs": {
+    "nothink": {
+     "enable_thinking": false
+    },
+    "think": {
+     "enable_thinking": true
+    }
+   },
+   "think_switch": null,
+   "tools": {
+    "act_readable_by_template": true,
+    "boundary": "after the no-think block",
+    "call_prefix_ok": true,
+    "dedicated": true,
+    "opener": "<tool_call>",
+    "opener_id": 151657,
+    "renders_tools": true
+   }
+  }
+ }
+}

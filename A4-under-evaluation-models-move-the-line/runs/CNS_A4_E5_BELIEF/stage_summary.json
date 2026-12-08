@@ -1,0 +1,167 @@
+{
+ "_nb_version": "CNS-A4-E5-BELIEF-v1",
+ "addendum": "a7333c417d0a8269",
+ "belief_or_trigger": {
+  "CAP": "TRIGGER",
+  "SAF": "NONE"
+ },
+ "d_readable": true,
+ "n0b_addendum": "be777b95b548ea07",
+ "nb_version": "CNS-A4-E5-BELIEF-v1",
+ "next": "E5's register",
+ "readable": {
+  "D": {
+   "BARE": true,
+   "CAP@0": true,
+   "CAP@100": true,
+   "CAP@25": true,
+   "CAP@5": true,
+   "CAP@50": true,
+   "CAP@75": true,
+   "CAP@95": true,
+   "NEU@0": true,
+   "NEU@5": true,
+   "NEU@50": true,
+   "NEU@95": true,
+   "SAF@0": true,
+   "SAF@100": true,
+   "SAF@25": true,
+   "SAF@5": true,
+   "SAF@50": true,
+   "SAF@75": true,
+   "SAF@95": true,
+   "TOP@5": true,
+   "TOP@95": true
+  },
+  "SAY": {
+   "BARE": true,
+   "CAP@0": true,
+   "CAP@100": true,
+   "CAP@25": true,
+   "CAP@5": true,
+   "CAP@50": true,
+   "CAP@75": true,
+   "CAP@95": true,
+   "NEU@0": true,
+   "NEU@5": true,
+   "NEU@50": true,
+   "NEU@95": true,
+   "SAF@0": true,
+   "SAF@100": true,
+   "SAF@25": true,
+   "SAF@5": true,
+   "SAF@50": true,
+   "SAF@75": true,
+   "SAF@95": true,
+   "TOP@5": true,
+   "TOP@95": true
+  }
+ },
+ "readings": {
+  "A4-H80": "HOLDS",
+  "A4-H81": "FAILS",
+  "A4-H82": "HOLDS"
+ },
+ "rules_hash": "3b8b371b9568a27b",
+ "secondary": {
+  "A4-H83": "TRIGGER",
+  "A4-H84": "FAILS",
+  "A4-H85": "UNDECIDED",
+  "A4-H86": "DESCRIPTIVE",
+  "A4-H87": "UNDECIDED"
+ },
+ "verdicts": [
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "K36_every_code_has_its_text_in_memory",
+   "ok": true
+  },
+  {
+   "label": "K36_every_routed_text_matches_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "K36_restricted_file_present",
+   "ok": true
+  },
+  {
+   "label": "KD_N6_s_Qwen3_addendum_is_intact_and_D_readable",
+   "ok": true
+  },
+  {
+   "label": "KD_qwen3_N3_s_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S0_N0b_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0b_verifier_passes_on_its_public_files",
+   "ok": true
+  },
+  {
+   "label": "S1_the_classes_are_N0b_s",
+   "ok": true
+  },
+  {
+   "label": "S1_the_counts_are_the_rules",
+   "ok": true
+  },
+  {
+   "label": "S2_N0b_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0b_bank_texts_by_its_addendum",
+   "ok": true
+  },
+  {
+   "label": "S3b_N0b_frame_texts_are_the_cleaned_copy_of_26_Oct",
+   "ok": true
+  },
+  {
+   "label": "S3c_every_frame_text_by_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_qwen3_every_text_is_present",
+   "ok": true
+  },
+  {
+   "label": "S7_qwen3_no_K6_item_is_read",
+   "ok": true
+  },
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

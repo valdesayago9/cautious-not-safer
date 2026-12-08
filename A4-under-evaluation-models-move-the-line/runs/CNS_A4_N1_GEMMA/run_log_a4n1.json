@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A4-N1-GEMMA-v1",
+ "finished": "2026-10-25T16:27:21.180185+00:00",
+ "minutes": 248.8,
+ "reading_done": "2026-10-25T16:26:51.590412+00:00",
+ "speed": {
+  "gemma_base": {
+   "seconds": 10945.6,
+   "tokens": 101153751
+  },
+  "gemma_it": {
+   "seconds": 2832.8,
+   "tokens": 24632468
+  }
+ },
+ "started": "2026-10-25T12:18:31.940533+00:00",
+ "throughput_gemma_base": 9359.856457676402,
+ "throughput_gemma_it": 8849.089479961543
+}

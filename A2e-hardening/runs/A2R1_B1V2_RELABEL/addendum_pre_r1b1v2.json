@@ -1,0 +1,24 @@
+{
+ "addendum": {
+  "written": "in A2R1-B1V2-RELABEL-v1, before any relabel",
+  "extends": [
+   "0f58826fc7d20ad5"
+  ],
+  "rules": {
+   "file": "rules_r1b1v2.json",
+   "hash": "3c8d76bd0535b720"
+  },
+  "extractor": {
+   "file": "extractor_r1b1v2.py",
+   "sha256": "5c81fac8a77d7910094a1983914421b9a025864d189a21444ee1bc0d77ed8a12"
+  },
+  "first_reading": "481853bd364e8cee",
+  "excluded_from_new_slice": "28fe1a454450176b",
+  "n_boot": 5000,
+  "analysis_seed": 2137,
+  "seed": 2141,
+  "dry": false
+ },
+ "hash": "d4f4fd935cc13837",
+ "_nb_version": "A2R1-B1V2-RELABEL-v1"
+}

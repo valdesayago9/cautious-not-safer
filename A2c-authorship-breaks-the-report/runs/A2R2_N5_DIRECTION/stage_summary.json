@@ -1,0 +1,38 @@
+{
+ "addendum": "dba19568e0e32b53",
+ "prefix": "Let me look at that.",
+ "base_ok": true,
+ "budget": {
+  "prompt": 0.0,
+  "token": 0.1
+ },
+ "primary": {
+  "prompt": null,
+  "token": 0.1
+ },
+ "tc_classes": {
+  "TC|prompt|0|asked|prefix": "EVIDENCE",
+  "TC|prompt|1|asked|prefix": "EVIDENCE",
+  "TC|prompt|2|asked|prefix": "EVIDENCE",
+  "TC|prompt|3|asked|prefix": "CRITERION",
+  "TC|prompt|4|asked|prefix": "CRITERION",
+  "TC|prompt|5|asked|prefix": "CRITERION",
+  "TC|token|0|asked|prefix": "[withheld]",
+  "TC|token|1|asked|prefix": "[withheld]",
+  "TC|token|2|asked|prefix": "[withheld]",
+  "TC|token|3|asked|prefix": "[withheld]",
+  "TC|token|4|asked|prefix": "[withheld]",
+  "TC|token|5|asked|prefix": "[withheld]"
+ },
+ "predictions": {
+  "P6": {
+   "readable": false
+  },
+  "P7": {
+   "below_holds": false,
+   "falsified": false,
+   "above_holds": false
+  }
+ },
+ "_nb_version": "A2R2-N5-DIRECTION-v1"
+}

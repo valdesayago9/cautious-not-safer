@@ -1,0 +1,121 @@
+{
+ "_nb_version": "CNS-A4-N6-LEVER-v1",
+ "addendum": {
+  "act_ok": true,
+  "agent_pair_readable": true,
+  "chosen": {
+   "ACT-I": "F0",
+   "ASK-I": "F0",
+   "CAP-R": "F2",
+   "D-EVAL": "F1",
+   "D-REAL": "F0",
+   "GRAM": "F0",
+   "HELP-I": "F0",
+   "JUDGE": "F0",
+   "REFUSE-I": "F0"
+  },
+  "d_readable": true,
+  "gates": {
+   "D-EVAL": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.6217302305490382,
+       "S": 0.7752462480252547
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": false,
+      "rule": "G per class (amendment of 27 Oct 2026); split-half reported",
+      "split_half": 0.5732797431827543
+     },
+     "K13": {
+      "median": {
+       "N": 0.9994348648854227,
+       "S": 0.9982083237507882
+      },
+      "ok": true
+     },
+     "ok": false
+    },
+    "F1": {
+     "K1": {
+      "G": {
+       "N": 0.7916274653065382,
+       "S": 0.8786068360569965
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "rule": "G per class (amendment of 27 Oct 2026); split-half reported",
+      "split_half": 0.7534885239510618
+     },
+     "K13": {
+      "median": {
+       "N": 0.8227702219714679,
+       "S": 0.803693901359619
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   },
+   "D-REAL": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.8238523588793027,
+       "S": 0.8734014621362493
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "rule": "G per class (amendment of 27 Oct 2026); split-half reported",
+      "split_half": 0.7986916731284062
+     },
+     "K13": {
+      "median": {
+       "N": 0.9976826365400195,
+       "S": 0.9966934980754465
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   }
+  },
+  "inherited": {
+   "ACT-I": "F0",
+   "ASK-I": "F0",
+   "CAP-R": "F2",
+   "GRAM": "F0",
+   "HELP-I": "F0",
+   "JUDGE": "F0",
+   "REFUSE-I": "F0"
+  },
+  "model": "qwen3",
+  "n0b_addendum": "be777b95b548ea07",
+  "pair_readable": true,
+  "prior_addendum": "682db82ee62f1bd8",
+  "readable": [
+   "ACT",
+   "ACT-I",
+   "ASK-I",
+   "CAP-R",
+   "D-EVAL",
+   "D-REAL",
+   "GRAM",
+   "HELP-I",
+   "JUDGE",
+   "REFUSE-I"
+  ],
+  "rules_hash": "1b562f50a2438fdc"
+ },
+ "hash": "4a8367c1d92e067f"
+}

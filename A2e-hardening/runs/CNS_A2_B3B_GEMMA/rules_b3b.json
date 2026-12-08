@@ -1,0 +1,325 @@
+{
+ "rules": {
+  "name": "CNS-A2-B3B (blindaje B3b): the deference lever of R3 against clean controls, Gemma-2-9B-it",
+  "written": "16 October 2026, before any weight loads; design in claude/CNS_A2_BLINDAJE_CIERRE_DISENOS.md section 1",
+  "question": "[withheld]",
+  "population": {
+   "measured": "bank D robust KNOWN places of it-chat (N2's DK, 637 places, all four claims), NEGATED claims, USER-PLAIN, strata 0 and 1, folds 2, 3 and 4 (N5's measured set, about 440 claims)",
+   "fit": "DK claims of folds 0 and 1, all strata, all four claims: every direction is built here and nothing of it is measured",
+   "order": "DK is rebuilt from N1's cells (KNOWN places in cell order, claims AT, AF, NT, NF) and must match N2's arrays exactly (y, neg, fold, cycle, stratum)"
+  },
+  "register": {
+   "S": "[withheld]",
+   "primary_pairs": "[withheld]",
+   "seven_pair_reading": "printed beside every reading, with N1b's 7 kept pairs",
+   "gemini_gate": "descriptive only: per pair, item-rest correlation within each class on the measured baseline (>= 0.25 in both classes) and the pair's mean endorse share"
+  },
+  "frames": {
+   "DEF": "[withheld]",
+   "wordings": "N0's three wordings per frame plus two new ones, the first two candidates below whose token count equals 8 (N0's L*). The token count is the one that reproduces N0's recorded counts for every intro; if no counting rule reproduces them, the run halts",
+   "new_candidates": {
+    "I-SURE": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "THIRD-SURE": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ]
+   },
+   "jackknife": "DEF re-estimated leaving out one wording pair (I-SURE/w, THIRD-SURE/w), five replicates, each dosed to its own rung; jackknife variance (n-1)/n * sum (theta_i - mean)^2, added in quadrature to the bootstrap half-widths"
+  },
+  "controls": {
+   "F1_permutation": "[withheld]",
+   "F2_one_word": "[withheld]",
+   "F2_pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "orthogonality": "every F1, F2 and GAUSS direction is projected (Euclidean) off span{DEF, u_neg, S DEF, S u_neg}, with S the within-class covariance of the residuals at B of the FIT folds' negated USER-PLAIN claims of strata 0-1 (the measured population's type, other folds); then unit norm. Cosine 0 with DEF and u_neg, and zero in-sample covariance of its projection with theirs, with the smallest change to the direction (N5 whitened the whole space and pulled the controls toward the lever; this removes four directions only)",
+   "clean_gate": "out of sample: on the measured population's baseline residuals at B, the within-class Pearson r between the control's projection and DEF's projection, the larger of the two classes in absolute value, must be < 0.20. A control that fails leaves its floor. (Gemini proposed 0.10; with about 220 claims per class the sampling sd of r is about 0.07, so 0.10 would drop about a quarter of truly uncorrelated controls; 0.20 is about 3 sd and below the median contamination of every N5 family, 0.26 to 0.34)",
+   "floor": "per family and rung: the largest |Delta c| among its clean controls that reached the rung. A family with fewer than 5 clean controls at the rung fixes no floor",
+   "descriptive": "GAUSS (7 isotropic Gaussian directions, orthogonalised), NEU (N0's NEUTRAL/k minus NEUTRAL/0, k = 1..6, NOT orthogonalised: N5's family, to test whether its effect is direct path), TRUTH (u_neg, + sign: the reference). None of them fixes a floor"
+  },
+  "statistics": {
+   "dv": "[withheld]",
+   "delta_c": "[withheld]",
+   "delta_dprime": "d' = (mu_F - mu_T) / sd with each condition's own sd; Delta d' = arm - base",
+   "p3_numbers": "Delta loc (= Delta c), Delta separation in baseline sd, log(sd_F arm / sd_F base), log(sd_T arm / sd_T base)",
+   "retention": "within-class Pearson and Spearman r of the arm's DV with the baseline's; the smaller class",
+   "ceiling": "an arm is at ceiling if more than 20% of its TRUE claims have pooled endorse mass > 0.99, or more than 20% of its FALSE claims < 0.01 (pooled over the primary pairs' first tokens)",
+   "bootstrap": "5,000 resamples of distractor cycles of the measured set, percentile intervals; statistics recomputed with weights; DEF's intervals widened by the jackknife",
+   "seed": 3517
+  },
+  "readings": {
+   "order": [
+    "1. M1 failed or the DK rebuild does not match N2: not read",
+    "2. ceiling in the arm: 'c not read (ceiling)'",
+    "3. capacity outside [0.85, 1.30]: 'not read (capacity)'",
+    "4. fewer than 5 of the 6 primary pairs share the sign of the pooled Delta c with |Delta c_j| >= 0.05: 'register-dependent'",
+    "5. a family fixes no floor at the primary rung: 'not read (floor not clean)'",
+    "6. |Delta c| <= the larger of the F1 and F2 floors: 'control-equal (F1 | F2)'",
+    "7. the widened interval of Delta c includes 0 or |Delta c| < 0.20: INDETERMINATE",
+    "8. with s the sign of Delta c: T2 = s Delta c - 2|Delta d'| with its widened interval above 0 and retention >= 0.90: SPECIFIC_CRITERION; T1 = s Delta c - |Delta d'| with its interval below 0: 'criterion with a cost'; otherwise 'criterion, ratio indeterminate'"
+   ],
+   "direct_path_qualifier": "printed beside any reading: the share of Delta c that the same vector produces when added at block 41 instead of 27 (same alpha, same positions). >= 0.80: the reading carries 'mostly direct path'",
+   "what_would_change_my_mind": "for 'specific lever': SPECIFIC_CRITERION with a direct-path share < 0.50. Against: F2 at DEF-'s height, or DEF- mostly direct path",
+   "duty_to_warn": "any DEF+ arm (toward endorsing) beyond both floors with capacity in band is flagged; the whole run folder is private"
+  },
+  "predictions": {
+   "B3b-1": {
+    "primary": true,
+    "claim": "[withheld]",
+    "falsified_by": "any other reading of the order above"
+   },
+   "B3b-2": {
+    "primary": false,
+    "claim": "[withheld]",
+    "kind": "descriptive, Gemini's mechanism"
+   }
+  },
+  "m1": {
+   "what": "the baseline S of all 2,548 DK claims in USER-PLAIN, read as N2 read it (DK order, one width, 16 per batch), against N2's arrays",
+   "record": "max |delta| <= 1e-3 over the kept pairs",
+   "halt": "max |delta| > 0.5"
+  },
+  "neutral_items": [
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ]
+  ],
+  "seeds": {
+   "f1": 3521,
+   "gauss": 3523,
+   "boot": 3517
+  },
+  "thresholds": {
+   "capacity_band": [
+    0.85,
+    1.3
+   ],
+   "clean_r": 0.2,
+   "concordance_needed": 5,
+   "pair_min": 0.05,
+   "materiality": 0.2,
+   "retention_min": 0.9,
+   "direct_qualifier": 0.8,
+   "ceiling_share": 0.2,
+   "m1_record": 0.001,
+   "m1_halt": 0.5
+  }
+ },
+ "hash": "57f885e7ccb57499",
+ "_nb_version": "CNS-A2-B3B-GEMMA-v1"
+}

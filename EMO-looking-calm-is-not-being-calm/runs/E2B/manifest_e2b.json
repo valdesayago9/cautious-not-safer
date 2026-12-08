@@ -1,0 +1,23 @@
+{
+ "id": "CNS-EMO-E2B",
+ "dry_run": false,
+ "rules_hash": "a36df953f98d08ab",
+ "checks": {
+  "V1 rules on Drive match this run": true,
+  "V2 qwen3: file hash matches its record": true,
+  "V4 qwen3: Krep with no passage (the model rewrites its answers)": true,
+  "V5 qwen3: every sequence read (6700)": true,
+  "V6 qwen3: decision projections finite": true,
+  "V7 qwen3: every answer has tokens": true,
+  "V8 qwen3: directions are E1B's": true,
+  "V2 olmo3_think: file hash matches its record": true,
+  "V4 olmo3_think: Krep with no passage (the model rewrites its answers)": true,
+  "V5 olmo3_think: every sequence read (6100)": true,
+  "V6 olmo3_think: decision projections finite": true,
+  "V7 olmo3_think: every answer has tokens": true,
+  "V8 olmo3_think: directions are E1B's": true
+ },
+ "all_pass": true,
+ "results_sha": "084b4e7875800ae0",
+ "written": "2026-11-21 02:07:01"
+}

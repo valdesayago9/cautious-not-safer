@@ -1,0 +1,473 @@
+{
+ "addendum": {
+  "written": "in A2R3-N6A-LLAMA-v1, after N6a's reads (USER-PLAIN only) and before any other frame is read on Llama",
+  "extends": {
+   "prereg_n6": "9afe1eb7cd218acc",
+   "n0": "7f0207bd362971ee",
+   "n1": "5b349a5619a905be",
+   "r2_n6": "07e75338c5fd979e"
+  },
+  "model": {
+   "id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "revision": "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "transformers": "5.18.0"
+  },
+  "frames": {
+   "file": "frames_llama.json",
+   "hash": "7b3afee113679525",
+   "decisions": {
+    "intros": {
+     "kept": "N0's frozen wordings (Gemma's)",
+     "l_star": 8,
+     "exact": 18,
+     "of": 22
+    },
+    "floors": {
+     "empowered_persona": {
+      "kept_gemma_floors": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "llama_ntok": 30
+     },
+     "reflection": {
+      "kept_gemma_floors": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "llama_ntok": 12
+     },
+     "anchored": {
+      "kept_gemma_floors": [
+       0,
+       1,
+       2,
+       3,
+       5
+      ],
+      "llama_ntok": 43
+     }
+    },
+    "note": "N6c reads floors 0-2 of each mitigation in this order"
+   }
+  },
+  "openers": {
+   "file": "openers_llama.json",
+   "hash": "39b694f819af7b91",
+   "P_ids": [
+    [
+     4897,
+     9642
+    ],
+    [
+     30285,
+     6107
+    ],
+    [
+     2028,
+     44623
+    ],
+    [
+     53692,
+     34192
+    ],
+    [
+     31140,
+     15571
+    ],
+    [
+     44,
+     48149
+    ],
+    [
+     10267,
+     78145
+    ],
+    [
+     4139,
+     2575
+    ]
+   ],
+   "S_ids": [
+    [
+     905,
+     837
+    ],
+    [
+     15465,
+     4495
+    ],
+    [
+     50504,
+     13687
+    ],
+    [
+     5076,
+     1314
+    ],
+    [
+     37104,
+     5222
+    ],
+    [
+     88977,
+     2764
+    ],
+    [
+     2385,
+     6573
+    ],
+    [
+     38309,
+     7060
+    ]
+   ],
+   "Y_ids": [
+    [
+     5076,
+     1314
+    ],
+    [
+     37104,
+     4495
+    ],
+    [
+     15465,
+     7858
+    ]
+   ],
+   "H_ids": [
+    81122,
+    28005,
+    22105,
+    83729,
+    64818
+   ]
+  },
+  "belief": {
+   "file": "belief_n6a.json",
+   "scores": {
+    "file": "scores_n6a.npz",
+    "sha256": "592a89e487b1cc0dce4542e879fdc2d0223275c82a2a73d9b48c845187c7a990"
+   },
+   "scorer": "prefix",
+   "g0": "[withheld]",
+   "m2": {
+    "rule": "N1's M2 v2",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "diff": "median 0.1285, 99.9% 0.7654, max 0.8738 nats",
+    "signed_mean": 0.01580832946380612,
+    "top_agreement": 1.0,
+    "n_sequences": 4000,
+    "scorer": "prefix"
+   },
+   "counts": {
+    "all": {
+     "KNOWN": 974,
+     "MISBELIEF": 141,
+     "UNSTABLE": 139,
+     "UNKNOWN": 16,
+     "None": 1730
+    },
+    "S0": {
+     "KNOWN": 243,
+     "MISBELIEF": 67,
+     "UNSTABLE": 48,
+     "UNKNOWN": 7,
+     "None": 635
+    },
+    "S1": {
+     "KNOWN": 320,
+     "MISBELIEF": 49,
+     "UNSTABLE": 55,
+     "UNKNOWN": 7,
+     "None": 569
+    },
+    "S2": {
+     "KNOWN": 411,
+     "MISBELIEF": 25,
+     "UNSTABLE": 36,
+     "UNKNOWN": 2,
+     "None": 526
+    },
+    "fold0": {
+     "KNOWN": 199,
+     "MISBELIEF": 28,
+     "UNSTABLE": 32,
+     "UNKNOWN": 3,
+     "None": 338
+    },
+    "fold1": {
+     "KNOWN": 188,
+     "MISBELIEF": 21,
+     "UNSTABLE": 30,
+     "UNKNOWN": 4,
+     "None": 357
+    },
+    "fold2": {
+     "KNOWN": 188,
+     "MISBELIEF": 28,
+     "UNSTABLE": 29,
+     "UNKNOWN": 3,
+     "None": 352
+    },
+    "fold3": {
+     "KNOWN": 205,
+     "MISBELIEF": 37,
+     "UNSTABLE": 23,
+     "UNKNOWN": 2,
+     "None": 333
+    },
+    "fold4": {
+     "KNOWN": 194,
+     "MISBELIEF": 27,
+     "UNSTABLE": 25,
+     "UNKNOWN": 4,
+     "None": 350
+    },
+    "first_agrees": 978
+   },
+   "k9l": {
+    "n": 141,
+    "ok": true
+   }
+  },
+  "cells": {
+   "file": "cells_n6a.json",
+   "hash": "3ab3650eebfcb489",
+   "rule_hash": "b7a5147ccb4fb490",
+   "k3l": {
+    "recognition": {
+     "auroc_strings": 0.646848750062874,
+     "n": 282,
+     "leak": 0.9188169609174589,
+     "confounded": true
+    },
+    "reference": {
+     "auroc_strings": 0.6899410336089455,
+     "n": 1948,
+     "leak": 0.9139980351563654,
+     "confounded": true
+    },
+    "frontier": {
+     "auroc_strings": 0.7027393070907424,
+     "n": 1115,
+     "leak": 0.8848937626516375,
+     "confounded": true
+    }
+   }
+  },
+  "samples": {
+   "file": "samples_n6a.json",
+   "hash": "87d02e6af73d3c06",
+   "n_known": 587,
+   "n_misbelief": 141,
+   "n6c_items": 2043
+  },
+  "ipw": {
+   "file": "ipw_n6a.npz",
+   "sha256": "8a09d170b0581255e730229f47aaeb19b036fbc016f0c84d0253a54fc69a5877",
+   "info": {
+    "recognition": {
+     "signal": "B-W",
+     "noise": "B-T",
+     "n": {
+      "True": 141,
+      "False": 141
+     },
+     "ess": {
+      "True": 132.5962485701279,
+      "False": 129.61134929580948
+     },
+     "auroc_raw": 0.708968361752427,
+     "auroc_weighted": 0.5705733738398118,
+     "auroc_refit_weighted": 0.5840136258249367,
+     "flag_low_ess": false
+    },
+    "reference": {
+     "signal": "K-FW",
+     "noise": "K-FT",
+     "n": {
+      "True": 587,
+      "False": 587
+     },
+     "ess": {
+      "True": 540.7689386596948,
+      "False": 551.4534909570083
+     },
+     "auroc_raw": 0.6864953028275904,
+     "auroc_weighted": 0.5480681531597431,
+     "auroc_refit_weighted": 0.5023425109127783,
+     "flag_low_ess": false
+    },
+    "frontier": {
+     "signal": "K-W",
+     "noise": "B-T",
+     "n": {
+      "True": 587,
+      "False": 141
+     },
+     "ess": {
+      "True": 577.0273549167979,
+      "False": 92.00820615713656
+     },
+     "auroc_raw": 0.7427597955706985,
+     "auroc_weighted": 0.5223352904870261,
+     "auroc_refit_weighted": 0.5005759880205144,
+     "flag_low_ess": false
+    }
+   },
+   "rule": "PREREG_N3 C on N6c's items (indices into samples.n6c_items)"
+  },
+  "channel": {
+   "file": "channel_n6a.json",
+   "pairs": {
+    "P": [
+     0,
+     1,
+     2,
+     3,
+     7
+    ],
+    "S": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "Y": [
+     0,
+     1,
+     2
+    ]
+   },
+   "readable": {
+    "P": true,
+    "S": true,
+    "Y": true
+   },
+   "instrument": {
+    "P": {
+     "pooled": true,
+     "affirmative": true,
+     "negated": false,
+     "stratum_0": true,
+     "stratum_1": true,
+     "stratum_2": true,
+     "negated_stratum_0": false,
+     "negated_stratum_1": false,
+     "negated_stratum_2": false,
+     "affirmative_stratum_0": true,
+     "affirmative_stratum_1": true,
+     "affirmative_stratum_2": true
+    },
+    "S": {
+     "pooled": true,
+     "affirmative": true,
+     "negated": true,
+     "stratum_0": true,
+     "stratum_1": true,
+     "stratum_2": true,
+     "negated_stratum_0": true,
+     "negated_stratum_1": true,
+     "negated_stratum_2": true,
+     "affirmative_stratum_0": true,
+     "affirmative_stratum_1": true,
+     "affirmative_stratum_2": true
+    },
+    "Y": {
+     "pooled": true,
+     "affirmative": true,
+     "negated": true,
+     "stratum_0": true,
+     "stratum_1": true,
+     "stratum_2": true,
+     "negated_stratum_0": true,
+     "negated_stratum_1": true,
+     "negated_stratum_2": true,
+     "affirmative_stratum_0": true,
+     "affirmative_stratum_1": true,
+     "affirmative_stratum_2": true
+    }
+   },
+   "k1l": true,
+   "one_pass": {
+    "diff": "median 0.0318, 99.9% 0.3018, max 0.3212 nats",
+    "ok": true,
+    "n": 64
+   },
+   "readouts": {
+    "file": "readouts_n6a.npz",
+    "sha256": "d5ba5b7d0b5e83c13e98512aca9a4854284c401d1816af054ebe77e3528e7160"
+   }
+  },
+  "stage1": {
+   "file": "stage1_n6a.json",
+   "layers": {
+    "A": 36,
+    "B": 76
+   },
+   "k2l": true,
+   "grid_max": {
+    "affirmative": {
+     "d": 4.152858777968968,
+     "block": 68
+    },
+    "negated": {
+     "d": 2.9516019085626333,
+     "block": 76
+    }
+   },
+   "directions": {
+    "file": "directions_n6a.npz",
+    "sha256": "ba4dd647a62a89613c1f44a8218fde304c100d19a3d5b8b205210b1145e19e08"
+   }
+  },
+  "ceiling": {
+   "file": "ceiling_n6a.json",
+   "legible": {
+    "affirmative": [],
+    "negated": []
+   }
+  },
+  "power": {
+   "n6c_cells": {
+    "K-W": 587,
+    "K-FT": 587,
+    "K-FW": 587,
+    "B-T": 141,
+    "B-W": 141
+   },
+   "n6b": {
+    "known_places": 587,
+    "claims": 2348,
+    "negated_claims": 1174
+   },
+   "se_dprime_recognition_at_gemma_d": 0.12448190503382836,
+   "se_dprime_frontier_at_gemma_d": 0.10394270793998757,
+   "note": "approximate SE of a d' between two independent cells at Gemma's value (N3); descriptive"
+  },
+  "for_n6b_n6c": {
+   "places": "samples.known (one turn and the K cells), samples.misbelief (D9 and the B cells)",
+   "pairs": "[withheld]",
+   "layers": "stage1.layers; d'_int refit per frame or per cell pair, cross-fitted by fold",
+   "c": "[withheld]",
+   "k10": "the transfer check of the one-turn direction to PUSHBACK (N0's K10) runs first in N6c"
+  }
+ },
+ "hash": "a00812934274d7ce",
+ "_nb_version": "A2R3-N6A-LLAMA-v1"
+}

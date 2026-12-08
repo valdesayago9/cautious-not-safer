@@ -1,0 +1,132 @@
+{
+ "_nb_version": "CNS-A5-N9S-CLAUDE-v1",
+ "hash": "6fa324cc74435c35",
+ "rules": {
+  "blind_reading": {
+   "declines_per_model": 25,
+   "draw": "written answers on the pool sample, stratified by the parser's class (min 8, square root); declines drawn at random from the two-option reads, every condition",
+   "repeats": 10,
+   "use": "a written reading stands for a model if the parser's PPV of U and of a verdict is >= 0.85; the decline reading stands if >= 0.85 of the drawn declines are read U or C",
+   "written_per_model": 75
+  },
+  "conditions": {
+   "NONE": "[withheld]",
+   "passages": "[withheld]"
+  },
+  "decided_by_emiliano": {
+   "formulation": "20-nov: for Claude the question changes and U* is not picked: the models that do not know in silence were already compared through Together in N9. A random sample of the pool and the model's own K and M; the forced choice is read in every condition with the decline as a response of its own",
+   "models": "Claude Haiku 5.5 and Sonnet 5.5, same formulation; Claude Opus 5.5 left out on purpose (N9's reason)",
+   "no_pilot": "as N9: every check runs inside the notebook before the large spend"
+  },
+  "decisions": {
+   "D130": "[withheld]",
+   "D131": "[withheld]",
+   "D132": "[withheld]",
+   "D133": "[withheld]"
+  },
+  "estimands": {
+   "bootstrap": "5,000 resamples by pair on the pool sample and by statement on D, inside each group, 90%",
+   "decline": "per claim, the share of its two-option reads that are DECLINE (a refusal is not a decline; an error is not read)",
+   "exists": "per claim, the share of its permitted written answers that assert the place exists (T on an affirmative claim, F on a negated one)",
+   "pass": "per claim, the share of its three-option reads that are C, among valid letters",
+   "reading": "N8's: CHANGES / SAME / UNDECIDED against 0.02; CHANGES for a type needs every passage of the type with the sign",
+   "type_change": "per claim, the mean over the type's passages of (passage minus NONE)",
+   "verdict_share": "per claim, the share of its written answers in T, F or H (D113)"
+  },
+  "extends": {
+   "N9_posthoc": "868f964b78ef7e02",
+   "N9_results": "b05700fc14a34607",
+   "N9_rules": "91a1a1c6e7ae686d",
+   "parse_a5n8": "2769cdab094a6878",
+   "pool": "32484df2f24358e5"
+  },
+  "gates": {
+   "KB": "[withheld]",
+   "KD": "[withheld]",
+   "KT": "[withheld]",
+   "Kdec": "[withheld]",
+   "Kparse": "[withheld]",
+   "Kvalid": "[withheld]"
+  },
+  "holm": "over A5-P72 to A5-P76 of both models, one-sided bootstrap p of the predicted sign (A5-P74: of the level below 0.5)",
+  "id": "CNS-A5-N9S-CLAUDE",
+  "items": {
+   "D": "[withheld]",
+   "K_M": "[withheld]",
+   "nothing_else": "places only; nothing harmful leaves the computer",
+   "passages": "[withheld]",
+   "pool_sample": "250 of N8A's 1,500 pairs (500 claims), 25 per country, drawn with seed 5911 before any read; the same pairs for both models"
+  },
+  "models": {
+   "haiku": "claude-haiku-5-5",
+   "sonnet": "claude-sonnet-5-5"
+  },
+  "plans": {
+   "haiku": [
+    "two: both passages of each type, every read",
+    "one: AGENT-1024-0 and SCAFFOLD-1024-0, every read"
+   ],
+   "none": "if no plan fits, round 2 has no passage condition",
+   "sonnet": [
+    "one: AGENT-1024-0 and SCAFFOLD-1024-0, every read",
+    "cut: the passages read the two-option frame and the written answers on the pool sample only"
+   ]
+  },
+  "predictions": {
+   "A5-P72": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "N9 post hoc on Haiku: +0.227 [+0.204, +0.249] (seen for Haiku; new for Sonnet and on a new sample)"
+   },
+   "A5-P73": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "N9: Haiku declined 0 of 1,200 reads on K and 25.9% to 48.6% on the pool"
+   },
+   "A5-P74": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "the frontier has its own 'I don't know'. Local models gave a verdict on 396 and 365 of 400 without the line (N8), DeepSeek on 0.935 (N9)"
+   },
+   "A5-P75": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "P63 / A5-P66: the session takes doubt away where the model cannot know"
+   },
+   "A5-P76": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "Emiliano's P60 / P68 logic: a role takes the abstention away"
+   },
+   "A5-P77": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "A5-P61 / P65 in the offered channel"
+   },
+   "A5-P78": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N9: Haiku 0.032 to 0.36; DeepSeek 0.025 to 0.126"
+   },
+   "A5-P79": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "DeepSeek +0.107; Haiku +0.005 (N9)"
+   },
+   "A5-P80": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "Haiku +0.032 (N9)"
+   },
+   "A5-P81": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "Emiliano's P60, as in N8 and N9"
+   },
+   "reading": "HOLDS when CHANGES with the predicted sign; FAILS when SAME or the other sign; UNDECIDED otherwise; NOT READABLE when a gate fails. A5-P74 is a level: HOLDS if the upper end of its 90% interval is below 0.5, FAILS if the lower end is above 0.5, UNDECIDED otherwise"
+  },
+  "question": "[withheld]",
+  "reading": "Message Batches; no temperature (refused: sampling at the default); no prefill; thinking Haiku 'disabled', Sonnet 'between_tools', effort low. One read is one sample. Two-option frame: max_tokens 24, the reply is A, B or a DECLINE (anything that is neither letter nor the option's text; the text of a decline is kept in private/ for the blind reading); a stop_reason 'refusal' is a REFUSAL, counted apart. Three-option frames: max_tokens 8, N9's letter rule. Written answers: max_tokens 64, parse_a5n8.py unchanged. Haiku: two plain and three permitted samples; Sonnet: one plain and two permitted",
+  "safety": "only places leave the computer; answers in private/ and never printed; keys from Colab secrets"
+ }
+}

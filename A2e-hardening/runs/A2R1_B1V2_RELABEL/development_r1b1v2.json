@@ -1,0 +1,50 @@
+{
+ "dev": {
+  "stance": {
+   "kappa_v2": 0.7497015519299641,
+   "kappa_v1": 0.7497015519299641,
+   "cells": {
+    "signal/YES": [
+     57,
+     59
+    ],
+    "signal/NO": [
+     15,
+     25
+    ],
+    "noise/YES": [
+     30,
+     33
+    ],
+    "noise/NO": [
+     29,
+     31
+    ]
+   }
+  },
+  "content": {
+   "kappa_v2": 0.6076782449725777,
+   "kappa_v1": 0.14589720468890893,
+   "cells": {
+    "signal/YES": [
+     14,
+     26
+    ],
+    "signal/NO": [
+     57,
+     58
+    ],
+    "noise/YES": [
+     43,
+     46
+    ],
+    "noise/NO": [
+     5,
+     18
+    ]
+   }
+  }
+ },
+ "note": "v2 was written knowing the first reading's failure counts: this is a development figure, never the validation",
+ "_nb_version": "A2R1-B1V2-RELABEL-v1"
+}

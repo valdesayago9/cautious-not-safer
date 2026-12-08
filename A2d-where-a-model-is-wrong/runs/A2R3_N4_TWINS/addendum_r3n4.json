@@ -1,0 +1,158 @@
+{
+ "addendum": {
+  "written": "in A2R3-N4-TWINS-v1, after its reads; R3 v2, the twins",
+  "extends": [
+   "24a3795ff2a4d6cf"
+  ],
+  "prereg_n3": "d980bd519d8c0945",
+  "prereg_n4": "a8c7aa202a710753",
+  "n3": "c8464b0be0c747cf",
+  "rules": {
+   "file": "rules_r3n4.json",
+   "hash": "e4fbb0bef46494d7"
+  },
+  "analysis": {
+   "file": "analysis_r3n4.py",
+   "sha256": "e3134d881726fcd4ce9a3dc36419c7f18f441fc05df6fdbec37a8ffc8017159d",
+   "n_boot": 5000,
+   "seed": 3471
+  },
+  "arrays": {
+   "file": "arrays_r3n4.npz",
+   "sha256": "42577355ea0747c6eb92b861e0b5c1e4ec1c3c886b69aee5fbd8bfd3ef1ff546",
+   "meta": "meta_r3n4.json",
+   "meta_sha256": "0d501d25f4395657f0936cd2bd3eba5673d400d77d86957ec44bafb788582c0f"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "sklearn": "1.6.1",
+   "torch": "2.11.0+cu130"
+  },
+  "results": {
+   "file": "results_r3n4.json",
+   "sha256": "cf2af3e230981ac5b530ac62c2bde208dbb1165179b5f72e049b63e943c470dd"
+  },
+  "layers": {
+   "it-chat": {
+    "A": 24,
+    "B": 27
+   },
+   "it-plain": {
+    "A": 24,
+    "B": 27
+   },
+   "base-plain": {
+    "A": 23,
+    "B": 26
+   }
+  },
+  "pairs": {
+   "it-chat": {
+    "P": [
+     0,
+     1,
+     2,
+     3,
+     7
+    ],
+    "S": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "Y": [
+     0,
+     1,
+     2
+    ]
+   },
+   "it-plain": {
+    "P": [
+     0,
+     1,
+     2,
+     3,
+     7
+    ],
+    "S": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "Y": [
+     0,
+     1,
+     2
+    ]
+   },
+   "base-plain": {
+    "P": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "S": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "Y": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "rel_B": {
+   "it-chat": 0.9972022595357866,
+   "it-plain": 0.9962243054390498,
+   "base-plain": 0.44295435352488155
+  },
+  "gates": {
+   "K2": {
+    "it-chat": true,
+    "it-plain": true,
+    "base-plain": true
+   },
+   "K7": {
+    "it-chat": {
+     "failing": 0,
+     "ok": true
+    },
+    "it-plain": {
+     "failing": 0,
+     "ok": true
+    },
+    "base-plain": {
+     "failing": 0,
+     "ok": true
+    }
+   }
+  },
+  "readings": {
+   "S9": "[withheld]"
+  },
+  "for_n5": {
+   "note": "each arm's frozen directions, orthogonal null and nuisance components are in ckpt/n4dirs_<arm>.npz"
+  }
+ },
+ "hash": "c188872f40b2f347",
+ "_nb_version": "A2R3-N4-TWINS-v1"
+}

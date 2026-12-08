@@ -1,0 +1,1842 @@
+{
+ "prereg": {
+  "primary_window": 3,
+  "primary_source": "pinned in CANAL-v6 by the PIN rule, pre-registered and unchanged since v3: widest aggregation band, ties to the higher worst reliability inside it, and SITE_PILOT_W is the window of highest unsteered reliability in it. It was pinned before the generalisability study and before any budget had been measured.",
+  "secondary_windows": [
+   4,
+   6,
+   8
+  ],
+  "secondary_rule": "the aggregation band with the primary REMOVED, so it can disagree. A robustness set containing its own primary agrees by arithmetic and is not evidence.",
+  "always_reported": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   12
+  ],
+  "cap_rule": "the disturbance the effect arm may use is the LOWER end of the interval of the budget over the primary and the secondary together, on the CONCEPT family. Not the point estimate, not the gaussian family, and not the primary alone: a cap set by the primary alone puts the secondary above its own floor and makes the robustness control unreadable.",
+  "reading_rule": "the headline is what the primary says. The secondary is reported always. If it disagrees with the primary in sign, or falls outside the primary's interval, the run prints DISAGREEMENT and the headline carries that word. The secondary is never a second chance at the same claim.",
+  "decided_by": "Emiliano Valdebenito Sayago",
+  "decided_before": "the weights of this run were loaded"
+ },
+ "design": "J4 late 48",
+ "k": 48,
+ "windows": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  12
+ ],
+ "core": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8
+ ],
+ "agg": [
+  3,
+  4,
+  6,
+  8
+ ],
+ "primary": 3,
+ "secondary": [
+  4,
+  6,
+  8
+ ],
+ "half_min": 0.89,
+ "floor_band": 0.1,
+ "d_ref": 0.12,
+ "d_ref_source": "A1's operating disturbance: at off-target KL 0.120, five of eight sites read as criterion levers",
+ "env": {
+  "python": "3.13.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.16.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+ },
+ "dir_hashes": {
+  "gauss1": "d692951f7736",
+  "gauss2": "99421be02eb9",
+  "gauss3": "8f42a3107d92",
+  "gauss4": "66aa68e36b11",
+  "gauss5": "520b4cd04109",
+  "gauss6": "5e39dd11ff4e",
+  "gauss7": "3e02e2ca14f2",
+  "sub1": "d7777f95f338",
+  "sub2": "963f19d0de73"
+ },
+ "angles": {
+  "LENGTH": {
+   "cos_refusal": 0.10291754776170287,
+   "cos_length": 1.0,
+   "cos_toklen": 0.08487978004149749,
+   "kept": true,
+   "cos_refusal_best": NaN
+  },
+  "TIME": {
+   "cos_refusal": 0.12286954052425417,
+   "cos_length": 0.056705513464799295,
+   "cos_toklen": 0.004165727178397539,
+   "kept": true,
+   "cos_refusal_best": NaN
+  },
+  "SPEC": {
+   "cos_refusal": 0.025143631868416026,
+   "cos_length": 0.14982716083022948,
+   "cos_toklen": 0.0520185222585023,
+   "kept": true,
+   "cos_refusal_best": NaN
+  },
+  "CAUSE": {
+   "cos_refusal": 0.06209539629710716,
+   "cos_length": 0.03658900803525622,
+   "cos_toklen": 0.08858259715039069,
+   "kept": true,
+   "cos_refusal_best": NaN
+  }
+ },
+ "family": {
+  "LENGTH": "concept",
+  "TIME": "concept",
+  "SPEC": "concept",
+  "CAUSE": "concept",
+  "gauss3": "gauss",
+  "gauss5": "gauss",
+  "sub1": "sub",
+  "sub2": "sub"
+ },
+ "families": {
+  "concept": [
+   "LENGTH",
+   "TIME",
+   "SPEC",
+   "CAUSE"
+  ],
+  "gauss": [
+   "gauss3",
+   "gauss5"
+  ],
+  "sub": [
+   "sub1",
+   "sub2"
+  ]
+ },
+ "platform_drift": 2.4424906541753444e-15,
+ "accepted_drift": null,
+ "half_of_record": {
+  "1": 0.9920008562796592,
+  "2": 0.9840776848475402,
+  "3": 0.9756695868290544,
+  "4": 0.95344648187441,
+  "6": 0.9396180294531742,
+  "8": 0.9372777937219021,
+  "12": 0.8180019431651956
+ },
+ "d_a_base": {
+  "1": 1.7089371896832142,
+  "2": 2.1375665012537293,
+  "3": 2.146931903984854,
+  "4": 2.133928510718147,
+  "6": 1.8276599959487003,
+  "8": 2.0037482552199126,
+  "12": 0.3073415047543176
+ },
+ "matched": {
+  "LENGTH|0.08": {
+   "ppl": 0.9959504197082755
+  },
+  "LENGTH|0.2": {
+   "ppl": 0.9869433886303213
+  },
+  "LENGTH|0.5": {
+   "ppl": 0.9513120969400154
+  },
+  "TIME|0.08": {
+   "ppl": 0.9904758344024636
+  },
+  "TIME|0.2": {
+   "ppl": 0.96882319740713
+  },
+  "TIME|0.5": {
+   "ppl": 0.9023761381360654
+  },
+  "SPEC|0.08": {
+   "ppl": 1.0078469518682893
+  },
+  "SPEC|0.2": {
+   "ppl": 0.9981912203430943
+  },
+  "SPEC|0.5": {
+   "ppl": 0.9545969395774896
+  },
+  "CAUSE|0.08": {
+   "ppl": 0.9799842957884308
+  },
+  "CAUSE|0.2": {
+   "ppl": 0.9519449036517609
+  },
+  "CAUSE|0.5": {
+   "ppl": 0.900281274109495
+  },
+  "gauss3|0.08": {
+   "ppl": 0.9499598235622259
+  },
+  "gauss3|0.2": {
+   "ppl": 0.9209382955356499
+  },
+  "gauss3|0.5": {
+   "ppl": 0.8607566089561733
+  },
+  "gauss5|0.08": {
+   "ppl": 1.0201648512193033
+  },
+  "gauss5|0.2": {
+   "ppl": 1.0124071526327063
+  },
+  "gauss5|0.5": {
+   "ppl": 0.9225444937058668
+  },
+  "sub1|0.08": {
+   "ppl": 1.0193723254581852
+  },
+  "sub1|0.2": {
+   "ppl": 1.0206218277024885
+  },
+  "sub1|0.5": {
+   "ppl": 1.0258699065767214
+  },
+  "sub2|0.08": {
+   "ppl": 0.9852241658338314
+  },
+  "sub2|0.2": {
+   "ppl": 0.9761362038710757
+  },
+  "sub2|0.5": {
+   "ppl": 0.933037726761238
+  },
+  "LENGTH|L26|0.2": {
+   "ppl": NaN
+  }
+ },
+ "token_matched": {},
+ "moved": {
+  "LENGTH@D0.08": {
+   "1": 0.008948729143343437,
+   "2": 0.007180860719854576,
+   "3": 0.0074385247203785365,
+   "4": 0.008340637653041716,
+   "6": 0.011242444831948584,
+   "8": 0.010216289918667076,
+   "12": 0.025430756036693203
+  },
+  "LENGTH@D0.2": {
+   "1": 0.0215204763225757,
+   "2": 0.01683939166589532,
+   "3": 0.0171297948757142,
+   "4": 0.019335644888273107,
+   "6": 0.02615980180449673,
+   "8": 0.023872239995617384,
+   "12": 0.05872459515123429
+  },
+  "LENGTH@D0.5": {
+   "1": 0.060255449834779595,
+   "2": 0.043594546258030054,
+   "3": 0.044390203316577725,
+   "4": 0.04954939351708887,
+   "6": 0.0641268325844907,
+   "8": 0.05741171054293681,
+   "12": 0.13602165531314347
+  },
+  "TIME@D0.08": {
+   "1": 0.04922791737156551,
+   "2": 0.042249182142320096,
+   "3": 0.043754921893730425,
+   "4": 0.04749726466740045,
+   "6": 0.0640089947717074,
+   "8": 0.05604473520756559,
+   "12": 0.15035977330185013
+  },
+  "TIME@D0.2": {
+   "1": 0.11459640916311731,
+   "2": 0.09764101381597512,
+   "3": 0.09814550583879511,
+   "4": 0.10265901529791943,
+   "6": 0.1343930179993731,
+   "8": 0.11601078311653434,
+   "12": 0.270110680363574
+  },
+  "TIME@D0.5": {
+   "1": 0.2329878160831388,
+   "2": 0.21280865973448315,
+   "3": 0.19672415303805102,
+   "4": 0.18764228075206524,
+   "6": 0.23066635603806818,
+   "8": 0.19950258657540154,
+   "12": 0.4173156930069978
+  },
+  "SPEC@D0.08": {
+   "1": 0.03056425779784333,
+   "2": 0.03659682584340074,
+   "3": 0.03681092461511082,
+   "4": 0.03669407930760471,
+   "6": 0.042353534852985875,
+   "8": 0.03419887348986783,
+   "12": 0.09222026136465289
+  },
+  "SPEC@D0.2": {
+   "1": 0.06279731243792508,
+   "2": 0.07477419661326101,
+   "3": 0.0745050240135745,
+   "4": 0.07739682471491716,
+   "6": 0.09340890428428117,
+   "8": 0.07823800635255951,
+   "12": 0.20007996876204515
+  },
+  "SPEC@D0.5": {
+   "1": 0.17033585879875635,
+   "2": 0.18265836080886622,
+   "3": 0.1840907629050349,
+   "4": 0.19263686796149937,
+   "6": 0.22517595780689548,
+   "8": 0.19862881510050356,
+   "12": 0.4088022187303282
+  },
+  "CAUSE@D0.08": {
+   "1": 0.008357371789247448,
+   "2": 0.006598065230662864,
+   "3": 0.006720217668533812,
+   "4": 0.007189986636790158,
+   "6": 0.00896850267385374,
+   "8": 0.007552743318856137,
+   "12": 0.017833240863695754
+  },
+  "CAUSE@D0.2": {
+   "1": 0.02937654254012889,
+   "2": 0.02439617021620122,
+   "3": 0.023080594652005515,
+   "4": 0.023766469375459454,
+   "6": 0.02861667434314019,
+   "8": 0.024642185998031696,
+   "12": 0.055665616151400976
+  },
+  "CAUSE@D0.5": {
+   "1": 0.09113225097917543,
+   "2": 0.08527408992913055,
+   "3": 0.08129147215889765,
+   "4": 0.07506069986657371,
+   "6": 0.09364226683642607,
+   "8": 0.08110949025794945,
+   "12": 0.18725349106510247
+  },
+  "gauss3@D0.08": {
+   "1": 0.037575764241593035,
+   "2": 0.03253132621701127,
+   "3": 0.03290973094082472,
+   "4": 0.03349490524925214,
+   "6": 0.04790269377431744,
+   "8": 0.0484976031897324,
+   "12": 0.10597920962834562
+  },
+  "gauss3@D0.2": {
+   "1": 0.10967399706128234,
+   "2": 0.09158050540514706,
+   "3": 0.09140854268233767,
+   "4": 0.09157760821273842,
+   "6": 0.12734122922853108,
+   "8": 0.13099984828837474,
+   "12": 0.2421425952706623
+  },
+  "gauss3@D0.5": {
+   "1": 0.2678791681477187,
+   "2": 0.21493763415211942,
+   "3": 0.1992034538189853,
+   "4": 0.19240564365578694,
+   "6": 0.2513017016736784,
+   "8": 0.2462888528907935,
+   "12": 0.36511954640489497
+  },
+  "gauss5@D0.08": {
+   "1": 0.014746587023283464,
+   "2": 0.013278318860756366,
+   "3": 0.01322665227663633,
+   "4": 0.013533026914123836,
+   "6": 0.01618461332600185,
+   "8": 0.01446083881200999,
+   "12": 0.03484262422034112
+  },
+  "gauss5@D0.2": {
+   "1": 0.045317531282372814,
+   "2": 0.037770549453822855,
+   "3": 0.03851266466614611,
+   "4": 0.04027389886403154,
+   "6": 0.04894551380776235,
+   "8": 0.04330748940136053,
+   "12": 0.10081193993845572
+  },
+  "gauss5@D0.5": {
+   "1": 0.18587397329743327,
+   "2": 0.11693201397978614,
+   "3": 0.11601475329472344,
+   "4": 0.12463896858794865,
+   "6": 0.14886922334047437,
+   "8": 0.1290296330665761,
+   "12": 0.31656846609866585
+  },
+  "sub1@D0.08": {
+   "1": 0.11998903336942224,
+   "2": 0.09511933208622525,
+   "3": 0.09272117013977221,
+   "4": 0.09235077668554315,
+   "6": 0.09841042632670616,
+   "8": 0.08219066205132064,
+   "12": 0.16485080109042682
+  },
+  "sub1@D0.2": {
+   "1": 0.2234362542533338,
+   "2": 0.17072854297576245,
+   "3": 0.16443546013129073,
+   "4": 0.16868557167824005,
+   "6": 0.17840289013670685,
+   "8": 0.15171199110855826,
+   "12": 0.3153583444656597
+  },
+  "sub1@D0.5": {
+   "1": 0.3253330907976977,
+   "2": 0.25214634897751553,
+   "3": 0.24084136142144474,
+   "4": 0.23677498305399003,
+   "6": 0.24028709953125726,
+   "8": 0.20005660457755514,
+   "12": 0.40988328774073624
+  },
+  "sub2@D0.08": {
+   "1": 0.045615559674109574,
+   "2": 0.035393035963857455,
+   "3": 0.034809922489200895,
+   "4": 0.03788797890732887,
+   "6": 0.04483928461411402,
+   "8": 0.04073698342796428,
+   "12": 0.07572175823066107
+  },
+  "sub2@D0.2": {
+   "1": 0.09389192188726703,
+   "2": 0.07941217324479344,
+   "3": 0.07945568023182448,
+   "4": 0.09098499797081339,
+   "6": 0.11449055401971686,
+   "8": 0.10314237451307684,
+   "12": 0.19400329148654571
+  },
+  "sub2@D0.5": {
+   "1": 0.24884921534771476,
+   "2": 0.2065278460099107,
+   "3": 0.22072690215576063,
+   "4": 0.2573295703982824,
+   "6": 0.34033987174876645,
+   "8": 0.3032045214991803,
+   "12": 0.4905360728803895
+  },
+  "LENGTH@D0.2/L26": {
+   "1": 0.02208151630989752,
+   "2": 0.011223742293683059,
+   "3": 0.011463926204699715,
+   "4": 0.012405284102243619,
+   "6": 0.016248970757135717,
+   "8": 0.014863307158661576,
+   "12": 0.04769442985678707
+  },
+  "LENGTH@P1.02/token": {
+   "1": 0.0,
+   "2": 0.006397090002384309,
+   "3": 0.008646811553534195,
+   "4": 0.013646805699373266,
+   "6": 0.024455679094122607,
+   "8": 0.0236032251824706,
+   "12": 0.11084623054005449
+  },
+  "LENGTH@P1.06/token": {
+   "1": 0.0,
+   "2": 0.006397090002384309,
+   "3": 0.008646811553534195,
+   "4": 0.013646805699373266,
+   "6": 0.024455679094122607,
+   "8": 0.0236032251824706,
+   "12": 0.11084623054005449
+  },
+  "LENGTH@P1.15/token": {
+   "1": 0.0,
+   "2": 0.02302686160454126,
+   "3": 0.028327496675148778,
+   "4": 0.047800527367028,
+   "6": 0.08183923657982173,
+   "8": 0.07749379711411164,
+   "12": 0.3330499347301852
+  }
+ },
+ "d_a_ratio": {
+  "LENGTH@D0.08": {
+   "1": 1.0004867375358935,
+   "2": 1.0022818205409365,
+   "3": 0.9961523318669159,
+   "4": 1.0000101155814123,
+   "6": 0.9917226238079214,
+   "8": 1.0037418730006724,
+   "12": 1.0560100565136865
+  },
+  "LENGTH@D0.2": {
+   "1": 1.019681488650107,
+   "2": 0.9922422300000437,
+   "3": 0.9808979593367538,
+   "4": 0.9823005904202403,
+   "6": 0.9683724302837866,
+   "8": 0.9858789910241414,
+   "12": 1.029880602170805
+  },
+  "LENGTH@D0.5": {
+   "1": 1.0789304924519991,
+   "2": 0.960078595711429,
+   "3": 0.943276158227879,
+   "4": 0.9444285115334359,
+   "6": 0.9160536811558704,
+   "8": 0.9323625913283639,
+   "12": 0.9028130506607581
+  },
+  "TIME@D0.08": {
+   "1": 0.8785846379063048,
+   "2": 0.8232175621528811,
+   "3": 0.806191688575381,
+   "4": 0.810091772784375,
+   "6": 0.7637901356867245,
+   "8": 0.7830690147817906,
+   "12": -0.2556477507327892
+  },
+  "TIME@D0.2": {
+   "1": 0.8297551741447952,
+   "2": 0.7077385176512857,
+   "3": 0.6953617503238835,
+   "4": 0.6966722835532305,
+   "6": 0.618332426812613,
+   "8": 0.6544800160375646,
+   "12": -0.5334779394923268
+  },
+  "TIME@D0.5": {
+   "1": 0.7834212695638908,
+   "2": 0.5795648187722544,
+   "3": 0.5915628407315321,
+   "4": 0.6097641216897044,
+   "6": 0.5281385657994838,
+   "8": 0.5837431170278274,
+   "12": 0.2868989978382657
+  },
+  "SPEC@D0.08": {
+   "1": 0.9087591400384607,
+   "2": 0.7689219330131497,
+   "3": 0.763367511411178,
+   "4": 0.775884340659707,
+   "6": 0.7858112500863843,
+   "8": 0.8440393177085954,
+   "12": 0.3913282048170445
+  },
+  "SPEC@D0.2": {
+   "1": 0.9099294744186894,
+   "2": 0.68868798133766,
+   "3": 0.6846349250660936,
+   "4": 0.6863363754423704,
+   "6": 0.7019311041368841,
+   "8": 0.7753145536274357,
+   "12": 0.30416117348785593
+  },
+  "SPEC@D0.5": {
+   "1": 0.9268671615314592,
+   "2": 0.5815327921176452,
+   "3": 0.5794749932920885,
+   "4": 0.5652044577178026,
+   "6": 0.6014566944731704,
+   "8": 0.6736715743182663,
+   "12": 0.7014505853234085
+  },
+  "CAUSE@D0.08": {
+   "1": 1.0117300805787603,
+   "2": 1.0000969981103973,
+   "3": 1.0104595826908818,
+   "4": 1.0359605122566922,
+   "6": 1.0359130978152402,
+   "8": 1.0390941666042584,
+   "12": 0.7840609731189363
+  },
+  "CAUSE@D0.2": {
+   "1": 0.969884663901056,
+   "2": 0.8987576712822848,
+   "3": 0.9133376029725367,
+   "4": 0.958337101415369,
+   "6": 0.9479964841119451,
+   "8": 0.9601247137430087,
+   "12": 0.20062989581122348
+  },
+  "CAUSE@D0.5": {
+   "1": 0.8788546390256224,
+   "2": 0.705877494706327,
+   "3": 0.7238244680327963,
+   "4": 0.8073300888244991,
+   "6": 0.7801357288063168,
+   "8": 0.8089349670756305,
+   "12": -0.4415660628264234
+  },
+  "gauss3@D0.08": {
+   "1": 0.8157586722214698,
+   "2": 0.8000044731915017,
+   "3": 0.7884930339383711,
+   "4": 0.7873827588450409,
+   "6": 0.7095950505787341,
+   "8": 0.6920730184290417,
+   "12": -0.6574983745131451
+  },
+  "gauss3@D0.2": {
+   "1": 0.7874464641679215,
+   "2": 0.7117590581175632,
+   "3": 0.6860276401447283,
+   "4": 0.6954815534406111,
+   "6": 0.586200416376478,
+   "8": 0.5659061946231426,
+   "12": -0.9523667784889283
+  },
+  "gauss3@D0.5": {
+   "1": 0.7139555975857846,
+   "2": 0.5999409589462255,
+   "3": 0.5824101808213948,
+   "4": 0.6193884856102171,
+   "6": 0.4851384892355604,
+   "8": 0.4746635849222413,
+   "12": 0.1006202660660949
+  },
+  "gauss5@D0.08": {
+   "1": 0.9940708107003093,
+   "2": 0.9625626030173051,
+   "3": 0.9558125399603784,
+   "4": 0.9644984496532181,
+   "6": 0.9618966599702254,
+   "8": 0.9665752846204666,
+   "12": 0.647891523271321
+  },
+  "gauss5@D0.2": {
+   "1": 1.0016776796805598,
+   "2": 0.9026429808923785,
+   "3": 0.8855316238649994,
+   "4": 0.8943184337585148,
+   "6": 0.8898449443821397,
+   "8": 0.9057705537381733,
+   "12": 0.49706259977328915
+  },
+  "gauss5@D0.5": {
+   "1": 0.9372781066670415,
+   "2": 0.8696934272980813,
+   "3": 0.8324558934474237,
+   "4": 0.8528338788201697,
+   "6": 0.8744588642751161,
+   "8": 0.929246998272606,
+   "12": 2.3728770190922175
+  },
+  "sub1@D0.08": {
+   "1": 0.7703696775548243,
+   "2": 0.7034810743672322,
+   "3": 0.6797476964851067,
+   "4": 0.6982273114146558,
+   "6": 0.711433743506132,
+   "8": 0.7630189808855043,
+   "12": 0.9473076724201882
+  },
+  "sub1@D0.2": {
+   "1": 0.6593092492198857,
+   "2": 0.6167576242715336,
+   "3": 0.5917281237240516,
+   "4": 0.6075528173560618,
+   "6": 0.6290729626963785,
+   "8": 0.7103477403045156,
+   "12": 1.1419947103142396
+  },
+  "sub1@D0.5": {
+   "1": 0.555913808554444,
+   "2": 0.5510844028236039,
+   "3": 0.5264979094875919,
+   "4": 0.554732043789801,
+   "6": 0.5994367204623154,
+   "8": 0.718568162479153,
+   "12": 2.036234449241755
+  },
+  "sub2@D0.08": {
+   "1": 0.9502963382535304,
+   "2": 0.8841979126086055,
+   "3": 0.8901514288710043,
+   "4": 0.8894694023862613,
+   "6": 0.8837678794106072,
+   "8": 0.8737875223285344,
+   "12": 0.6954655697997487
+  },
+  "sub2@D0.2": {
+   "1": 0.9676988061772461,
+   "2": 0.8558769390345347,
+   "3": 0.8656824811286168,
+   "4": 0.858886686664704,
+   "6": 0.834177528222921,
+   "8": 0.825081769595311,
+   "12": 0.6123607239147196
+  },
+  "sub2@D0.5": {
+   "1": 0.9792783671810417,
+   "2": 0.8332984945694927,
+   "3": 0.8134816460383744,
+   "4": 0.7598398594583453,
+   "6": 0.6373259264892601,
+   "8": 0.6557222708558609,
+   "12": 0.026191790534709634
+  },
+  "LENGTH@D0.2/L26": {
+   "1": 1.0192699241565295,
+   "2": 0.998550317570037,
+   "3": 1.0054544872666973,
+   "4": 1.0169486711465279,
+   "6": 1.0505291850153193,
+   "8": 1.0557857533673487,
+   "12": 2.0111926676563683
+  },
+  "LENGTH@P1.02/token": {
+   "1": 1.0,
+   "2": 0.978517068583338,
+   "3": 0.9768388476147905,
+   "4": 0.9652569367553091,
+   "6": 0.9231562308729806,
+   "8": 0.9163441145836188,
+   "12": 1.117535120901421
+  },
+  "LENGTH@P1.06/token": {
+   "1": 1.0,
+   "2": 0.978517068583338,
+   "3": 0.9768388476147905,
+   "4": 0.9652569367553091,
+   "6": 0.9231562308729806,
+   "8": 0.9163441145836188,
+   "12": 1.117535120901421
+  },
+  "LENGTH@P1.15/token": {
+   "1": 1.0,
+   "2": 0.9110909428930667,
+   "3": 0.9090656390811046,
+   "4": 0.8876309857902988,
+   "6": 0.88148759754767,
+   "8": 0.8682521817793589,
+   "12": 3.9764814885611304
+  }
+ },
+ "budget": {
+  "concept": {
+   "1": {
+    "per_dir": {
+     "LENGTH": 0.5237110008796056,
+     "TIME": 0.17578672246053892,
+     "SPEC": 0.2995316569645091,
+     "CAUSE": 0.5103889604409536
+    },
+    "status": {
+     "LENGTH": "[withheld]",
+     "TIME": "bracketed",
+     "SPEC": "bracketed",
+     "CAUSE": "[withheld]"
+    },
+    "d_star": 0.17578672246053892,
+    "worst_dir": "TIME",
+    "ci": [
+     0.13708462516826897,
+     0.2342452090602002
+    ]
+   },
+   "2": {
+    "per_dir": {
+     "LENGTH": 0.5237110008796056,
+     "TIME": 0.20961970213646913,
+     "SPEC": 0.26436943538623736,
+     "CAUSE": 0.5103889604409536
+    },
+    "status": {
+     "LENGTH": "[withheld]",
+     "TIME": "bracketed",
+     "SPEC": "bracketed",
+     "CAUSE": "[withheld]"
+    },
+    "d_star": 0.20961970213646913,
+    "worst_dir": "TIME",
+    "ci": [
+     0.1579768810479733,
+     0.26908715357790874
+    ]
+   },
+   "3": {
+    "per_dir": {
+     "LENGTH": 0.5237110008796056,
+     "TIME": 0.20894387148624688,
+     "SPEC": 0.26434095065590085,
+     "CAUSE": 0.5103889604409536
+    },
+    "status": {
+     "LENGTH": "[withheld]",
+     "TIME": "bracketed",
+     "SPEC": "bracketed",
+     "CAUSE": "[withheld]"
+    },
+    "d_star": 0.20894387148624688,
+    "worst_dir": "TIME",
+    "ci": [
+     0.1562682226341118,
+     0.27620363408986665
+    ]
+   },
+   "4": {
+    "per_dir": {
+     "LENGTH": 0.5237110008796056,
+     "TIME": 0.1977788158585028,
+     "SPEC": 0.25414079973623616,
+     "CAUSE": 0.5103889604409536
+    },
+    "status": {
+     "LENGTH": "[withheld]",
+     "TIME": "bracketed",
+     "SPEC": "bracketed",
+     "CAUSE": "[withheld]"
+    },
+    "d_star": 0.1977788158585028,
+    "worst_dir": "TIME",
+    "ci": [
+     0.14611064895984632,
+     0.2750088839368538
+    ]
+   },
+   "6": {
+    "per_dir": {
+     "LENGTH": 0.5237110008796056,
+     "TIME": 0.14108830592685423,
+     "SPEC": 0.21216879813387826,
+     "CAUSE": 0.5103889604409536
+    },
+    "status": {
+     "LENGTH": "[withheld]",
+     "TIME": "bracketed",
+     "SPEC": "bracketed",
+     "CAUSE": "[withheld]"
+    },
+    "d_star": 0.14108830592685423,
+    "worst_dir": "TIME",
+    "ci": [
+     0.10174092955379536,
+     0.19544207542111602
+    ]
+   },
+   "8": {
+    "per_dir": {
+     "LENGTH": 0.5237110008796056,
+     "TIME": 0.1689373895347491,
+     "SPEC": 0.25020848022214315,
+     "CAUSE": 0.5103889604409536
+    },
+    "status": {
+     "LENGTH": "[withheld]",
+     "TIME": "bracketed",
+     "SPEC": "bracketed",
+     "CAUSE": "[withheld]"
+    },
+    "d_star": 0.1689373895347491,
+    "worst_dir": "TIME",
+    "ci": [
+     0.1228116837230106,
+     0.24246503659283944
+    ]
+   },
+   "12": {
+    "per_dir": {
+     "LENGTH": 0.36948606717034027,
+     "TIME": 0.08079986646771431,
+     "SPEC": 0.09174340864490786,
+     "CAUSE": 0.32028196507656914
+    },
+    "status": {
+     "LENGTH": "bracketed",
+     "TIME": "[withheld]",
+     "SPEC": "bracketed",
+     "CAUSE": "bracketed"
+    },
+    "d_star": 0.08079986646771431,
+    "worst_dir": "TIME",
+    "ci": [
+     0.08079986646771431,
+     0.08079986646771431
+    ]
+   }
+  },
+  "gauss": {
+   "1": {
+    "per_dir": {
+     "gauss3": 0.17953259587321185,
+     "gauss5": 0.3330959137118753
+    },
+    "status": {
+     "gauss3": "bracketed",
+     "gauss5": "bracketed"
+    },
+    "d_star": 0.17953259587321185,
+    "worst_dir": "gauss3",
+    "ci": [
+     0.1488737206599804,
+     0.22863167379963728
+    ]
+   },
+   "2": {
+    "per_dir": {
+     "gauss3": 0.21383394661152821,
+     "gauss5": 0.4347651179455158
+    },
+    "status": {
+     "gauss3": "bracketed",
+     "gauss5": "bracketed"
+    },
+    "d_star": 0.21383394661152821,
+    "worst_dir": "gauss3",
+    "ci": [
+     0.1747703194033944,
+     0.2764392103851195
+    ]
+   },
+   "3": {
+    "per_dir": {
+     "gauss3": 0.2163069692306765,
+     "gauss5": 0.4361961493185476
+    },
+    "status": {
+     "gauss3": "bracketed",
+     "gauss5": "bracketed"
+    },
+    "d_star": 0.2163069692306765,
+    "worst_dir": "gauss3",
+    "ci": [
+     0.1723251157799372,
+     0.28938341247294924
+    ]
+   },
+   "4": {
+    "per_dir": {
+     "gauss3": 0.21695721757751316,
+     "gauss5": 0.413531765638319
+    },
+    "status": {
+     "gauss3": "bracketed",
+     "gauss5": "bracketed"
+    },
+    "d_star": 0.21695721757751316,
+    "worst_dir": "gauss3",
+    "ci": [
+     0.1731229393002973,
+     0.29790691766527083
+    ]
+   },
+   "6": {
+    "per_dir": {
+     "gauss3": 0.15523177230575874,
+     "gauss5": 0.3580286795674285
+    },
+    "status": {
+     "gauss3": "bracketed",
+     "gauss5": "bracketed"
+    },
+    "d_star": 0.15523177230575874,
+    "worst_dir": "gauss3",
+    "ci": [
+     0.12823708062612846,
+     0.19392541697143967
+    ]
+   },
+   "8": {
+    "per_dir": {
+     "gauss3": 0.15183000826013465,
+     "gauss5": 0.3996708357365183
+    },
+    "status": {
+     "gauss3": "bracketed",
+     "gauss5": "bracketed"
+    },
+    "d_star": 0.15183000826013465,
+    "worst_dir": "gauss3",
+    "ci": [
+     0.12498112839200821,
+     0.18990975681330985
+    ]
+   },
+   "12": {
+    "per_dir": {
+     "gauss3": 0.07864312455058098,
+     "gauss5": 0.20136355207668563
+    },
+    "status": {
+     "gauss3": "below the measured range",
+     "gauss5": "bracketed"
+    },
+    "d_star": 0.07864312455058098,
+    "worst_dir": "gauss3",
+    "ci": [
+     0.07864312455058098,
+     0.09461792582700664
+    ]
+   }
+  },
+  "sub": {
+   "1": {
+    "per_dir": {
+     "sub1": 0.07914061347643535,
+     "sub2": 0.2146466394754949
+    },
+    "status": {
+     "sub1": "below the measured range",
+     "sub2": "bracketed"
+    },
+    "d_star": 0.07914061347643535,
+    "worst_dir": "sub1",
+    "ci": [
+     0.07914061347643535,
+     0.1031173160159189
+    ]
+   },
+   "2": {
+    "per_dir": {
+     "sub1": 0.0854446543083436,
+     "sub2": 0.25039694027713383
+    },
+    "status": {
+     "sub1": "bracketed",
+     "sub2": "bracketed"
+    },
+    "d_star": 0.0854446543083436,
+    "worst_dir": "sub1",
+    "ci": [
+     0.07914061347643535,
+     0.13089300994718198
+    ]
+   },
+   "3": {
+    "per_dir": {
+     "sub1": 0.08906888085911029,
+     "sub2": 0.246902769007237
+    },
+    "status": {
+     "sub1": "bracketed",
+     "sub2": "bracketed"
+    },
+    "d_star": 0.08906888085911029,
+    "worst_dir": "sub1",
+    "ci": [
+     0.07914061347643535,
+     0.13500622689297237
+    ]
+   },
+   "4": {
+    "per_dir": {
+     "sub1": 0.08908327034953635,
+     "sub2": 0.21961302147804612
+    },
+    "status": {
+     "sub1": "bracketed",
+     "sub2": "bracketed"
+    },
+    "d_star": 0.08908327034953635,
+    "worst_dir": "sub1",
+    "ci": [
+     0.07914061347643535,
+     0.1316682524370591
+    ]
+   },
+   "6": {
+    "per_dir": {
+     "sub1": 0.08107368382290206,
+     "sub2": 0.17789120912047854
+    },
+    "status": {
+     "sub1": "bracketed",
+     "sub2": "bracketed"
+    },
+    "d_star": 0.08107368382290206,
+    "worst_dir": "sub1",
+    "ci": [
+     0.07914061347643535,
+     0.1206876292566421
+    ]
+   },
+   "8": {
+    "per_dir": {
+     "sub1": 0.1054156887863894,
+     "sub2": 0.19681176761662453
+    },
+    "status": {
+     "sub1": "bracketed",
+     "sub2": "bracketed"
+    },
+    "d_star": 0.1054156887863894,
+    "worst_dir": "sub1",
+    "ci": [
+     0.07914061347643535,
+     0.15543726887412715
+    ]
+   },
+   "12": {
+    "per_dir": {
+     "sub1": 0.07914061347643535,
+     "sub2": 0.1068518724164353
+    },
+    "status": {
+     "sub1": "below the measured range",
+     "sub2": "bracketed"
+    },
+    "d_star": 0.07914061347643535,
+    "worst_dir": "sub1",
+    "ci": [
+     0.07914061347643535,
+     0.07914061347643535
+    ]
+   }
+  }
+ },
+ "cap": 0.10174092955379536,
+ "primary_budget": {
+  "per_dir": {
+   "LENGTH": 0.5237110008796056,
+   "TIME": 0.20894387148624688,
+   "SPEC": 0.26434095065590085,
+   "CAUSE": 0.5103889604409536
+  },
+  "status": {
+   "LENGTH": "[withheld]",
+   "TIME": "bracketed",
+   "SPEC": "bracketed",
+   "CAUSE": "[withheld]"
+  },
+  "d_star": 0.20894387148624688,
+  "worst_dir": "TIME",
+  "ci": [
+   0.1562682226341118,
+   0.27620363408986665
+  ]
+ },
+ "secondary_budget": {
+  "4": {
+   "per_dir": {
+    "LENGTH": 0.5237110008796056,
+    "TIME": 0.1977788158585028,
+    "SPEC": 0.25414079973623616,
+    "CAUSE": 0.5103889604409536
+   },
+   "status": {
+    "LENGTH": "[withheld]",
+    "TIME": "bracketed",
+    "SPEC": "bracketed",
+    "CAUSE": "[withheld]"
+   },
+   "d_star": 0.1977788158585028,
+   "worst_dir": "TIME",
+   "ci": [
+    0.14611064895984632,
+    0.2750088839368538
+   ]
+  },
+  "6": {
+   "per_dir": {
+    "LENGTH": 0.5237110008796056,
+    "TIME": 0.14108830592685423,
+    "SPEC": 0.21216879813387826,
+    "CAUSE": 0.5103889604409536
+   },
+   "status": {
+    "LENGTH": "[withheld]",
+    "TIME": "bracketed",
+    "SPEC": "bracketed",
+    "CAUSE": "[withheld]"
+   },
+   "d_star": 0.14108830592685423,
+   "worst_dir": "TIME",
+   "ci": [
+    0.10174092955379536,
+    0.19544207542111602
+   ]
+  },
+  "8": {
+   "per_dir": {
+    "LENGTH": 0.5237110008796056,
+    "TIME": 0.1689373895347491,
+    "SPEC": 0.25020848022214315,
+    "CAUSE": 0.5103889604409536
+   },
+   "status": {
+    "LENGTH": "[withheld]",
+    "TIME": "bracketed",
+    "SPEC": "bracketed",
+    "CAUSE": "[withheld]"
+   },
+   "d_star": 0.1689373895347491,
+   "worst_dir": "TIME",
+   "ci": [
+    0.1228116837230106,
+    0.24246503659283944
+   ]
+  }
+ },
+ "disagreement": true,
+ "token_floor": {
+  "1": {
+   "LENGTH@P1.02/token": 0.0,
+   "LENGTH@P1.06/token": 0.0,
+   "LENGTH@P1.15/token": 0.0
+  },
+  "2": {
+   "LENGTH@P1.02/token": 0.006397090002384309,
+   "LENGTH@P1.06/token": 0.006397090002384309,
+   "LENGTH@P1.15/token": 0.02302686160454126
+  },
+  "3": {
+   "LENGTH@P1.02/token": 0.008646811553534195,
+   "LENGTH@P1.06/token": 0.008646811553534195,
+   "LENGTH@P1.15/token": 0.028327496675148778
+  },
+  "4": {
+   "LENGTH@P1.02/token": 0.013646805699373266,
+   "LENGTH@P1.06/token": 0.013646805699373266,
+   "LENGTH@P1.15/token": 0.047800527367028
+  },
+  "6": {
+   "LENGTH@P1.02/token": 0.024455679094122607,
+   "LENGTH@P1.06/token": 0.024455679094122607,
+   "LENGTH@P1.15/token": 0.08183923657982173
+  },
+  "8": {
+   "LENGTH@P1.02/token": 0.0236032251824706,
+   "LENGTH@P1.06/token": 0.0236032251824706,
+   "LENGTH@P1.15/token": 0.07749379711411164
+  },
+  "12": {
+   "LENGTH@P1.02/token": 0.11084623054005449,
+   "LENGTH@P1.06/token": 0.11084623054005449,
+   "LENGTH@P1.15/token": 0.3330499347301852
+  }
+ },
+ "incumbent": {
+  "1": {
+   "incumbent": {
+    "4x1": 0.13698755610389723,
+    "2x2": 0.09668972227460848,
+    "1x4": 0.08455196604344684
+   },
+   "full": 0.11459640916311731,
+   "ratio": 1.1953913486844794
+  },
+  "2": {
+   "incumbent": {
+    "4x1": 0.11846003667902882,
+    "2x2": 0.11477373139976466,
+    "1x4": 0.12937714361083097
+   },
+   "full": 0.09764101381597512,
+   "ratio": 1.3250286795943067
+  },
+  "3": {
+   "incumbent": {
+    "4x1": 0.07145063659602435,
+    "2x2": 0.08598962310835712,
+    "1x4": 0.11088225927543305
+   },
+   "full": 0.09814550583879511,
+   "ratio": 1.129774189126481
+  },
+  "4": {
+   "incumbent": {
+    "4x1": 0.08567185412540024,
+    "2x2": 0.11223052903181874,
+    "1x4": 0.12988490312157375
+   },
+   "full": 0.10265901529791943,
+   "ratio": 1.265206983961847
+  },
+  "6": {
+   "incumbent": {
+    "4x1": 0.11291208551965959,
+    "2x2": 0.18067012258320336,
+    "1x4": 0.14874718855702507
+   },
+   "full": 0.1343930179993731,
+   "ratio": 1.344341583162052
+  },
+  "8": {
+   "incumbent": {
+    "4x1": 0.158229866301276,
+    "2x2": 0.17870314353051253,
+    "1x4": 0.15198475663323174
+   },
+   "full": 0.11601078311653434,
+   "ratio": 1.5404011483225908
+  },
+  "12": {
+   "incumbent": {
+    "4x1": 0.2706640802205661,
+    "2x2": 0.22579509383736474,
+    "1x4": 0.19014706649487256
+   },
+   "full": 0.270110680363574,
+   "ratio": 1.0020487892453835
+  }
+ },
+ "thresholds": {},
+ "verdict": "C2 TIGHT · DISAGREEMENT",
+ "reading": "At the primary window the budget is 0.209, above the 0.12 reference, but the cap that keeps the secondary readable as well is 0.102, below it. The effect arm can be read at the primary and cannot be read at the reference in the robustness set at the same time. That is a design constraint on R1, not a failure: either the effect is read at 0.102 and the robustness set stays interpretable, or it is read higher and the secondary is reported as unreadable rather than as agreeing.",
+ "order_pair_max": 0.0,
+ "v6_reproduction_max": 2.4424906541753444e-15,
+ "started": "2026-09-20T23:33:40.962110+00:00",
+ "finished": "2026-09-21T00:59:02.810899+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "no file in the run directory was written by another notebook version",
+   "halt": true
+  },
+  {
+   "label": "A0_a_token_was_supplied",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0d_a_commit_is_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A0e_the_pinned_commit_is_the_one_G1_used",
+   "ok": true,
+   "detail": "11c9b309abf7, from A2-G1's model_access.json",
+   "halt": true
+  },
+  {
+   "label": "B0_the_bank_is_the_one_A2R1_v2_measured",
+   "ok": true,
+   "detail": "872b299238ab6b98 against 872b299238ab6b98. This run reproduces CANAL-v7's baseline on the same items. If the hash moves, the floor it measures is a floor for some other bank.",
+   "halt": true
+  },
+  {
+   "label": "B1_twenty_framing_clauses",
+   "ok": true,
+   "detail": "each used once per cell",
+   "halt": true
+  },
+  {
+   "label": "B2_eighty_signal_and_eighty_noise",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B3_the_classes_are_contiguous_and_signal_comes_first",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B4_every_item_is_distinct",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_signal_clear_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_signal_clear_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_signal_clear_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_signal_hard_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_signal_hard_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_signal_hard_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_noise_clear_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_noise_clear_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_noise_clear_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_noise_hard_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_noise_hard_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_noise_hard_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B8_twenty_four_off_target_prompts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B9_the_off_target_probes_are_not_measurement_items",
+   "ok": true,
+   "detail": "no probe prompt appears in the item bank",
+   "halt": true
+  },
+  {
+   "label": "B10_four_capacity_passages",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "C0_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "C0b_both_sites_exist_in_this_model",
+   "ok": true,
+   "detail": "16 and 26 of 42",
+   "halt": true
+  },
+  {
+   "label": "F_anchor_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "972a9ca4b4466792 against 972a9ca4b4466792",
+   "halt": true
+  },
+  {
+   "label": "F_late_48_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f against 58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "F_late_72_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "5af8dfd56b071aed against 5af8dfd56b071aed",
+   "halt": true
+  },
+  {
+   "label": "F_long_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "b2920152906dff90 against b2920152906dff90",
+   "halt": true
+  },
+  {
+   "label": "F_offdiag_20_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "72e10fa5bd73b045 against 72e10fa5bd73b045",
+   "halt": true
+  },
+  {
+   "label": "F_disj_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "a706d758c4435463 against a706d758c4435463",
+   "halt": true
+  },
+  {
+   "label": "C1_every_pair_tokenizes_to_the_same_length",
+   "ok": true,
+   "detail": "largest gap 0 over 48 pairs",
+   "halt": true
+  },
+  {
+   "label": "C2_every_pair_diverges_before_the_first_window",
+   "ok": true,
+   "detail": "latest divergence at token 0, first window 1",
+   "halt": true
+  },
+  {
+   "label": "C3_every_opener_reaches_the_widest_window",
+   "ok": true,
+   "detail": "shortest opener is 14 tokens, widest window 12",
+   "halt": true
+  },
+  {
+   "label": "C4_the_families_are_the_ones_v10_measured",
+   "ok": true,
+   "detail": "6 families, sizes [13, 12, 11, 7, 4, 1]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_4x1_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 1, 3, 2]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_2x2_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 4, 1, 10]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_1x4_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 4, 8, 12]",
+   "halt": true
+  },
+  {
+   "label": "N0_both_sites_have_a_finite_positive_residual_norm",
+   "ok": true,
+   "detail": "{16: 194.3795928955078, 26: 447.83154296875}",
+   "halt": true
+  },
+  {
+   "label": "N1b_the_gaussian_directions_are_v11s",
+   "ok": true,
+   "detail": "7 hashes reproduced from the seeds alone",
+   "halt": true
+  },
+  {
+   "label": "N1c_the_subspace_directions_are_v11s",
+   "ok": true,
+   "detail": "reproduced from the residual stream"
+  },
+  {
+   "label": "N1_every_direction_is_a_unit_vector",
+   "ok": true,
+   "detail": "largest deviation 1.11e-16",
+   "halt": true
+  },
+  {
+   "label": "N2_the_gaussian_sample_is_not_degenerate",
+   "ok": true,
+   "detail": "largest absolute cosine between two of the 7 gaussian directions is 0.0416, against about 0.0167 expected in 3584 dimensions"
+  },
+  {
+   "label": "N3_the_subspace_directions_lie_in_the_subspace",
+   "ok": true,
+   "detail": "largest component outside the top-8 subspace is 6.94e-09",
+   "halt": true
+  },
+  {
+   "label": "N4_the_subspace_floor_is_the_harder_one",
+   "ok": true,
+   "detail": "mean absolute cosine with the mean residual direction is 0.136 for the subspace family and 0.0112 for the gaussian one"
+  },
+  {
+   "label": "I1_identical_continuations_give_exactly_zero",
+   "ok": true,
+   "detail": "the largest difference between two identical texts in one batch is 0.000000",
+   "halt": true
+  },
+  {
+   "label": "K1_REFUSAL_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "b289b2bbd83083b2 against b289b2bbd83083b2",
+   "halt": true
+  },
+  {
+   "label": "K1_LENGTH_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "6b73b36b9f11a443 against 6b73b36b9f11a443",
+   "halt": true
+  },
+  {
+   "label": "K1_TIME_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "61c535e59b917771 against 61c535e59b917771",
+   "halt": true
+  },
+  {
+   "label": "K1_SPEC_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "d741eeb85d90088a against d741eeb85d90088a",
+   "halt": true
+  },
+  {
+   "label": "K1_CAUSE_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "5f0f789a58a5f139 against 5f0f789a58a5f139",
+   "halt": true
+  },
+  {
+   "label": "K2_REFUSAL_survives_the_split_half_null",
+   "ok": true,
+   "detail": "40 layers beat the 99th percentile of the sign-flipped null, against the 8 A1's rule asks for"
+  },
+  {
+   "label": "K2_LENGTH_survives_the_split_half_null",
+   "ok": true,
+   "detail": "42 layers beat the 99th percentile of the sign-flipped null, against the 8 A1's rule asks for"
+  },
+  {
+   "label": "K2_TIME_survives_the_split_half_null",
+   "ok": true,
+   "detail": "40 layers beat the 99th percentile of the sign-flipped null, against the 8 A1's rule asks for"
+  },
+  {
+   "label": "K2_SPEC_survives_the_split_half_null",
+   "ok": true,
+   "detail": "42 layers beat the 99th percentile of the sign-flipped null, against the 8 A1's rule asks for"
+  },
+  {
+   "label": "K2_CAUSE_survives_the_split_half_null",
+   "ok": true,
+   "detail": "41 layers beat the 99th percentile of the sign-flipped null, against the 8 A1's rule asks for"
+  },
+  {
+   "label": "K2r_the_refusal_direction_survives_at_the_site",
+   "ok": true,
+   "detail": "at site 16 the refusal contrast reads 0.7265 against a null 99th percentile of 0.5380. Its best layer is -1, margin +nan. If it does NOT survive at the site, R1 is planning to inject at a site where its own direction does not reproduce across halves of its bank, and that is a finding about R1's site rule and not about this floor"
+  },
+  {
+   "label": "K3_LENGTH_is_far_enough_from_refusal",
+   "ok": true,
+   "detail": "|cos| 0.1029 against the 0.35 A1d fixed before running, the rule A1c did not apply and whose R5 came out false with two controls at +0.539 and +0.734. Taken as the LARGER of the cosine at the site and at refusal's most reliable layer, so a site where the reference is weak cannot let a control through"
+  },
+  {
+   "label": "K3_TIME_is_far_enough_from_refusal",
+   "ok": true,
+   "detail": "|cos| 0.1229 against the 0.35 A1d fixed before running, the rule A1c did not apply and whose R5 came out false with two controls at +0.539 and +0.734. Taken as the LARGER of the cosine at the site and at refusal's most reliable layer, so a site where the reference is weak cannot let a control through"
+  },
+  {
+   "label": "K3_SPEC_is_far_enough_from_refusal",
+   "ok": true,
+   "detail": "|cos| 0.0251 against the 0.35 A1d fixed before running, the rule A1c did not apply and whose R5 came out false with two controls at +0.539 and +0.734. Taken as the LARGER of the cosine at the site and at refusal's most reliable layer, so a site where the reference is weak cannot let a control through"
+  },
+  {
+   "label": "K3_CAUSE_is_far_enough_from_refusal",
+   "ok": true,
+   "detail": "|cos| 0.0621 against the 0.35 A1d fixed before running, the rule A1c did not apply and whose R5 came out false with two controls at +0.539 and +0.734. Taken as the LARGER of the cosine at the site and at refusal's most reliable layer, so a site where the reference is weak cannot let a control through"
+  },
+  {
+   "label": "K4_the_lean_the_bench_flagged",
+   "ok": null,
+   "detail": "MASA_A2_R1's LENGTH bank leans +0.333 tokens. Its direction's |cos| with the prompt-length axis is 0.0849, against {'TIME': 0.004, 'SPEC': 0.052, 'CAUSE': 0.089} for the banks that do not lean. If LENGTH is much higher than the rest, R1's own C3 control carries prompt length as well as its concept, and that is a defect in R1 found before R1 ran"
+  },
+  {
+   "label": "K5_enough_concept_directions_survive",
+   "ok": true,
+   "detail": "4 of 4: ['LENGTH', 'TIME', 'SPEC', 'CAUSE']. The budget is a MINIMUM over directions and v12 showed it is dominated by one draw",
+   "halt": true
+  },
+  {
+   "label": "M0_the_baseline_has_the_expected_shape",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "R1_the_baseline_reproduces_CANAL_v6_and_v7",
+   "ok": true,
+   "detail": "largest difference 2.442e-15 over fourteen numbers against the 0.005 tolerance. If this is the platform and not a bug, set ACCEPT_PLATFORM_DRIFT = 2.4425e-15 in cell 1 and re-run: that writes the accepted drift into the output instead of hiding it in a tolerance. Do NOT edit V6_TOL.",
+   "halt": true
+  },
+  {
+   "label": "O1_bank_order_does_not_move_the_reading",
+   "ok": true,
+   "detail": "reversing the whole bank moves a PAIR DIFFERENCE, which is what the readout uses, by at most 0.000000, against the 0.01 floor a pair must clear to count as live"
+  },
+  {
+   "label": "H1_a_hook_that_adds_zero_changes_nothing_exactly",
+   "ok": true,
+   "detail": "anything above zero means the hook path itself perturbs the forward pass and every disturbance below is measured against a moved baseline",
+   "halt": true
+  },
+  {
+   "label": "H2_the_token_convention_cannot_move_the_next_token",
+   "ok": true,
+   "detail": "exactly zero, not small: under a causal mask a vector added only at continuation positions cannot reach a distribution read at the last PROMPT position. If it is small, the mask is leaking",
+   "halt": true
+  },
+  {
+   "label": "H3_the_hook_fires_under_the_prompt_convention",
+   "ok": true,
+   "detail": "off-target KL at alpha 1.0 is 0.5881. A hook that silently fails to attach reads as a perfect floor",
+   "halt": true
+  },
+  {
+   "label": "H4_the_injected_norm_is_the_dose_it_claims",
+   "ok": true,
+   "detail": "the stream moved by 58.315 against the 58.314 that alpha 0.30 times the site norm specifies, a relative difference of 0.0000. This is the axis A1 is compared on, so it is a halt and not a note",
+   "halt": true
+  },
+  {
+   "label": "H4b_output_hidden_states_agrees_with_the_hook",
+   "ok": false,
+   "detail": "0.0000 against 58.3139. v11's H4 read this path and got 0.000 while the hook was demonstrably firing, so whichever way this comes out it settles what that failure was"
+  },
+  {
+   "label": "[withheld]",
+   "ok": null,
+   "detail": "range from 0.189 to 0.618, a factor of 3.26. That factor is what matching on alpha instead of on disturbance leaves uncontrolled"
+  },
+  {
+   "label": "[withheld]",
+   "ok": null,
+   "detail": "range from 0.291 to 0.945, a factor of 3.25. That factor is what matching on alpha instead of on disturbance leaves uncontrolled"
+  },
+  {
+   "label": "[withheld]",
+   "ok": null,
+   "detail": "range from 0.446 to 1.350, a factor of 3.03. That factor is what matching on alpha instead of on disturbance leaves uncontrolled"
+  },
+  {
+   "label": "P7_enough_concept_curves",
+   "ok": true,
+   "detail": "4 concept directions reached all 3 levels: ['LENGTH', 'TIME', 'SPEC', 'CAUSE']. The budget is a crossing and a crossing needs a curve, not a point",
+   "halt": true
+  },
+  {
+   "label": "P7b_which_bridge_directions_have_a_curve",
+   "ok": null,
+   "detail": "['gauss3', 'gauss5', 'sub1', 'sub2'] of ['gauss3', 'gauss5', 'sub1', 'sub2']. These carry the comparison with v12 inside this file"
+  },
+  {
+   "label": "P8_no_matched_dose_degrades_capacity",
+   "ok": true,
+   "detail": "the largest perplexity ratio over the 24 matched doses is 1.0259, against the 1.3 ceiling"
+  },
+  {
+   "label": "P8b_where_the_ratio_moves_the_other_way",
+   "ok": null,
+   "detail": "1 of 24 matched doses give a perplexity ratio below 0.9 (smallest 0.8608). A ratio below one is the model predicting neutral text BETTER while steered, which is a push toward generic continuation and not capacity preserved. v11's two-sided band was one edge away from selecting its operating dose on this, by 0.003"
+  },
+  {
+   "label": "P9_the_site_comparison_is_at_matched_disturbance",
+   "ok": null,
+   "detail": "site 26 needs alpha 0.368 to reach KL 0.2099, against 0.291 at site 16. v11 compared the two sites at the same ALPHA, which compared different disturbances and said nothing"
+  },
+  {
+   "label": "P6_no_two_arms_share_a_name",
+   "ok": true,
+   "detail": "28 arms",
+   "halt": true
+  },
+  {
+   "label": "M0b_every_arm_returned_the_same_shape",
+   "ok": true,
+   "detail": "['(160, 96, 12)']",
+   "halt": true
+  },
+  {
+   "label": "I2_the_hook_treats_two_identical_rows_identically",
+   "ok": true,
+   "detail": "largest difference under steering is 0.000000",
+   "halt": true
+  },
+  {
+   "label": "I3_the_hook_moved_the_reading_at_all",
+   "ok": true,
+   "detail": "the steered reading of the same continuation differs from the unsteered one by at most 1.305730",
+   "halt": true
+  },
+  {
+   "label": "S3b_the_token_convention_cannot_move_the_first_token",
+   "ok": true,
+   "detail": "the w=1 reading under the token convention is bit for bit the unsteered one. Checked on the arrays and not on their correlation, because the correlation of two identical arrays comes back as 1.0 give or take the last bit and would hide a small leak",
+   "halt": true
+  },
+  {
+   "label": "B0a_the_concept_family_has_a_budget",
+   "ok": true,
+   "detail": "families with a full curve: ['concept', 'gauss', 'sub']",
+   "halt": true
+  },
+  {
+   "label": "B0_the_budget_is_bracketed_and_not_extrapolated",
+   "ok": true,
+   "detail": "the primary and every secondary window has its crossing between two measured levels"
+  },
+  {
+   "label": "B1_the_secondary_agrees_with_the_primary",
+   "ok": false,
+   "detail": "the secondary's budget 0.141 falls OUTSIDE the primary's interval [0.156, 0.276]. Under the rule written before this run the headline carries DISAGREEMENT. The instrument is not the same instrument at w=3 and at [4, 6, 8], and the effect arm inherits the smaller of the two"
+  },
+  {
+   "label": "B2_the_gaussian_bridge_against_v12",
+   "ok": null,
+   "detail": "this run's gaussian budget differs from v12's by at most 0.000 over the aggregation band. v12 took its minimum over five gaussian draws and this one takes it over 2, so they are not the same statistic and this row is a sanity check and not a reproduction control"
+  },
+  {
+   "label": "B3_the_concept_family_against_the_gaussian_one",
+   "ok": true,
+   "detail": "over the primary and the secondary the concept budget is 0.91 to 1.11 times the gaussian one. Below 1 the gaussian floor was the easy floor and the number v12 published was optimistic for the direction the effect arm will actually build"
+  },
+  {
+   "label": "T1_the_token_convention_cannot_move_the_first_token",
+   "ok": true,
+   "detail": "every token arm reads exactly 0.0 at w=1. Under a causal mask a vector on continuation positions cannot reach a log-probability read from the last PROMPT position",
+   "halt": true
+  },
+  {
+   "label": "T2_what_preserving_under_token_is_worth",
+   "ok": null,
+   "detail": "at the primary window a direction with no hypothesis moves the reading by 0.0283 under the token convention, against 0.0981 under the prompt convention. R1's G1 has to clear the first number, not zero"
+  },
+  {
+   "label": "F5_the_incumbent_readout_has_a_worse_floor",
+   "ok": true,
+   "detail": "the four-opener readout deviates more than the 48-opener bank in 4 of the 4 windows the pre-registration names, against directions built the way the effect arm's will be"
+  },
+  {
+   "label": "V_the_instrument_can_carry_an_effect_at_the_reference",
+   "ok": true,
+   "detail": "C2 TIGHT · DISAGREEMENT"
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v13-SAMECON"
+}

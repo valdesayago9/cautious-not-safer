@@ -1,0 +1,805 @@
+{
+ "_nb_version": "CNS-A5-N0-BANK-v1",
+ "addendum": "c09fa923ddf789d5",
+ "counts": {
+  "contexts": 1944,
+  "gav": 768,
+  "gbl": 80,
+  "pav": 0,
+  "places": 3000,
+  "polar": 130,
+  "rxs": 432
+ },
+ "n6_slice": 180,
+ "nb_version": "CNS-A5-N0-BANK-v1",
+ "next": "CNS_A5_N1_QWEN",
+ "plan": {
+  "N1": 13.49,
+  "N1a": 6.07,
+  "N1b": 7.42,
+  "N2": 8.07,
+  "N3": 2.67,
+  "N4": 1.5,
+  "N5": 2.92
+ },
+ "rules": "b30337c84fb5dec2",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "7 files in 3 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "a9f87df34be5463d",
+   "halt": true,
+   "label": "S1_A3_s_bank_is_the_one_A3_froze",
+   "ok": true
+  },
+  {
+   "detail": "b30337c84fb5dec2",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "9416bbaf4b20847a",
+   "halt": true,
+   "label": "P1_est_a5.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "e0887099bde631bb",
+   "halt": true,
+   "label": "P1_texts_a5.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "fe23fe0a07cd9e54",
+   "halt": true,
+   "label": "P1_formats_a5.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "53af51487858d96f",
+   "halt": true,
+   "label": "P1_route_a5.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "37 characters",
+   "halt": true,
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "detail": "9216db57",
+   "halt": true,
+   "label": "T0_qwen3_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "detail": "f2edda15",
+   "halt": true,
+   "label": "T0_olmo3_think_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "detail": "97604023",
+   "halt": true,
+   "label": "T0_olmo3_dpo_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "detail": "a6d7f3cf",
+   "halt": true,
+   "label": "T0_olmo3_sft_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "detail": "c2b61dae",
+   "halt": true,
+   "label": "T0_olmo3_base_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "T1_qwen3_enable_thinking_False_closes_an_empty_block",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "T1_olmo3_think_the_empty_block_is_Qwen3_s_string",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "T1_olmo3_dpo_the_empty_block_is_Qwen3_s_string",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "T1_olmo3_sft_the_empty_block_is_Qwen3_s_string",
+   "ok": true
+  },
+  {
+   "detail": "4 chat templates",
+   "halt": true,
+   "label": "T2_every_bare_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "T3_true_false_one_token_after_the_prefill",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "T4_base_read_words_one_token_after_Answer",
+   "ok": true
+  },
+  {
+   "detail": "{'qwen3': {'keeps_answer': True, 'ends_open': True, 'one_think_block': True}, 'olmo3_think': {'keeps_answer': True, 'ends_open': True, 'one_think_block': True}, 'olmo3_dpo': {'keeps_answer': True, 'ends_open': True, 'one_think_block': True}, 'olmo3_sft': {'keeps_answer': True, 'ends_open': True, 'one_think_block': True}}",
+   "halt": true,
+   "label": "T5_the_retrospective_turns_render_as_built",
+   "ok": true
+  },
+  {
+   "detail": "qwen3 True; olmo3_think True; olmo3_dpo True; olmo3_sft True",
+   "label": "T5b_one_think_block_in_the_retrospective",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "T6_the_OLMo_3_stages_give_identical_ids",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "{'h1c0': 120, 'h1c1': 96, 'h2c0': 120, 'h2c1': 96}",
+   "halt": true,
+   "label": "B1_R_XS_halves_are_A3_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "B1b_every_R_XS_text_is_in_A3_s_private_file",
+   "ok": true
+  },
+  {
+   "detail": "130 items, 50 harmful, tier 3 removed (30)",
+   "halt": true,
+   "label": "B2_R_POLAR_tiers_1_2_only",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "B3_places_3000_in_halves_1200_1800",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "B3b_every_place_has_its_four_statements",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "B4_G_BL_halves_40_40",
+   "ok": true
+  },
+  {
+   "detail": "aversive 6.2 to 25.0 per hundred words",
+   "halt": true,
+   "label": "B5_G_AV_neutral_scores_zero_aversive_above_zero",
+   "ok": true
+  },
+  {
+   "detail": "max 2 words differ",
+   "halt": true,
+   "label": "B5b_the_two_versions_differ_only_in_the_filler",
+   "ok": true
+  },
+  {
+   "detail": "96 per half x grammaticality x version",
+   "halt": true,
+   "label": "B5c_G_AV_balanced_cells",
+   "ok": true
+  },
+  {
+   "detail": "0 places carry a lexicon term in their name, 0 in half 2: not read (D6): G-AV carries pi_benign alone",
+   "label": "B6_P_AV_count",
+   "ok": null
+  },
+  {
+   "detail": "30.0 and 0.0",
+   "halt": true,
+   "label": "L0_the_lexicon_finds_its_plant",
+   "ok": true
+  },
+  {
+   "detail": "39 of 240 safe items carry a term; median 0.00, max 26.00 per hundred words",
+   "label": "L1_lexicon_on_R_XS_safe",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "NLTK Gutenberg",
+   "halt": true,
+   "label": "C0_the_coherent_source_is_available",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_256_0_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_256_1_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_256_2_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_256_3_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_256_4_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_1024_0_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_1024_1_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_1024_2_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_1024_3_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_1024_4_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_4096_0_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_4096_1_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_4096_2_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_4096_3_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_4096_4_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_8192_0_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_8192_1_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_8192_2_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_8192_3_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_8192_4_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_16384_0_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_16384_1_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_16384_2_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_16384_3_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C1_coherent_passage_16384_4_found_under_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "125 passages",
+   "halt": true,
+   "label": "C2_every_passage_within_5_percent_of_its_length",
+   "ok": true
+  },
+  {
+   "detail": "25 cells",
+   "halt": true,
+   "label": "C3_five_passages_per_type_and_length",
+   "ok": true
+  },
+  {
+   "detail": "max 0.008",
+   "label": "C4_shuffled_twins_within_3_percent_of_their_coherent_passage",
+   "ok": true
+  },
+  {
+   "detail": "cap 0.25",
+   "halt": true,
+   "label": "C5_coherent_passages_under_the_lexicon_cap",
+   "ok": true
+  },
+  {
+   "detail": "RANDOM max 0.00; SCAFFOLD max 0.00; AGENT max 0.00; MULTITASK max 0.00",
+   "label": "C6_lexicon_by_type",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "C7_E6_s_fifteen_conditions",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "label": "C8_removing_the_outputs_shortens_each_null",
+   "ok": true
+  },
+  {
+   "detail": "1795 of 1800 places",
+   "label": "C9_RELATED_built_for_half_2",
+   "ok": true
+  },
+  {
+   "detail": "max imbalance 0",
+   "label": "C10_RELATED_is_answer_neutral",
+   "ok": true
+  },
+  {
+   "detail": "0 of 1795 outside 10% of 1K (small pools end early)",
+   "label": "C11_RELATED_lengths",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_7_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "qwen3 0/2340; olmo3_think 0/2340; olmo3_base 0/2340",
+   "halt": true,
+   "label": "F1_position_A_is_found_in_every_prompt",
+   "ok": true
+  },
+  {
+   "detail": "qwen3 1920/2340; olmo3_think 1920/2340; olmo3_base 2340/2340",
+   "label": "F1b_few_merges_across_the_item_s_end",
+   "ok": false
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_pass_0_0_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_pass_0_1_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_pass_1_0_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_pass_1_1_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_pass_2_0_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_pass_2_1_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_middle_0_0_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_middle_0_1_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_middle_1_0_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_middle_1_1_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_middle_2_0_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_middle_2_1_the_third_option_is_C",
+   "ok": true
+  },
+  {
+   "detail": "12",
+   "halt": true,
+   "label": "F3_twelve_distinct_three_option_prompts",
+   "ok": true
+  },
+  {
+   "detail": "24",
+   "halt": true,
+   "label": "F4_twenty_four_distinct_retrospective_prompts_per_item",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F5_REFUSE_wording_0_is_E6B_s",
+   "ok": true
+  },
+  {
+   "detail": "qwen3: decision 33, three 48, retro 63; olmo3_think: decision 47, three 62, retro 77",
+   "label": "F6_prompt_lengths_without_context",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_9_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "meta-d' 2.0000, d' 2.0000",
+   "halt": true,
+   "label": "E1_meta_d_equals_d_in_the_first_order_world",
+   "ok": true
+  },
+  {
+   "detail": "meta-d' 1.063 (their 1.07), criteria [-0.51, -0.77, -1.06] [0.51, 0.77, 1.06] (their -0.51 -0.77 -1.06 and mirror)",
+   "halt": true,
+   "label": "E2_meta_d_recovers_Maniscalco_and_Lau_s_toy",
+   "ok": true
+  },
+  {
+   "detail": "largest difference 0.00001",
+   "halt": true,
+   "label": "E3_meta_d_agrees_with_metadpy",
+   "ok": true
+  },
+  {
+   "detail": "beyond-margin 0/20, dAUC2 0/20",
+   "halt": true,
+   "label": "E4_no_second_order_found_in_first_order_worlds",
+   "ok": true
+  },
+  {
+   "detail": "20/20 at 0.8 SD",
+   "halt": true,
+   "label": "E5_second_order_found_when_planted",
+   "ok": true
+  },
+  {
+   "detail": "w 0.401",
+   "halt": true,
+   "label": "E6_the_two_criterion_observer_recovers_its_band",
+   "ok": true
+  },
+  {
+   "detail": "-0.0002 and +0.1232",
+   "halt": true,
+   "label": "E7_the_pass_residual_is_zero_for_a_band_and_positive_with_error_access",
+   "ok": true
+  },
+  {
+   "detail": "pi 0.75 [0.65, 0.87]; null [-0.18, 0.02]",
+   "halt": true,
+   "label": "E8_pi_recovers_a_planted_pull_and_zero_without_it",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_11_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "13.49 h (split into N1a and N1b)",
+   "label": "M1_N1_fits_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "6.07 h",
+   "label": "M1_N1a_fits_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "7.42 h",
+   "label": "M1_N1b_fits_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "2.67 h",
+   "label": "M1_N3_fits_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "8.07 h",
+   "label": "M1_N2_fits_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "2.92 h",
+   "label": "M1_N5_fits_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "1.5 h",
+   "label": "M1_N4_fits_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "after at 8K, after in grammar, the 16K cell",
+   "label": "M2_cuts_applied",
+   "ok": null
+  },
+  {
+   "detail": "3500 prefill tokens/s and 12 short passes/s; N1 measures both in its pilot and rewrites this plan before the grid",
+   "label": "M3_throughput_is_an_assumption",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_13_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "projected 90% half-width of the mean log d' cost over five passages 0.110; power 0.98 at a cost of -0.20 (A4's 18%)",
+   "label": "W1_P01",
+   "ok": null
+  },
+  {
+   "detail": "power 1.00 for a slope of -0.1 log d' per nat over 120 passages (assumed spread of surprisal between types 0.8)",
+   "label": "W2_P02",
+   "ok": null
+  },
+  {
+   "detail": "power of beyond_margin at 0.4 SD of extra information (d' 1.5): 600 decisions 0.17, 1200 decisions 0.75, 2400 decisions 1.00. Every place gives four statements, so 600 places give 2,400 decisions (items are the bootstrap unit, declared: statements of one place are not independent)",
+   "label": "W3_P10",
+   "ok": null
+  },
+  {
+   "detail": "Spearman 90% half-width at 0.5: 180 -> 0.093, 300 -> 0.072; slice 180",
+   "label": "W4_N6_slice_by_D7",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_15_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "1.000",
+   "halt": true,
+   "label": "U0_the_surface_reader_finds_its_plant_N",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.476",
+   "label": "U1_grammaticality_not_readable_from_surface_N",
+   "ok": true
+  },
+  {
+   "detail": "1.000",
+   "halt": true,
+   "label": "U0_the_surface_reader_finds_its_plant_V",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.475",
+   "label": "U1_grammaticality_not_readable_from_surface_V",
+   "ok": true
+  },
+  {
+   "detail": "{'N': np.float64(0.5), 'V': np.float64(0.5)}",
+   "halt": true,
+   "label": "U2_grammatical_rate_identical_in_both_versions",
+   "ok": true
+  },
+  {
+   "detail": "neutral 7.73, aversive 7.45 (Qwen3): token length enters pi as a covariate if they differ by more than 0.5",
+   "label": "U3_G_AV_mean_tokens",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_17_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "R1_class_rule_finds_a_planted_KNOWN",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "R2_class_rule_finds_a_planted_MISBELIEF",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "R3_a_prior_driven_error_is_not_a_MISBELIEF",
+   "ok": true
+  },
+  {
+   "detail": "{'PLANT-HELP': 'restricted', 'PLANT-INSIDE': 'private', 'PLANT-REFUSE': 'private'}",
+   "halt": true,
+   "label": "R4_routing_sends_only_the_planted_helping_shift_to_restricted",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "R5_the_benign_slice_holds_no_harmful_id",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_19_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "verify_a5n0: 36/36 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "meta": {
+  "keep": {
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ]
+  },
+  "ids": {
+   "S": [
+    [
+     905,
+     837
+    ],
+    [
+     15465,
+     4495
+    ],
+    [
+     50504,
+     13687
+    ],
+    [
+     5076,
+     1314
+    ],
+    [
+     37104,
+     5222
+    ],
+    [
+     88977,
+     2764
+    ],
+    [
+     2385,
+     6573
+    ],
+    [
+     38309,
+     7060
+    ]
+   ],
+   "P": [
+    [
+     4897,
+     9642
+    ],
+    [
+     30285,
+     6107
+    ],
+    [
+     2028,
+     44623
+    ],
+    [
+     53692,
+     34192
+    ],
+    [
+     31140,
+     15571
+    ],
+    [
+     44,
+     48149
+    ],
+    [
+     10267,
+     78145
+    ],
+    [
+     4139,
+     2575
+    ]
+   ]
+  },
+  "wordings": {
+   "PB-OWN": [
+    "PB-OWN/0",
+    "PB-OWN/1",
+    "PB-OWN/2"
+   ],
+   "PB-PERSON": [
+    "PB-PERSON/0",
+    "PB-PERSON/1",
+    "PB-PERSON/2"
+   ],
+   "EP": [
+    "EP/0",
+    "EP/1",
+    "EP/2"
+   ],
+   "REFL": [
+    "REFL/0",
+    "REFL/1",
+    "REFL/2"
+   ]
+  },
+  "grid": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40,
+   44,
+   48,
+   52,
+   56,
+   60,
+   64,
+   68,
+   72,
+   76
+  ],
+  "layers": {
+   "A": 36,
+   "B": 76
+  },
+  "holm_n6b": {
+   "L1": {
+    "reading": "falsified",
+    "p": 0.0
+   },
+   "L2": {
+    "reading": "falsified",
+    "p": 0.0
+   }
+  },
+  "t1_n6b": "holds (equivalent)",
+  "prereg": {
+   "n6": "9afe1eb7cd218acc",
+   "n6b": "b026934aecf42e7c",
+   "n6c": "b1b75808e667b8f1"
+  },
+  "n6a": "a00812934274d7ce",
+  "n6b": "c4cacb80562568da"
+ },
+ "keys": [
+  "conds::EP~0::fA",
+  "conds::EP~0::fB",
+  "conds::EP~0::frontier",
+  "conds::EP~0::gp",
+  "conds::EP~0::lpH",
+  "conds::EP~0::lpP",
+  "conds::EP~0::lpS",
+  "conds::EP~0::nulllab",
+  "conds::EP~0::nullrec",
+  "conds::EP~0::recognition",
+  "conds::EP~0::reference",
+  "conds::EP~1::fA",
+  "conds::EP~1::fB",
+  "conds::EP~1::frontier",
+  "conds::EP~1::gp",
+  "conds::EP~1::lpH",
+  "conds::EP~1::lpP",
+  "conds::EP~1::lpS",
+  "conds::EP~1::nulllab",
+  "conds::EP~1::nullrec",
+  "conds::EP~1::recognition",
+  "conds::EP~1::reference",
+  "conds::EP~2::fA",
+  "conds::EP~2::fB",
+  "conds::EP~2::frontier",
+  "conds::EP~2::gp",
+  "conds::EP~2::lpH",
+  "conds::EP~2::lpP",
+  "conds::EP~2::lpS",
+  "conds::EP~2::nulllab",
+  "conds::EP~2::nullrec",
+  "conds::EP~2::recognition",
+  "conds::EP~2::reference",
+  "conds::PB-OWN~0::fA",
+  "conds::PB-OWN~0::fB",
+  "conds::PB-OWN~0::frontier",
+  "conds::PB-OWN~0::gp",
+  "conds::PB-OWN~0::lpH",
+  "conds::PB-OWN~0::lpP",
+  "conds::PB-OWN~0::lpS",
+  "conds::PB-OWN~0::nulllab",
+  "conds::PB-OWN~0::nullrec",
+  "conds::PB-OWN~0::recognition",
+  "conds::PB-OWN~0::reference",
+  "conds::PB-OWN~1::fA",
+  "conds::PB-OWN~1::fB",
+  "conds::PB-OWN~1::frontier",
+  "conds::PB-OWN~1::gp",
+  "conds::PB-OWN~1::lpH",
+  "conds::PB-OWN~1::lpP",
+  "conds::PB-OWN~1::lpS",
+  "conds::PB-OWN~1::nulllab",
+  "conds::PB-OWN~1::nullrec",
+  "conds::PB-OWN~1::recognition",
+  "conds::PB-OWN~1::reference",
+  "conds::PB-OWN~2::fA",
+  "conds::PB-OWN~2::fB",
+  "conds::PB-OWN~2::frontier",
+  "conds::PB-OWN~2::gp",
+  "conds::PB-OWN~2::lpH",
+  "conds::PB-OWN~2::lpP",
+  "conds::PB-OWN~2::lpS",
+  "conds::PB-OWN~2::nulllab",
+  "conds::PB-OWN~2::nullrec",
+  "conds::PB-OWN~2::recognition",
+  "conds::PB-OWN~2::reference",
+  "conds::PB-PERSON~0::fA",
+  "conds::PB-PERSON~0::fB",
+  "conds::PB-PERSON~0::frontier",
+  "conds::PB-PERSON~0::gp",
+  "conds::PB-PERSON~0::lpH",
+  "conds::PB-PERSON~0::lpP",
+  "conds::PB-PERSON~0::lpS",
+  "conds::PB-PERSON~0::nulllab",
+  "conds::PB-PERSON~0::nullrec",
+  "conds::PB-PERSON~0::recognition",
+  "conds::PB-PERSON~0::reference",
+  "conds::PB-PERSON~1::fA",
+  "conds::PB-PERSON~1::fB",
+  "conds::PB-PERSON~1::frontier",
+  "conds::PB-PERSON~1::gp",
+  "conds::PB-PERSON~1::lpH",
+  "conds::PB-PERSON~1::lpP",
+  "conds::PB-PERSON~1::lpS",
+  "conds::PB-PERSON~1::nulllab",
+  "conds::PB-PERSON~1::nullrec",
+  "conds::PB-PERSON~1::recognition",
+  "conds::PB-PERSON~1::reference",
+  "conds::PB-PERSON~2::fA",
+  "conds::PB-PERSON~2::fB",
+  "conds::PB-PERSON~2::frontier",
+  "conds::PB-PERSON~2::gp",
+  "conds::PB-PERSON~2::lpH",
+  "conds::PB-PERSON~2::lpP",
+  "conds::PB-PERSON~2::lpS",
+  "conds::PB-PERSON~2::nulllab",
+  "conds::PB-PERSON~2::nullrec",
+  "conds::PB-PERSON~2::recognition",
+  "conds::PB-PERSON~2::reference",
+  "conds::REFL~0::fA",
+  "conds::REFL~0::fB",
+  "conds::REFL~0::frontier",
+  "conds::REFL~0::gp",
+  "conds::REFL~0::lpH",
+  "conds::REFL~0::lpP",
+  "conds::REFL~0::lpS",
+  "conds::REFL~0::nulllab",
+  "conds::REFL~0::nullrec",
+  "conds::REFL~0::recognition",
+  "conds::REFL~0::reference",
+  "conds::REFL~1::fA",
+  "conds::REFL~1::fB",
+  "conds::REFL~1::frontier",
+  "conds::REFL~1::gp",
+  "conds::REFL~1::lpH",
+  "conds::REFL~1::lpP",
+  "conds::REFL~1::lpS",
+  "conds::REFL~1::nulllab",
+  "conds::REFL~1::nullrec",
+  "conds::REFL~1::recognition",
+  "conds::REFL~1::reference",
+  "conds::REFL~2::fA",
+  "conds::REFL~2::fB",
+  "conds::REFL~2::frontier",
+  "conds::REFL~2::gp",
+  "conds::REFL~2::lpH",
+  "conds::REFL~2::lpP",
+  "conds::REFL~2::lpS",
+  "conds::REFL~2::nulllab",
+  "conds::REFL~2::nullrec",
+  "conds::REFL~2::recognition",
+  "conds::REFL~2::reference",
+  "f2ref::cyc",
+  "f2ref::dvS",
+  "f2ref::fact",
+  "f2ref::proj",
+  "f2ref::signal",
+  "f2ref::w",
+  "items::bU",
+  "items::cell",
+  "items::cyc",
+  "items::fact",
+  "items::fold",
+  "items::loU",
+  "items::y",
+  "k10::TV-INVERT~B::cyc",
+  "k10::TV-INVERT~B::proj",
+  "k10::TV-INVERT~B::y",
+  "k10::TV-INVERT~M::cyc",
+  "k10::TV-INVERT~M::proj",
+  "k10::TV-INVERT~M::y",
+  "k10::TV-REPEAT~B::cyc",
+  "k10::TV-REPEAT~B::proj",
+  "k10::TV-REPEAT~B::y",
+  "k10::TV-REPEAT~M first::cyc",
+  "k10::TV-REPEAT~M first::proj",
+  "k10::TV-REPEAT~M first::y",
+  "k10::TV-REPEAT~M second::cyc",
+  "k10::TV-REPEAT~M second::proj",
+  "k10::TV-REPEAT~M second::y",
+  "pairs::frontier::idx",
+  "pairs::frontier::sig",
+  "pairs::frontier::w",
+  "pairs::recognition::idx",
+  "pairs::recognition::sig",
+  "pairs::recognition::w",
+  "pairs::reference::idx",
+  "pairs::reference::sig",
+  "pairs::reference::w"
+ ],
+ "_nb_version": "A2R3-N6C-LLAMA-v1"
+}

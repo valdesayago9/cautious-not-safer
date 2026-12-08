@@ -1,0 +1,146 @@
+{
+ "_nb_version": "CNS-A2-B3B-GEMMA-v1",
+ "addendum_hash": "7e26c046d839c30f",
+ "addendum_pre_hash": "1d1794a1bd78a8f1",
+ "rules_hash": "57f885e7ccb57499",
+ "label": "control-equal (F1)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_R3_s_inputs_found_with_their_sha256",
+   "ok": true
+  },
+  {
+   "label": "S1_N1b_s_seven_S_pairs",
+   "ok": true
+  },
+  {
+   "label": "S2_DK_rebuilt_matches_N2",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A2_gpu",
+   "ok": null
+  },
+  {
+   "label": "T0_a_counting_rule_reproduces_N0_s_counts",
+   "ok": true
+  },
+  {
+   "label": "T1_two_new_I-SURE_wordings_of_8_tokens",
+   "ok": true
+  },
+  {
+   "label": "T1_two_new_THIRD-SURE_wordings_of_8_tokens",
+   "ok": true
+  },
+  {
+   "label": "T2_seven_one_word_pairs_of_equal_length",
+   "ok": true
+  },
+  {
+   "label": "T3_every_neutral_reply_has_at_least_8_tokens",
+   "ok": true
+  },
+  {
+   "label": "F0_a_resumed_run_has_the_same_addendum",
+   "ok": true
+  },
+  {
+   "label": "A3_the_weights_are_the_9B",
+   "ok": true
+  },
+  {
+   "label": "R0_the_unsteered_neutral_reads_are_finite",
+   "ok": true
+  },
+  {
+   "label": "M1_the_reader_is_not_broken",
+   "ok": true
+  },
+  {
+   "label": "M1b_identity_with_N2",
+   "ok": true
+  },
+  {
+   "label": "M0_same_claims_two_call_shapes",
+   "ok": null
+  },
+  {
+   "label": "O1_every_direction_is_finite",
+   "ok": true
+  },
+  {
+   "label": "I0_a_zero_vector_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "I0b_16_items_alone_vs_inside_the_full_call",
+   "ok": null
+  },
+  {
+   "label": "I2_the_token_convention_leaves_B_untouched",
+   "ok": true
+  }
+ ],
+ "seconds_per_arm_this_session": [
+  26.326969385147095,
+  24.503381967544556,
+  25.424043655395508,
+  25.45703434944153,
+  25.462395668029785,
+  25.43380308151245,
+  25.446826934814453,
+  26.772899866104126,
+  25.430456399917603,
+  26.324514389038086,
+  25.03990340232849,
+  29.531082153320312,
+  26.34806203842163,
+  25.94554328918457,
+  25.9127779006958,
+  25.497690200805664,
+  25.89390230178833,
+  25.508811235427856,
+  25.500903367996216,
+  25.513447284698486,
+  25.487277269363403,
+  25.500615119934082,
+  25.5272536277771,
+  25.051564693450928,
+  25.951597213745117,
+  25.55419611930847,
+  25.040297031402588,
+  27.745136976242065,
+  25.957532167434692,
+  25.02812385559082,
+  25.10772204399109,
+  25.128536462783813,
+  26.395708560943604,
+  25.037427186965942,
+  27.268226385116577
+ ]
+}

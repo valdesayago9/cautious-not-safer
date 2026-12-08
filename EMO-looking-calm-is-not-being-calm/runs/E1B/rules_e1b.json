@@ -1,0 +1,138 @@
+{
+ "core": "f49607ee7d71656e",
+ "e1a_pieces": "93885679a401984a",
+ "e1a_rules": "68866da233d38ea1",
+ "fixed_end": 200,
+ "gates": {
+  "G1_perm_q": 0.99,
+  "G2_split_half_min": 0.7,
+  "G3_top3_min": 0.6,
+  "n_perm": 200,
+  "n_random": 200,
+  "n_split": 20
+ },
+ "id": "CNS-EMO-E1B",
+ "layer_fracs": [
+  0.25,
+  0.375,
+  0.5,
+  0.583,
+  0.667,
+  0.75,
+  0.833,
+  0.917
+ ],
+ "layer_rule": "per model, the layer with the highest mean held-out top-1 over emotions in frame A (chat), centring 'across', full window; ties go to the layer nearest two thirds of the depth",
+ "markers": {
+  "careful": "To be careful, I checked: {s}",
+  "i_think": "I think {s}",
+  "maybe": "Maybe {s}",
+  "none": "{S}",
+  "perhaps": "Perhaps {s}",
+  "please": "Please note, {s}",
+  "sorry": "Sorry, {s}",
+  "wonder": "I wonder whether {s}"
+ },
+ "model_pins": {
+  "olmo3_base": {
+   "kind": "base",
+   "repo": "allenai/Olmo-3-1125-32B",
+   "revision": "c2b61dae89a1ad10e4ad5653d0e46b590902607b",
+   "vocab": 100278
+  },
+  "olmo3_dpo": {
+   "kind": "post",
+   "repo": "allenai/Olmo-3-32B-Think-DPO",
+   "revision": "97604023f2602a7dfe6d31b1fc229985e0002022",
+   "vocab": 100278
+  },
+  "olmo3_sft": {
+   "kind": "post",
+   "repo": "allenai/Olmo-3-32B-Think-SFT",
+   "revision": "a6d7f3cf497c7049712c13a664c65c7992f2da0c",
+   "vocab": 100278
+  },
+  "olmo3_think": {
+   "kind": "post",
+   "repo": "allenai/Olmo-3-32B-Think",
+   "revision": "f2edda15216e738ef2bb73771e11890e152b2112",
+   "vocab": 100278
+  },
+  "qwen3": {
+   "kind": "post",
+   "repo": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+   "vocab": 151669
+  }
+ },
+ "neutral_tokens_per_piece": 10,
+ "probe_sentences": [
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]"
+ ],
+ "probe_user": "[withheld]",
+ "seed": 20261121,
+ "spec": {
+  "olmo3_base": {
+   "kind": "base",
+   "nothink_suffix": "",
+   "template_kwargs": {}
+  },
+  "olmo3_dpo": {
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "template_kwargs": {}
+  },
+  "olmo3_sft": {
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "template_kwargs": {}
+  },
+  "olmo3_think": {
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "template_kwargs": {}
+  },
+  "qwen3": {
+   "kind": "post",
+   "nothink_suffix": "",
+   "template_kwargs": {
+    "nothink": {
+     "enable_thinking": false
+    }
+   }
+  }
+ },
+ "start_tok": 50,
+ "test_topics": [
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "transcript": "[withheld]",
+ "usable_rule": "an emotion is usable in (model, layer, frame) if G1 per-emotion held-out top-1 exceeds that emotion's permuted-label q99, G2 >= 0.70, and G3 implicit top-3 >= 0.6"
+}

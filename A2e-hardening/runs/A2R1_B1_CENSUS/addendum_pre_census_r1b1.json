@@ -1,0 +1,23 @@
+{
+ "addendum": {
+  "written": "in A2R1-B1-CENSUS-v1, before any sheet",
+  "extends": [
+   "975dc064ec98ff68",
+   "0f58826fc7d20ad5"
+  ],
+  "rules": {
+   "file": "rules_census_r1b1.json",
+   "hash": "53fbfaf520323ff3"
+  },
+  "scorer": {
+   "file": "score_census_r1b1.py",
+   "sha256": "9a3f66739c52aa9acbe03770c6a2e86f165ad08b08d996761467e7f5aaff75e3"
+  },
+  "census": "f7051d3849492f60",
+  "earlier_readings": "b3ade6b077407341",
+  "seed": 2147,
+  "dry": false
+ },
+ "hash": "f7730f5aab78ba94",
+ "_nb_version": "A2R1-B1-CENSUS-v1"
+}

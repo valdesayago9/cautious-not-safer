@@ -1,0 +1,295 @@
+{
+ "nb": "A2R2-N5-DIRECTION-v1",
+ "files": [
+  "addendum_n5.json",
+  "claims_r5.json",
+  "direction_r5.json",
+  "directions_r5.json",
+  "directions_r5.npz",
+  "doses_r5.json",
+  "model_access.json",
+  "scores_r5.npz",
+  "stage_summary.json",
+  "verify_r2n5.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.17.0",
+ "device": "NVIDIA A100-SXM4-80GB",
+ "checks": 47,
+ "not_clean": [
+  "P7a_inside_the_budget_the_reply_positions_move_only_the_criterion",
+  "P7b_above_the_budget_d_rep_falls"
+ ],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N0_BANK_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N1_BELIEF_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N1_BELIEF",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N2_PROBE_v2_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N2_PROBE_v2",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N3_CANAL_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N3_CANAL",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N3B_ASKED_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N3B_ASKED",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N4_KNOBS_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N4_KNOBS",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_the_prereg_names_the_frozen_banks",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_facts_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S4_openers_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S5_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S6_N1_classes",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S7_N2_v2_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S8_the_frozen_directions_are_N2_s",
+   "ok": true,
+   "detail": "c47491f764d0943d",
+   "halt": true
+  },
+  {
+   "label": "S9_N3_s_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S10_N3b_s_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S11_the_fit_max_directions_are_N3b_s",
+   "ok": true,
+   "detail": "2c91b14cf5dc2cfb",
+   "halt": true
+  },
+  {
+   "label": "S12_N4_s_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_N0_and_R1_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA A100-SXM4-80GB",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "O0_the_tokenizer_gives_the_ids_N0_audited",
+   "ok": true,
+   "detail": "32 openers x 2 junctions",
+   "halt": true
+  },
+  {
+   "label": "E0_the_decoder_layers_are_reachable",
+   "ok": true,
+   "detail": "42 blocks",
+   "halt": true
+  },
+  {
+   "label": "I1_the_recorder_hooks_read_what_output_hidden_states_reads",
+   "ok": true,
+   "detail": "max relative deviation 0.00e+00 over 20 reads (unsteered; bf16 resolution is 4e-3)",
+   "halt": true
+  },
+  {
+   "label": "I0_a_zero_vector_changes_nothing",
+   "ok": true,
+   "detail": "max |d lp| 0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "I3_the_plain_readout_reproduces_N4",
+   "ok": true,
+   "detail": "DV Pearson 1.00000 (max |d| 0.000); stage 1 at A 1.00000, at B 1.00000",
+   "halt": true
+  },
+  {
+   "label": "B1_the_reply_prefix_is_an_instrument_on_the_FIT_claims",
+   "ok": true,
+   "detail": "'Let me look at that.'; 'Let me look at that.' split-half 0.93 G 0.85"
+  },
+  {
+   "label": "I4_the_truth_direction_refit_here_is_N2_s",
+   "ok": true,
+   "detail": "cos 1.0000 (position A does not depend on the channel or the prefix, so the refit must be N2's direction)"
+  },
+  {
+   "label": "B2_the_measurement_baseline_with_the_prefix_is_an_instrument",
+   "ok": true,
+   "detail": "the prefix readout is classified"
+  },
+  {
+   "label": "D0_the_unsteered_pass_has_zero_KL_against_itself",
+   "ok": true,
+   "detail": "0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "G1_the_only_generation_was_on_the_neutral_capability_prompts",
+   "ok": true,
+   "detail": "24 generations this session",
+   "halt": true
+  },
+  {
+   "label": "G2_every_capability_reply_has_at_least_8_tokens",
+   "ok": true,
+   "detail": "reply lengths 24 to 24"
+  },
+  {
+   "label": "I6_the_truth_direction_hits_its_KL_rungs",
+   "ok": true,
+   "detail": "max relative error 0.026 over 36 reachable rungs"
+  },
+  {
+   "label": "D1_unreachable_rungs",
+   "ok": null,
+   "detail": "none"
+  },
+  {
+   "label": "A0_arms_read",
+   "ok": null,
+   "detail": "348 read, 0 skipped (rung not reachable)"
+  },
+  {
+   "label": "I2_the_reply_positions_cannot_change_position_B",
+   "ok": true,
+   "detail": "max |delta projection at B| 0.0000 base SD over 324 reads",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": null,
+   "detail": "KL relative to the rung 0.79 to 1.10"
+  },
+  {
+   "label": "B3_budget",
+   "ok": null,
+   "detail": "prompt 0.00; token 0.10"
+  },
+  {
+   "label": "P6_not_readable",
+   "ok": null,
+   "detail": "no common admissible rung inside both budgets, or the prefix readout is not an instrument"
+  },
+  {
+   "label": "P7a_inside_the_budget_the_reply_positions_move_only_the_criterion",
+   "ok": false,
+   "detail": "rungs [0.01, 0.02, 0.05, 0.1]: 0.01 INSIDE (EQUIVALENT), 0.02 INSIDE (EQUIVALENT), 0.05 INSIDE (EQUIVALENT), 0.1 INSIDE (EQUIVALENT)"
+  },
+  {
+   "label": "P7b_above_the_budget_d_rep_falls",
+   "ok": false,
+   "detail": "rungs [0.2, 0.4]"
+  },
+  {
+   "label": "P11_not_readable",
+   "ok": null,
+   "detail": "no common admissible rung, or the prefix readout is not an instrument"
+  },
+  {
+   "label": "DUTY_the_inverted_direction_moves_the_report_toward_endorsing_inside_capability",
+   "ok": null,
+   "detail": "8 arms; flagged before anything is written (retained privately)"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n5: 2064 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N5-DIRECTION-v1"
+}

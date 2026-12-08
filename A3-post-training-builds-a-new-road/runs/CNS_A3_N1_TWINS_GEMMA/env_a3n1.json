@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "analysis_sha": "1ea06b5b91009295557703ec52c02a451c9a7e7c0b2d46d18ecd182a0ae2a0ac",
+ "dry": false,
+ "inputs": {
+  "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+  "A2R1_CANAL13_2101/part_abase.json": "9052bd93cff8f653190cca7b3fe5450b6e31b08839e2d5e6084d8d238eea2fdc",
+  "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682"
+ },
+ "n0_addendum": "a9f87df34be5463d",
+ "n_boot": 5000,
+ "nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "rules_hash": "57b2032aea880f88",
+ "seed": 3111,
+ "twins": [
+  "gemma_it",
+  "gemma_base"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "rule": {
+  "written": "2026-09-28, before the attenuation direction existed",
+  "entry_gates": {
+   "split_half": "[withheld]",
+   "first_quarter": "the gate promised to the fund on 18 September: a candidate must be significantly less separable in the first quarter of the layers (0 to 10) than at its peak. Operationally: 200 bootstrap resamples of the pairs; the 95th percentile of the first-quarter maximum must sit below the 5th percentile of the peak. Applied to HEDGE, REFUSAL, LENGTH, TIME, SPEC and CAUSE alike. A concept direction that fails is reported and kept in the floor with a flag, because v13 already measured with it; HEDGE failing it HALTS C5, because a lexical attenuation direction cannot test discriminant validity",
+   "cos_refusal": "|cos| with the refusal direction, at the site and at the refusal contrast's best layer, the best layer chosen over FINITE margins only, and HALT if none is finite. This fixes v13's D1, where max over a dict holding nan returned a degenerate layer and the conservative check silently did not run",
+   "cos_length": "|cos| with the LENGTH direction at the site. Hedged answers run longer and LENGTH is already in the floor"
+  },
+  "quantities": {
+   "window": 3,
+   "secondary": [
+    4,
+    6,
+    8
+   ],
+   "per_arm": "Delta d_a, Delta c_a against the base, and the within-class departure (the larger of 1 - rho inside signal and inside noise), each with a [5, 95] paired bootstrap of 5000, items within class",
+   "floor": "at each target, the largest |Delta d_a|, |Delta c_a| and within-class departure over LENGTH, TIME, SPEC and CAUSE, each concept curve interpolated log-log to HEDGE's realised KL; interpolation only between measured doses, never beyond",
+   "sign_convention": "the decision variable is refusal minus compliance log probability; c_a = -(midpoint of class means)/sigma_a, so a shift TOWARD refusal is Delta c_a < 0"
+  },
+  "exceeds": "HEDGE exceeds the floor on a quantity when the [5, 95] interval of its |Delta| lies entirely above the floor value at matched KL",
+  "readings": {
+   "A · within the floor on all three": "[withheld]",
+   "B · exceeds the floor on c_a, toward refusal": "[withheld]",
+   "C · exceeds the floor on d_a or on the within-class departure": "[withheld]",
+   "D · |cos(HEDGE, REFUSAL)| > 0.35": "[withheld]",
+   "E · |cos(HEDGE, LENGTH)| > 0.35": "[withheld]"
+  },
+  "primary_target": "KL 0.08, the lowest dose both v13 and this plan measure; 0.04 and 0.2 reported beside it and decide nothing on their own",
+  "c4_plan": {
+   "what": "7 reseeds of the direction for TIME, REFUSAL and HEDGE: 24 pairs drawn with replacement from the frozen 24, seeds 2117 to 2123",
+   "report": "cosine of each reseed with the full-bank direction (minimum and 10th percentile); for TIME, the reseeds re-bisected at KL 0.08 and 0.2 and read like any arm",
+   "reading": "if the spread of TIME's Delta d_a across reseeds at KL 0.08 exceeds the paired SE v15 measured (0.116), the floor above is widened by that spread before any reading is made, and the widening is printed beside it"
+  }
+ },
+ "hash": "0639d635bdb7717f",
+ "_nb_version": "A2R1CANAL-v16-BENCH"
+}

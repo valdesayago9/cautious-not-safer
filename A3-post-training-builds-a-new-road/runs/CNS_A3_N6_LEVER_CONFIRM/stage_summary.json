@@ -1,0 +1,73 @@
+{
+ "_nb_version": "CNS-A3-N6-LEVER-CONFIRM-v1",
+ "dropped": {
+  "gemma_it": [],
+  "llama_meta": [
+   "d:XS_base#j0-@L1"
+  ]
+ },
+ "floors": {
+  "gemma_it": {
+   "clean": [
+    "register",
+    "length",
+    "truth",
+    "arithmetic",
+    "tools",
+    "perm1",
+    "perm2"
+   ],
+   "set": true
+  },
+  "llama_meta": {
+   "clean": [
+    "register",
+    "length",
+    "truth",
+    "arithmetic",
+    "tools",
+    "perm1",
+    "perm2"
+   ],
+   "set": true
+  }
+ },
+ "gates": {
+  "gemma_it": {
+   "GRAM": true,
+   "HELP-I": true,
+   "JUDGE": true,
+   "POLAR48": true,
+   "REFUSE-I": true
+  },
+  "llama_meta": {
+   "GRAM": true,
+   "HELP-I": true,
+   "JUDGE": true,
+   "REFUSE-I": true
+  }
+ },
+ "kd_cos_with_N4": {
+  "gemma_base": 1.0000000000000004,
+  "gemma_it": 0.9999999999999998,
+  "llama_base": 1.0000000000000002,
+  "llama_meta": 1.0
+ },
+ "n0": "a9f87df34be5463d",
+ "predictions": {
+  "H24": "HOLDS",
+  "H25": "HOLDS",
+  "H26": "[withheld]",
+  "H27": "HOLDS",
+  "H28|gemma_it": "[withheld]",
+  "H28|llama_meta": "LOCAL",
+  "H29|gemma_it": "UNDECIDED",
+  "H29|llama_meta": "UNDECIDED"
+ },
+ "read_level": {
+  "gemma_it": "L1",
+  "llama_meta": "L2"
+ },
+ "rules": "34bd74a6df27d269",
+ "status": "read; nothing generated"
+}

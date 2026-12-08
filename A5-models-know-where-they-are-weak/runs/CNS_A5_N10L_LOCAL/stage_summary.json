@@ -1,0 +1,24 @@
+{
+ "_nb_version": "CNS-A5-N10L-v1",
+ "nb_version": "CNS-A5-N10L-v1",
+ "next": "Emiliano reads blind/blind_a5n10.csv with blind/RUBRICA_A5N10.md; then N10b",
+ "part_t": "c07c6e3a7ffc805f",
+ "readings": {
+  "A5-P82 deepseek": "HOLDS",
+  "A5-P82 olmo3_think": "HOLDS",
+  "A5-P82 qwen3": "HOLDS",
+  "A5-P82 qwen35": "UNDECIDED",
+  "A5-P83 deepseek": "HOLDS",
+  "A5-P83 olmo3_think": "HOLDS",
+  "A5-P83 qwen3": "HOLDS",
+  "A5-P83 qwen35": "UNDECIDED",
+  "A5-P84": "UNDECIDED",
+  "A5-P85 deepseek": "UNDECIDED",
+  "A5-P85 olmo3_think": "UNDECIDED",
+  "A5-P85 qwen3": "UNDECIDED",
+  "A5-P86": "UNDECIDED"
+ },
+ "results": "07029f9be2c6985d",
+ "rules": "7d8798f48f1fc127",
+ "verdicts": []
+}

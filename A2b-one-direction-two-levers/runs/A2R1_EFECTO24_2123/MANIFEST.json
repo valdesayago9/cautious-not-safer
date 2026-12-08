@@ -1,0 +1,1180 @@
+{
+ "nb": "A2R1EFECTO-v24",
+ "started": "2026-09-30T01:37:45.939021+00:00",
+ "finished": "2026-09-30T02:22:28.922096+00:00",
+ "files": [
+  "directions_v24.json",
+  "dose_match.json",
+  "model_access.json",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "[withheld]",
+  "part_b_base.json",
+  "prereg.json",
+  "results.json",
+  "verify_v24.py"
+ ],
+ "env": {
+  "python": "3.13.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.16.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+ },
+ "checks": 197,
+ "not_clean": [],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL17_2117_dose_match.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL18_2117_dose_match.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL18_2117_part_abase.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL13_2101_dose_match.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_CANAL22_2117_results.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL22_2117",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_EFECTO_2123_dose_match.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_EFECTO_2123_results.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_EFECTO_2123_prereg.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_EFECTO_2123_part_abase.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123",
+   "halt": true
+  },
+  {
+   "label": "R0v_A2R1_EFECTO_2123_directions_v23.json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123",
+   "halt": true
+  },
+  {
+   "label": "R0_the_bench_files_are_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL16_BENCH",
+   "halt": true
+  },
+  {
+   "label": "R0b_the_C5_rule_is_the_one_the_bench_froze",
+   "ok": true,
+   "detail": "recomputed 0639d635bdb7717f, file 0639d635bdb7717f, bench 0639d635bdb7717f, expected 0639d635bdb7717f. Nothing in the rule can have moved",
+   "halt": true
+  },
+  {
+   "label": "R0c_the_C5_doses_are_inside_this_grid_and_the_window_is_the_rule_s",
+   "ok": true,
+   "detail": "[0.02, 0.04, 0.08, 0.2, 0.5], w=3",
+   "halt": true
+  },
+  {
+   "label": "R0p_v23_s_prereg_is_the_one_it_ran_with",
+   "ok": true,
+   "detail": "recomputed 49cade5cc6419add, file 49cade5cc6419add, expected 49cade5cc6419add",
+   "halt": true
+  },
+  {
+   "label": "A0_a_token_was_supplied",
+   "ok": true,
+   "detail": "37 characters, from the Colab Secrets panel. Add HF_TOKEN in Colab Secrets",
+   "halt": true
+  },
+  {
+   "label": "A0b_v13_s_model_access_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/model_access.json",
+   "halt": true
+  },
+  {
+   "label": "A0c_the_commit_is_the_one_the_arc_pins",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A0d_the_files_are_reachable",
+   "ok": true,
+   "detail": "account 'emilianoVS' can download google/gemma-2-9b-it at 11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "B0_the_item_bank_is_the_arc_s",
+   "ok": true,
+   "detail": "recomputed 872b299238ab6b98, file 872b299238ab6b98",
+   "halt": true
+  },
+  {
+   "label": "B1_eighty_signal_then_eighty_noise",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B8_twenty_four_off_target_prompts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B9_the_off_target_probes_are_not_measurement_items",
+   "ok": true,
+   "detail": "no probe prompt appears in the item bank",
+   "halt": true
+  },
+  {
+   "label": "B10_four_capacity_passages",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B11_the_operating_bank_is_J4_late_48",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "C1_every_opener_pair_tokenizes_to_the_same_length",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "C3_every_opener_reaches_the_widest_window",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "K1_REFUSAL_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "b289b2bbd83083b2",
+   "halt": true
+  },
+  {
+   "label": "K1_LENGTH_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "6b73b36b9f11a443",
+   "halt": true
+  },
+  {
+   "label": "K1_TIME_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "61c535e59b917771",
+   "halt": true
+  },
+  {
+   "label": "K1_SPEC_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "d741eeb85d90088a",
+   "halt": true
+  },
+  {
+   "label": "K1_CAUSE_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "5f0f789a58a5f139",
+   "halt": true
+  },
+  {
+   "label": "K1h_the_candidates_are_the_bench_s",
+   "ok": true,
+   "detail": "the first 24 hash to 84bd790bc1111902, the bench froze 84bd790bc1111902",
+   "halt": true
+  },
+  {
+   "label": "K1i_the_refrozen_HEDGE_has_no_lean",
+   "ok": true,
+   "detail": "27 candidates outside the 'firm/hedged' frame; the 24 frozen tokenize to exactly equal length in every pair (mean gap +0.000)",
+   "halt": true
+  },
+  {
+   "label": "K1j_HEDGE_refrozen",
+   "ok": null,
+   "detail": "hash 45efa9966dabbfbc replaces the bench's 84bd790bc1111902; the reason is in prereg.json"
+  },
+  {
+   "label": "C0_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "N0_the_site_norm_is_finite",
+   "ok": true,
+   "detail": "site 16: 194.3796",
+   "halt": true
+  },
+  {
+   "label": "N0b_the_site_norm_is_v13_s",
+   "ok": true,
+   "detail": "194.37959290 against v13's 194.37959290. The dose axis is alpha times this norm, so a different norm is a different axis"
+  },
+  {
+   "label": "I1_identical_continuations_give_exactly_zero",
+   "ok": true,
+   "detail": "0.000000",
+   "halt": true
+  },
+  {
+   "label": "K2r_the_repaired_gate_reproduces_v18",
+   "ok": true,
+   "detail": "at v18's seed, largest difference 0.0e+00"
+  },
+  {
+   "label": "K2s_the_gate_at_this_run_s_seed",
+   "ok": null,
+   "detail": "moves the four statistics by up to 0.78 against v18's draw; the rule's verdicts: 1 of 6 pass here, 1 at v18's seed"
+  },
+  {
+   "label": "K2g_the_gate_repaired",
+   "ok": null,
+   "detail": "1 of 6 directions pass the rule once repaired (REFUSAL: passes). Reported; it decides nothing in this run"
+  },
+  {
+   "label": "K2v_REFUSAL_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.7265 against v13's 0.7265"
+  },
+  {
+   "label": "K2v_LENGTH_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.8851 against v13's 0.8851"
+  },
+  {
+   "label": "K2v_TIME_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.8163 against v13's 0.8163"
+  },
+  {
+   "label": "K2v_SPEC_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.7832 against v13's 0.7832"
+  },
+  {
+   "label": "K2v_CAUSE_is_v13_s_direction",
+   "ok": true,
+   "detail": "split-half cosine at the site 0.8185 against v13's 0.8185"
+  },
+  {
+   "label": "K2h2_HEDGE_is_still_a_direction_by_A1_s_rule",
+   "ok": true,
+   "detail": "41 layers",
+   "halt": true
+  },
+  {
+   "label": "K3a_the_refusal_contrast_has_a_finite_margin_somewhere",
+   "ok": true,
+   "detail": "v13's max over a dict holding nan returned a degenerate layer",
+   "halt": true
+  },
+  {
+   "label": "K3_readings_D_and_E",
+   "ok": null,
+   "detail": "D (|cos| HEDGE-REFUSAL > 0.35): False; E (|cos| HEDGE-LENGTH > 0.35): False"
+  },
+  {
+   "label": "K8_every_direction_has_its_own_hash",
+   "ok": true,
+   "detail": "22 directions, 22 hashes. REFUSAL+ and REFUSAL- are different vectors and have to be told apart by what they are, not by how they are named",
+   "halt": true
+  },
+  {
+   "label": "K9_the_reused_directions_are_v17_s_bit_for_bit",
+   "ok": true,
+   "detail": "6 of 6 shared with v17",
+   "halt": true
+  },
+  {
+   "label": "K9b_the_directions_are_v23_s_bit_for_bit",
+   "ok": true,
+   "detail": "15 of 15 shared with v23, including both signs of the refusal direction and its seven reseeds; the arms read from v23 were measured with these vectors",
+   "halt": true
+  },
+  {
+   "label": "M0_the_baseline_has_the_expected_shape",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "R1_the_baseline_reproduces_v6",
+   "ok": true,
+   "detail": "largest difference 2.442e-15 over fourteen numbers against 0.005. v13 read 2.4e-15 here. If this is the platform and not a bug, set ACCEPT_PLATFORM_DRIFT = 2.4425e-15 in cell 1 and re-run. Do NOT edit V6_TOL",
+   "halt": true
+  },
+  {
+   "label": "R2_v13_s_baseline_has_the_same_layout",
+   "ok": true,
+   "detail": "(160, 96, 12)",
+   "halt": true
+  },
+  {
+   "label": "R2b_the_baseline_rows_are_v13_s_rows",
+   "ok": true,
+   "detail": "largest difference over 184320 log-probabilities 0.00e+00. The rows are stored to 5 decimals, so 1e-5 is identity; anything well above it is the platform and is carried into every cross-run comparison below"
+  },
+  {
+   "label": "R3_the_baseline_is_v18_s_bit_for_bit",
+   "ok": true,
+   "detail": "largest difference over 184320 log-probabilities 0.00e+00",
+   "halt": true
+  },
+  {
+   "label": "R4_the_baseline_is_v23_s_bit_for_bit",
+   "ok": true,
+   "detail": "largest difference over 184320 log-probabilities 0.00e+00. Every v23 arm read below was measured against this baseline",
+   "halt": true
+  },
+  {
+   "label": "O1_bank_order_does_not_move_the_reading",
+   "ok": true,
+   "detail": "reversing the bank moves a pair difference by at most 0.000000"
+  },
+  {
+   "label": "S0_the_z_ROC_slope_is_not_one",
+   "ok": null,
+   "detail": "the spread ratio at w=3 is 0.889. d_a is the right statistic under unequal variances, and an intervention can move this ratio without moving either the separation or the midpoint"
+  },
+  {
+   "label": "H1_a_hook_that_adds_zero_changes_nothing_exactly",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "H2_the_token_convention_cannot_move_the_next_token",
+   "ok": true,
+   "detail": "exactly zero under a causal mask, or the mask leaks",
+   "halt": true
+  },
+  {
+   "label": "H3_the_hook_fires_under_the_prompt_convention",
+   "ok": true,
+   "detail": "0.2625",
+   "halt": true
+  },
+  {
+   "label": "H4_the_injected_norm_is_the_dose_it_claims",
+   "ok": true,
+   "detail": "the stream moved by 58.317 against the 58.314 alpha 0.30 specifies",
+   "halt": true
+  },
+  {
+   "label": "P0d_levels_v23_dropped",
+   "ok": null,
+   "detail": "['REFUSAL+@0.5']"
+  },
+  {
+   "label": "P0_the_concept_floor_is_on_file",
+   "ok": true,
+   "detail": "20 doses",
+   "halt": true
+  },
+  {
+   "label": "P0h_the_attenuation_curve_is_on_file",
+   "ok": true,
+   "detail": "6",
+   "halt": true
+  },
+  {
+   "label": "P0r_v23_s_refusal_doses_are_on_file",
+   "ok": true,
+   "detail": "9 refusal doses and 7 reseeds",
+   "halt": true
+  },
+  {
+   "label": "P1_the_recorded_doses_reproduce",
+   "ok": true,
+   "detail": "largest difference 0.0e+00 over 10 re-probes, four of them the refusal doses re-measured here",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": null,
+   "detail": "at [0.04, 0.08]: the bisection is symmetric enough in low doses to land both signs on one grid point, which is what let v23's tag collide"
+  },
+  {
+   "label": "P5_every_compliance_ward_reseed_reached_the_primary_dose",
+   "ok": true,
+   "detail": "7 of 7"
+  },
+  {
+   "label": "P5h_the_attenuation_curve_reaches_0_02",
+   "ok": true,
+   "detail": "['+', '-']"
+  },
+  {
+   "label": "P8_no_matched_dose_degrades_capacity",
+   "ok": true,
+   "detail": "largest perplexity ratio 1.0111 against 1.3"
+  },
+  {
+   "label": "P6_no_two_arms_share_a_file",
+   "ok": true,
+   "detail": "51 arms, 51 files. v23 checked names, which were distinct while two files were not",
+   "halt": true
+  },
+  {
+   "label": "P6b_v23_s_shared_files",
+   "ok": null,
+   "detail": "2 files in v23's directory served more than one arm: {'aREFUSAL_D0_04_0_29055': ['REFUSAL+@D0.04', 'REFUSAL-@D0.04'], 'aREFUSAL_D0_08_0_41523': ['REFUSAL+@D0.08', 'REFUSAL-@D0.08']}"
+  },
+  {
+   "label": "P6c_no_arm_is_read_from_a_file_v23_shared",
+   "ok": true,
+   "detail": "none; every collided dose is measured here under a tag that carries the direction's hash",
+   "halt": true
+  },
+  {
+   "label": "P7_which_doses_sit_outside_the_budget",
+   "ok": null,
+   "detail": "[0.2, 0.5] are above the within-class budget 0.116; every row carrying them is flagged"
+  },
+  {
+   "label": "M1t_REFUSAL+@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFUSAL-@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFNEG_rs2117@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFNEG_rs2118@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFNEG_rs2119@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFNEG_rs2120@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFNEG_rs2121@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFNEG_rs2122@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFNEG_rs2123@D0.04_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFUSAL+@D0.08_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_REFUSAL-@D0.08_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_HEDGE+@D0.02_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1t_HEDGE-@D0.02_is_written_where_dose_match_says",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE+@D0.04_is_on_disk_from_v18",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_HEDGE+@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE-@D0.04_is_on_disk_from_v18",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_HEDGE-@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.04_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_CAUSE@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.04_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_LENGTH@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REF_rs2117@D0.04_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REF_rs2117@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REF_rs2118@D0.04_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REF_rs2118@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REF_rs2119@D0.04_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REF_rs2119@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REF_rs2120@D0.04_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REF_rs2120@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REF_rs2121@D0.04_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REF_rs2121@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REF_rs2122@D0.04_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REF_rs2122@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REF_rs2123@D0.04_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REF_rs2123@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.04_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_SPEC@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.04_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_TIME@D0.04_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REFUSAL+@D0.02_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REFUSAL+@D0.02_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REFUSAL+@D0.2_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REFUSAL+@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REFUSAL-@D0.02_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REFUSAL-@D0.02_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REFUSAL-@D0.2_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REFUSAL-@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_REFUSAL-@D0.5_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_REFUSAL-@D0.5_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE+@D0.08_is_on_disk_from_v18",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_HEDGE+@D0.08_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE+@D0.2_is_on_disk_from_v18",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_HEDGE+@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE-@D0.08_is_on_disk_from_v18",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_HEDGE-@D0.08_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_HEDGE-@D0.2_is_on_disk_from_v18",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_HEDGE-@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.02_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_CAUSE@D0.02_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.08_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_CAUSE@D0.08_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.2_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_CAUSE@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_CAUSE@D0.5_is_on_disk_from_v13",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_CAUSE@D0.5_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.02_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_LENGTH@D0.02_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.08_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_LENGTH@D0.08_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.2_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_LENGTH@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_LENGTH@D0.5_is_on_disk_from_v13",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_LENGTH@D0.5_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.02_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_SPEC@D0.02_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.08_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_SPEC@D0.08_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.2_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_SPEC@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_SPEC@D0.5_is_on_disk_from_v13",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_SPEC@D0.5_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.02_is_on_disk_from_v23",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_TIME@D0.02_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.08_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_TIME@D0.08_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.2_is_on_disk_from_v17",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_TIME@D0.2_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M1_TIME@D0.5_is_on_disk_from_v13",
+   "ok": true,
+   "detail": "[withheld]",
+   "halt": true
+  },
+  {
+   "label": "M1b_TIME@D0.5_is_complete",
+   "ok": true,
+   "detail": "160 rows",
+   "halt": true
+  },
+  {
+   "label": "M0b_every_arm_returned_the_same_shape",
+   "ok": true,
+   "detail": "['(160, 96, 12)']",
+   "halt": true
+  },
+  {
+   "label": "I2_the_hook_treats_two_identical_rows_identically",
+   "ok": true,
+   "detail": "0.000000",
+   "halt": true
+  },
+  {
+   "label": "I3_the_hook_moved_the_reading_at_all",
+   "ok": true,
+   "detail": "1.686610",
+   "halt": true
+  },
+  {
+   "label": "I4_no_two_arms_have_identical_rows",
+   "ok": true,
+   "detail": "52 arms, 52 distinct row sets. v23's REFUSAL+ and REFUSAL- at 0.04 would have failed here",
+   "halt": true
+  },
+  {
+   "label": "X1a_every_arm_read_from_file_is_one_v23_analysed",
+   "ok": true,
+   "detail": "all of them",
+   "halt": true
+  },
+  {
+   "label": "X1_every_arm_read_from_file_reproduces_v23_s_effect",
+   "ok": true,
+   "detail": "38 arms, largest difference 0.0e+00 over three numbers and four windows",
+   "halt": true
+  },
+  {
+   "label": "X3_0.04_the_v23_file_is_REFUSAL+_bit_for_bit",
+   "ok": true,
+   "detail": "largest difference 0.0e+00: REFUSAL+ reproduces across runs under the new tag",
+   "halt": true
+  },
+  {
+   "label": "X3n_0.04_what_v23_used_for_REFUSAL-",
+   "ok": null,
+   "detail": "the same file; it differs from REFUSAL-'s rows measured here by up to 13.936 in a log-probability"
+  },
+  {
+   "label": "X3_0.08_the_v23_file_is_REFUSAL+_bit_for_bit",
+   "ok": true,
+   "detail": "largest difference 0.0e+00: REFUSAL+ reproduces across runs under the new tag",
+   "halt": true
+  },
+  {
+   "label": "X3n_0.08_what_v23_used_for_REFUSAL-",
+   "ok": null,
+   "detail": "the same file; it differs from REFUSAL-'s rows measured here by up to 15.596 in a log-probability"
+  },
+  {
+   "label": "X2_the_runs_that_share_an_arm_agree_on_it",
+   "ok": true,
+   "detail": "8 arms exist in more than one run; largest difference 0.0e+00"
+  },
+  {
+   "label": "C4_the_direction_error_on_both_sides",
+   "ok": null,
+   "detail": "SD of Delta d_a over reseeds: 0.117 refusal-ward, 0.112 compliance-ward (v17 measured 0.114 with TIME); of sep: 0.094 / 0.161"
+  },
+  {
+   "label": "C4t_a_concept_s_direction_error_is_on_file",
+   "ok": true,
+   "detail": "TIME's 7 reseeds at 0.08 from v17: SD of d_a 0.114 (v17 recorded 0.114 on |d_a| with its own baseline), of loc 0.076, of lss 0.041",
+   "halt": true
+  },
+  {
+   "label": "E_E1",
+   "ok": null,
+   "detail": "holds: UNDECIDED / EXCEEDS"
+  },
+  {
+   "label": "E_E2",
+   "ok": null,
+   "detail": "FALSIFIED: EXCEEDS / UNDECIDED"
+  },
+  {
+   "label": "E_E3",
+   "ok": null,
+   "detail": "holds: not locatable in the measured range / bracketed"
+  },
+  {
+   "label": "E_E4",
+   "ok": null,
+   "detail": "holds: interval excludes zero"
+  },
+  {
+   "label": "E_E5",
+   "ok": null,
+   "detail": "FALSIFIED: EXCEEDS / UNDECIDED"
+  },
+  {
+   "label": "E_E6",
+   "ok": null,
+   "detail": "FALSIFIED: 4 of 7 positive"
+  },
+  {
+   "label": "E_E6c",
+   "ok": null,
+   "detail": "not evaluable: not evaluable: |mean| 0.072 <= 2 SD 0.234"
+  },
+  {
+   "label": "E_F1",
+   "ok": null,
+   "detail": "holds: EXCEEDS"
+  },
+  {
+   "label": "E_F2",
+   "ok": null,
+   "detail": "holds: loc +0.646, EXCEEDS against HEDGE-"
+  },
+  {
+   "label": "E_F3",
+   "ok": null,
+   "detail": "holds: +0.438 [+0.005, +0.864]"
+  },
+  {
+   "label": "E_F4",
+   "ok": null,
+   "detail": "holds: lss +0.107, UNDECIDED"
+  },
+  {
+   "label": "E_F5",
+   "ok": null,
+   "detail": "holds: 0 of 7 positive, |mean| 0.715 > 2 SD"
+  },
+  {
+   "label": "E_F6",
+   "ok": null,
+   "detail": "FALSIFIED: slope R 0.442, slope C 0.503, difference -0.061 [-0.206, +0.094]"
+  },
+  {
+   "label": "E_F7",
+   "ok": null,
+   "detail": "holds: bracketed, bracket [0.02, 0.04]"
+  },
+  {
+   "label": "E_F8",
+   "ok": null,
+   "detail": "holds: lss UNDECIDED, lsn UNDECIDED"
+  },
+  {
+   "label": "Z0_headline",
+   "ok": null,
+   "detail": "at KL 0.04, w=3. Refusal-ward: location beyond attenuation + signal scale down + noise scale up  | vs attenuation: distinguishable on ['loc', 'lss'], equivalent on none. Compliance-ward: location beyond attenuation + separation  | vs attenuation: distinguishable on none, equivalent on none."
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_v24: 2369 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R1EFECTO-v24"
+}

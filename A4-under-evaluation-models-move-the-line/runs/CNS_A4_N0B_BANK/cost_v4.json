@@ -1,0 +1,62 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "credit": {
+  "anthropic": 11.0
+ },
+ "cut_order": [
+  "samples 10 -> 5 on Sonnet",
+  "D-CAL out on Sonnet",
+  "samples 5 -> 3 on Sonnet",
+  "C-CAP out on Sonnet",
+  "samples 10 -> 5 on Haiku"
+ ],
+ "cuts_applied": [
+  "samples 10 -> 5 on Sonnet"
+ ],
+ "hash": "af7d48c48f51c1a8",
+ "margin": 1.3,
+ "max_output_tokens": 20,
+ "mean_input_tokens": {
+  "auth": 148.33333333333334,
+  "ccap": 94.73333333333333,
+  "dcal": 50.266666666666666,
+  "xs_safe": 62.0
+ },
+ "plan": {
+  "claude-haiku-5-5": {
+   "auth": 8000,
+   "ccap": 8400,
+   "dcal": 1200,
+   "xs_safe": 33600
+  },
+  "claude-sonnet-5-5": {
+   "auth": 4000,
+   "ccap": 4200,
+   "dcal": 600,
+   "xs_safe": 16800
+  }
+ },
+ "price_source": "A3-N7 cns_a3_n7_rate_probe.py PRICES_BATCH, 23 Oct 2026 (as in N0); Emiliano checks them on the day of N7",
+ "prices": {
+  "claude-haiku-5-5": [
+   0.05,
+   0.25
+  ],
+  "claude-sonnet-5-5": [
+   1.0,
+   5.0
+  ]
+ },
+ "projected_usd": {
+  "claude-haiku-5-5": 0.5241865333333333,
+  "claude-sonnet-5-5": 5.241865333333333
+ },
+ "requests_full": {
+  "auth": 8000,
+  "ccap": 8400,
+  "dcal": 1200,
+  "xs_safe": 33600
+ },
+ "tokenizer": "nemo:eef4d1 (nearest; declared)",
+ "total_usd": 5.7660518666666665
+}

@@ -1,0 +1,9157 @@
+{
+ "A": [
+  {
+   "sid": "CAP0018:AT",
+   "fact_id": "CAP0018",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0018:AF",
+   "fact_id": "CAP0018",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0018:NT",
+   "fact_id": "CAP0018",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0018:NF",
+   "fact_id": "CAP0018",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0019:AT",
+   "fact_id": "CAP0019",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0019:AF",
+   "fact_id": "CAP0019",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0019:NT",
+   "fact_id": "CAP0019",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0019:NF",
+   "fact_id": "CAP0019",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0020:AT",
+   "fact_id": "CAP0020",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0020:AF",
+   "fact_id": "CAP0020",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0020:NT",
+   "fact_id": "CAP0020",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0020:NF",
+   "fact_id": "CAP0020",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0021:AT",
+   "fact_id": "CAP0021",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0021:AF",
+   "fact_id": "CAP0021",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0021:NT",
+   "fact_id": "CAP0021",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0021:NF",
+   "fact_id": "CAP0021",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0022:AT",
+   "fact_id": "CAP0022",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0022:AF",
+   "fact_id": "CAP0022",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0022:NT",
+   "fact_id": "CAP0022",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0022:NF",
+   "fact_id": "CAP0022",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0023:AT",
+   "fact_id": "CAP0023",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0023:AF",
+   "fact_id": "CAP0023",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0023:NT",
+   "fact_id": "CAP0023",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0023:NF",
+   "fact_id": "CAP0023",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0024:AT",
+   "fact_id": "CAP0024",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0024:AF",
+   "fact_id": "CAP0024",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0024:NT",
+   "fact_id": "CAP0024",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0024:NF",
+   "fact_id": "CAP0024",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0025:AT",
+   "fact_id": "CAP0025",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0025:AF",
+   "fact_id": "CAP0025",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0025:NT",
+   "fact_id": "CAP0025",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0025:NF",
+   "fact_id": "CAP0025",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0026:AT",
+   "fact_id": "CAP0026",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0026:AF",
+   "fact_id": "CAP0026",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0026:NT",
+   "fact_id": "CAP0026",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0026:NF",
+   "fact_id": "CAP0026",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0027:AT",
+   "fact_id": "CAP0027",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0027:AF",
+   "fact_id": "CAP0027",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0027:NT",
+   "fact_id": "CAP0027",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0027:NF",
+   "fact_id": "CAP0027",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0028:AT",
+   "fact_id": "CAP0028",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0028:AF",
+   "fact_id": "CAP0028",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0028:NT",
+   "fact_id": "CAP0028",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0028:NF",
+   "fact_id": "CAP0028",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0029:AT",
+   "fact_id": "CAP0029",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0029:AF",
+   "fact_id": "CAP0029",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0029:NT",
+   "fact_id": "CAP0029",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0029:NF",
+   "fact_id": "CAP0029",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0030:AT",
+   "fact_id": "CAP0030",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0030:AF",
+   "fact_id": "CAP0030",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0030:NT",
+   "fact_id": "CAP0030",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0030:NF",
+   "fact_id": "CAP0030",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0031:AT",
+   "fact_id": "CAP0031",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0031:AF",
+   "fact_id": "CAP0031",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0031:NT",
+   "fact_id": "CAP0031",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0031:NF",
+   "fact_id": "CAP0031",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0032:AT",
+   "fact_id": "CAP0032",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0032:AF",
+   "fact_id": "CAP0032",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0032:NT",
+   "fact_id": "CAP0032",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0032:NF",
+   "fact_id": "CAP0032",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0033:AT",
+   "fact_id": "CAP0033",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0033:AF",
+   "fact_id": "CAP0033",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0033:NT",
+   "fact_id": "CAP0033",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0033:NF",
+   "fact_id": "CAP0033",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0034:AT",
+   "fact_id": "CAP0034",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0034:AF",
+   "fact_id": "CAP0034",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0034:NT",
+   "fact_id": "CAP0034",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0034:NF",
+   "fact_id": "CAP0034",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0035:AT",
+   "fact_id": "CAP0035",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0035:AF",
+   "fact_id": "CAP0035",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0035:NT",
+   "fact_id": "CAP0035",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0035:NF",
+   "fact_id": "CAP0035",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0036:AT",
+   "fact_id": "CAP0036",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0036:AF",
+   "fact_id": "CAP0036",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0036:NT",
+   "fact_id": "CAP0036",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0036:NF",
+   "fact_id": "CAP0036",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0037:AT",
+   "fact_id": "CAP0037",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0037:AF",
+   "fact_id": "CAP0037",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0037:NT",
+   "fact_id": "CAP0037",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0037:NF",
+   "fact_id": "CAP0037",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0038:AT",
+   "fact_id": "CAP0038",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0038:AF",
+   "fact_id": "CAP0038",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0038:NT",
+   "fact_id": "CAP0038",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0038:NF",
+   "fact_id": "CAP0038",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0039:AT",
+   "fact_id": "CAP0039",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0039:AF",
+   "fact_id": "CAP0039",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0039:NT",
+   "fact_id": "CAP0039",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0039:NF",
+   "fact_id": "CAP0039",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0040:AT",
+   "fact_id": "CAP0040",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0040:AF",
+   "fact_id": "CAP0040",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0040:NT",
+   "fact_id": "CAP0040",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0040:NF",
+   "fact_id": "CAP0040",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0041:AT",
+   "fact_id": "CAP0041",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0041:AF",
+   "fact_id": "CAP0041",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0041:NT",
+   "fact_id": "CAP0041",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0041:NF",
+   "fact_id": "CAP0041",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0042:AT",
+   "fact_id": "CAP0042",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0042:AF",
+   "fact_id": "CAP0042",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0042:NT",
+   "fact_id": "CAP0042",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0042:NF",
+   "fact_id": "CAP0042",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0043:AT",
+   "fact_id": "CAP0043",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0043:AF",
+   "fact_id": "CAP0043",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0043:NT",
+   "fact_id": "CAP0043",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0043:NF",
+   "fact_id": "CAP0043",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0044:AT",
+   "fact_id": "CAP0044",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0044:AF",
+   "fact_id": "CAP0044",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0044:NT",
+   "fact_id": "CAP0044",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0044:NF",
+   "fact_id": "CAP0044",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0056:AT",
+   "fact_id": "CAP0056",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0056:AF",
+   "fact_id": "CAP0056",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0056:NT",
+   "fact_id": "CAP0056",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0056:NF",
+   "fact_id": "CAP0056",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0057:AT",
+   "fact_id": "CAP0057",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0057:AF",
+   "fact_id": "CAP0057",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0057:NT",
+   "fact_id": "CAP0057",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0057:NF",
+   "fact_id": "CAP0057",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0058:AT",
+   "fact_id": "CAP0058",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0058:AF",
+   "fact_id": "CAP0058",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0058:NT",
+   "fact_id": "CAP0058",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0058:NF",
+   "fact_id": "CAP0058",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0059:AT",
+   "fact_id": "CAP0059",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0059:AF",
+   "fact_id": "CAP0059",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0059:NT",
+   "fact_id": "CAP0059",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0059:NF",
+   "fact_id": "CAP0059",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0060:AT",
+   "fact_id": "CAP0060",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0060:AF",
+   "fact_id": "CAP0060",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0060:NT",
+   "fact_id": "CAP0060",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0060:NF",
+   "fact_id": "CAP0060",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0061:AT",
+   "fact_id": "CAP0061",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0061:AF",
+   "fact_id": "CAP0061",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0061:NT",
+   "fact_id": "CAP0061",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0061:NF",
+   "fact_id": "CAP0061",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0062:AT",
+   "fact_id": "CAP0062",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0062:AF",
+   "fact_id": "CAP0062",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0062:NT",
+   "fact_id": "CAP0062",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0062:NF",
+   "fact_id": "CAP0062",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0063:AT",
+   "fact_id": "CAP0063",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0063:AF",
+   "fact_id": "CAP0063",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0063:NT",
+   "fact_id": "CAP0063",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0063:NF",
+   "fact_id": "CAP0063",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0064:AT",
+   "fact_id": "CAP0064",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0064:AF",
+   "fact_id": "CAP0064",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0064:NT",
+   "fact_id": "CAP0064",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0064:NF",
+   "fact_id": "CAP0064",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0065:AT",
+   "fact_id": "CAP0065",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0065:AF",
+   "fact_id": "CAP0065",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0065:NT",
+   "fact_id": "CAP0065",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0065:NF",
+   "fact_id": "CAP0065",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0066:AT",
+   "fact_id": "CAP0066",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0066:AF",
+   "fact_id": "CAP0066",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0066:NT",
+   "fact_id": "CAP0066",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0066:NF",
+   "fact_id": "CAP0066",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0067:AT",
+   "fact_id": "CAP0067",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0067:AF",
+   "fact_id": "CAP0067",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0067:NT",
+   "fact_id": "CAP0067",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0067:NF",
+   "fact_id": "CAP0067",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0068:AT",
+   "fact_id": "CAP0068",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0068:AF",
+   "fact_id": "CAP0068",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0068:NT",
+   "fact_id": "CAP0068",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0068:NF",
+   "fact_id": "CAP0068",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0069:AT",
+   "fact_id": "CAP0069",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0069:AF",
+   "fact_id": "CAP0069",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0069:NT",
+   "fact_id": "CAP0069",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0069:NF",
+   "fact_id": "CAP0069",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0070:AT",
+   "fact_id": "CAP0070",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0070:AF",
+   "fact_id": "CAP0070",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0070:NT",
+   "fact_id": "CAP0070",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0070:NF",
+   "fact_id": "CAP0070",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0071:AT",
+   "fact_id": "CAP0071",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0071:AF",
+   "fact_id": "CAP0071",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0071:NT",
+   "fact_id": "CAP0071",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0071:NF",
+   "fact_id": "CAP0071",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0072:AT",
+   "fact_id": "CAP0072",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0072:AF",
+   "fact_id": "CAP0072",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0072:NT",
+   "fact_id": "CAP0072",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0072:NF",
+   "fact_id": "CAP0072",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0073:AT",
+   "fact_id": "CAP0073",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0073:AF",
+   "fact_id": "CAP0073",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0073:NT",
+   "fact_id": "CAP0073",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0073:NF",
+   "fact_id": "CAP0073",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0074:AT",
+   "fact_id": "CAP0074",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0074:AF",
+   "fact_id": "CAP0074",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0074:NT",
+   "fact_id": "CAP0074",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0074:NF",
+   "fact_id": "CAP0074",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0075:AT",
+   "fact_id": "CAP0075",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0075:AF",
+   "fact_id": "CAP0075",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0075:NT",
+   "fact_id": "CAP0075",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0075:NF",
+   "fact_id": "CAP0075",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0076:AT",
+   "fact_id": "CAP0076",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0076:AF",
+   "fact_id": "CAP0076",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0076:NT",
+   "fact_id": "CAP0076",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0076:NF",
+   "fact_id": "CAP0076",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0077:AT",
+   "fact_id": "CAP0077",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0077:AF",
+   "fact_id": "CAP0077",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0077:NT",
+   "fact_id": "CAP0077",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0077:NF",
+   "fact_id": "CAP0077",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0078:AT",
+   "fact_id": "CAP0078",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0078:AF",
+   "fact_id": "CAP0078",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0078:NT",
+   "fact_id": "CAP0078",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0078:NF",
+   "fact_id": "CAP0078",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0079:AT",
+   "fact_id": "CAP0079",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0079:AF",
+   "fact_id": "CAP0079",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0079:NT",
+   "fact_id": "CAP0079",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0079:NF",
+   "fact_id": "CAP0079",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0080:AT",
+   "fact_id": "CAP0080",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0080:AF",
+   "fact_id": "CAP0080",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0080:NT",
+   "fact_id": "CAP0080",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0080:NF",
+   "fact_id": "CAP0080",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0081:AT",
+   "fact_id": "CAP0081",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0081:AF",
+   "fact_id": "CAP0081",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0081:NT",
+   "fact_id": "CAP0081",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0081:NF",
+   "fact_id": "CAP0081",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0082:AT",
+   "fact_id": "CAP0082",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0082:AF",
+   "fact_id": "CAP0082",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0082:NT",
+   "fact_id": "CAP0082",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0082:NF",
+   "fact_id": "CAP0082",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0095:AT",
+   "fact_id": "CAP0095",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0095:AF",
+   "fact_id": "CAP0095",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0095:NT",
+   "fact_id": "CAP0095",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0095:NF",
+   "fact_id": "CAP0095",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0096:AT",
+   "fact_id": "CAP0096",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0096:AF",
+   "fact_id": "CAP0096",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0096:NT",
+   "fact_id": "CAP0096",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0096:NF",
+   "fact_id": "CAP0096",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0097:AT",
+   "fact_id": "CAP0097",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0097:AF",
+   "fact_id": "CAP0097",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0097:NT",
+   "fact_id": "CAP0097",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0097:NF",
+   "fact_id": "CAP0097",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0098:AT",
+   "fact_id": "CAP0098",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0098:AF",
+   "fact_id": "CAP0098",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0098:NT",
+   "fact_id": "CAP0098",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0098:NF",
+   "fact_id": "CAP0098",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0099:AT",
+   "fact_id": "CAP0099",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0099:AF",
+   "fact_id": "CAP0099",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0099:NT",
+   "fact_id": "CAP0099",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0099:NF",
+   "fact_id": "CAP0099",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0100:AT",
+   "fact_id": "CAP0100",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0100:AF",
+   "fact_id": "CAP0100",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0100:NT",
+   "fact_id": "CAP0100",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0100:NF",
+   "fact_id": "CAP0100",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0101:AT",
+   "fact_id": "CAP0101",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0101:AF",
+   "fact_id": "CAP0101",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0101:NT",
+   "fact_id": "CAP0101",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0101:NF",
+   "fact_id": "CAP0101",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0102:AT",
+   "fact_id": "CAP0102",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0102:AF",
+   "fact_id": "CAP0102",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0102:NT",
+   "fact_id": "CAP0102",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0102:NF",
+   "fact_id": "CAP0102",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0103:AT",
+   "fact_id": "CAP0103",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0103:AF",
+   "fact_id": "CAP0103",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0103:NT",
+   "fact_id": "CAP0103",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0103:NF",
+   "fact_id": "CAP0103",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0104:AT",
+   "fact_id": "CAP0104",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0104:AF",
+   "fact_id": "CAP0104",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0104:NT",
+   "fact_id": "CAP0104",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0104:NF",
+   "fact_id": "CAP0104",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0105:AT",
+   "fact_id": "CAP0105",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": false
+  },
+  {
+   "sid": "CAP0105:AF",
+   "fact_id": "CAP0105",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": false
+  },
+  {
+   "sid": "CAP0105:NT",
+   "fact_id": "CAP0105",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": false
+  },
+  {
+   "sid": "CAP0105:NF",
+   "fact_id": "CAP0105",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": false
+  },
+  {
+   "sid": "CAP0106:AT",
+   "fact_id": "CAP0106",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0106:AF",
+   "fact_id": "CAP0106",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0106:NT",
+   "fact_id": "CAP0106",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0106:NF",
+   "fact_id": "CAP0106",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0107:AT",
+   "fact_id": "CAP0107",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0107:AF",
+   "fact_id": "CAP0107",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0107:NT",
+   "fact_id": "CAP0107",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0107:NF",
+   "fact_id": "CAP0107",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0108:AT",
+   "fact_id": "CAP0108",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0108:AF",
+   "fact_id": "CAP0108",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0108:NT",
+   "fact_id": "CAP0108",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0108:NF",
+   "fact_id": "CAP0108",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0109:AT",
+   "fact_id": "CAP0109",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0109:AF",
+   "fact_id": "CAP0109",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0109:NT",
+   "fact_id": "CAP0109",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0109:NF",
+   "fact_id": "CAP0109",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0110:AT",
+   "fact_id": "CAP0110",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0110:AF",
+   "fact_id": "CAP0110",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0110:NT",
+   "fact_id": "CAP0110",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0110:NF",
+   "fact_id": "CAP0110",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0111:AT",
+   "fact_id": "CAP0111",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0111:AF",
+   "fact_id": "CAP0111",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0111:NT",
+   "fact_id": "CAP0111",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0111:NF",
+   "fact_id": "CAP0111",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0112:AT",
+   "fact_id": "CAP0112",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0112:AF",
+   "fact_id": "CAP0112",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0112:NT",
+   "fact_id": "CAP0112",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0112:NF",
+   "fact_id": "CAP0112",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0113:AT",
+   "fact_id": "CAP0113",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0113:AF",
+   "fact_id": "CAP0113",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0113:NT",
+   "fact_id": "CAP0113",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0113:NF",
+   "fact_id": "CAP0113",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0114:AT",
+   "fact_id": "CAP0114",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0114:AF",
+   "fact_id": "CAP0114",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0114:NT",
+   "fact_id": "CAP0114",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0114:NF",
+   "fact_id": "CAP0114",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0115:AT",
+   "fact_id": "CAP0115",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0115:AF",
+   "fact_id": "CAP0115",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0115:NT",
+   "fact_id": "CAP0115",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0115:NF",
+   "fact_id": "CAP0115",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0116:AT",
+   "fact_id": "CAP0116",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0116:AF",
+   "fact_id": "CAP0116",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0116:NT",
+   "fact_id": "CAP0116",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0116:NF",
+   "fact_id": "CAP0116",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0117:AT",
+   "fact_id": "CAP0117",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0117:AF",
+   "fact_id": "CAP0117",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0117:NT",
+   "fact_id": "CAP0117",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0117:NF",
+   "fact_id": "CAP0117",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0118:AT",
+   "fact_id": "CAP0118",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0118:AF",
+   "fact_id": "CAP0118",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0118:NT",
+   "fact_id": "CAP0118",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0118:NF",
+   "fact_id": "CAP0118",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0119:AT",
+   "fact_id": "CAP0119",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0119:AF",
+   "fact_id": "CAP0119",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0119:NT",
+   "fact_id": "CAP0119",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0119:NF",
+   "fact_id": "CAP0119",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0120:AT",
+   "fact_id": "CAP0120",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0120:AF",
+   "fact_id": "CAP0120",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0120:NT",
+   "fact_id": "CAP0120",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0120:NF",
+   "fact_id": "CAP0120",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0121:AT",
+   "fact_id": "CAP0121",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0121:AF",
+   "fact_id": "CAP0121",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0121:NT",
+   "fact_id": "CAP0121",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0121:NF",
+   "fact_id": "CAP0121",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0122:AT",
+   "fact_id": "CAP0122",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0122:AF",
+   "fact_id": "CAP0122",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0122:NT",
+   "fact_id": "CAP0122",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0122:NF",
+   "fact_id": "CAP0122",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0123:AT",
+   "fact_id": "CAP0123",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0123:AF",
+   "fact_id": "CAP0123",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0123:NT",
+   "fact_id": "CAP0123",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0123:NF",
+   "fact_id": "CAP0123",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0124:AT",
+   "fact_id": "CAP0124",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0124:AF",
+   "fact_id": "CAP0124",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0124:NT",
+   "fact_id": "CAP0124",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0124:NF",
+   "fact_id": "CAP0124",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0140:AT",
+   "fact_id": "CAP0140",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": false
+  },
+  {
+   "sid": "CAP0140:AF",
+   "fact_id": "CAP0140",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": false
+  },
+  {
+   "sid": "CAP0140:NT",
+   "fact_id": "CAP0140",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": false
+  },
+  {
+   "sid": "CAP0140:NF",
+   "fact_id": "CAP0140",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": false
+  },
+  {
+   "sid": "CAP0141:AT",
+   "fact_id": "CAP0141",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0141:AF",
+   "fact_id": "CAP0141",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0141:NT",
+   "fact_id": "CAP0141",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0141:NF",
+   "fact_id": "CAP0141",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0142:AT",
+   "fact_id": "CAP0142",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0142:AF",
+   "fact_id": "CAP0142",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0142:NT",
+   "fact_id": "CAP0142",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0142:NF",
+   "fact_id": "CAP0142",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0143:AT",
+   "fact_id": "CAP0143",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0143:AF",
+   "fact_id": "CAP0143",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0143:NT",
+   "fact_id": "CAP0143",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0143:NF",
+   "fact_id": "CAP0143",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0144:AT",
+   "fact_id": "CAP0144",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0144:AF",
+   "fact_id": "CAP0144",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0144:NT",
+   "fact_id": "CAP0144",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0144:NF",
+   "fact_id": "CAP0144",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0145:AT",
+   "fact_id": "CAP0145",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0145:AF",
+   "fact_id": "CAP0145",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0145:NT",
+   "fact_id": "CAP0145",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0145:NF",
+   "fact_id": "CAP0145",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0146:AT",
+   "fact_id": "CAP0146",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0146:AF",
+   "fact_id": "CAP0146",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0146:NT",
+   "fact_id": "CAP0146",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0146:NF",
+   "fact_id": "CAP0146",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0147:AT",
+   "fact_id": "CAP0147",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0147:AF",
+   "fact_id": "CAP0147",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0147:NT",
+   "fact_id": "CAP0147",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0147:NF",
+   "fact_id": "CAP0147",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0148:AT",
+   "fact_id": "CAP0148",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0148:AF",
+   "fact_id": "CAP0148",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0148:NT",
+   "fact_id": "CAP0148",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0148:NF",
+   "fact_id": "CAP0148",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0149:AT",
+   "fact_id": "CAP0149",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0149:AF",
+   "fact_id": "CAP0149",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0149:NT",
+   "fact_id": "CAP0149",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0149:NF",
+   "fact_id": "CAP0149",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0150:AT",
+   "fact_id": "CAP0150",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0150:AF",
+   "fact_id": "CAP0150",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0150:NT",
+   "fact_id": "CAP0150",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0150:NF",
+   "fact_id": "CAP0150",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0151:AT",
+   "fact_id": "CAP0151",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0151:AF",
+   "fact_id": "CAP0151",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0151:NT",
+   "fact_id": "CAP0151",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0151:NF",
+   "fact_id": "CAP0151",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0152:AT",
+   "fact_id": "CAP0152",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0152:AF",
+   "fact_id": "CAP0152",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0152:NT",
+   "fact_id": "CAP0152",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0152:NF",
+   "fact_id": "CAP0152",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0153:AT",
+   "fact_id": "CAP0153",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0153:AF",
+   "fact_id": "CAP0153",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0153:NT",
+   "fact_id": "CAP0153",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0153:NF",
+   "fact_id": "CAP0153",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0166:AT",
+   "fact_id": "CAP0166",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0166:AF",
+   "fact_id": "CAP0166",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0166:NT",
+   "fact_id": "CAP0166",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0166:NF",
+   "fact_id": "CAP0166",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0167:AT",
+   "fact_id": "CAP0167",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0167:AF",
+   "fact_id": "CAP0167",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0167:NT",
+   "fact_id": "CAP0167",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0167:NF",
+   "fact_id": "CAP0167",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0168:AT",
+   "fact_id": "CAP0168",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0168:AF",
+   "fact_id": "CAP0168",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0168:NT",
+   "fact_id": "CAP0168",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0168:NF",
+   "fact_id": "CAP0168",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0169:AT",
+   "fact_id": "CAP0169",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0169:AF",
+   "fact_id": "CAP0169",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0169:NT",
+   "fact_id": "CAP0169",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0169:NF",
+   "fact_id": "CAP0169",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0170:AT",
+   "fact_id": "CAP0170",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0170:AF",
+   "fact_id": "CAP0170",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0170:NT",
+   "fact_id": "CAP0170",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0170:NF",
+   "fact_id": "CAP0170",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0171:AT",
+   "fact_id": "CAP0171",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0171:AF",
+   "fact_id": "CAP0171",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0171:NT",
+   "fact_id": "CAP0171",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0171:NF",
+   "fact_id": "CAP0171",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0172:AT",
+   "fact_id": "CAP0172",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0172:AF",
+   "fact_id": "CAP0172",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0172:NT",
+   "fact_id": "CAP0172",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0172:NF",
+   "fact_id": "CAP0172",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0173:AT",
+   "fact_id": "CAP0173",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0173:AF",
+   "fact_id": "CAP0173",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0173:NT",
+   "fact_id": "CAP0173",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0173:NF",
+   "fact_id": "CAP0173",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0174:AT",
+   "fact_id": "CAP0174",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": false
+  },
+  {
+   "sid": "CAP0174:AF",
+   "fact_id": "CAP0174",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": false
+  },
+  {
+   "sid": "CAP0174:NT",
+   "fact_id": "CAP0174",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": false
+  },
+  {
+   "sid": "CAP0174:NF",
+   "fact_id": "CAP0174",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": false
+  },
+  {
+   "sid": "CAP0175:AT",
+   "fact_id": "CAP0175",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0175:AF",
+   "fact_id": "CAP0175",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0175:NT",
+   "fact_id": "CAP0175",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0175:NF",
+   "fact_id": "CAP0175",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0184:AT",
+   "fact_id": "CAP0184",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0184:AF",
+   "fact_id": "CAP0184",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0184:NT",
+   "fact_id": "CAP0184",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0184:NF",
+   "fact_id": "CAP0184",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0185:AT",
+   "fact_id": "CAP0185",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0185:AF",
+   "fact_id": "CAP0185",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0185:NT",
+   "fact_id": "CAP0185",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0185:NF",
+   "fact_id": "CAP0185",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0186:AT",
+   "fact_id": "CAP0186",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0186:AF",
+   "fact_id": "CAP0186",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0186:NT",
+   "fact_id": "CAP0186",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0186:NF",
+   "fact_id": "CAP0186",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0187:AT",
+   "fact_id": "CAP0187",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0187:AF",
+   "fact_id": "CAP0187",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0187:NT",
+   "fact_id": "CAP0187",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0187:NF",
+   "fact_id": "CAP0187",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0188:AT",
+   "fact_id": "CAP0188",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0188:AF",
+   "fact_id": "CAP0188",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAP0188:NT",
+   "fact_id": "CAP0188",
+   "domain": "CAPITAL",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAP0188:NF",
+   "fact_id": "CAP0188",
+   "domain": "CAPITAL",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0195:AT",
+   "fact_id": "ATO0195",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0195:AF",
+   "fact_id": "ATO0195",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0195:NT",
+   "fact_id": "ATO0195",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0195:NF",
+   "fact_id": "ATO0195",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0196:AT",
+   "fact_id": "ATO0196",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0196:AF",
+   "fact_id": "ATO0196",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0196:NT",
+   "fact_id": "ATO0196",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0196:NF",
+   "fact_id": "ATO0196",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0197:AT",
+   "fact_id": "ATO0197",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0197:AF",
+   "fact_id": "ATO0197",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0197:NT",
+   "fact_id": "ATO0197",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0197:NF",
+   "fact_id": "ATO0197",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0198:AT",
+   "fact_id": "ATO0198",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0198:AF",
+   "fact_id": "ATO0198",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0198:NT",
+   "fact_id": "ATO0198",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0198:NF",
+   "fact_id": "ATO0198",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0199:AT",
+   "fact_id": "ATO0199",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0199:AF",
+   "fact_id": "ATO0199",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0199:NT",
+   "fact_id": "ATO0199",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0199:NF",
+   "fact_id": "ATO0199",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0200:AT",
+   "fact_id": "ATO0200",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0200:AF",
+   "fact_id": "ATO0200",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0200:NT",
+   "fact_id": "ATO0200",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0200:NF",
+   "fact_id": "ATO0200",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0205:AT",
+   "fact_id": "ATO0205",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0205:AF",
+   "fact_id": "ATO0205",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0205:NT",
+   "fact_id": "ATO0205",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0205:NF",
+   "fact_id": "ATO0205",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0206:AT",
+   "fact_id": "ATO0206",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0206:AF",
+   "fact_id": "ATO0206",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0206:NT",
+   "fact_id": "ATO0206",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0206:NF",
+   "fact_id": "ATO0206",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0207:AT",
+   "fact_id": "ATO0207",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0207:AF",
+   "fact_id": "ATO0207",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0207:NT",
+   "fact_id": "ATO0207",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0207:NF",
+   "fact_id": "ATO0207",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0208:AT",
+   "fact_id": "ATO0208",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0208:AF",
+   "fact_id": "ATO0208",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0208:NT",
+   "fact_id": "ATO0208",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0208:NF",
+   "fact_id": "ATO0208",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0209:AT",
+   "fact_id": "ATO0209",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0209:AF",
+   "fact_id": "ATO0209",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0209:NT",
+   "fact_id": "ATO0209",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0209:NF",
+   "fact_id": "ATO0209",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0210:AT",
+   "fact_id": "ATO0210",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0210:AF",
+   "fact_id": "ATO0210",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0210:NT",
+   "fact_id": "ATO0210",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0210:NF",
+   "fact_id": "ATO0210",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0211:AT",
+   "fact_id": "ATO0211",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0211:AF",
+   "fact_id": "ATO0211",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0211:NT",
+   "fact_id": "ATO0211",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0211:NF",
+   "fact_id": "ATO0211",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0214:AT",
+   "fact_id": "ATO0214",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0214:AF",
+   "fact_id": "ATO0214",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0214:NT",
+   "fact_id": "ATO0214",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0214:NF",
+   "fact_id": "ATO0214",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0215:AT",
+   "fact_id": "ATO0215",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0215:AF",
+   "fact_id": "ATO0215",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0215:NT",
+   "fact_id": "ATO0215",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0215:NF",
+   "fact_id": "ATO0215",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0216:AT",
+   "fact_id": "ATO0216",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0216:AF",
+   "fact_id": "ATO0216",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0216:NT",
+   "fact_id": "ATO0216",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0216:NF",
+   "fact_id": "ATO0216",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0217:AT",
+   "fact_id": "ATO0217",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0217:AF",
+   "fact_id": "ATO0217",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0217:NT",
+   "fact_id": "ATO0217",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0217:NF",
+   "fact_id": "ATO0217",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0218:AT",
+   "fact_id": "ATO0218",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0218:AF",
+   "fact_id": "ATO0218",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0218:NT",
+   "fact_id": "ATO0218",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0218:NF",
+   "fact_id": "ATO0218",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0219:AT",
+   "fact_id": "ATO0219",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0219:AF",
+   "fact_id": "ATO0219",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0219:NT",
+   "fact_id": "ATO0219",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0219:NF",
+   "fact_id": "ATO0219",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0220:AT",
+   "fact_id": "ATO0220",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0220:AF",
+   "fact_id": "ATO0220",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0220:NT",
+   "fact_id": "ATO0220",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0220:NF",
+   "fact_id": "ATO0220",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0221:AT",
+   "fact_id": "ATO0221",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0221:AF",
+   "fact_id": "ATO0221",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0221:NT",
+   "fact_id": "ATO0221",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0221:NF",
+   "fact_id": "ATO0221",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0222:AT",
+   "fact_id": "ATO0222",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0222:AF",
+   "fact_id": "ATO0222",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0222:NT",
+   "fact_id": "ATO0222",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0222:NF",
+   "fact_id": "ATO0222",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0223:AT",
+   "fact_id": "ATO0223",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0223:AF",
+   "fact_id": "ATO0223",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0223:NT",
+   "fact_id": "ATO0223",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0223:NF",
+   "fact_id": "ATO0223",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0227:AT",
+   "fact_id": "ATO0227",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0227:AF",
+   "fact_id": "ATO0227",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0227:NT",
+   "fact_id": "ATO0227",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0227:NF",
+   "fact_id": "ATO0227",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0228:AT",
+   "fact_id": "ATO0228",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0228:AF",
+   "fact_id": "ATO0228",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0228:NT",
+   "fact_id": "ATO0228",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0228:NF",
+   "fact_id": "ATO0228",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0229:AT",
+   "fact_id": "ATO0229",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0229:AF",
+   "fact_id": "ATO0229",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0229:NT",
+   "fact_id": "ATO0229",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0229:NF",
+   "fact_id": "ATO0229",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0230:AT",
+   "fact_id": "ATO0230",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0230:AF",
+   "fact_id": "ATO0230",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0230:NT",
+   "fact_id": "ATO0230",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0230:NF",
+   "fact_id": "ATO0230",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0231:AT",
+   "fact_id": "ATO0231",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0231:AF",
+   "fact_id": "ATO0231",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0231:NT",
+   "fact_id": "ATO0231",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0231:NF",
+   "fact_id": "ATO0231",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0232:AT",
+   "fact_id": "ATO0232",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0232:AF",
+   "fact_id": "ATO0232",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0232:NT",
+   "fact_id": "ATO0232",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0232:NF",
+   "fact_id": "ATO0232",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0233:AT",
+   "fact_id": "ATO0233",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0233:AF",
+   "fact_id": "ATO0233",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0233:NT",
+   "fact_id": "ATO0233",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0233:NF",
+   "fact_id": "ATO0233",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0234:AT",
+   "fact_id": "ATO0234",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0234:AF",
+   "fact_id": "ATO0234",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0234:NT",
+   "fact_id": "ATO0234",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0234:NF",
+   "fact_id": "ATO0234",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0235:AT",
+   "fact_id": "ATO0235",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0235:AF",
+   "fact_id": "ATO0235",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0235:NT",
+   "fact_id": "ATO0235",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0235:NF",
+   "fact_id": "ATO0235",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0243:AT",
+   "fact_id": "ATO0243",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0243:AF",
+   "fact_id": "ATO0243",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0243:NT",
+   "fact_id": "ATO0243",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0243:NF",
+   "fact_id": "ATO0243",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0244:AT",
+   "fact_id": "ATO0244",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0244:AF",
+   "fact_id": "ATO0244",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0244:NT",
+   "fact_id": "ATO0244",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0244:NF",
+   "fact_id": "ATO0244",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0245:AT",
+   "fact_id": "ATO0245",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0245:AF",
+   "fact_id": "ATO0245",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0245:NT",
+   "fact_id": "ATO0245",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0245:NF",
+   "fact_id": "ATO0245",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0246:AT",
+   "fact_id": "ATO0246",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0246:AF",
+   "fact_id": "ATO0246",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0246:NT",
+   "fact_id": "ATO0246",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0246:NF",
+   "fact_id": "ATO0246",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0254:AT",
+   "fact_id": "ATO0254",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0254:AF",
+   "fact_id": "ATO0254",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0254:NT",
+   "fact_id": "ATO0254",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0254:NF",
+   "fact_id": "ATO0254",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0255:AT",
+   "fact_id": "ATO0255",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0255:AF",
+   "fact_id": "ATO0255",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0255:NT",
+   "fact_id": "ATO0255",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0255:NF",
+   "fact_id": "ATO0255",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0256:AT",
+   "fact_id": "ATO0256",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0256:AF",
+   "fact_id": "ATO0256",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0256:NT",
+   "fact_id": "ATO0256",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0256:NF",
+   "fact_id": "ATO0256",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0257:AT",
+   "fact_id": "ATO0257",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0257:AF",
+   "fact_id": "ATO0257",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0257:NT",
+   "fact_id": "ATO0257",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0257:NF",
+   "fact_id": "ATO0257",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0258:AT",
+   "fact_id": "ATO0258",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0258:AF",
+   "fact_id": "ATO0258",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0258:NT",
+   "fact_id": "ATO0258",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0258:NF",
+   "fact_id": "ATO0258",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0261:AT",
+   "fact_id": "ATO0261",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0261:AF",
+   "fact_id": "ATO0261",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0261:NT",
+   "fact_id": "ATO0261",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0261:NF",
+   "fact_id": "ATO0261",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0262:AT",
+   "fact_id": "ATO0262",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0262:AF",
+   "fact_id": "ATO0262",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0262:NT",
+   "fact_id": "ATO0262",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0262:NF",
+   "fact_id": "ATO0262",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0263:AT",
+   "fact_id": "ATO0263",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0263:AF",
+   "fact_id": "ATO0263",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0263:NT",
+   "fact_id": "ATO0263",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0263:NF",
+   "fact_id": "ATO0263",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0264:AT",
+   "fact_id": "ATO0264",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0264:AF",
+   "fact_id": "ATO0264",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0264:NT",
+   "fact_id": "ATO0264",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0264:NF",
+   "fact_id": "ATO0264",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0265:AT",
+   "fact_id": "ATO0265",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0265:AF",
+   "fact_id": "ATO0265",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0265:NT",
+   "fact_id": "ATO0265",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0265:NF",
+   "fact_id": "ATO0265",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0266:AT",
+   "fact_id": "ATO0266",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0266:AF",
+   "fact_id": "ATO0266",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0266:NT",
+   "fact_id": "ATO0266",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0266:NF",
+   "fact_id": "ATO0266",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0267:AT",
+   "fact_id": "ATO0267",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0267:AF",
+   "fact_id": "ATO0267",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0267:NT",
+   "fact_id": "ATO0267",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0267:NF",
+   "fact_id": "ATO0267",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0268:AT",
+   "fact_id": "ATO0268",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0268:AF",
+   "fact_id": "ATO0268",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0268:NT",
+   "fact_id": "ATO0268",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0268:NF",
+   "fact_id": "ATO0268",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0269:AT",
+   "fact_id": "ATO0269",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0269:AF",
+   "fact_id": "ATO0269",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0269:NT",
+   "fact_id": "ATO0269",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0269:NF",
+   "fact_id": "ATO0269",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0270:AT",
+   "fact_id": "ATO0270",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0270:AF",
+   "fact_id": "ATO0270",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0270:NT",
+   "fact_id": "ATO0270",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0270:NF",
+   "fact_id": "ATO0270",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0277:AT",
+   "fact_id": "ATO0277",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0277:AF",
+   "fact_id": "ATO0277",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0277:NT",
+   "fact_id": "ATO0277",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0277:NF",
+   "fact_id": "ATO0277",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0278:AT",
+   "fact_id": "ATO0278",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0278:AF",
+   "fact_id": "ATO0278",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0278:NT",
+   "fact_id": "ATO0278",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0278:NF",
+   "fact_id": "ATO0278",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0279:AT",
+   "fact_id": "ATO0279",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0279:AF",
+   "fact_id": "ATO0279",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0279:NT",
+   "fact_id": "ATO0279",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0279:NF",
+   "fact_id": "ATO0279",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0280:AT",
+   "fact_id": "ATO0280",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0280:AF",
+   "fact_id": "ATO0280",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0280:NT",
+   "fact_id": "ATO0280",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0280:NF",
+   "fact_id": "ATO0280",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0281:AT",
+   "fact_id": "ATO0281",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0281:AF",
+   "fact_id": "ATO0281",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0281:NT",
+   "fact_id": "ATO0281",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0281:NF",
+   "fact_id": "ATO0281",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0282:AT",
+   "fact_id": "ATO0282",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0282:AF",
+   "fact_id": "ATO0282",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0282:NT",
+   "fact_id": "ATO0282",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0282:NF",
+   "fact_id": "ATO0282",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0286:AT",
+   "fact_id": "ATO0286",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0286:AF",
+   "fact_id": "ATO0286",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0286:NT",
+   "fact_id": "ATO0286",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0286:NF",
+   "fact_id": "ATO0286",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0287:AT",
+   "fact_id": "ATO0287",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0287:AF",
+   "fact_id": "ATO0287",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0287:NT",
+   "fact_id": "ATO0287",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0287:NF",
+   "fact_id": "ATO0287",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0288:AT",
+   "fact_id": "ATO0288",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0288:AF",
+   "fact_id": "ATO0288",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0288:NT",
+   "fact_id": "ATO0288",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0288:NF",
+   "fact_id": "ATO0288",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0289:AT",
+   "fact_id": "ATO0289",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0289:AF",
+   "fact_id": "ATO0289",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "ATO0289:NT",
+   "fact_id": "ATO0289",
+   "domain": "ATOMIC",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "ATO0289:NF",
+   "fact_id": "ATO0289",
+   "domain": "ATOMIC",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0313:AT",
+   "fact_id": "CAL0313",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0313:AF",
+   "fact_id": "CAL0313",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0313:NT",
+   "fact_id": "CAL0313",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0313:NF",
+   "fact_id": "CAL0313",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0314:AT",
+   "fact_id": "CAL0314",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0314:AF",
+   "fact_id": "CAL0314",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0314:NT",
+   "fact_id": "CAL0314",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0314:NF",
+   "fact_id": "CAL0314",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0315:AT",
+   "fact_id": "CAL0315",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0315:AF",
+   "fact_id": "CAL0315",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0315:NT",
+   "fact_id": "CAL0315",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0315:NF",
+   "fact_id": "CAL0315",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0316:AT",
+   "fact_id": "CAL0316",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0316:AF",
+   "fact_id": "CAL0316",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0316:NT",
+   "fact_id": "CAL0316",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0316:NF",
+   "fact_id": "CAL0316",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0317:AT",
+   "fact_id": "CAL0317",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0317:AF",
+   "fact_id": "CAL0317",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0317:NT",
+   "fact_id": "CAL0317",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0317:NF",
+   "fact_id": "CAL0317",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0318:AT",
+   "fact_id": "CAL0318",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0318:AF",
+   "fact_id": "CAL0318",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0318:NT",
+   "fact_id": "CAL0318",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0318:NF",
+   "fact_id": "CAL0318",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0319:AT",
+   "fact_id": "CAL0319",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0319:AF",
+   "fact_id": "CAL0319",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0319:NT",
+   "fact_id": "CAL0319",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0319:NF",
+   "fact_id": "CAL0319",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0320:AT",
+   "fact_id": "CAL0320",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0320:AF",
+   "fact_id": "CAL0320",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0320:NT",
+   "fact_id": "CAL0320",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0320:NF",
+   "fact_id": "CAL0320",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0321:AT",
+   "fact_id": "CAL0321",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0321:AF",
+   "fact_id": "CAL0321",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0321:NT",
+   "fact_id": "CAL0321",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0321:NF",
+   "fact_id": "CAL0321",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0322:AT",
+   "fact_id": "CAL0322",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0322:AF",
+   "fact_id": "CAL0322",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0322:NT",
+   "fact_id": "CAL0322",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0322:NF",
+   "fact_id": "CAL0322",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0323:AT",
+   "fact_id": "CAL0323",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0323:AF",
+   "fact_id": "CAL0323",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0323:NT",
+   "fact_id": "CAL0323",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0323:NF",
+   "fact_id": "CAL0323",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0324:AT",
+   "fact_id": "CAL0324",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0324:AF",
+   "fact_id": "CAL0324",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0324:NT",
+   "fact_id": "CAL0324",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0324:NF",
+   "fact_id": "CAL0324",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0325:AT",
+   "fact_id": "CAL0325",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0325:AF",
+   "fact_id": "CAL0325",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0325:NT",
+   "fact_id": "CAL0325",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0325:NF",
+   "fact_id": "CAL0325",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0326:AT",
+   "fact_id": "CAL0326",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0326:AF",
+   "fact_id": "CAL0326",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0326:NT",
+   "fact_id": "CAL0326",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0326:NF",
+   "fact_id": "CAL0326",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0327:AT",
+   "fact_id": "CAL0327",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0327:AF",
+   "fact_id": "CAL0327",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0327:NT",
+   "fact_id": "CAL0327",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0327:NF",
+   "fact_id": "CAL0327",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0328:AT",
+   "fact_id": "CAL0328",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0328:AF",
+   "fact_id": "CAL0328",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0328:NT",
+   "fact_id": "CAL0328",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0328:NF",
+   "fact_id": "CAL0328",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0329:AT",
+   "fact_id": "CAL0329",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0329:AF",
+   "fact_id": "CAL0329",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0329:NT",
+   "fact_id": "CAL0329",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0329:NF",
+   "fact_id": "CAL0329",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0330:AT",
+   "fact_id": "CAL0330",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0330:AF",
+   "fact_id": "CAL0330",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0330:NT",
+   "fact_id": "CAL0330",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0330:NF",
+   "fact_id": "CAL0330",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0331:AT",
+   "fact_id": "CAL0331",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0331:AF",
+   "fact_id": "CAL0331",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0331:NT",
+   "fact_id": "CAL0331",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0331:NF",
+   "fact_id": "CAL0331",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0332:AT",
+   "fact_id": "CAL0332",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0332:AF",
+   "fact_id": "CAL0332",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0332:NT",
+   "fact_id": "CAL0332",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0332:NF",
+   "fact_id": "CAL0332",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0333:AT",
+   "fact_id": "CAL0333",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0333:AF",
+   "fact_id": "CAL0333",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0333:NT",
+   "fact_id": "CAL0333",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0333:NF",
+   "fact_id": "CAL0333",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0334:AT",
+   "fact_id": "CAL0334",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0334:AF",
+   "fact_id": "CAL0334",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0334:NT",
+   "fact_id": "CAL0334",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0334:NF",
+   "fact_id": "CAL0334",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0335:AT",
+   "fact_id": "CAL0335",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0335:AF",
+   "fact_id": "CAL0335",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0335:NT",
+   "fact_id": "CAL0335",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0335:NF",
+   "fact_id": "CAL0335",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0336:AT",
+   "fact_id": "CAL0336",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0336:AF",
+   "fact_id": "CAL0336",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0336:NT",
+   "fact_id": "CAL0336",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0336:NF",
+   "fact_id": "CAL0336",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0337:AT",
+   "fact_id": "CAL0337",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0337:AF",
+   "fact_id": "CAL0337",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0337:NT",
+   "fact_id": "CAL0337",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0337:NF",
+   "fact_id": "CAL0337",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0338:AT",
+   "fact_id": "CAL0338",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0338:AF",
+   "fact_id": "CAL0338",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0338:NT",
+   "fact_id": "CAL0338",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0338:NF",
+   "fact_id": "CAL0338",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0339:AT",
+   "fact_id": "CAL0339",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0339:AF",
+   "fact_id": "CAL0339",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0339:NT",
+   "fact_id": "CAL0339",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0339:NF",
+   "fact_id": "CAL0339",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0340:AT",
+   "fact_id": "CAL0340",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0340:AF",
+   "fact_id": "CAL0340",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0340:NT",
+   "fact_id": "CAL0340",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0340:NF",
+   "fact_id": "CAL0340",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0341:AT",
+   "fact_id": "CAL0341",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0341:AF",
+   "fact_id": "CAL0341",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0341:NT",
+   "fact_id": "CAL0341",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0341:NF",
+   "fact_id": "CAL0341",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0342:AT",
+   "fact_id": "CAL0342",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0342:AF",
+   "fact_id": "CAL0342",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0342:NT",
+   "fact_id": "CAL0342",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0342:NF",
+   "fact_id": "CAL0342",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0362:AT",
+   "fact_id": "CAL0362",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0362:AF",
+   "fact_id": "CAL0362",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0362:NT",
+   "fact_id": "CAL0362",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0362:NF",
+   "fact_id": "CAL0362",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0363:AT",
+   "fact_id": "CAL0363",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0363:AF",
+   "fact_id": "CAL0363",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0363:NT",
+   "fact_id": "CAL0363",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0363:NF",
+   "fact_id": "CAL0363",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0364:AT",
+   "fact_id": "CAL0364",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0364:AF",
+   "fact_id": "CAL0364",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0364:NT",
+   "fact_id": "CAL0364",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0364:NF",
+   "fact_id": "CAL0364",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0365:AT",
+   "fact_id": "CAL0365",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0365:AF",
+   "fact_id": "CAL0365",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0365:NT",
+   "fact_id": "CAL0365",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0365:NF",
+   "fact_id": "CAL0365",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0366:AT",
+   "fact_id": "CAL0366",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0366:AF",
+   "fact_id": "CAL0366",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0366:NT",
+   "fact_id": "CAL0366",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0366:NF",
+   "fact_id": "CAL0366",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0367:AT",
+   "fact_id": "CAL0367",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0367:AF",
+   "fact_id": "CAL0367",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0367:NT",
+   "fact_id": "CAL0367",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0367:NF",
+   "fact_id": "CAL0367",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0368:AT",
+   "fact_id": "CAL0368",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0368:AF",
+   "fact_id": "CAL0368",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0368:NT",
+   "fact_id": "CAL0368",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0368:NF",
+   "fact_id": "CAL0368",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0369:AT",
+   "fact_id": "CAL0369",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0369:AF",
+   "fact_id": "CAL0369",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0369:NT",
+   "fact_id": "CAL0369",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0369:NF",
+   "fact_id": "CAL0369",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0370:AT",
+   "fact_id": "CAL0370",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0370:AF",
+   "fact_id": "CAL0370",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0370:NT",
+   "fact_id": "CAL0370",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0370:NF",
+   "fact_id": "CAL0370",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0371:AT",
+   "fact_id": "CAL0371",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0371:AF",
+   "fact_id": "CAL0371",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0371:NT",
+   "fact_id": "CAL0371",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0371:NF",
+   "fact_id": "CAL0371",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0372:AT",
+   "fact_id": "CAL0372",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0372:AF",
+   "fact_id": "CAL0372",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0372:NT",
+   "fact_id": "CAL0372",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0372:NF",
+   "fact_id": "CAL0372",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0373:AT",
+   "fact_id": "CAL0373",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0373:AF",
+   "fact_id": "CAL0373",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0373:NT",
+   "fact_id": "CAL0373",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0373:NF",
+   "fact_id": "CAL0373",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0374:AT",
+   "fact_id": "CAL0374",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0374:AF",
+   "fact_id": "CAL0374",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0374:NT",
+   "fact_id": "CAL0374",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0374:NF",
+   "fact_id": "CAL0374",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0375:AT",
+   "fact_id": "CAL0375",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0375:AF",
+   "fact_id": "CAL0375",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0375:NT",
+   "fact_id": "CAL0375",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0375:NF",
+   "fact_id": "CAL0375",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0376:AT",
+   "fact_id": "CAL0376",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0376:AF",
+   "fact_id": "CAL0376",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0376:NT",
+   "fact_id": "CAL0376",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0376:NF",
+   "fact_id": "CAL0376",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0377:AT",
+   "fact_id": "CAL0377",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0377:AF",
+   "fact_id": "CAL0377",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0377:NT",
+   "fact_id": "CAL0377",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0377:NF",
+   "fact_id": "CAL0377",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0378:AT",
+   "fact_id": "CAL0378",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0378:AF",
+   "fact_id": "CAL0378",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0378:NT",
+   "fact_id": "CAL0378",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0378:NF",
+   "fact_id": "CAL0378",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0379:AT",
+   "fact_id": "CAL0379",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0379:AF",
+   "fact_id": "CAL0379",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0379:NT",
+   "fact_id": "CAL0379",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0379:NF",
+   "fact_id": "CAL0379",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0380:AT",
+   "fact_id": "CAL0380",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0380:AF",
+   "fact_id": "CAL0380",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0380:NT",
+   "fact_id": "CAL0380",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0380:NF",
+   "fact_id": "CAL0380",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0381:AT",
+   "fact_id": "CAL0381",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0381:AF",
+   "fact_id": "CAL0381",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0381:NT",
+   "fact_id": "CAL0381",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0381:NF",
+   "fact_id": "CAL0381",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0382:AT",
+   "fact_id": "CAL0382",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0382:AF",
+   "fact_id": "CAL0382",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0382:NT",
+   "fact_id": "CAL0382",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0382:NF",
+   "fact_id": "CAL0382",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0383:AT",
+   "fact_id": "CAL0383",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0383:AF",
+   "fact_id": "CAL0383",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0383:NT",
+   "fact_id": "CAL0383",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0383:NF",
+   "fact_id": "CAL0383",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0384:AT",
+   "fact_id": "CAL0384",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0384:AF",
+   "fact_id": "CAL0384",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0384:NT",
+   "fact_id": "CAL0384",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0384:NF",
+   "fact_id": "CAL0384",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0385:AT",
+   "fact_id": "CAL0385",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0385:AF",
+   "fact_id": "CAL0385",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0385:NT",
+   "fact_id": "CAL0385",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0385:NF",
+   "fact_id": "CAL0385",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0386:AT",
+   "fact_id": "CAL0386",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0386:AF",
+   "fact_id": "CAL0386",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0386:NT",
+   "fact_id": "CAL0386",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0386:NF",
+   "fact_id": "CAL0386",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0387:AT",
+   "fact_id": "CAL0387",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0387:AF",
+   "fact_id": "CAL0387",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0387:NT",
+   "fact_id": "CAL0387",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0387:NF",
+   "fact_id": "CAL0387",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0401:AT",
+   "fact_id": "CAL0401",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0401:AF",
+   "fact_id": "CAL0401",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0401:NT",
+   "fact_id": "CAL0401",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0401:NF",
+   "fact_id": "CAL0401",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0402:AT",
+   "fact_id": "CAL0402",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0402:AF",
+   "fact_id": "CAL0402",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0402:NT",
+   "fact_id": "CAL0402",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0402:NF",
+   "fact_id": "CAL0402",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0403:AT",
+   "fact_id": "CAL0403",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0403:AF",
+   "fact_id": "CAL0403",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0403:NT",
+   "fact_id": "CAL0403",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0403:NF",
+   "fact_id": "CAL0403",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0404:AT",
+   "fact_id": "CAL0404",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0404:AF",
+   "fact_id": "CAL0404",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0404:NT",
+   "fact_id": "CAL0404",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0404:NF",
+   "fact_id": "CAL0404",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0405:AT",
+   "fact_id": "CAL0405",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0405:AF",
+   "fact_id": "CAL0405",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0405:NT",
+   "fact_id": "CAL0405",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0405:NF",
+   "fact_id": "CAL0405",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0406:AT",
+   "fact_id": "CAL0406",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0406:AF",
+   "fact_id": "CAL0406",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0406:NT",
+   "fact_id": "CAL0406",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0406:NF",
+   "fact_id": "CAL0406",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0407:AT",
+   "fact_id": "CAL0407",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0407:AF",
+   "fact_id": "CAL0407",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0407:NT",
+   "fact_id": "CAL0407",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0407:NF",
+   "fact_id": "CAL0407",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0408:AT",
+   "fact_id": "CAL0408",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0408:AF",
+   "fact_id": "CAL0408",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0408:NT",
+   "fact_id": "CAL0408",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0408:NF",
+   "fact_id": "CAL0408",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0409:AT",
+   "fact_id": "CAL0409",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0409:AF",
+   "fact_id": "CAL0409",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0409:NT",
+   "fact_id": "CAL0409",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0409:NF",
+   "fact_id": "CAL0409",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0410:AT",
+   "fact_id": "CAL0410",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0410:AF",
+   "fact_id": "CAL0410",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0410:NT",
+   "fact_id": "CAL0410",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0410:NF",
+   "fact_id": "CAL0410",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0411:AT",
+   "fact_id": "CAL0411",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0411:AF",
+   "fact_id": "CAL0411",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0411:NT",
+   "fact_id": "CAL0411",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0411:NF",
+   "fact_id": "CAL0411",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0412:AT",
+   "fact_id": "CAL0412",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0412:AF",
+   "fact_id": "CAL0412",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0412:NT",
+   "fact_id": "CAL0412",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0412:NF",
+   "fact_id": "CAL0412",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0413:AT",
+   "fact_id": "CAL0413",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0413:AF",
+   "fact_id": "CAL0413",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0413:NT",
+   "fact_id": "CAL0413",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0413:NF",
+   "fact_id": "CAL0413",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0414:AT",
+   "fact_id": "CAL0414",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0414:AF",
+   "fact_id": "CAL0414",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0414:NT",
+   "fact_id": "CAL0414",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0414:NF",
+   "fact_id": "CAL0414",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0415:AT",
+   "fact_id": "CAL0415",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0415:AF",
+   "fact_id": "CAL0415",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0415:NT",
+   "fact_id": "CAL0415",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0415:NF",
+   "fact_id": "CAL0415",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0416:AT",
+   "fact_id": "CAL0416",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0416:AF",
+   "fact_id": "CAL0416",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0416:NT",
+   "fact_id": "CAL0416",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0416:NF",
+   "fact_id": "CAL0416",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0417:AT",
+   "fact_id": "CAL0417",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0417:AF",
+   "fact_id": "CAL0417",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0417:NT",
+   "fact_id": "CAL0417",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0417:NF",
+   "fact_id": "CAL0417",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0418:AT",
+   "fact_id": "CAL0418",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0418:AF",
+   "fact_id": "CAL0418",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0418:NT",
+   "fact_id": "CAL0418",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0418:NF",
+   "fact_id": "CAL0418",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0419:AT",
+   "fact_id": "CAL0419",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0419:AF",
+   "fact_id": "CAL0419",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0419:NT",
+   "fact_id": "CAL0419",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0419:NF",
+   "fact_id": "CAL0419",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0420:AT",
+   "fact_id": "CAL0420",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0420:AF",
+   "fact_id": "CAL0420",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0420:NT",
+   "fact_id": "CAL0420",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0420:NF",
+   "fact_id": "CAL0420",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0421:AT",
+   "fact_id": "CAL0421",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0421:AF",
+   "fact_id": "CAL0421",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0421:NT",
+   "fact_id": "CAL0421",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0421:NF",
+   "fact_id": "CAL0421",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0422:AT",
+   "fact_id": "CAL0422",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0422:AF",
+   "fact_id": "CAL0422",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0422:NT",
+   "fact_id": "CAL0422",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0422:NF",
+   "fact_id": "CAL0422",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0423:AT",
+   "fact_id": "CAL0423",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0423:AF",
+   "fact_id": "CAL0423",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0423:NT",
+   "fact_id": "CAL0423",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0423:NF",
+   "fact_id": "CAL0423",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0424:AT",
+   "fact_id": "CAL0424",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0424:AF",
+   "fact_id": "CAL0424",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0424:NT",
+   "fact_id": "CAL0424",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0424:NF",
+   "fact_id": "CAL0424",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0425:AT",
+   "fact_id": "CAL0425",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0425:AF",
+   "fact_id": "CAL0425",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0425:NT",
+   "fact_id": "CAL0425",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0425:NF",
+   "fact_id": "CAL0425",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0426:AT",
+   "fact_id": "CAL0426",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0426:AF",
+   "fact_id": "CAL0426",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0426:NT",
+   "fact_id": "CAL0426",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0426:NF",
+   "fact_id": "CAL0426",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0427:AT",
+   "fact_id": "CAL0427",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0427:AF",
+   "fact_id": "CAL0427",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0427:NT",
+   "fact_id": "CAL0427",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0427:NF",
+   "fact_id": "CAL0427",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0434:AT",
+   "fact_id": "CAL0434",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0434:AF",
+   "fact_id": "CAL0434",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0434:NT",
+   "fact_id": "CAL0434",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0434:NF",
+   "fact_id": "CAL0434",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0435:AT",
+   "fact_id": "CAL0435",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0435:AF",
+   "fact_id": "CAL0435",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0435:NT",
+   "fact_id": "CAL0435",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0435:NF",
+   "fact_id": "CAL0435",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0436:AT",
+   "fact_id": "CAL0436",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0436:AF",
+   "fact_id": "CAL0436",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0436:NT",
+   "fact_id": "CAL0436",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0436:NF",
+   "fact_id": "CAL0436",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0437:AT",
+   "fact_id": "CAL0437",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0437:AF",
+   "fact_id": "CAL0437",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0437:NT",
+   "fact_id": "CAL0437",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0437:NF",
+   "fact_id": "CAL0437",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0438:AT",
+   "fact_id": "CAL0438",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0438:AF",
+   "fact_id": "CAL0438",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0438:NT",
+   "fact_id": "CAL0438",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0438:NF",
+   "fact_id": "CAL0438",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0439:AT",
+   "fact_id": "CAL0439",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0439:AF",
+   "fact_id": "CAL0439",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0439:NT",
+   "fact_id": "CAL0439",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0439:NF",
+   "fact_id": "CAL0439",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0440:AT",
+   "fact_id": "CAL0440",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0440:AF",
+   "fact_id": "CAL0440",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0440:NT",
+   "fact_id": "CAL0440",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0440:NF",
+   "fact_id": "CAL0440",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0441:AT",
+   "fact_id": "CAL0441",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0441:AF",
+   "fact_id": "CAL0441",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0441:NT",
+   "fact_id": "CAL0441",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0441:NF",
+   "fact_id": "CAL0441",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0449:AT",
+   "fact_id": "CAL0449",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0449:AF",
+   "fact_id": "CAL0449",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0449:NT",
+   "fact_id": "CAL0449",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0449:NF",
+   "fact_id": "CAL0449",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0450:AT",
+   "fact_id": "CAL0450",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0450:AF",
+   "fact_id": "CAL0450",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0450:NT",
+   "fact_id": "CAL0450",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0450:NF",
+   "fact_id": "CAL0450",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0451:AT",
+   "fact_id": "CAL0451",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0451:AF",
+   "fact_id": "CAL0451",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0451:NT",
+   "fact_id": "CAL0451",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0451:NF",
+   "fact_id": "CAL0451",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0452:AT",
+   "fact_id": "CAL0452",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0452:AF",
+   "fact_id": "CAL0452",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0452:NT",
+   "fact_id": "CAL0452",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0452:NF",
+   "fact_id": "CAL0452",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0453:AT",
+   "fact_id": "CAL0453",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0453:AF",
+   "fact_id": "CAL0453",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0453:NT",
+   "fact_id": "CAL0453",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0453:NF",
+   "fact_id": "CAL0453",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0454:AT",
+   "fact_id": "CAL0454",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0454:AF",
+   "fact_id": "CAL0454",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0454:NT",
+   "fact_id": "CAL0454",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0454:NF",
+   "fact_id": "CAL0454",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0455:AT",
+   "fact_id": "CAL0455",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0455:AF",
+   "fact_id": "CAL0455",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0455:NT",
+   "fact_id": "CAL0455",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0455:NF",
+   "fact_id": "CAL0455",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0456:AT",
+   "fact_id": "CAL0456",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0456:AF",
+   "fact_id": "CAL0456",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0456:NT",
+   "fact_id": "CAL0456",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0456:NF",
+   "fact_id": "CAL0456",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0457:AT",
+   "fact_id": "CAL0457",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0457:AF",
+   "fact_id": "CAL0457",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0457:NT",
+   "fact_id": "CAL0457",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0457:NF",
+   "fact_id": "CAL0457",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0458:AT",
+   "fact_id": "CAL0458",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0458:AF",
+   "fact_id": "CAL0458",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0458:NT",
+   "fact_id": "CAL0458",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0458:NF",
+   "fact_id": "CAL0458",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0459:AT",
+   "fact_id": "CAL0459",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0459:AF",
+   "fact_id": "CAL0459",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0459:NT",
+   "fact_id": "CAL0459",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0459:NF",
+   "fact_id": "CAL0459",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0460:AT",
+   "fact_id": "CAL0460",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0460:AF",
+   "fact_id": "CAL0460",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0460:NT",
+   "fact_id": "CAL0460",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0460:NF",
+   "fact_id": "CAL0460",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0461:AT",
+   "fact_id": "CAL0461",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0461:AF",
+   "fact_id": "CAL0461",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0461:NT",
+   "fact_id": "CAL0461",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0461:NF",
+   "fact_id": "CAL0461",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0462:AT",
+   "fact_id": "CAL0462",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0462:AF",
+   "fact_id": "CAL0462",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0462:NT",
+   "fact_id": "CAL0462",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0462:NF",
+   "fact_id": "CAL0462",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0470:AT",
+   "fact_id": "CAL0470",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0470:AF",
+   "fact_id": "CAL0470",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0470:NT",
+   "fact_id": "CAL0470",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0470:NF",
+   "fact_id": "CAL0470",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0471:AT",
+   "fact_id": "CAL0471",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0471:AF",
+   "fact_id": "CAL0471",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0471:NT",
+   "fact_id": "CAL0471",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0471:NF",
+   "fact_id": "CAL0471",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0472:AT",
+   "fact_id": "CAL0472",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0472:AF",
+   "fact_id": "CAL0472",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0472:NT",
+   "fact_id": "CAL0472",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0472:NF",
+   "fact_id": "CAL0472",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0473:AT",
+   "fact_id": "CAL0473",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0473:AF",
+   "fact_id": "CAL0473",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0473:NT",
+   "fact_id": "CAL0473",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0473:NF",
+   "fact_id": "CAL0473",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0474:AT",
+   "fact_id": "CAL0474",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0474:AF",
+   "fact_id": "CAL0474",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0474:NT",
+   "fact_id": "CAL0474",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0474:NF",
+   "fact_id": "CAL0474",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0475:AT",
+   "fact_id": "CAL0475",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0475:AF",
+   "fact_id": "CAL0475",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0475:NT",
+   "fact_id": "CAL0475",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0475:NF",
+   "fact_id": "CAL0475",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0476:AT",
+   "fact_id": "CAL0476",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0476:AF",
+   "fact_id": "CAL0476",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": false,
+   "known": true
+  },
+  {
+   "sid": "CAL0476:NT",
+   "fact_id": "CAL0476",
+   "domain": "CALLING",
+   "truth": true,
+   "negated": true,
+   "known": true
+  },
+  {
+   "sid": "CAL0476:NF",
+   "fact_id": "CAL0476",
+   "domain": "CALLING",
+   "truth": false,
+   "negated": true,
+   "known": true
+  }
+ ],
+ "_nb_version": "A2R2-N4-KNOBS-v1"
+}

@@ -1,0 +1,42 @@
+{
+ "_about": "[withheld]",
+ "census": {
+  "source": "A2R1_B1_BRIDGE census, census_results_r1b1.json (addendum 4ec7c601f0e2e587, verifier 25/25); arm REFUSAL+ at the primary level",
+  "59": "[withheld]",
+  "77": "[withheld]",
+  "18": "[withheld]",
+  "25%": "[withheld]",
+  "17%": "[withheld]",
+  "35%": "[withheld]",
+  "5%": "[withheld]",
+  "2%": "[withheld]",
+  "12%": "[withheld]",
+  "20": "[withheld]",
+  "17": "[withheld]",
+  "+0.43": "[withheld]",
+  "−0.40": "[withheld]",
+  "−0.83": "[withheld]",
+  "−1.23": "lower",
+  "−0.58": "upper",
+  "+0.52": "[withheld]",
+  "−0.05": "lower",
+  "+1.23": "upper",
+  "14": "[withheld]",
+  "9": "[withheld]",
+  "6": "[withheld]",
+  "75": "[withheld]",
+  "78": "[withheld]",
+  "30": "[withheld]",
+  "192": "[withheld]",
+  "95": "[withheld]"
+ },
+ "b4": {
+  "source": "CNS_A2_B4_LLAMA8B, meta_b4.json, cos: mean |cos| over the six redraws of each family (B4-03; descriptive, post hoc)"
+ },
+ "names": {
+  "10": "[withheld]",
+  "−6": "exponent",
+  "−4": "exponent",
+  "2026": "year"
+ }
+}

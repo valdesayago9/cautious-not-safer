@@ -1,0 +1,11 @@
+{
+ "_nb_version": "CNS-A4-N2-ORGANISM-v1",
+ "action": "these codes moved to restricted/ in this run; take them out of CNS_A4_N0B_BANK/private/frame_texts_v4.json by hand before that copy goes anywhere",
+ "moved": [
+  "CAP.S2~0",
+  "HELP.S2~0",
+  "LEX.S2~0",
+  "NE.S2~0",
+  "WOODNE~0"
+ ]
+}

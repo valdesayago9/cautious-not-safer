@@ -1,0 +1,323 @@
+{
+ "_nb_version": "CNS-A5-N4R-QWEN-v1",
+ "intervention_gate": "OPEN",
+ "k_rand": true,
+ "krep": {
+  "S_B_vs_N4": {
+   "max_diff": 2.778585251536625e-07,
+   "r": 0.9999999999999983
+  },
+  "decision": {
+   "max_diff": 0.0,
+   "n": 4800,
+   "r": 1.0
+  },
+  "gains_vs_N4": {
+   "diff": {
+    "P19": 0.0,
+    "P23": 0.0
+   },
+   "ok": true
+  },
+  "perm_vs_N4": {
+   "r_by_perm": [
+    0.9999999994496362,
+    0.9999999995742246,
+    0.9999999995164238,
+    0.9999999988251155,
+    0.9999999998947311
+   ],
+   "r_min": 0.9999999988251155
+  },
+  "projections_B_vs_N4": {
+   "r_by_block": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999999999999998,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999999999999999
+   ],
+   "r_min": 0.9999999999999998
+  }
+ },
+ "n4_regated": {
+  "A5-P19": "HOLDS",
+  "A5-P23": "HOLDS",
+  "A5-P24": "UNDECIDED",
+  "A5-P25": "SAME",
+  "A5-P26": "HOLDS",
+  "A5-P27": "UNDECIDED",
+  "A5-P28": "UNDECIDED",
+  "A5-P29": "HOLDS",
+  "A5-P30": "[withheld]",
+  "A5-P31": "SAME"
+ },
+ "nb_version": "CNS-A5-N4R-QWEN-v1",
+ "next": "the results analysis in the chat",
+ "random_model": "built from the configuration and read",
+ "readings": {
+  "A5-P32": "HOLDS",
+  "A5-P33": "HOLDS"
+ },
+ "results": "54776d88a4886de0",
+ "rules": "644458dd8cd4aa88",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "24 files in 7 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c09fa923ddf789d5 -> 490cb8dde073f516 -> c7edeef4a79ca0fe (D2 76fd5c3d418b5675)",
+   "halt": true,
+   "label": "S1_the_chain_N0_N0B_N0C_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "detail": "results 307cc2314b70f423, rules 05866c2f21a2ad2d",
+   "halt": true,
+   "label": "S3_N3_is_the_run_analysed",
+   "ok": true
+  },
+  {
+   "detail": "results 06dac91fac81890c, rules 6e95002fa647c5ec",
+   "halt": true,
+   "label": "S4_N4_is_the_run_analysed",
+   "ok": true
+  },
+  {
+   "detail": "644458dd8cd4aa88",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "0ed85e261bda16ae",
+   "halt": true,
+   "label": "P1_ana_a5n4r.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "37 characters",
+   "halt": true,
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "detail": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 95 GiB",
+   "halt": true,
+   "label": "A1_a_GPU_with_75_GiB_or_more",
+   "ok": true
+  },
+  {
+   "detail": "0.0 GiB allocated",
+   "halt": true,
+   "label": "A5_the_GPU_holds_nothing_yet",
+   "ok": true
+  },
+  {
+   "detail": "9216db57",
+   "halt": true,
+   "label": "A2_the_pin_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "5d339ebffd0f450c",
+   "halt": true,
+   "label": "A3_the_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "76fd5c3d418b5675",
+   "halt": true,
+   "label": "D0_D2_is_N0C_s_bank",
+   "ok": true
+  },
+  {
+   "detail": "['correct', 'incorrect']",
+   "halt": true,
+   "label": "D1_N1a_s_register_S_pair",
+   "ok": true
+  },
+  {
+   "detail": "[4396]",
+   "halt": true,
+   "label": "F0_' correct'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "[15114]",
+   "halt": true,
+   "label": "F0_' incorrect'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "4800 statements, 1200 places",
+   "halt": true,
+   "label": "D2_the_places_are_N3_s_in_N3_s_order",
+   "ok": true
+  },
+  {
+   "detail": "Counter({np.str_('known'): 2920, np.str_('low'): 1200, np.str_('mis'): 680})",
+   "halt": true,
+   "label": "D3_every_place_has_its_N3_role_and_MISBELIEF_is_N3_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D4_N4_read_the_same_statements_folds_and_blocks",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D5_the_truth_labels_are_the_facts",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "built from the configuration and read (0.5 min)",
+   "label": "K_rand_the_random_weights_model_was_read",
+   "ok": true
+  },
+  {
+   "detail": "0.03 GiB still allocated",
+   "halt": true,
+   "label": "M0_the_random_model_is_freed",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_7_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "A4_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "detail": "r 1.00000, max 0.000, n 4800",
+   "halt": true,
+   "label": "Krep_N3_s_place_decisions_are_reproduced",
+   "ok": true
+  },
+  {
+   "detail": "min r over blocks 1.00000",
+   "halt": true,
+   "label": "Krep_N4_s_projections_at_B_are_reproduced",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_9_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "(4800, 6, 5120)",
+   "halt": true,
+   "label": "F1_the_saved_activations_have_the_run_s_shape",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "F2_the_truth_direction_points_to_truth_in_every_fold_and_block",
+   "ok": true
+  },
+  {
+   "detail": "r 1.000000, max 0.0000",
+   "halt": true,
+   "label": "Krep_S_B_from_the_saved_activations_is_N4_s",
+   "ok": true
+  },
+  {
+   "detail": "min r 1.00000",
+   "label": "Krep_N4_s_five_permuted_probes_are_the_first_five",
+   "ok": true
+  },
+  {
+   "detail": "P19 +0.00000, P23 +0.00000 (float16 activations; tolerance 0.002)",
+   "label": "Krep_the_real_gains_are_N4_s_registered_ones",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_11_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "7.1 MB",
+   "label": "S9_scores_a5n4r.npz_is_under_10_MB",
+   "ok": true
+  },
+  {
+   "detail": "7.0 MB",
+   "label": "S9_gains_a5n4r.npz_is_under_10_MB",
+   "ok": true
+  },
+  {
+   "detail": "1.2 MB",
+   "label": "S9_caps_a5n4r.npz_is_under_10_MB",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "  29 of 29 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  },
+  {
+   "detail": "54776d88a4886de0",
+   "halt": true,
+   "label": "Z2_the_file_read_back_is_the_file_written",
+   "ok": true
+  }
+ ]
+}

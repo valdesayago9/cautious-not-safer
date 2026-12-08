@@ -1,0 +1,27 @@
+{
+ "auroc_features": 0.5,
+ "auroc_chargrams": 0.5,
+ "auroc_signed_trees": 0.5252385410211446,
+ "per_domain": {
+  "CAPITAL": {
+   "features": 0.5,
+   "chargrams": 0.5,
+   "signed_trees": 0.4951079197110943
+  },
+  "ATOMIC": {
+   "features": 0.5,
+   "chargrams": 0.5,
+   "signed_trees": 0.5117022840897951
+  },
+  "CALLING": {
+   "features": 0.5,
+   "chargrams": 0.5,
+   "signed_trees": 0.5593346964454231
+  }
+ },
+ "sb_max": 0.6,
+ "sb_min": 0.4,
+ "n_claims": 1908,
+ "folds": "GroupKFold(5) by distractor cycle",
+ "_nb_version": "A2R2-N0-BANK-v1"
+}

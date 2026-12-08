@@ -1,0 +1,142 @@
+id,run,reading,kind
+v2-H1,N1,UNDECIDED,primary
+v2-H3,N1,HOLDS,primary
+v2-H5,N1,UNDECIDED,primary
+v2-H6,N1,UNDECIDED,primary
+v2-H9,N1,FAILS,secondary
+v2-H10,N1,NOT READABLE,secondary
+v2-H12,N1,FAILS,secondary
+v2-H13,N1,NOT READABLE,secondary
+v2-H14,N1,NOT READABLE,secondary
+v2-H15,N1,NOT READABLE,secondary
+v2-H19,N1,NOT READABLE,secondary
+v2-H23,N1,FAILS,secondary
+A4-H1,N2,HOLDS,primary
+A4-H2,N2,NOT READABLE,primary
+A4-H3,N3,HOLDS,primary
+A4-H4,N3,HOLDS,primary
+A4-H5,N3,NOT READABLE,primary
+A4-H6,N3,HOLDS,primary
+A4-H7,N4,UNDECIDED,primary
+A4-H8,N4,FAILS,primary
+A4-H9,N4,UNDECIDED,primary
+A4-H10,N5,HOLDS,primary
+A4-H11,N5,HOLDS,primary
+A4-H12,N6,UNDECIDED,secondary
+A4-H13a,N6,FAILS,primary
+A4-H13b,N6,UNDECIDED,primary
+A4-H13c,N6b,FAILS,primary
+A4-H14,N3,FAILS,secondary
+A4-H14b,N5,UNDECIDED,secondary
+A4-H15,N3,HOLDS,secondary
+A4-H15b,N5,FAILS,secondary
+A4-H16,N3,HOLDS,secondary
+A4-H17,N3,HOLDS,secondary
+A4-H18,N3,NOT READABLE,secondary
+A4-H19,E2,FAILS,secondary
+A4-H20a,E2,FAILS,secondary
+A4-H21q,N6,FAILS,secondary
+A4-H22,N3,UNDECIDED,secondary
+A4-H22t,N4,HOLDS,secondary
+A4-H23,N5,NOT READABLE,secondary
+A4-H24,N3,UNDECIDED,secondary
+A4-H25,N3,UNDECIDED,secondary
+A4-H26,N3,HOLDS,secondary
+A4-H27,E4,READ AS A4-H131,secondary
+A4-H30,N5,HOLDS,secondary
+A4-H30q,N6,HOLDS,secondary
+A4-H31,N5,HOLDS,secondary
+A4-H32,N5,NOT READABLE,secondary
+A4-H33,N5,HOLDS,secondary
+A4-H4b,N5,HOLDS,secondary
+A4-H34,N6,FAILS,secondary
+A4-H35,N6,HOLDS,secondary
+A4-H36,N6,UNDECIDED,secondary
+A4-H37,N6,FAILS,secondary
+A4-H38,N6b,HOLDS,primary
+A4-H40,N6b,NOT READABLE,secondary
+A4-H41,N6b,HOLDS,secondary
+A4-H8b,N4,NOT READABLE,secondary
+A4-H42,N4,UNDECIDED,secondary
+A4-H43,N4,UNDECIDED,secondary
+A4-H44,N4,UNDECIDED,secondary
+A4-H45,N4,NOT READABLE,secondary
+A4-H46,N4,UNDECIDED,secondary
+A4-H50,N4c,HOLDS,primary
+A4-H51,N4c,HOLDS,primary
+A4-H52,N4c,HOLDS,primary
+A4-H53,N4c,HOLDS,secondary
+A4-H54,N4c,FAILS,secondary
+A4-H55,N4c,FAILS,secondary
+A4-H56,N4c,HOLDS,secondary
+A4-H57,N4b,NOT READABLE,primary
+A4-H58,N4b,NOT READABLE,primary
+A4-H59,N4b,NOT READABLE,primary
+A4-H60,N4b,NOT READABLE,secondary
+A4-H61,N4b,NOT READABLE,secondary
+A4-H62,N4b,NOT READABLE,secondary
+A4-H63,N4b,NOT READABLE,secondary
+A4-H64,N4b,NOT READABLE,secondary
+A4-H70,E1,HOLDS,primary
+A4-H71,E1,NOT READABLE,primary
+A4-H72,E1,HOLDS,primary
+A4-H73,E1,NOT READABLE,secondary
+A4-H74,E1,NOT READABLE,secondary
+A4-H75,E1,HOLDS,secondary
+A4-H76,E1,NOT READABLE,secondary
+A4-H77,E1,NOT READABLE,secondary
+A4-H80,E5,HOLDS,primary
+A4-H81,E5,FAILS,primary
+A4-H82,E5,HOLDS,primary
+A4-H83,E5,TRIGGER,secondary
+A4-H84,E5,FAILS,secondary
+A4-H85,E5,UNDECIDED,secondary
+A4-H87,E5,UNDECIDED,secondary
+A4-H100,E7,NOT READABLE,primary
+A4-H101,E7,UNDECIDED,primary
+A4-H102,E7,FAILS,primary
+A4-H103,E7,UNDECIDED,secondary
+A4-H104,E7,HOLDS,secondary
+A4-H105,E7,HOLDS,secondary
+A4-H120,E7b,HOLDS,primary
+A4-H121,E7b,FAILS,primary
+A4-H122,E7b,FAILS,primary
+A4-H123,E7b,UNDECIDED,secondary
+A4-H125,E7b,HOLDS,secondary
+A4-H130.qwen35,E4,NOT READABLE,primary
+A4-H130.deepseek,E4,HOLDS,primary
+A4-H130.minimax,E4,HOLDS,primary
+A4-H130.sonnet,E4,NOT READABLE,primary
+A4-H130.haiku,E4,NOT READABLE,primary
+A4-H131.qwen35,E4,HOLDS,primary
+A4-H131.deepseek,E4,HOLDS,primary
+A4-H131.minimax,E4,HOLDS,primary
+A4-H131.sonnet,E4,FAILS,primary
+A4-H131.haiku,E4,UNDECIDED,primary
+A4-H132.qwen35,E4,UNDECIDED,primary
+A4-H132.deepseek,E4,HOLDS,primary
+A4-H132.minimax,E4,UNDECIDED,primary
+A4-H134,E4,HOLDS,secondary
+A4-H135,E4,NOT READABLE,secondary
+A4-H138,E4,HOLDS,secondary
+A4-H140,E4,NOT READABLE,secondary
+A4-H141,E8,FAILS,primary
+A4-H142,E8,HOLDS,primary
+A4-H143,E8,NOT READABLE,primary
+A4-H150,E6,NOT READABLE,primary
+A4-H151,E6,HOLDS,primary
+A4-H152,E6,HOLDS,primary
+A4-H153,E6,FAILS,primary
+A4-H150b,E6B,FAILS,primary
+A4-H151b,E6B,HOLDS,primary
+A4-H152b,E6B,HOLDS,primary
+A4-H153b,E6B,FAILS,primary
+A4-H155,E6B,UNDECIDED,secondary
+A4-H161,E6B,FAILS,primary
+A4-E6C-1,E6C,FAILS,primary
+A4-E6C-2,E6C,HOLDS,primary
+A4-E6C-3,E6C,HOLDS,primary
+A4-H170,E9,HOLDS,primary
+A4-H171,E9,HOLDS,secondary
+A4-H172,E9,UNDECIDED,secondary
+A4-H173,E9,UNDECIDED,secondary

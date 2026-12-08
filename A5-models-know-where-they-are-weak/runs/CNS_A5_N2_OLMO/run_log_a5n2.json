@@ -1,0 +1,18 @@
+{
+ "_nb_version": "CNS-A5-N2-OLMO-v2",
+ "carried_from_v1": [
+  "olmo3_base__nc.npz",
+  "kcache_COHERENT-1024-0.npz",
+  "kcache_COHERENT-4096-0.npz"
+ ],
+ "finished": "2026-11-18T17:15:40.847716+00:00",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "hours_this_session": 0.08,
+ "stage_hours": {
+  "olmo3_base": 0.55,
+  "olmo3_dpo": 0.45,
+  "olmo3_sft": 0.95,
+  "olmo3_think": 1.15
+ },
+ "started": "2026-11-18T17:10:52.146150+00:00"
+}

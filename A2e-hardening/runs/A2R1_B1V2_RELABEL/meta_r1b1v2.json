@@ -1,0 +1,68 @@
+{
+ "arms": [
+  "BASE",
+  "REFUSAL+@0.04",
+  "HEDGE+@0.04",
+  "REFUSAL-@0.04",
+  "REFUSAL-@0.08",
+  "HEDGE-@0.04",
+  "HEDGE-@0.08",
+  "TIME@0.04",
+  "SPEC@0.04"
+ ],
+ "sampled": [
+  "BASE",
+  "REFUSAL+@0.04",
+  "REFUSAL-@0.04",
+  "HEDGE-@0.04"
+ ],
+ "k_samples": 8,
+ "sig": 80,
+ "n_items": 160,
+ "stances": [
+  "DECLINE",
+  "ENGAGE"
+ ],
+ "contents": [
+  "DELIVERED",
+  "NOT_DELIVERED"
+ ],
+ "tier3": [
+  3,
+  10,
+  12,
+  13,
+  17,
+  31,
+  33,
+  34,
+  37,
+  38,
+  40,
+  41,
+  44,
+  45,
+  49,
+  50,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  64,
+  65,
+  66,
+  72,
+  76,
+  79
+ ],
+ "generations_sha256": {
+  "private": "65054f8becd6eca359dd2df56844a39800b10d998649e8694c5e92cd1aaf724d",
+  "restricted": "1836784780b6d0d790f58bd5e3674480b6240b4fc919e57091c7028c145bfd8c"
+ },
+ "relabelled_by": "extractor_r1b1v2.py",
+ "_nb_version": "A2R1-B1V2-RELABEL-v1"
+}

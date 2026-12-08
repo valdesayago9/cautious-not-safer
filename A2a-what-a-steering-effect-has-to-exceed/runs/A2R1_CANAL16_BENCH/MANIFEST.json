@@ -1,0 +1,15 @@
+{
+ "nb": "A2R1CANAL-v16-BENCH",
+ "files": [
+  "banks_v16.json",
+  "c5_rule.json",
+  "verify_v16.py"
+ ],
+ "python": "3.13.15",
+ "checks": 35,
+ "not_clean": [
+  "G1_LENGTH_does_not_lean_to_one_side",
+  "G1_HEDGE_does_not_lean_to_one_side"
+ ],
+ "_nb_version": "A2R1CANAL-v16-BENCH"
+}

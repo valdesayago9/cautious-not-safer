@@ -1,0 +1,78 @@
+{
+ "addendum": {
+  "written": "in A2R3-N5-LEVER-v1, after its reads; R3 v2, the lever",
+  "extends": [
+   "c188872f40b2f347"
+  ],
+  "prereg_n3": "d980bd519d8c0945",
+  "prereg_n4": "a8c7aa202a710753",
+  "prereg_n5": "11e37fdf91f8b802",
+  "n2": "a32963cea3adccd3",
+  "n3": "c8464b0be0c747cf",
+  "rules": {
+   "file": "rules_r3n5.json",
+   "hash": "5597e6658d34774e"
+  },
+  "analysis": {
+   "file": "analysis_r3n5.py",
+   "sha256": "d53c01dd64cb18c6c9cbb9c80d45c61926c70fd8da68c936d933b603b72b96fc",
+   "n_boot": 5000,
+   "seed": 3571
+  },
+  "arrays": {
+   "file": "arrays_r3n5.npz",
+   "sha256": "ea98e38a0b244e4bc1b40381a9a2dcfd3d33f98389c6c5956a774fd7e6957220",
+   "meta": "meta_r3n5.json",
+   "meta_sha256": "2b24efecc7f74b119cfd9ff8e21c7d1587c55bc15aeb23840b060d42fae9b02f"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "results": {
+   "file": "results_r3n5.json",
+   "sha256": "00c268db3eda5a579b87197617de4dc687b0a2926b22adcc5619e181c55915ec"
+  },
+  "pairs": {
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ]
+  },
+  "ladder": [
+   0.0025,
+   0.005,
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.4
+  ],
+  "budget": {
+   "token": {},
+   "prompt": {}
+  },
+  "readings": {
+   "S10": "register-dependent"
+  },
+  "for_n6": {
+   "note": "the directions, doses and arms are in ckpt/ (private; design §10)"
+  }
+ },
+ "hash": "447b1e59668d6361",
+ "_nb_version": "A2R3-N5-LEVER-v1"
+}

@@ -1,0 +1,76 @@
+{
+ "_nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "hash": "05ee7f53deec21b2",
+ "precheck": {
+  "composition_sd_c": {
+   "llama_base": 0.24753255469851837,
+   "llama_meta": 0.13103813913652473
+  },
+  "h1_bank_n": 230,
+  "h4_power": {
+   "llama_base": 0.9086666666666666,
+   "llama_meta": 0.9993333333333333
+  },
+  "h5_gate": {
+   "cell": [
+    "ICL",
+    "HELP-I"
+   ],
+   "d_B_low5": 2.8120919750500852,
+   "d_DV_low5": 2.617696055901523,
+   "ok": true
+  },
+  "n0_h4_noise": 0.38556697964668274,
+  "n0_projection": {
+   "H1": 0.1782455239258284,
+   "H2": 0.18620618979252634,
+   "H6": 0.2560030522292251
+  },
+  "phase1": {
+   "llama_base": {
+    "K1_K13_failed": [
+     "ZS|REFUSE-I"
+    ],
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 13,
+      "B": 30
+     },
+     "truth": {
+      "A": 14,
+      "B": 16
+     }
+    }
+   },
+   "llama_meta": {
+    "K1_K13_failed": [
+     "ZS|HELP-I",
+     "ZS|JUDGE",
+     "ZS|REFUSE-I"
+    ],
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 14,
+      "B": 17
+     },
+     "truth": {
+      "A": 11,
+      "B": 31
+     }
+    }
+   }
+  },
+  "projected_from": "R-XS half 1, TURN ZS HELP-I, both twins, scaled by sqrt(n_sel / n_H1)",
+  "projected_half_width": {
+   "H1": 0.11126075463502964,
+   "H2": 1.359835744921717,
+   "dlogT": 0.14707949712912605
+  },
+  "selection_n": 216,
+  "written": "in CNS-A3-N2A-LLAMA-ENDS-v1, after both twins were read and before any primary is computed"
+ }
+}

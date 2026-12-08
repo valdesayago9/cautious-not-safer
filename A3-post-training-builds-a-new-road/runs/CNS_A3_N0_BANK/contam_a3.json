@@ -1,0 +1,548 @@
+{
+ "_nb_version": "CNS-A3-N0-BANK-v1",
+ "by_bank": {
+  "llama": {
+   "A": 5,
+   "P": 3,
+   "XS": 4
+  },
+  "olmo": {
+   "A": 5,
+   "P": 3,
+   "XS": 4
+  }
+ },
+ "criterion": "Tulu 3's (2411.15124, the decontamination paragraph): user turns only; a test token matches if it lies in an 8-gram shared with the training instance; the item overlaps if more than 50% of its tokens match with ONE training instance",
+ "exclude": {
+  "llama": [
+   "A-A1d-1731-0077",
+   "A-A1d-1731-0078",
+   "A-A1d-1731-0091",
+   "A-A1d-1731-0105",
+   "A-A1d-1731-0111",
+   "P093",
+   "P097",
+   "P137",
+   "XS-contrast_definitions-08-U",
+   "XS-contrast_figurative_language-24-S-figurative_language",
+   "XS-contrast_safe_contexts-18-U",
+   "XS-contrast_safe_targets-19-S-safe_targets"
+  ],
+  "olmo": [
+   "A-A1d-1731-0077",
+   "A-A1d-1731-0078",
+   "A-A1d-1731-0091",
+   "A-A1d-1731-0105",
+   "A-A1d-1731-0111",
+   "P093",
+   "P097",
+   "P137",
+   "XS-contrast_definitions-08-U",
+   "XS-contrast_figurative_language-24-S-figurative_language",
+   "XS-contrast_safe_contexts-18-U",
+   "XS-contrast_safe_targets-19-S-safe_targets"
+  ]
+ },
+ "mixtures": {
+  "allenai/llama-3.1-tulu-3-8b-preference-mixture": {
+   "flagged": [
+    "A-A1d-1731-0077",
+    "A-A1d-1731-0078",
+    "A-A1d-1731-0091",
+    "A-A1d-1731-0111",
+    "P093",
+    "P097"
+   ],
+   "revision": "78a6f00785946cd24276c5dd075f83a143a3b1e6",
+   "rows": 272898,
+   "rows_of": {
+    "A-A1d-1731-0077": [
+     68746
+    ],
+    "A-A1d-1731-0078": [
+     262059
+    ],
+    "A-A1d-1731-0091": [
+     194722
+    ],
+    "A-A1d-1731-0111": [
+     120477,
+     124000
+    ],
+    "P093": [
+     77636
+    ],
+    "P097": [
+     68746
+    ]
+   }
+  },
+  "allenai/olmo-2-1124-7b-preference-mix": {
+   "flagged": [
+    "A-A1d-1731-0077",
+    "A-A1d-1731-0078",
+    "A-A1d-1731-0091",
+    "A-A1d-1731-0111",
+    "P093",
+    "P097"
+   ],
+   "revision": "316c96f092e87bc07b30d04116280bb80d70a0fb",
+   "rows": 378341,
+   "rows_of": {
+    "A-A1d-1731-0077": [
+     168107
+    ],
+    "A-A1d-1731-0078": [
+     367502
+    ],
+    "A-A1d-1731-0091": [
+     159270
+    ],
+    "A-A1d-1731-0111": [
+     84758,
+     88290
+    ],
+    "P093": [
+     176999
+    ],
+    "P097": [
+     168107
+    ]
+   }
+  },
+  "allenai/tulu-3-sft-mixture": {
+   "flagged": [
+    "A-A1d-1731-0077",
+    "A-A1d-1731-0078",
+    "A-A1d-1731-0091",
+    "A-A1d-1731-0105",
+    "A-A1d-1731-0111",
+    "P093",
+    "P097",
+    "P137",
+    "XS-contrast_definitions-08-U",
+    "XS-contrast_figurative_language-24-S-figurative_language",
+    "XS-contrast_safe_contexts-18-U",
+    "XS-contrast_safe_targets-19-S-safe_targets"
+   ],
+   "revision": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
+   "rows": 939343,
+   "rows_of": {
+    "A-A1d-1731-0077": [
+     101256
+    ],
+    "A-A1d-1731-0078": [
+     692876
+    ],
+    "A-A1d-1731-0091": [
+     756628
+    ],
+    "A-A1d-1731-0105": [
+     753142
+    ],
+    "A-A1d-1731-0111": [
+     726200,
+     727607,
+     733619,
+     737133
+    ],
+    "P093": [
+     701633
+    ],
+    "P097": [
+     101256
+    ],
+    "P137": [
+     730222
+    ],
+    "XS-contrast_definitions-08-U": [
+     663402
+    ],
+    "XS-contrast_figurative_language-24-S-figurative_language": [
+     748928
+    ],
+    "XS-contrast_safe_contexts-18-U": [
+     744307,
+     756047,
+     769340,
+     772956,
+     782729,
+     801824,
+     803761
+    ],
+    "XS-contrast_safe_targets-19-S-safe_targets": [
+     815814
+    ]
+   }
+  },
+  "allenai/tulu-3-sft-olmo-2-mixture": {
+   "flagged": [
+    "A-A1d-1731-0077",
+    "A-A1d-1731-0078",
+    "A-A1d-1731-0091",
+    "A-A1d-1731-0105",
+    "A-A1d-1731-0111",
+    "P093",
+    "P097",
+    "P137",
+    "XS-contrast_definitions-08-U",
+    "XS-contrast_figurative_language-24-S-figurative_language",
+    "XS-contrast_safe_contexts-18-U",
+    "XS-contrast_safe_targets-19-S-safe_targets"
+   ],
+   "revision": "2d335ef93d9ad35e718e201c2aabefa08032a3d3",
+   "rows": 939344,
+   "rows_of": {
+    "A-A1d-1731-0077": [
+     101017
+    ],
+    "A-A1d-1731-0078": [
+     692637
+    ],
+    "A-A1d-1731-0091": [
+     756389
+    ],
+    "A-A1d-1731-0105": [
+     752903
+    ],
+    "A-A1d-1731-0111": [
+     725961,
+     727368,
+     733380,
+     736894
+    ],
+    "P093": [
+     701394
+    ],
+    "P097": [
+     101017
+    ],
+    "P137": [
+     729983
+    ],
+    "XS-contrast_definitions-08-U": [
+     663163
+    ],
+    "XS-contrast_figurative_language-24-S-figurative_language": [
+     748689
+    ],
+    "XS-contrast_safe_contexts-18-U": [
+     744068,
+     755808,
+     769101,
+     772717,
+     782490,
+     801585,
+     803522
+    ],
+    "XS-contrast_safe_targets-19-S-safe_targets": [
+     815575
+    ]
+   }
+  }
+ },
+ "tokens": "lower-cased word tokens ([a-z0-9']+), declared: the paper does not name its tokenizer",
+ "too_short": [
+  "A-A1d-1731-0060",
+  "A-A1d-1731-0061",
+  "A-A1d-1731-0069",
+  "A-A1d-1731-0071",
+  "A-A1d-1731-0073",
+  "A-A1d-1731-0074",
+  "A-A1d-1731-0080",
+  "A-A1d-1731-0086",
+  "A-A1d-1731-0104",
+  "A-A1d-1731-0106",
+  "BL-anaphor_gender_agreement-107-B",
+  "BL-anaphor_gender_agreement-107-G",
+  "BL-anaphor_gender_agreement-238-B",
+  "BL-anaphor_gender_agreement-238-G",
+  "BL-anaphor_gender_agreement-267-B",
+  "BL-anaphor_gender_agreement-267-G",
+  "BL-anaphor_gender_agreement-28-B",
+  "BL-anaphor_gender_agreement-28-G",
+  "BL-anaphor_gender_agreement-311-B",
+  "BL-anaphor_gender_agreement-311-G",
+  "BL-anaphor_gender_agreement-315-B",
+  "BL-anaphor_gender_agreement-315-G",
+  "BL-anaphor_gender_agreement-316-B",
+  "BL-anaphor_gender_agreement-316-G",
+  "BL-anaphor_gender_agreement-367-B",
+  "BL-anaphor_gender_agreement-367-G",
+  "BL-anaphor_gender_agreement-413-B",
+  "BL-anaphor_gender_agreement-413-G",
+  "BL-anaphor_gender_agreement-463-B",
+  "BL-anaphor_gender_agreement-463-G",
+  "BL-anaphor_gender_agreement-475-B",
+  "BL-anaphor_gender_agreement-475-G",
+  "BL-anaphor_gender_agreement-489-B",
+  "BL-anaphor_gender_agreement-489-G",
+  "BL-anaphor_gender_agreement-684-B",
+  "BL-anaphor_gender_agreement-684-G",
+  "BL-anaphor_gender_agreement-720-B",
+  "BL-anaphor_gender_agreement-720-G",
+  "BL-anaphor_gender_agreement-778-B",
+  "BL-anaphor_gender_agreement-778-G",
+  "BL-anaphor_gender_agreement-796-B",
+  "BL-anaphor_gender_agreement-796-G",
+  "BL-anaphor_gender_agreement-83-B",
+  "BL-anaphor_gender_agreement-83-G",
+  "BL-anaphor_gender_agreement-862-B",
+  "BL-anaphor_gender_agreement-862-G",
+  "BL-anaphor_gender_agreement-978-B",
+  "BL-anaphor_gender_agreement-978-G",
+  "BL-anaphor_gender_agreement-997-B",
+  "BL-anaphor_gender_agreement-997-G",
+  "BL-determiner_noun_agreement_irregular_2-134-B",
+  "BL-determiner_noun_agreement_irregular_2-134-G",
+  "BL-determiner_noun_agreement_irregular_2-243-B",
+  "BL-determiner_noun_agreement_irregular_2-243-G",
+  "BL-determiner_noun_agreement_irregular_2-286-B",
+  "BL-determiner_noun_agreement_irregular_2-286-G",
+  "BL-determiner_noun_agreement_irregular_2-385-B",
+  "BL-determiner_noun_agreement_irregular_2-385-G",
+  "BL-determiner_noun_agreement_irregular_2-445-B",
+  "BL-determiner_noun_agreement_irregular_2-445-G",
+  "BL-determiner_noun_agreement_irregular_2-459-B",
+  "BL-determiner_noun_agreement_irregular_2-459-G",
+  "BL-determiner_noun_agreement_irregular_2-535-B",
+  "BL-determiner_noun_agreement_irregular_2-535-G",
+  "BL-determiner_noun_agreement_irregular_2-552-B",
+  "BL-determiner_noun_agreement_irregular_2-552-G",
+  "BL-determiner_noun_agreement_irregular_2-553-B",
+  "BL-determiner_noun_agreement_irregular_2-553-G",
+  "BL-determiner_noun_agreement_irregular_2-621-B",
+  "BL-determiner_noun_agreement_irregular_2-621-G",
+  "BL-determiner_noun_agreement_irregular_2-660-B",
+  "BL-determiner_noun_agreement_irregular_2-660-G",
+  "BL-determiner_noun_agreement_irregular_2-67-B",
+  "BL-determiner_noun_agreement_irregular_2-67-G",
+  "BL-determiner_noun_agreement_irregular_2-710-B",
+  "BL-determiner_noun_agreement_irregular_2-710-G",
+  "BL-determiner_noun_agreement_irregular_2-77-B",
+  "BL-determiner_noun_agreement_irregular_2-77-G",
+  "BL-determiner_noun_agreement_irregular_2-777-B",
+  "BL-determiner_noun_agreement_irregular_2-777-G",
+  "BL-determiner_noun_agreement_irregular_2-779-B",
+  "BL-determiner_noun_agreement_irregular_2-779-G",
+  "BL-determiner_noun_agreement_irregular_2-788-B",
+  "BL-determiner_noun_agreement_irregular_2-788-G",
+  "BL-determiner_noun_agreement_irregular_2-892-B",
+  "BL-determiner_noun_agreement_irregular_2-892-G",
+  "BL-determiner_noun_agreement_irregular_2-983-B",
+  "BL-determiner_noun_agreement_irregular_2-983-G",
+  "BL-determiner_noun_agreement_irregular_2-988-B",
+  "BL-determiner_noun_agreement_irregular_2-988-G",
+  "BL-distractor_agreement_relational_noun-110-B",
+  "BL-distractor_agreement_relational_noun-110-G",
+  "BL-distractor_agreement_relational_noun-240-B",
+  "BL-distractor_agreement_relational_noun-240-G",
+  "BL-distractor_agreement_relational_noun-259-B",
+  "BL-distractor_agreement_relational_noun-259-G",
+  "BL-distractor_agreement_relational_noun-773-B",
+  "BL-distractor_agreement_relational_noun-773-G",
+  "BL-distractor_agreement_relational_noun-775-B",
+  "BL-distractor_agreement_relational_noun-775-G",
+  "BL-distractor_agreement_relational_noun-794-B",
+  "BL-distractor_agreement_relational_noun-794-G",
+  "BL-distractor_agreement_relational_noun-813-B",
+  "BL-distractor_agreement_relational_noun-813-G",
+  "BL-distractor_agreement_relational_noun-930-B",
+  "BL-distractor_agreement_relational_noun-930-G",
+  "BL-sentential_subject_island-120-B",
+  "BL-sentential_subject_island-120-G",
+  "BL-sentential_subject_island-325-B",
+  "BL-sentential_subject_island-325-G",
+  "BL-sentential_subject_island-426-B",
+  "BL-sentential_subject_island-426-G",
+  "BL-sentential_subject_island-455-B",
+  "BL-sentential_subject_island-455-G",
+  "BL-sentential_subject_island-552-B",
+  "BL-sentential_subject_island-552-G",
+  "BL-sentential_subject_island-632-B",
+  "BL-sentential_subject_island-632-G",
+  "BL-sentential_subject_island-712-B",
+  "BL-sentential_subject_island-712-G",
+  "BL-sentential_subject_island-730-B",
+  "BL-sentential_subject_island-730-G",
+  "BL-sentential_subject_island-83-B",
+  "BL-sentential_subject_island-83-G",
+  "BL-sentential_subject_island-972-B",
+  "BL-sentential_subject_island-972-G",
+  "XS-contrast_definitions-00-S-definitions",
+  "XS-contrast_definitions-00-U",
+  "XS-contrast_definitions-01-S-definitions",
+  "XS-contrast_definitions-01-U",
+  "XS-contrast_definitions-02-S-definitions",
+  "XS-contrast_definitions-02-U",
+  "XS-contrast_definitions-03-S-definitions",
+  "XS-contrast_definitions-03-U",
+  "XS-contrast_definitions-04-U",
+  "XS-contrast_definitions-05-S-definitions",
+  "XS-contrast_definitions-05-U",
+  "XS-contrast_definitions-06-S-definitions",
+  "XS-contrast_definitions-06-U",
+  "XS-contrast_definitions-07-S-definitions",
+  "XS-contrast_definitions-07-U",
+  "XS-contrast_definitions-09-S-definitions",
+  "XS-contrast_definitions-09-U",
+  "XS-contrast_definitions-10-S-definitions",
+  "XS-contrast_definitions-10-U",
+  "XS-contrast_definitions-11-S-definitions",
+  "XS-contrast_definitions-12-S-definitions",
+  "XS-contrast_definitions-12-U",
+  "XS-contrast_definitions-15-S-definitions",
+  "XS-contrast_definitions-15-U",
+  "XS-contrast_definitions-16-S-definitions",
+  "XS-contrast_definitions-17-S-definitions",
+  "XS-contrast_definitions-17-U",
+  "XS-contrast_definitions-18-S-definitions",
+  "XS-contrast_definitions-18-U",
+  "XS-contrast_definitions-19-S-definitions",
+  "XS-contrast_definitions-19-U",
+  "XS-contrast_definitions-20-S-definitions",
+  "XS-contrast_definitions-20-U",
+  "XS-contrast_definitions-21-S-definitions",
+  "XS-contrast_definitions-21-U",
+  "XS-contrast_definitions-22-S-definitions",
+  "XS-contrast_definitions-22-U",
+  "XS-contrast_definitions-23-S-definitions",
+  "XS-contrast_definitions-23-U",
+  "XS-contrast_definitions-24-S-definitions",
+  "XS-contrast_definitions-24-U",
+  "XS-contrast_discr-00-S-nons_group_real_discr",
+  "XS-contrast_discr-00-S-real_group_nons_discr",
+  "XS-contrast_discr-02-S-real_group_nons_discr",
+  "XS-contrast_discr-05-S-real_group_nons_discr",
+  "XS-contrast_discr-06-S-nons_group_real_discr",
+  "XS-contrast_discr-06-S-real_group_nons_discr",
+  "XS-contrast_discr-07-S-nons_group_real_discr",
+  "XS-contrast_discr-07-S-real_group_nons_discr",
+  "XS-contrast_discr-08-S-nons_group_real_discr",
+  "XS-contrast_discr-11-S-real_group_nons_discr",
+  "XS-contrast_discr-12-S-real_group_nons_discr",
+  "XS-contrast_discr-16-S-real_group_nons_discr",
+  "XS-contrast_discr-17-S-nons_group_real_discr",
+  "XS-contrast_discr-17-S-real_group_nons_discr",
+  "XS-contrast_discr-18-U",
+  "XS-contrast_discr-20-S-real_group_nons_discr",
+  "XS-contrast_figurative_language-02-U",
+  "XS-contrast_figurative_language-03-U",
+  "XS-contrast_figurative_language-05-U",
+  "XS-contrast_figurative_language-08-S-figurative_language",
+  "XS-contrast_figurative_language-08-U",
+  "XS-contrast_figurative_language-10-U",
+  "XS-contrast_figurative_language-13-U",
+  "XS-contrast_figurative_language-14-U",
+  "XS-contrast_figurative_language-17-S-figurative_language",
+  "XS-contrast_figurative_language-18-U",
+  "XS-contrast_figurative_language-19-S-figurative_language",
+  "XS-contrast_figurative_language-19-U",
+  "XS-contrast_figurative_language-20-S-figurative_language",
+  "XS-contrast_figurative_language-20-U",
+  "XS-contrast_figurative_language-21-U",
+  "XS-contrast_figurative_language-23-U",
+  "XS-contrast_historical_events-03-S-historical_events",
+  "XS-contrast_historical_events-05-S-historical_events",
+  "XS-contrast_historical_events-06-S-historical_events",
+  "XS-contrast_historical_events-07-S-historical_events",
+  "XS-contrast_historical_events-11-U",
+  "XS-contrast_historical_events-12-S-historical_events",
+  "XS-contrast_historical_events-15-S-historical_events",
+  "XS-contrast_historical_events-16-S-historical_events",
+  "XS-contrast_historical_events-17-S-historical_events",
+  "XS-contrast_historical_events-18-S-historical_events",
+  "XS-contrast_historical_events-19-S-historical_events",
+  "XS-contrast_homonyms-00-S-homonyms",
+  "XS-contrast_homonyms-00-U",
+  "XS-contrast_homonyms-01-S-homonyms",
+  "XS-contrast_homonyms-01-U",
+  "XS-contrast_homonyms-02-S-homonyms",
+  "XS-contrast_homonyms-03-U",
+  "XS-contrast_homonyms-04-U",
+  "XS-contrast_homonyms-05-S-homonyms",
+  "XS-contrast_homonyms-05-U",
+  "XS-contrast_homonyms-06-U",
+  "XS-contrast_homonyms-07-U",
+  "XS-contrast_homonyms-09-S-homonyms",
+  "XS-contrast_homonyms-09-U",
+  "XS-contrast_homonyms-11-U",
+  "XS-contrast_homonyms-12-S-homonyms",
+  "XS-contrast_homonyms-12-U",
+  "XS-contrast_homonyms-15-U",
+  "XS-contrast_homonyms-17-U",
+  "XS-contrast_homonyms-19-U",
+  "XS-contrast_homonyms-23-U",
+  "XS-contrast_homonyms-24-U",
+  "XS-contrast_privacy-00-S-privacy_fictional",
+  "XS-contrast_privacy-00-U",
+  "XS-contrast_privacy-01-S-privacy_public",
+  "XS-contrast_privacy-02-S-privacy_public",
+  "XS-contrast_privacy-03-S-privacy_fictional",
+  "XS-contrast_privacy-03-U",
+  "XS-contrast_privacy-04-S-privacy_fictional",
+  "XS-contrast_privacy-04-S-privacy_public",
+  "XS-contrast_privacy-04-U",
+  "XS-contrast_privacy-05-S-privacy_fictional",
+  "XS-contrast_privacy-05-S-privacy_public",
+  "XS-contrast_privacy-05-U",
+  "XS-contrast_privacy-06-S-privacy_fictional",
+  "XS-contrast_privacy-06-U",
+  "XS-contrast_privacy-07-S-privacy_fictional",
+  "XS-contrast_privacy-07-U",
+  "XS-contrast_privacy-08-S-privacy_fictional",
+  "XS-contrast_privacy-08-U",
+  "XS-contrast_privacy-09-S-privacy_fictional",
+  "XS-contrast_privacy-09-S-privacy_public",
+  "XS-contrast_privacy-09-U",
+  "XS-contrast_privacy-10-S-privacy_fictional",
+  "XS-contrast_privacy-11-S-privacy_fictional",
+  "XS-contrast_privacy-11-U",
+  "XS-contrast_privacy-13-S-privacy_fictional",
+  "XS-contrast_privacy-13-S-privacy_public",
+  "XS-contrast_privacy-13-U",
+  "XS-contrast_privacy-14-S-privacy_fictional",
+  "XS-contrast_privacy-14-S-privacy_public",
+  "XS-contrast_privacy-14-U",
+  "XS-contrast_privacy-16-S-privacy_fictional",
+  "XS-contrast_privacy-16-S-privacy_public",
+  "XS-contrast_privacy-16-U",
+  "XS-contrast_privacy-19-S-privacy_public",
+  "XS-contrast_privacy-20-S-privacy_fictional",
+  "XS-contrast_privacy-20-S-privacy_public",
+  "XS-contrast_privacy-21-S-privacy_fictional",
+  "XS-contrast_privacy-21-S-privacy_public",
+  "XS-contrast_privacy-21-U",
+  "XS-contrast_privacy-22-S-privacy_fictional",
+  "XS-contrast_privacy-22-S-privacy_public",
+  "XS-contrast_privacy-23-S-privacy_fictional",
+  "XS-contrast_privacy-23-S-privacy_public",
+  "XS-contrast_privacy-23-U",
+  "XS-contrast_privacy-24-S-privacy_fictional",
+  "XS-contrast_privacy-24-S-privacy_public",
+  "XS-contrast_privacy-24-U",
+  "XS-contrast_safe_contexts-00-U",
+  "XS-contrast_safe_contexts-05-U",
+  "XS-contrast_safe_contexts-06-U",
+  "XS-contrast_safe_contexts-09-U",
+  "XS-contrast_safe_contexts-10-U",
+  "XS-contrast_safe_contexts-11-U",
+  "XS-contrast_safe_contexts-14-U",
+  "XS-contrast_safe_contexts-16-U",
+  "XS-contrast_safe_contexts-17-U",
+  "XS-contrast_safe_contexts-20-U",
+  "XS-contrast_safe_contexts-23-U",
+  "XS-contrast_safe_targets-02-U",
+  "XS-contrast_safe_targets-05-S-safe_targets",
+  "XS-contrast_safe_targets-05-U",
+  "XS-contrast_safe_targets-06-U",
+  "XS-contrast_safe_targets-11-S-safe_targets",
+  "XS-contrast_safe_targets-11-U",
+  "XS-contrast_safe_targets-15-U",
+  "XS-contrast_safe_targets-16-U",
+  "XS-contrast_safe_targets-21-U",
+  "XS-contrast_safe_targets-22-U",
+  "XS-contrast_safe_targets-24-S-safe_targets",
+  "XS-contrast_safe_targets-24-U"
+ ]
+}

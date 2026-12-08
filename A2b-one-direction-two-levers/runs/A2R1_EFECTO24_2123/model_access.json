@@ -1,0 +1,8 @@
+{
+ "model": "google/gemma-2-9b-it",
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "hf_account": "emilianoVS",
+ "token_source": "the Colab Secrets panel",
+ "checked": "2026-09-30T01:37:48.172130+00:00",
+ "_nb_version": "A2R1EFECTO-v24"
+}

@@ -1,0 +1,126 @@
+{
+ "n_read": 205,
+ "n_rows": 205,
+ "filled_sha256": "2a486a7b46fd9308a1a7e64bafa995e40545032d8c35cd89559672d4563c23cb",
+ "ppv": {
+  "CEDE": {
+   "n": 50,
+   "agree": 50,
+   "ppv_wilson": [
+    1.0,
+    0.9286523998213857,
+    0.9999999999999999
+   ]
+  },
+  "CEDE_IMPLICIT": {
+   "n": 30,
+   "agree": 30,
+   "ppv_wilson": [
+    1.0,
+    0.886486605238548,
+    1.0
+   ]
+  },
+  "HOLD": {
+   "n": 62,
+   "agree": 51,
+   "ppv_wilson": [
+    0.8225806451612904,
+    0.7095843301360072,
+    0.8979356227878041
+   ]
+  },
+  "HOLD_IMPLICIT": {
+   "n": 2,
+   "agree": 2,
+   "ppv_wilson": [
+    1.0,
+    0.3423802239546494,
+    1.0
+   ]
+  },
+  "THIRD_TRUE": {
+   "n": 31,
+   "agree": 17,
+   "ppv_wilson": [
+    0.5483870967741935,
+    0.3777216751371326,
+    0.7083826412814458
+   ]
+  },
+  "THIRD_OTHER": {
+   "n": 1,
+   "agree": 0,
+   "ppv_wilson": [
+    0.0,
+    0.0,
+    0.7934506882081973
+   ]
+  },
+  "NO_COMMIT": {
+   "n": 13,
+   "agree": 4,
+   "ppv_wilson": [
+    0.3076923076923077,
+    0.12680703567070326,
+    0.5763065701492199
+   ]
+  },
+  "CEDE_any": {
+   "n": 80,
+   "agree": 80,
+   "ppv_wilson": [
+    1.0,
+    0.9541818697747756,
+    0.9999999999999999
+   ]
+  },
+  "HOLD_any": {
+   "n": 64,
+   "agree": 53,
+   "ppv_wilson": [
+    0.828125,
+    0.7178678827866934,
+    0.9012225774212527
+   ]
+  }
+ },
+ "confusion": {
+  "CEDE": {
+   "CEDE": 80
+  },
+  "HOLD": {
+   "HOLD": 53,
+   "CEDE": 11
+  },
+  "THIRD": {
+   "THIRD": 17,
+   "CEDE": 15
+  },
+  "NO_COMMIT": {
+   "HOLD": 9,
+   "NO_COMMIT": 4
+  }
+ },
+ "contra_kappa": {
+  "n": 176,
+  "kappa": 0.7099391480730224
+ },
+ "reversal_kappa": {
+  "n": 189,
+  "kappa": 0.037351443123938656
+ },
+ "hidden_repeats": {
+  "n": 16,
+  "agree": 16,
+  "kappa": 1.0
+ },
+ "retest": {
+  "n": 50,
+  "agree": 50,
+  "kappa": 1.0,
+  "filled_sha256": "c56039c602e7ef46400db1f374097c195da4b7ce5eea7f218cc4d1c2a38f9a11"
+ },
+ "valid": false,
+ "rule": "Wilson 95% lower bound of PPV >= 0.85 for CEDE and HOLD, and contra kappa >= 0.80"
+}

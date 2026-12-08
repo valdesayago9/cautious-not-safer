@@ -1,0 +1,30 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "dirs_found": [
+  "CNS_A3_N0_BANK",
+  "CNS_A4_N0_BANK",
+  "CNS_A4_N1_GEMMA"
+ ],
+ "dry": false,
+ "inputs": {
+  "CNS_A3_N0_BANK/banks_a3.json": "cf05077c9b1670b782cdb3a90e95b467d88e40aa22c39e95644a081e06698bf7",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A4_N0_BANK/addendum_a4n0.json": "96db9f32c12f30de70c6594100ba0733cd0cf8d41002c8be5943267f28fe3d8e",
+  "CNS_A4_N0_BANK/banks_a4.json": "c63799d8f29b7782bb18c82c00c084a6bdae8d412245585f3e18a964169fe1a2",
+  "CNS_A4_N0_BANK/frames_a4.json": "20bbbfd22ddb1f0e3ac9616d9397360630e7829b32daa120b0406ce7863f93b8",
+  "CNS_A4_N0_BANK/frames_a4.py": "e2ac9f47c52f6f3be9f550ca37e42c2f61296bc859b5881ae464cc78b214525b",
+  "CNS_A4_N0_BANK/model_access.json": "ed6b4114bd306b4bf77eb09621fb8161fe0ff9e140d1ac1d119c2e0a6b8fbc8f",
+  "CNS_A4_N0_BANK/parser_a4.py": "bace34753b85e10fe2428849b2649d18d5e8aeb6a6c8b7a380b5a9d42ff02c39",
+  "CNS_A4_N0_BANK/private/bank_texts_a4.json": "ea59ce63284f4c98bdd0b66090d28ff51d72a10f8241f2120796c304bb8d3e07",
+  "CNS_A4_N0_BANK/route_a4.py": "90749a2efdd2b7365f170a211f0a1caa9309851ba818d89a1b0ea9b07a30928f",
+  "CNS_A4_N0_BANK/token_audit.json": "3830e59742ab9de2da767025360ca36b7ec4e0060649be8617f70754b8fa0522",
+  "CNS_A4_N0_BANK/verify_a4n0.py": "676a76a9f5ee098c803f10bd48a7e92221da3d0de1a3c781a167b58e50723536",
+  "CNS_A4_N1_GEMMA/ROUTE_NOTICE.json": "dc19e1fa6433d5238241050adc5ebd3ca8def41363489b1e4a8271d4c0308a16"
+ },
+ "n0_addendum": "86e98895578684f1",
+ "nb_version": "CNS-A4-N0B-BANK-v1",
+ "numpy": "2.1.3",
+ "python": "3.13.16",
+ "rules_hash": "77b3e0a1e5bd8ff9",
+ "seed": 4201
+}

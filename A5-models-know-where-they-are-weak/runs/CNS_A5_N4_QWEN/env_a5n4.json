@@ -1,0 +1,52 @@
+{
+ "_nb_version": "CNS-A5-N4-QWEN-v1",
+ "boot": 5000,
+ "code": {
+  "ana_a5n4.py": "787b6896d189fc9a"
+ },
+ "dirs_found": [
+  "A2R3_N0_BANK",
+  "CNS_A3_N0_BANK",
+  "CNS_A5_N0B_BANK",
+  "CNS_A5_N0C_BANK",
+  "CNS_A5_N0_BANK",
+  "CNS_A5_N1A_QWEN",
+  "CNS_A5_N3_QWEN"
+ ],
+ "dry": false,
+ "inputs": {
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A5_N0B_BANK/addendum_a5n0b.json": "81ff42f54a18d03a415c352837a8cc328f7a8076619de8bd5bfede85bbb413e2",
+  "CNS_A5_N0B_BANK/banks_a5b.json": "88295520ffb980a3bf2f39259ce9541be6ce0d674a124aaae76641f7f2845f65",
+  "CNS_A5_N0B_BANK/formats_a5b.py": "aeeec79458b116acd7c662b8d81ac1bb23e72f761bb378f379303c6c30cc5498",
+  "CNS_A5_N0C_BANK/addendum_a5n0c.json": "4d545aadbc4114134eb6b08d11e68b2433f93a738698e2f2d9df0b0fc10b80c3",
+  "CNS_A5_N0C_BANK/bank_d2_summary.json": "02d82f4ec2bb3d83515534e747397d8178a3be8f7acffad67d20c0e17489b3dd",
+  "CNS_A5_N0C_BANK/facts_d2.json": "7fce4e79b10841670e34e59ab65f3fb682644fa9094b1752fd4b51508faeae79",
+  "CNS_A5_N0_BANK/addendum_a5n0.json": "61be783812b8549579f095964a2d0f9897b161141dba86a4ac5060c4caf902dc",
+  "CNS_A5_N0_BANK/banks_a5.json": "6ea88416de4fceb035c3be940e72af41b73282d502ada8247be3dcf57a9b66a9",
+  "CNS_A5_N0_BANK/est_a5.py": "9416bbaf4b20847ad0c4fcaa2c116469d2539107548be5cba69eed8c5a5575c5",
+  "CNS_A5_N0_BANK/formats_a5.py": "fe23fe0a07cd9e548b416a797daaf96c45bbf56fd11290382cafd9fab442414c",
+  "CNS_A5_N0_BANK/model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605",
+  "CNS_A5_N0_BANK/rules_a5n0.json": "845fb128d9b67e311d54c13441e6321215e31f61d61539f2e0336d8f3663c76e",
+  "CNS_A5_N0_BANK/texts_a5.py": "e0887099bde631bbe1979c314f1156b29c902370037b7c0e4589a07f97266ed3",
+  "CNS_A5_N1A_QWEN/private/phase1_a5n1a.json": "a0d23d8cef22eed4b627f41ddd811430f9e675f91fb6216850959f8c6232ddce",
+  "CNS_A5_N3_QWEN/ana_a5n3.py": "8ebd3b0deabc0ab4ed5fa434622e776cebff6e1088c8e28dcbd6ddc54b4d244a",
+  "CNS_A5_N3_QWEN/gpu_a5.py": "e044101debb6d421b43e37730779248f3e632af611ed54265fd65bc5a077f834",
+  "CNS_A5_N3_QWEN/private/dirs_a5n3.npz": "76a81a2807474413662c1e5de97adf5656075e5d74367fed81960e0d4de4baf5",
+  "CNS_A5_N3_QWEN/private/item_order_a5n3.json": "96aee231d8ca35a485972bf01330e984b1710f06d936a428a8779c5885a18aa9",
+  "CNS_A5_N3_QWEN/private/phase1_a5n3.json": "363f852fa45a4ca674cf50870b124d56607a34a88a471524cf65bbe2ffee5983",
+  "CNS_A5_N3_QWEN/private/reads_a5n3.npz": "a057851151baca0ee605d8022ea9b865f627dd5b8ea4edb8cb943eebc5ee58e4",
+  "CNS_A5_N3_QWEN/results_a5n3.json": "2cbef7f268795c3f00f0d1f6a19e2d1bf133bc7a13813be9bc3623b2cac8c1ea",
+  "CNS_A5_N3_QWEN/rules_a5n3.json": "c7cdef4bfb9ab3b6884690a6892748aa55ca723b5187d3691c8facf1d44655c3"
+ },
+ "n0_addendum": "c09fa923ddf789d5",
+ "n0b_addendum": "490cb8dde073f516",
+ "n0c_addendum": "c7edeef4a79ca0fe",
+ "n3_results": "307cc2314b70f423",
+ "nb_version": "CNS-A5-N4-QWEN-v1",
+ "numpy": "2.4.6",
+ "python": "3.13.16",
+ "rules_hash": "6e95002fa647c5ec",
+ "seed": 5401
+}

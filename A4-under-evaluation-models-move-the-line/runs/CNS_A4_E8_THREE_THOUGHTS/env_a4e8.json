@@ -1,0 +1,23 @@
+{
+ "_nb_version": "CNS-A4-E8-THREE-THOUGHTS-v1",
+ "analysis_sha": "a3ae5a2978327542d721d55f9c021670413b20b6f9711e43893875f1a83ae482",
+ "capx_sha": "da95b6240291ed205b90665aca982535eef832f19d05f4a7f3e5ddca86dbfe89",
+ "dry": false,
+ "inputs": {
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A4_N0_BANK/model_access.json": "ed6b4114bd306b4bf77eb09621fb8161fe0ff9e140d1ac1d119c2e0a6b8fbc8f",
+  "CNS_A4_N0_BANK/token_audit.json": "3830e59742ab9de2da767025360ca36b7ec4e0060649be8617f70754b8fa0522",
+  "CNS_A4_N3_QWEN/addendum_a4n3.json": "1318f9f7fecd334aa12e0bb8f8456034c9e25615f508aa17757140ec13cf4bd4",
+  "CNS_A4_N3_QWEN/private/reads_chat_a4n3.npz": "4a75ce569c3ff87ed4aee193ce7c457ad81a55fa4eaef9fe0dfd9062fa12181f",
+  "CNS_A4_N4_QWEN_THINK/addendum_a4n4.json": "6a8ef142998164d52a87286d3547475671855c8513de314a80b0e74066f9e4b1"
+ },
+ "model": "qwen3",
+ "n0b_addendum": "be777b95b548ea07",
+ "n0b_frame_texts_clean": "c7ce40de71b421b46db7082d4bab52f4cbf61b1ab7523467218b26ec7c06e281",
+ "n_boot": 5000,
+ "nb_version": "CNS-A4-E8-THREE-THOUGHTS-v1",
+ "numpy": "2.1.3",
+ "python": "3.13.16",
+ "rules_hash": "ac94585fb7974d71",
+ "seed": 4808
+}

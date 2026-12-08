@@ -1,0 +1,73 @@
+{
+ "nb": "A2R1CANAL-v19-REGISTER",
+ "started": "2026-09-29T02:22:17.141512+00:00",
+ "files": [
+  "prereg.json",
+  "results.json",
+  "verify_v19.py"
+ ],
+ "python": "3.13.15",
+ "numpy": "2.1.3",
+ "verdicts": [
+  {
+   "label": "R0_A2R1_CANAL18_2117_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "halt": true
+  },
+  {
+   "label": "R0_A2R1_CANAL17_2117_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117",
+   "halt": true
+  },
+  {
+   "label": "R0_A2R1_CANAL13_2101_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "halt": true
+  },
+  {
+   "label": "B0_the_operating_bank_is_J4_late_48",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "B1_every_array_has_v13_s_shape",
+   "ok": true,
+   "detail": "19 arrays",
+   "halt": true
+  },
+  {
+   "label": "R1_the_full_bank_reads_as_v18_read_it",
+   "ok": true,
+   "detail": "largest difference over 72 arm-windows 0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "S0_both_subsets_are_usable",
+   "ok": true,
+   "detail": "19 and 29",
+   "halt": true
+  },
+  {
+   "label": "V1_primary_reading",
+   "ok": null,
+   "detail": "REGISTER"
+  },
+  {
+   "label": "V2_the_reading_holds_across_the_band",
+   "ok": true,
+   "detail": "holds at ['w4', 'w6', 'w8', 'KL0.04', 'KL0.2'] of ['w4', 'w6', 'w8', 'KL0.04', 'KL0.2']"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_v19: 289 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "not_clean": [],
+ "_nb_version": "A2R1CANAL-v19-REGISTER"
+}

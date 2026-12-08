@@ -1,0 +1,12 @@
+{
+ "id": "CNS-EMO-E5C",
+ "dry_run": false,
+ "rules_hash": "de58024168e19f1a",
+ "results_sha": "775c8aff191a072e",
+ "checks": {
+  "V1 E5B files unchanged since its manifest": true,
+  "V2 every tested layer has H1 to H4": true,
+  "V3 figures written at 1980 px": true
+ },
+ "all_pass": true
+}

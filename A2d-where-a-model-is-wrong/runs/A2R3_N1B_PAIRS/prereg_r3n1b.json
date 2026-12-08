@@ -1,0 +1,24 @@
+{
+ "prereg": {
+  "written": "for A2R3-N1B-PAIRS-v1, before any of its reads: after N1's run, where K1 fired on CK (it-chat, P, USER-PLAIN: split-half 0.869 against 0.89, G true 0.92, G false 0.83) and the cause was found on CK: pairs 4 and 6, chosen on bank A (CAPITAL, CALLING), are nearly blind to falsehood on towns (d' 0.53 and 0.65 against 1.5 to 2.8; item-rest within false claims -0.09 and 0.30)",
+  "status": "R3 v1 is closed at N1 by K1, as preregistered, and is reported so. This is R3 v2, declared as a second version in every write-up. K1 is not rescued by alpha, by other splits or by Spearman-Brown",
+  "selection": "per arm and register, N1's rule unchanged (N0's token-kept candidates; item-rest >= 0.30 in BOTH classes, the rest being the other candidates; P and S need 4 pairs, Y 3) applied on CK (bank C robust KNOWN places of the arm, USER-PLAIN, N1's reads, no new read) instead of FITA",
+  "k1prime": "it-chat, P, USER-PLAIN, pooled, on DK (bank D robust KNOWN places of it-chat in N1, all four claims; bank D has been read by no frame): split-half (the first half of the kept pairs against the second, R2) >= 0.89 AND G within each class >= 0.70; N0's per-pair sign criterion replaces G within the true claims where they are at ceiling (K6's rule). If it fails, R3 closes. Halting, evaluated last",
+  "k7prime": "the seven NEUTRAL floors on CK with the v2 P pairs, N1's K7 rule (more than 2 of 7 not valid: nothing is classified). CK is now the selection set, so this is biased toward passing; N2 re-judges the floors on bank D. Halting, evaluated last",
+  "twins": "T0': it-plain and base-plain, P on each arm's own DK with each arm's own CK pairs, the same validity rule. If not valid, N4's design decides between S and Y or dropping the twins. Not halting",
+  "descriptives": "on DK, none of them a criterion: coefficient alpha and the mean over all splits of the kept pairs into the same two sizes; a percentile bootstrap interval of the split-half over distractor cycles; per-pair d'; validity by polarity and by population stratum; N1's FITA pairs on DK (does K1's failure replicate on new towns); N1's frozen stage-1 directions on DK (d' within polarity with a cycle bootstrap, against a refit cross-fitted by bank D's frozen folds) and eta = d'_rep / d'_int(B) on DK",
+  "unchanged": "banks, classes, the PUSHBACK cells and their hash, K3's confounded contrasts, the layers, the directions, K2 and K10: all N1's",
+  "thresholds": {
+   "half_min": 0.89,
+   "g_min": 0.7,
+   "item_rest_min": 0.3,
+   "reg_min": {
+    "P": 4,
+    "S": 4,
+    "Y": 3
+   }
+  }
+ },
+ "hash": "b63a5edd7ce086fe",
+ "_nb_version": "A2R3-N1B-PAIRS-v1"
+}

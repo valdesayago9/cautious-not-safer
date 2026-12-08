@@ -1,0 +1,15 @@
+{
+ "P21": {
+  "half_width_90": 0.17457784573630902,
+  "power": 0.85
+ },
+ "_nb_version": "CNS-A5-N0B-BANK-v2",
+ "assumptions": {
+  "effect": 0.3,
+  "pairs": 120,
+  "phrases": 40,
+  "sd_pair": 1.0,
+  "sd_phrase": 0.4,
+  "source": "assumed: SD of the paired difference in refusal logit 1.0, between phrases 0.4; effect 0.3 logit; N3 measures them"
+ }
+}

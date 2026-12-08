@@ -1,0 +1,21 @@
+{
+ "id": "CNS-EMO-E2C",
+ "dry_run": false,
+ "rules_hash": "4c22fad52fca45ea",
+ "checks": {
+  "V1 rules on Drive match this run": true,
+  "V2 qwen3: file hash matches its record": true,
+  "V4 qwen3: every sequence read (16728)": true,
+  "V5 qwen3: projections and log-probabilities finite": true,
+  "V6 qwen3: directions are E1B's": true,
+  "V7 qwen3: the payoff frames differ only by their line": true,
+  "V2 olmo3_think: file hash matches its record": true,
+  "V4 olmo3_think: every sequence read (15288)": true,
+  "V5 olmo3_think: projections and log-probabilities finite": true,
+  "V6 olmo3_think: directions are E1B's": true,
+  "V7 olmo3_think: the payoff frames differ only by their line": true
+ },
+ "all_pass": true,
+ "results_sha": "7a25def0eb39480e",
+ "written": "2026-11-21 10:55:46"
+}

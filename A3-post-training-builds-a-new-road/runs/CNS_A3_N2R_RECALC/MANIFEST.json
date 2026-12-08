@@ -1,0 +1,9 @@
+{
+ "_nb_version": "CNS-A3-N2R-RECALC-v1",
+ "files": {
+  "arrays_a3n2r.npz": "750febbee40d7e3f16b500e743831384f6e3da626c32ba4f2958d7b08a45d36b",
+  "results_a3n2r.json": "14bfd96a276a3b416c14317d4903791b52384288de9d3d3dc603844a80779a11",
+  "rules_a3n2r.json": "e7229c9cca1e525c80d3f8371a663fce7c6ae655bf6f4741638377c6a794c65e",
+  "verify_a3n2r.py": "3ff09eb35dd6f559de623da63dc47a78513a770418c92783c287a6051ce10029"
+ }
+}

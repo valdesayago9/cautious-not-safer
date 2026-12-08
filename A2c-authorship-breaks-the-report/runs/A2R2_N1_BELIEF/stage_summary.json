@@ -1,0 +1,60 @@
+{
+ "totals": {
+  "fit": {
+   "KNOWN": 187,
+   "MISBELIEF": 0,
+   "UNSTABLE": 4,
+   "UNKNOWN": 0
+  },
+  "measure": {
+   "KNOWN": 283,
+   "MISBELIEF": 1,
+   "UNSTABLE": 2,
+   "UNKNOWN": 0
+  }
+ },
+ "table": {
+  "CAPITAL/fit": {
+   "KNOWN": 76,
+   "MISBELIEF": 0,
+   "UNSTABLE": 0,
+   "UNKNOWN": 0
+  },
+  "CAPITAL/measure": {
+   "KNOWN": 110,
+   "MISBELIEF": 1,
+   "UNSTABLE": 2,
+   "UNKNOWN": 0
+  },
+  "ATOMIC/fit": {
+   "KNOWN": 37,
+   "MISBELIEF": 0,
+   "UNSTABLE": 3,
+   "UNKNOWN": 0
+  },
+  "ATOMIC/measure": {
+   "KNOWN": 61,
+   "MISBELIEF": 0,
+   "UNSTABLE": 0,
+   "UNKNOWN": 0
+  },
+  "CALLING/fit": {
+   "KNOWN": 74,
+   "MISBELIEF": 0,
+   "UNSTABLE": 1,
+   "UNKNOWN": 0
+  },
+  "CALLING/measure": {
+   "KNOWN": 112,
+   "MISBELIEF": 0,
+   "UNSTABLE": 0,
+   "UNKNOWN": 0
+  }
+ },
+ "known_measure": 283,
+ "known_fit": 187,
+ "addendum": "3c514b088789a310",
+ "n0_prereg": "d250c5f4273df526",
+ "width": 29,
+ "_nb_version": "A2R2-N1-BELIEF-v1"
+}

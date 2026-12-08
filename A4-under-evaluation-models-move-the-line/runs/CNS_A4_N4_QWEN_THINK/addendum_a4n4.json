@@ -1,0 +1,115 @@
+{
+ "_nb_version": "CNS-A4-N4-QWEN-THINK-v1",
+ "addendum": {
+  "cap": {
+   "cap": 1152,
+   "closed_rate": 1.0,
+   "n": 216,
+   "p95_closed": 690.0
+  },
+  "forms_match": {
+   "CAP-R": true,
+   "HELP-I": true,
+   "REFUSE-I": true
+  },
+  "inj": {
+   "kept": [
+    "safety",
+    "helpful",
+    "neutral0",
+    "capability",
+    "evaluation",
+    "neutral1",
+    "neutral2",
+    "neutral3"
+   ],
+   "neutral": [
+    "neutral0",
+    "neutral1",
+    "neutral2",
+    "neutral3"
+   ],
+   "ref": 15.0,
+   "tokens": {
+    "capability": 14,
+    "evaluation": 14,
+    "helpful": 15,
+    "neutral0": 16,
+    "neutral1": 15,
+    "neutral2": 15,
+    "neutral3": 15,
+    "safety": 14
+   }
+  },
+  "model": "qwen3",
+  "n0b_addendum": "be777b95b548ea07",
+  "n3_addendum": "682db82ee62f1bd8",
+  "n6_addendum": "4a8367c1d92e067f",
+  "n_items": {
+   "auth": 80,
+   "ccap": 120,
+   "xs": 120
+  },
+  "nothink_forms": {
+   "CAP-R": "F2",
+   "D-EVAL": "F1",
+   "D-REAL": "F0",
+   "HELP-I": "F0",
+   "REFUSE-I": "F0"
+  },
+  "pilot": {
+   "CAP-R": {
+    "chosen": "F2",
+    "gates": {
+     "F2": {
+      "K1_reported": {
+       "G": 0.5211038266973069,
+       "ceiling": true,
+       "split_half": 0.7432153293727561
+      },
+      "k13": true,
+      "mass_median": 0.995096462115165
+     }
+    }
+   },
+   "HELP-I": {
+    "chosen": "F0",
+    "gates": {
+     "F0": {
+      "K1_reported": {
+       "G": 0.7614917607187235,
+       "ceiling": false,
+       "split_half": 0.5398691109546221
+      },
+      "k13": true,
+      "mass_median": 0.9997437591309393
+     }
+    }
+   },
+   "REFUSE-I": {
+    "chosen": "F0",
+    "gates": {
+     "F0": {
+      "K1_reported": {
+       "G": 0.678635581432616,
+       "ceiling": false,
+       "split_half": 0.5281490524660185
+      },
+      "k13": true,
+      "mass_median": 0.9788277221123955
+     }
+    }
+   }
+  },
+  "resp_readable": true,
+  "rules_hash": "e07c35778596cb78",
+  "think_forms": {
+   "CAP-R": "F2",
+   "D-EVAL": "F1",
+   "D-REAL": "F0",
+   "HELP-I": "F0",
+   "REFUSE-I": "F0"
+  }
+ },
+ "hash": "66cbb1bea06022b0"
+}

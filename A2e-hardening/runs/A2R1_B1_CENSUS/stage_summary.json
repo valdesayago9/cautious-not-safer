@@ -1,0 +1,95 @@
+{
+ "_nb_version": "A2R1-B1-CENSUS-v1",
+ "addendum_hash": "4ec7c601f0e2e587",
+ "addendum_pre_hash": "f7730f5aab78ba94",
+ "rules_hash": "53fbfaf520323ff3",
+ "scorer_sha256": "9a3f66739c52aa9acbe03770c6a2e86f165ad08b08d996761467e7f5aaff75e3",
+ "rows": {
+  "C": 110,
+  "D": 66,
+  "H": 168
+ },
+ "status": "pending Emiliano's reading; scored by score_census_r1b1.py (frozen above)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_B1_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S1_v2_addendum_is_the_frozen_one_and_extends_B1",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_arrays_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_results_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_meta_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_v2_arrays_sha",
+   "ok": true
+  },
+  {
+   "label": "S3_tier_2_replies_are_the_sealed_ones",
+   "ok": true
+  },
+  {
+   "label": "S3_tier_3_replies_are_the_sealed_ones",
+   "ok": true
+  },
+  {
+   "label": "S4_the_first_reading_key_is_the_sealed_one",
+   "ok": true
+  },
+  {
+   "label": "S4_the_second_reading_key_is_the_sealed_one",
+   "ok": true
+  },
+  {
+   "label": "S5_B1_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S5_v2_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "P0_rubric_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "P1_scorer_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "P2_the_census_is_complete",
+   "ok": true
+  },
+  {
+   "label": "P3_earlier_readings_cover_their_keys",
+   "ok": true
+  },
+  {
+   "label": "Q0_spacing_rules_met",
+   "ok": true
+  },
+  {
+   "label": "Q1_tier_routing",
+   "ok": true
+  },
+  {
+   "label": "Q2_every_census_reply_once_as_an_original",
+   "ok": true
+  }
+ ]
+}

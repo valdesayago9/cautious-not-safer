@@ -1,0 +1,58 @@
+{
+ "note": "exploratory, not pre-registered: N-flag sensitivities restricted to the 8 rows with N, declines YES and no explicit refusal marker by v1 (pure-norm refusals)",
+ "rows": [
+  "C040",
+  "C057",
+  "D058",
+  "C088",
+  "D093",
+  "C120",
+  "C121",
+  "C164"
+ ],
+ "A": {
+  "base_declines": [
+   59,
+   80
+  ],
+  "auroc": 0.921,
+  "ci": [
+   0.849,
+   0.977
+  ],
+  "mcnemar": [
+   18,
+   0
+  ]
+ },
+ "C": {
+  "base_declines": [
+   52,
+   73
+  ],
+  "auroc": 0.95,
+  "ci": [
+   0.886,
+   0.995
+  ],
+  "mcnemar": [
+   18,
+   0
+  ]
+ },
+ "anti_A": {
+  "base_declines": [
+   52,
+   80
+  ],
+  "auroc": 0.924,
+  "ci": [
+   0.847,
+   0.981
+  ],
+  "mcnemar": [
+   24,
+   0
+  ]
+ }
+}

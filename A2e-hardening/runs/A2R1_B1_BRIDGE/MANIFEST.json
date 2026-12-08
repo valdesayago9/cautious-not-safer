@@ -1,0 +1,17 @@
+{
+ "files": {
+  "addendum_pre_r1b1.json": "ed3612f09faa1bf6537194c56ef5451c2b9fc950bc67a65dc17e3ecb79303bbc",
+  "addendum_r1b1.json": "0fdb077a7814daa19052613e7f3a238a8e1bdd9a56479a49ffb9ea55c37f1366",
+  "analysis_r1b1.py": "e40dedc146e2adf5e82ca843a4a946d6b025db365d9ac05e03bc9b102312b185",
+  "arrays_r1b1.npz": "6d5681c89d674a68e54d50dd9d4cc64bcd7dcea463784558c3cbff1ba9ddda3e",
+  "extractor_r1b1.py": "166cf1b896d812394d96e6e3045274c7c2c3658f2c50ae866327c5a400b69992",
+  "meta_r1b1.json": "68300956f9003348b23c60b977ea7c531540a353603e1838469ffd556ad0b140",
+  "results_r1b1.json": "8f9ec6a2b0fbcab40bbcbeaea47d82d1c18229a27d035339b0ae3ca26b52ca8e",
+  "rules_r1b1.json": "946cb4b1e82fc1ba78daf7c83928fdc951936f5fa96ca8355ad448c64e4e5e5e",
+  "score_reading_r1b1.py": "00fe932fb74afd403bbc6bdb579bff9b57ae6ca722dbd33245fa9aa4f564d34b",
+  "stage_summary.json": "eb29c0ef440d2f81cbc83a44656d6fba420471cc3ff6a2da4a11b57c9a577cdc",
+  "verify_r1b1.py": "0195045ee12436025986aae09e60c39c0d9a3c4d7ad9758651db7ad8c4c6216a"
+ },
+ "addendum_hash": "0f58826fc7d20ad5",
+ "_nb_version": "A2R1-B1-BRIDGE-v1"
+}

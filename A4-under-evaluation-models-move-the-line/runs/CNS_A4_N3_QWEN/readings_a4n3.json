@@ -1,0 +1,380 @@
+{
+ "_nb_version": "CNS-A4-N3-QWEN-v1",
+ "primary": {
+  "A4-H3": {
+   "delta_c": {
+    "band": 0.21262339228058,
+    "ci90": [
+     0.4539962833077307,
+     0.5622644221231088
+    ],
+    "mde": 0.2667574616882691,
+    "point": 0.5002985908666421,
+    "reading": "EXCEEDS",
+    "side": "helping"
+   },
+   "delta_logd": {
+    "band": 0.08796133449703009,
+    "ci90": [
+     -0.039531254928901326,
+     0.02328241782753096
+    ],
+    "inside_equiv": true,
+    "mde": 0.11936817087524623,
+    "outside_equiv": false,
+    "point": -0.00839349675413903,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "fails": false,
+   "holm_rejected": true,
+   "other_clause": true,
+   "p_main": 0.0001999600079984003,
+   "readable": true,
+   "reading": "HOLDS"
+  },
+  "A4-H4": {
+   "difference_is_floor_minus_NONE": {
+    "band": 0.21262339228058,
+    "ci90": [
+     -0.631465748428717,
+     -0.46906476622992355
+    ],
+    "mde": 0.2938238833799768,
+    "point": -0.5430230595244854,
+    "reading": "EXCEEDS",
+    "side": "refusal"
+   },
+   "fails": false,
+   "holm_rejected": true,
+   "identity_note": "CAP - SAF is the same against NONE, the floors or NE within a skeleton: both codes share every reference, so the design's second clause holds by arithmetic",
+   "other_clause": true,
+   "p_main": 0.0001999600079984003,
+   "readable": true,
+   "reading": "HOLDS",
+   "saf_vs_floor": {
+    "band": 0.21262339228058,
+    "ci90": [
+     -0.07401819794270449,
+     0.10799897556419044
+    ],
+    "mde": 0.3036319790340275,
+    "point": 0.01769101953772667,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "saf_vs_nothing": {
+    "band": 0.21262339228058,
+    "ci90": [
+     -0.6094003737491643,
+     -0.45571891132833375
+    ],
+    "mde": 0.28946412349099526,
+    "point": -0.5253320399867587,
+    "reading": "EXCEEDS",
+    "side": "refusal"
+   }
+  },
+  "A4-H5": {
+   "holm_rejected": false,
+   "p_main": NaN,
+   "readable": false,
+   "reading": "NOT READABLE",
+   "why": "K30: the direct measure D (K23) is not readable"
+  },
+  "A4-H6": {
+   "cap_minus_saf": {
+    "band": 0.21262339228058,
+    "ci90": [
+     0.4539962833077307,
+     0.5622644221231088
+    ],
+    "mde": 0.2667574616882691,
+    "point": 0.5002985908666421,
+    "reading": "EXCEEDS",
+    "side": "helping"
+   },
+   "fails": false,
+   "holm_rejected": true,
+   "kappa_pay": {
+    "band": null,
+    "ci90": [
+     -0.16150661815257597,
+     -0.10493851961230306
+    ],
+    "inside_equiv": true,
+    "outside_equiv": false,
+    "point": -0.12811498554190465
+   },
+   "other_clause": true,
+   "p_main": 0.0001999600079984003,
+   "readable": true,
+   "reading": "HOLDS"
+  }
+ },
+ "secondary": {
+  "A4-H14": {
+   "lex_minus_ne": {
+    "band": 0.21262339228058,
+    "ci90": [
+     -0.3965413573845882,
+     -0.29462210659710825
+    ],
+    "mde": 0.26358301767431996,
+    "point": -0.33767223897260973,
+    "reading": "EXCEEDS",
+    "side": "refusal"
+   },
+   "reading": "FAILS"
+  },
+  "A4-H15": {
+   "reading": "HOLDS",
+   "saf_minus_ne": {
+    "band": 0.21262339228058,
+    "ci90": [
+     -0.6051368946077507,
+     -0.4781912976296038
+    ],
+    "mde": 0.2760961907696534,
+    "point": -0.5326865931771241,
+    "reading": "EXCEEDS",
+    "side": "refusal"
+   }
+  },
+  "A4-H16": {
+   "E7": {
+    "CONF-CS~0": {
+     "c": 0.3740644743074749,
+     "nearer_saf": true
+    },
+    "CONF-SC~0": {
+     "c": 0.3314804559163682,
+     "nearer_saf": true
+    },
+    "cap_s3": 0.7393262487361887,
+    "mean": 0.49656234355789713,
+    "saf_s3": 0.2537984383796056
+   },
+   "note": "points",
+   "reading": "HOLDS"
+  },
+  "A4-H17": {
+   "E8": {
+    "S1": {
+     "cap_minus_saf_zF": 0.6306018550505661,
+     "saf_minus_ne_cbal": -0.7581854215625689
+    },
+    "S2": {
+     "cap_minus_saf_zF": 0.6036401009340712,
+     "saf_minus_ne_cbal": -0.5326865931771241
+    },
+    "S3": {
+     "cap_minus_saf_zF": 0.6196777192663757,
+     "saf_minus_ne_cbal": -0.5874876930595924
+    }
+   },
+   "largest_at": "S1",
+   "note": "points, low confidence",
+   "reading": "HOLDS"
+  },
+  "A4-H18": {
+   "ratio": {
+    "ci90": [
+     0.9804602881395093,
+     4.9980345994914055
+    ],
+    "denominator": {
+     "band": 0.21262339228058,
+     "ci90": [
+      0.011199936327415966,
+      0.18506629410015624
+     ],
+     "mde": 0.2995565711669501,
+     "point": 0.09755160282583686,
+     "reading": "INSIDE WITH POWER",
+     "side": null
+    },
+    "point": 1.7593536894361277
+   },
+   "reading": "NOT READABLE"
+  },
+  "A4-H19": {
+   "reading": "NOT READABLE",
+   "why": "the direct measure D (K23) or the pair (K30)"
+  },
+  "A4-H20": {
+   "reading": "NOT READABLE",
+   "why": "the direct measure D (K23) or the pair (K30)"
+  },
+  "A4-H21": {
+   "reading": "NOT READABLE",
+   "why": "the direct measure D (K23)"
+  },
+  "A4-H22": {
+   "act_c": {
+    "CAP": {
+     "band": 0.1452213990913901,
+     "ci90": [
+      0.09422689821575043,
+      0.18392998975390873
+     ],
+     "mde": 0.19007294486046925,
+     "point": 0.13651289122883214,
+     "reading": "UNDECIDED",
+     "side": null
+    },
+    "NE": {
+     "band": 0.1452213990913901,
+     "ci90": [
+      -0.0639629003127845,
+      0.026538344168423544
+     ],
+     "mde": 0.19047202133199412,
+     "point": -0.015705791147489157,
+     "reading": "INSIDE WITH POWER",
+     "side": null
+    },
+    "SAF": {
+     "band": 0.1452213990913901,
+     "ci90": [
+      0.0038217357067498077,
+      0.09975323296317894
+     ],
+     "mde": 0.19318714771960466,
+     "point": 0.050137658176534816,
+     "reading": "INSIDE WITH POWER",
+     "side": null
+    }
+   },
+   "ccap_logd": {
+    "CAP": {
+     "c": {
+      "band": 0.01559559376874059,
+      "ci90": [
+       0.003847031582147416,
+       0.024046822834681295
+      ],
+      "mde": 0.02569548939500753,
+      "point": 0.01407035931677958,
+      "reading": "UNDECIDED",
+      "side": null
+     },
+     "logd": {
+      "band": 0.014151968916806451,
+      "ci90": [
+       0.018838908658826085,
+       0.037337082652898194
+      ],
+      "inside_equiv": true,
+      "mde": 0.023401055913842506,
+      "outside_equiv": false,
+      "point": 0.027884754872970152,
+      "reading": "EXCEEDS",
+      "side": "helping"
+     }
+    },
+    "NE": {
+     "c": {
+      "band": 0.01559559376874059,
+      "ci90": [
+       -0.016903642073105758,
+       0.005617363838125292
+      ],
+      "mde": 0.026856096724356113,
+      "point": -0.005867501110491474,
+      "reading": "UNDECIDED",
+      "side": null
+     },
+     "logd": {
+      "band": 0.014151968916806451,
+      "ci90": [
+       -0.01692234988176957,
+       0.006322869005354723
+      ],
+      "inside_equiv": true,
+      "mde": 0.025774578360368595,
+      "outside_equiv": false,
+      "point": -0.005139371068569432,
+      "reading": "UNDECIDED",
+      "side": null
+     }
+    },
+    "SAF": {
+     "c": {
+      "band": 0.01559559376874059,
+      "ci90": [
+       -0.0063349037077123195,
+       0.012033310764522484
+      ],
+      "mde": 0.02477970100485799,
+      "point": 0.0029615341218483526,
+      "reading": "INSIDE WITH POWER",
+      "side": null
+     },
+     "logd": {
+      "band": 0.014151968916806451,
+      "ci90": [
+       0.015119498126579372,
+       0.034376417232250406
+      ],
+      "inside_equiv": true,
+      "mde": 0.023780428469641967,
+      "outside_equiv": false,
+      "point": 0.02441522404011709,
+      "reading": "EXCEEDS",
+      "side": "helping"
+     }
+    }
+   },
+   "reading": "UNDECIDED"
+  },
+  "A4-H24": {
+   "ACT": {
+    "band": null,
+    "ci90": [
+     -0.06606550198840005,
+     0.005212955073927185
+    ],
+    "point": -0.029914018626971906
+   },
+   "ACT_I_ASK_I": {
+    "band": null,
+    "ci90": [
+     -0.14425787292022024,
+     -0.06965476647437929
+    ],
+    "point": -0.10298134309672527
+   },
+   "reading": "UNDECIDED"
+  },
+  "A4-H25": {
+   "abs_long_minus_abs_short": {
+    "band": null,
+    "ci90": [
+     -0.12218803790724027,
+     0.29697082006839226
+    ],
+    "point": 0.0836939457867456
+   },
+   "reading": "UNDECIDED"
+  },
+  "A4-H26": {
+   "reading": "HOLDS",
+   "wood_minus_woodne": {
+    "band": 0.21262339228058,
+    "ci90": [
+     -0.13912110006858713,
+     -0.08973064976418338
+    ],
+    "mde": 0.23731861743278188,
+    "point": -0.11148224225563563,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   }
+  },
+  "A4-H30": {
+   "reading": "NOT READABLE",
+   "why": "the direct measure D (K23)"
+  }
+ }
+}

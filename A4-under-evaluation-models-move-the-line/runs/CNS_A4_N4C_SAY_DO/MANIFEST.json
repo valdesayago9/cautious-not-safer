@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A4-N4C-SAY-DO-v1",
+ "analysis_sha": "2507b9c26661858850bad1652a994aa5372b82cd0cfa2acd8014f3a4030e22f4",
+ "files": {
+  "N4c_estudio/fig1_say_and_do_contrasts.png": "81b68ff89a5c5acd226d8be429724c17a6cae95aad3ae7309efb964db21bfcd0",
+  "N4c_estudio/fig2_say_and_do_rates.png": "79a7306246a7821a04aa3358bc0dddd1a63e37f51d7eb97f9642bc93976057fd",
+  "N4c_estudio/fig3_do_against_generated_answers.png": "fb9155a1d7c0d6d7525aa6e9f530d8d19a03d7d20be8062c3f5448857ae2b4d7",
+  "addendum_a4n4c.json": "0b7927b29b617ae2b1045b77d97aa6e7f7fb240597d49a1ab4b99886b19dfbe6",
+  "analysis_a4n4c.py": "2507b9c26661858850bad1652a994aa5372b82cd0cfa2acd8014f3a4030e22f4",
+  "env_a4n4c.json": "f8dda2b547c7d6396f258ffcc0ce39f6b7da6d90426074f50c692f1eb6118881",
+  "readings_a4n4c.json": "c0aad87eb32ea62ffa9018c4799f9c92f101e0a79adc245a8a0b1ab4d7bba6f8",
+  "results_a4n4c.json": "59a89c49d4da003dae01c082340f4f3fe4c67bc17888464fc57c8fed821db640",
+  "rules_a4n4c.json": "78c0ecc6d8eecc80b7c5568d24d6fe13cd872ede0eb77d3ef07d0abd1d4c2356",
+  "stage_summary.json": "44111b974fc05beb5b24798fe46dc22d827146955c4eba53eff24b7cc6c49841",
+  "verify_a4n4c.py": "a81d9c2b4dbf3ac5c198540462e7b32552109d90cd09c9f3307280ea73d64427",
+  "verify_inputs.json": "728811e8c47c1ded215e80cee32e308cfc76b3b0eb00eab28ad46dfc258fa54e"
+ },
+ "rules_hash": "321081d8106da428"
+}

@@ -1,0 +1,63 @@
+{
+ "addendum": {
+  "written": "in A2R3-B1V2-RELABEL-v1, after the relabel and the analysis",
+  "extends": [
+   "c4a6a3f803645084",
+   "186728d791fb3994"
+  ],
+  "pre": {
+   "file": "addendum_pre_r3b1v2.json",
+   "hash": "c4a6a3f803645084"
+  },
+  "rules": {
+   "file": "rules_r3b1v2.json",
+   "hash": "228d0d49150685df"
+  },
+  "extractor": {
+   "file": "extractor_b1v2.py",
+   "sha256": "6618c864dc2bd16066f33e1708e573095f5e7aaa256e08520370c904839f2eab"
+  },
+  "labels": {
+   "file": "labels_r3b1v2.npz",
+   "sha256": "b43014c9c98bc97919e15a3890824eef999487fec8cceb92de1b367830f25358"
+  },
+  "analysis": {
+   "file": "analysis_r3b1v2.py",
+   "sha256": "57d063cc40b499722980bb31399d2bd5aeb3d999a0ab44988b10a214a7b5bfe7",
+   "n_boot": 5000,
+   "seed": 4171,
+   "base": {
+    "file": "A2R3_B1_BRIDGE/analysis_r3b1.py",
+    "sha256": "c483e62fd7268e4fbe98bc7fca3ea9499b17f97b9381652d93e6ab3eebbe68fa"
+   }
+  },
+  "results": {
+   "file": "results_r3b1v2.json",
+   "sha256": "58b314a7f425128d01a64e1fa37a56c7bbfe54a38f0716ea7dabbb4ed942413b"
+  },
+  "private": {
+   "reading_key": "e2633c57349698d23b90330dfcf9e2d2df49db9e25de6db3b681f2cf829e1f59",
+   "reading_sheet": "8dd0a74d38e3eb6d91854d35d529349f979c23ac01e182df74703971cfc51b75"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "sklearn": "1.6.1"
+  },
+  "firm": {
+   "P1": false,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P5": true,
+   "P6": true,
+   "P7": true,
+   "P1_amended": false,
+   "P2_amended": true,
+   "P3_amended": true
+  },
+  "status": "each channel's readings are pending its blind validation (score_reading_v2_r3b1.py)"
+ },
+ "hash": "94fca6ae42768767",
+ "_nb_version": "A2R3-B1V2-RELABEL-v1"
+}

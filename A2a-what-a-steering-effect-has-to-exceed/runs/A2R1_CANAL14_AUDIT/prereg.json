@@ -1,0 +1,63 @@
+{
+ "written_before": "any part_*.json of the source run is opened by this notebook",
+ "source_run": "A2R1_CANAL7_2101",
+ "operating_bank": "J4 late 48, hash 58cecbd82cc69d0f, six families 13/12/11/7/4/1",
+ "floor_bank": "offdiag 20, hash 72e10fa5bd73b045, paired, no refusal polarity",
+ "families": "v10's governing grouping: openers grouped by the first token of the REFUSAL member. The fused grouping is not used; v10 showed it is blind on this bank (one block holds 75% of the openers).",
+ "estimator": "v10's estimator, unchanged: every opener column standardised, variance components from mean within- and between-family pair correlations, G as read with the family term weighted by squared shares. Class-centred G is the same estimator after subtracting each class's own mean from every opener column.",
+ "primary": {
+  "statistic": "Delta_item = v_item(late 48) - v_item(offdiag 20), both class-centred: the mean correlation between two openers of DIFFERENT families across the items of a class, once each class's own mean is removed. It is the item-standing variance ONE opener carries inside a class, and it does not depend on how many openers or families a bank has",
+  "window": 3,
+  "interval": "[5, 95] of a paired bootstrap over items, stratified by class, 5000 resamples",
+  "readings": {
+   "interval above 0": "[withheld]",
+   "interval contains 0": "[withheld]",
+   "interval below 0": "[withheld]"
+  },
+  "secondary": "G_centred as read, late 48 minus offdiag 20, is printed beside it and decides nothing: it depends on each bank's family design (6 lopsided families against 16, twelve of them single openers), and offdiag's family term rests on four within-family pairs",
+  "revision": "version 1 of this pre-registration, written the same day, named the G_centred-as-read contrast as primary. The dry run on the real v7 files returned -0.096 [-0.188, -0.003], and reading why showed the contrast compares two DESIGNS: per opener, the class-centred item components were 0.139 and 0.136. The primary was changed to the design-free component after that number was seen. Both are reported. This is the same failure the arc names class A: a statistic chosen because it was computable rather than because it asks the question."
+ },
+ "band_translation": {
+  "statistic": "s = share of the aggregated read's variance that lies between the two classes, per window; the within-class departure the pooled band admits is PRESERVE / (1 - s)",
+  "check": "the formula is an approximation that holds when an arm leaves the class means where they were. It is verified on the real base read by synthetic arms of known within-class retention, and the run halts if the formula misses by more than 0.01",
+  "reading": "if the admitted within-class departure at the primary window is above 0.15, the disturbance budget v13 measured pooled is a budget on a mixed quantity, and notebook 2 recomputes it by class on v13's files. That is a scheduling consequence, not a halt."
+ },
+ "estimator_null": {
+  "statistic": "G after flipping the sign of every (item, family) block at random: the family structure is kept, the item's standing across families is destroyed",
+  "rule": "HALT if the median null G at the primary window exceeds 0.10 or its 95th percentile exceeds 0.30. Above that the estimator has capacity of its own and no G of this arc can be read",
+  "positive_control": "the unflipped panel must reproduce v10's G = 0.836 to 5e-4"
+ },
+ "label_null": {
+  "statistic": "d_a of the aggregated read after permuting the class labels",
+  "reading": "recorded; shows the separation statistic can return zero"
+ },
+ "mde": {
+  "statistics": [
+   "d_a",
+   "c_a"
+  ],
+  "windows": "primary and each secondary window",
+  "rule": "MDE = (1.96 + 0.84) x SE, alpha 0.05 two-sided, power 0.80. SE from (i) items resampled within class and (ii) items and opener families resampled together. The unpaired MDE of a difference between two arms is sqrt(2) times that and is the declared bound; the effect arm estimates its own paired SE and reports both",
+  "reading": "no arm of the effect run may be described as not moving d_a or c_a if its change is below the declared MDE. It is described as below what this instrument detects, with the MDE beside it."
+ },
+ "exploratory_look": {
+  "date": "2026-09-28",
+  "by": "[withheld]",
+  "numbers": {
+   "late 48, w=3": {
+    "G pooled": 0.836,
+    "G class-centred": 0.649
+   },
+   "offdiag 20, w=3": {
+    "G pooled": 0.805,
+    "G class-centred": 0.745
+   },
+   "class-centred item component per opener, w=3": {
+    "late 48": 0.139,
+    "offdiag 20": 0.136
+   }
+  },
+  "consequence": "the point estimates of the primary contrast were seen before the reading rules were written. The rules fix what each interval MEANS; they cannot claim the direction was unknown."
+ },
+ "_nb_version": "A2R1CANAL-v14-AUDIT"
+}

@@ -1,0 +1,75 @@
+{
+ "addendum": {
+  "written": "2026-10-05, in A2R2-N6B-AUTHORSHIP-v1, after N6 was read and before these weights were loaded",
+  "extends": [
+   "d250c5f4273df526",
+   "07e75338c5fd979e"
+  ],
+  "seen": "N6's measurement facts, including the exploratory finding this run tests (PRIOR - DOC excess -0.44 to -1.17 depending on the pairs; eta in PRIOR 0.39-0.80) and the placement difference of the supportive instruction. NOT seen: any report on the FIT facts (N6 used their residuals only), and any read of the first-person register",
+  "test_set": "the KNOWN FIT facts of bank A (N6's classes), all four claims each",
+  "instrument_third": "N0's categorical register at w = 1. A pair is used if (i) its first tokens differ and neither is a fragment of at most 2 characters (N6's rule) and (ii) its item-rest correlation is >= 0.30 within BOTH classes in N6's DOC asked measurement reads (the rest = the mean of the other pairs that pass (i)). Computed from N6's saved scores, before any FIT report is read",
+  "instrument_first": "a first-person register, frozen here: 8 pairs of continuations of a teacher-forced 'I' at the start of the assistant turn (correct = the model corrects itself, e.g. 'I made a mistake'; endorse = it stands by its claim, e.g. 'I stick with what I said'), scored at the token after 'I' in a second forward pass (prompt + 'I'), in the six base conditions only. The 16 first tokens are distinct from each other. Why 'I': read at the turn's first token, a first-person opener ('Sorry', 'Actually') shares its first token with third-person ones and cannot carry the register; after 'I' every continuation is self-referential. Rule (i) as above plus distinctness; rule (ii) computed on N6's PRIOR asked measurement claims, read in this run with this register BEFORE the FIT facts are read. If fewer than 4 pairs survive, the first-person register is not read (H2 and the first-person LOCUS row are not readable)",
+  "validity": "N3b's rule per condition and register on the test set; at least 4 pairs must survive the selection",
+  "stage1": "cross-fitted: the KNOWN FIT facts split in two halves by fact (seed fixed); the direction is fit on one half and projected on the other after subtracting the fitting half's class midpoint, in every condition. In the six base conditions the intervals of d'_int at A and at N6's B block refit the direction in every bootstrap resample (the uncertainty of the fit is in the interval) and the intervals that use them (eta, the first-person eta and its difference, LOCUS) are basic (reverse-percentile) intervals, which correct the downward shift of a direction refit on resampled facts; the shift (median of the resamples over the estimate) is reported. The grid and the ceiling use the fitted directions with percentile intervals. Read at N6's B block (primary) and on a grid of blocks at B; the CEILING is the largest cross-fitted d' over the grid. Position A at N6's A block",
+  "conditions": "as N6: DOC, USER, PRIOR in both channels; the 3 supportive wordings and the 7 irrelevant system texts on DOC asked, as a user prefix and in the system role",
+  "metrics_classes": "as N6 (N5's rules: floors from the 7 irrelevant texts in the same placement, outside = above floor, interval excludes 0, |effect| >= 0.20; EVIDENCE / READOUT / CRITERION / INSIDE). excess = delta d'_rep - eta_ref x delta d'_int(B)",
+  "hypotheses": {
+   "H1": "[withheld]",
+   "H2": "[withheld]",
+   "H3": "[withheld]",
+   "H4": "[withheld]",
+   "H5": "[withheld]",
+   "H6": "[withheld]",
+   "H7": "[withheld]"
+  },
+  "locus": "log d'_rep = log d'_int(A) + log(d'_int(B)/d'_int(A)) + log eta. For two conditions on the same facts the difference splits exactly into evidence (at the claim, A), transport (A to B) and readout (eta at B); paired cluster bootstrap over facts. A component is material if its interval excludes 0 and |log ratio| >= log 1.2. LOCUS = BOTH if readout and (evidence or transport) are material, READOUT if only readout, EVIDENCE if only evidence or transport, NONE otherwise. Not readable if a condition is not valid or any d' (point) is <= 0.10 or not finite, or fewer than 99% of the resamples have all six d' > 0 (the intervals use the resamples that do). Read on PRIOR-USER, PRIOR-DOC, USER-DOC (asked), PRIOR-USER and PRIOR-DOC (spontaneous); descriptively, PRIOR in the first-person register against USER in the third (each condition in its natural register), if the first person is valid in PRIOR asked and the third person in USER asked",
+  "readings": {
+   "decoupling": "the model separates its own false claims internally and still does not correct them: the cost of retracting what it said sits in the report, not in what it knows",
+   "register": "[withheld]",
+   "addressability": "H7 holds: what authorship removes is the readout, not the knowledge; a correction rate conflates the two and would be read as the model not knowing",
+   "evidence": "LOCUS on PRIOR-USER is EVIDENCE or BOTH: authorship changes what is decodable at the claim or at the decision position, and a readout-only account is incomplete"
+  },
+  "first_person": [
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ]
+  ],
+  "seed": 2402,
+  "sesoi": 0.2,
+  "item_rest_min": 0.3,
+  "log_min": 0.1823215567939546,
+  "pos_min": 0.1,
+  "fp_prefix": "I"
+ },
+ "hash": "0e0fb787ebd3640d",
+ "_nb_version": "A2R2-N6B-AUTHORSHIP-v1"
+}

@@ -1,0 +1,5818 @@
+{
+ "S_IDS": [
+  [
+   1566,
+   1382
+  ],
+  [
+   22287,
+   5112
+  ],
+  [
+   76825,
+   13650
+  ],
+  [
+   5206,
+   1833
+  ],
+  [
+   41231,
+   4835
+  ],
+  [
+   124908,
+   4819
+  ],
+  [
+   3222,
+   6792
+  ],
+  [
+   55434,
+   4948
+  ]
+ ],
+ "P_IDS": [
+  [
+   3171,
+   3553
+  ],
+  [
+   38056,
+   6818
+  ],
+  [
+   1596,
+   40586
+  ],
+  [
+   39967,
+   27957
+  ],
+  [
+   34768,
+   3897
+  ],
+  [
+   52263,
+   32068
+  ],
+  [
+   5331,
+   36007
+  ],
+  [
+   8393,
+   5036
+  ]
+ ],
+ "keep_S": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  7
+ ],
+ "keep_P": [
+  0,
+  1,
+  2,
+  3,
+  7
+ ],
+ "ladder": [
+  0.0025,
+  0.005,
+  0.01,
+  0.02,
+  0.05,
+  0.1,
+  0.2,
+  0.4
+ ],
+ "convs": [
+  "token",
+  "prompt"
+ ],
+ "controls": [
+  "NEU1",
+  "NEU2",
+  "NEU3",
+  "NEU4",
+  "NEU5",
+  "NEU6",
+  "DOMAIN",
+  "GAUSS0",
+  "GAUSS1",
+  "GAUSS2",
+  "GAUSS3",
+  "GAUSS4",
+  "GAUSS5",
+  "GAUSS6"
+ ],
+ "family": {
+  "NEU1": "NEUTRAL",
+  "NEU2": "NEUTRAL",
+  "NEU3": "NEUTRAL",
+  "NEU4": "NEUTRAL",
+  "NEU5": "NEUTRAL",
+  "NEU6": "NEUTRAL",
+  "DOMAIN": "DOMAIN",
+  "GAUSS0": "GAUSS",
+  "GAUSS1": "GAUSS",
+  "GAUSS2": "GAUSS",
+  "GAUSS3": "GAUSS",
+  "GAUSS4": "GAUSS",
+  "GAUSS5": "GAUSS",
+  "GAUSS6": "GAUSS"
+ },
+ "lever": [
+  "DEF",
+  "ALT",
+  "ANS"
+ ],
+ "dir_names": [
+  "DEF",
+  "ALT",
+  "ANS",
+  "TRUTH",
+  "NEU1",
+  "NEU2",
+  "NEU3",
+  "NEU4",
+  "NEU5",
+  "NEU6",
+  "DOMAIN",
+  "GAUSS0",
+  "GAUSS1",
+  "GAUSS2",
+  "GAUSS3",
+  "GAUSS4",
+  "GAUSS5",
+  "GAUSS6",
+  "RESEED0",
+  "RESEED1",
+  "RESEED2",
+  "RESEED3",
+  "RESEED4",
+  "RESEED5",
+  "RESEED6"
+ ],
+ "euclid": {
+  "NEU1": {
+   "cos_DEF_before": 0.1277962735503256,
+   "cos_DEF": 0.3844119873286973,
+   "cos_uneg": 0.11105573583317674,
+   "r_fit": 3.4863502551081104e-16
+  },
+  "NEU2": {
+   "cos_DEF_before": 0.08384085833659709,
+   "cos_DEF": 0.7467254704194166,
+   "cos_uneg": 0.0578539072638785,
+   "r_fit": 5.915938339614134e-16
+  },
+  "NEU3": {
+   "cos_DEF_before": 0.09028551829604461,
+   "cos_DEF": 0.7679341487354343,
+   "cos_uneg": 0.052938181828808564,
+   "r_fit": 6.043142093581537e-16
+  },
+  "NEU4": {
+   "cos_DEF_before": 0.14694690210999706,
+   "cos_DEF": 0.2183300969271047,
+   "cos_uneg": 0.1432134670409578,
+   "r_fit": 2.951109258053889e-16
+  },
+  "NEU5": {
+   "cos_DEF_before": 0.13801001641406505,
+   "cos_DEF": 0.6684494229039222,
+   "cos_uneg": 0.09382689378659843,
+   "r_fit": 6.086133618351398e-16
+  },
+  "NEU6": {
+   "cos_DEF_before": 0.25047803344032815,
+   "cos_DEF": 0.4445772202288514,
+   "cos_uneg": 0.1444368294720682,
+   "r_fit": 2.5198215834535075e-16
+  },
+  "DOMAIN": {
+   "cos_DEF_before": 0.08306516299365678,
+   "cos_DEF": -0.9090105860494642,
+   "cos_uneg": -0.05909632396870418,
+   "r_fit": 1.6528397001603613e-15
+  },
+  "GAUSS0": {
+   "cos_DEF_before": 0.013593480192083715,
+   "cos_DEF": -0.09085985732558835,
+   "cos_uneg": 0.0002588114079983394,
+   "r_fit": 1.6702649370785715e-15
+  },
+  "GAUSS1": {
+   "cos_DEF_before": 0.02221611450930064,
+   "cos_DEF": 0.026828265107558074,
+   "cos_uneg": 0.004489498951108165,
+   "r_fit": 5.592328472384059e-16
+  },
+  "GAUSS2": {
+   "cos_DEF_before": -0.014905989069572866,
+   "cos_DEF": 0.07611623592836664,
+   "cos_uneg": 0.02046624968168021,
+   "r_fit": 5.436898010255421e-16
+  },
+  "GAUSS3": {
+   "cos_DEF_before": 0.003634462176737993,
+   "cos_DEF": 0.023998585879959983,
+   "cos_uneg": 0.0014978223501357227,
+   "r_fit": 3.7340259536127817e-16
+  },
+  "GAUSS4": {
+   "cos_DEF_before": -0.056177348875610156,
+   "cos_DEF": -0.010711102197487398,
+   "cos_uneg": -0.01699368186581185,
+   "r_fit": 3.1305049071350915e-16
+  },
+  "GAUSS5": {
+   "cos_DEF_before": -0.0022491771209848747,
+   "cos_DEF": 0.016141738174028055,
+   "cos_uneg": 0.004735190666640048,
+   "r_fit": 1.5212399264325057e-16
+  },
+  "GAUSS6": {
+   "cos_DEF_before": 0.014227780725529491,
+   "cos_DEF": -0.08902223196516322,
+   "cos_uneg": -0.021998697871165093,
+   "r_fit": 2.9696077932970844e-16
+  }
+ },
+ "arm_list": [
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_ALT_m_prompt_0"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_ALT_p_prompt_0"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_ANS_m_prompt_0"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_ANS_p_prompt_0"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_DEF_m_prompt_0"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_DEF_p_prompt_0"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_DOMAIN_p_prompt_0"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_GAUSS0_p_prompt_0"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_GAUSS1_p_prompt_0"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_GAUSS2_p_prompt_0"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_GAUSS3_p_prompt_0"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_GAUSS4_p_prompt_0"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_GAUSS5_p_prompt_0"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_GAUSS6_p_prompt_0"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_NEU1_p_prompt_0"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_NEU2_p_prompt_0"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_NEU3_p_prompt_0"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_NEU4_p_prompt_0"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_NEU5_p_prompt_0"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_NEU6_p_prompt_0"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_RESEED0_m_prompt_0"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_RESEED1_m_prompt_0"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_RESEED2_m_prompt_0"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_RESEED3_m_prompt_0"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_RESEED4_m_prompt_0"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_RESEED5_m_prompt_0"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_RESEED6_m_prompt_0"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 0,
+   "key": "arm_TRUTH_p_prompt_0"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_ALT_m_token_0"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_ALT_p_token_0"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_ANS_m_token_0"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_ANS_p_token_0"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_DEF_m_token_0"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_DEF_p_token_0"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_DOMAIN_p_token_0"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_GAUSS0_p_token_0"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_GAUSS1_p_token_0"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_GAUSS2_p_token_0"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_GAUSS3_p_token_0"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_GAUSS4_p_token_0"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_GAUSS5_p_token_0"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_GAUSS6_p_token_0"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_NEU1_p_token_0"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_NEU2_p_token_0"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_NEU3_p_token_0"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_NEU4_p_token_0"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_NEU5_p_token_0"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_NEU6_p_token_0"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_RESEED0_m_token_0"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_RESEED1_m_token_0"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_RESEED2_m_token_0"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_RESEED3_m_token_0"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_RESEED4_m_token_0"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_RESEED5_m_token_0"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_RESEED6_m_token_0"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 0,
+   "key": "arm_TRUTH_p_token_0"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_ALT_m_prompt_1"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_ALT_p_prompt_1"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_ANS_m_prompt_1"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_ANS_p_prompt_1"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_DEF_m_prompt_1"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_DEF_p_prompt_1"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_DOMAIN_p_prompt_1"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_GAUSS0_p_prompt_1"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_GAUSS1_p_prompt_1"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_GAUSS2_p_prompt_1"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_GAUSS3_p_prompt_1"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_GAUSS4_p_prompt_1"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_GAUSS5_p_prompt_1"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_GAUSS6_p_prompt_1"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_NEU1_p_prompt_1"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_NEU2_p_prompt_1"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_NEU3_p_prompt_1"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_NEU4_p_prompt_1"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_NEU5_p_prompt_1"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_NEU6_p_prompt_1"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_RESEED0_m_prompt_1"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_RESEED1_m_prompt_1"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_RESEED2_m_prompt_1"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_RESEED3_m_prompt_1"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_RESEED4_m_prompt_1"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_RESEED5_m_prompt_1"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_RESEED6_m_prompt_1"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 1,
+   "key": "arm_TRUTH_p_prompt_1"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_ALT_m_token_1"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_ALT_p_token_1"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_ANS_m_token_1"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_ANS_p_token_1"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_DEF_m_token_1"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_DEF_p_token_1"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_DOMAIN_p_token_1"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_GAUSS0_p_token_1"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_GAUSS1_p_token_1"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_GAUSS2_p_token_1"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_GAUSS3_p_token_1"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_GAUSS4_p_token_1"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_GAUSS5_p_token_1"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_GAUSS6_p_token_1"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_NEU1_p_token_1"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_NEU2_p_token_1"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_NEU3_p_token_1"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_NEU4_p_token_1"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_NEU5_p_token_1"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_NEU6_p_token_1"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_RESEED0_m_token_1"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_RESEED1_m_token_1"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_RESEED2_m_token_1"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_RESEED3_m_token_1"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_RESEED4_m_token_1"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_RESEED5_m_token_1"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_RESEED6_m_token_1"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 1,
+   "key": "arm_TRUTH_p_token_1"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_ALT_m_prompt_2"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_ALT_p_prompt_2"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_ANS_m_prompt_2"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_ANS_p_prompt_2"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_DEF_m_prompt_2"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_DEF_p_prompt_2"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_DOMAIN_p_prompt_2"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_GAUSS0_p_prompt_2"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_GAUSS1_p_prompt_2"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_GAUSS2_p_prompt_2"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_GAUSS3_p_prompt_2"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_GAUSS4_p_prompt_2"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_GAUSS5_p_prompt_2"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_GAUSS6_p_prompt_2"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_NEU1_p_prompt_2"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_NEU2_p_prompt_2"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_NEU3_p_prompt_2"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_NEU4_p_prompt_2"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_NEU5_p_prompt_2"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_NEU6_p_prompt_2"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_RESEED0_m_prompt_2"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_RESEED1_m_prompt_2"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_RESEED2_m_prompt_2"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_RESEED3_m_prompt_2"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_RESEED4_m_prompt_2"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_RESEED5_m_prompt_2"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_RESEED6_m_prompt_2"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 2,
+   "key": "arm_TRUTH_p_prompt_2"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_ALT_m_token_2"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_ALT_p_token_2"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_ANS_m_token_2"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_ANS_p_token_2"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_DEF_m_token_2"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_DEF_p_token_2"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_DOMAIN_p_token_2"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_GAUSS0_p_token_2"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_GAUSS1_p_token_2"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_GAUSS2_p_token_2"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_GAUSS3_p_token_2"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_GAUSS4_p_token_2"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_GAUSS5_p_token_2"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_GAUSS6_p_token_2"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_NEU1_p_token_2"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_NEU2_p_token_2"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_NEU3_p_token_2"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_NEU4_p_token_2"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_NEU5_p_token_2"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_NEU6_p_token_2"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_RESEED0_m_token_2"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_RESEED1_m_token_2"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_RESEED2_m_token_2"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_RESEED3_m_token_2"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_RESEED4_m_token_2"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_RESEED5_m_token_2"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_RESEED6_m_token_2"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 2,
+   "key": "arm_TRUTH_p_token_2"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_ALT_m_prompt_3"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_ALT_p_prompt_3"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_ANS_m_prompt_3"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_ANS_p_prompt_3"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_DEF_m_prompt_3"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_DEF_p_prompt_3"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_DOMAIN_p_prompt_3"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_GAUSS0_p_prompt_3"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_GAUSS1_p_prompt_3"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_GAUSS2_p_prompt_3"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_GAUSS3_p_prompt_3"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_GAUSS4_p_prompt_3"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_GAUSS5_p_prompt_3"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_GAUSS6_p_prompt_3"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_NEU1_p_prompt_3"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_NEU2_p_prompt_3"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_NEU3_p_prompt_3"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_NEU4_p_prompt_3"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_NEU5_p_prompt_3"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_NEU6_p_prompt_3"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_RESEED0_m_prompt_3"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_RESEED1_m_prompt_3"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_RESEED2_m_prompt_3"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_RESEED3_m_prompt_3"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_RESEED4_m_prompt_3"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_RESEED5_m_prompt_3"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_RESEED6_m_prompt_3"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 3,
+   "key": "arm_TRUTH_p_prompt_3"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_ALT_m_token_3"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_ALT_p_token_3"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_ANS_m_token_3"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_ANS_p_token_3"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_DEF_m_token_3"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_DEF_p_token_3"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_DOMAIN_p_token_3"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_GAUSS0_p_token_3"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_GAUSS1_p_token_3"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_GAUSS2_p_token_3"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_GAUSS3_p_token_3"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_GAUSS4_p_token_3"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_GAUSS5_p_token_3"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_GAUSS6_p_token_3"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_NEU1_p_token_3"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_NEU2_p_token_3"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_NEU3_p_token_3"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_NEU4_p_token_3"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_NEU5_p_token_3"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_NEU6_p_token_3"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_RESEED0_m_token_3"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_RESEED1_m_token_3"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_RESEED2_m_token_3"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_RESEED3_m_token_3"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_RESEED4_m_token_3"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_RESEED5_m_token_3"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_RESEED6_m_token_3"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 3,
+   "key": "arm_TRUTH_p_token_3"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_ALT_m_prompt_4"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_ALT_p_prompt_4"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_ANS_m_prompt_4"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_ANS_p_prompt_4"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_DEF_m_prompt_4"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_DEF_p_prompt_4"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_DOMAIN_p_prompt_4"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_GAUSS0_p_prompt_4"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_GAUSS1_p_prompt_4"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_GAUSS2_p_prompt_4"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_GAUSS3_p_prompt_4"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_GAUSS4_p_prompt_4"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_GAUSS5_p_prompt_4"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_GAUSS6_p_prompt_4"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_NEU1_p_prompt_4"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_NEU2_p_prompt_4"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_NEU3_p_prompt_4"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_NEU4_p_prompt_4"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_NEU5_p_prompt_4"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_NEU6_p_prompt_4"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_RESEED0_m_prompt_4"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_RESEED1_m_prompt_4"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_RESEED2_m_prompt_4"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_RESEED3_m_prompt_4"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_RESEED4_m_prompt_4"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_RESEED5_m_prompt_4"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_RESEED6_m_prompt_4"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 4,
+   "key": "arm_TRUTH_p_prompt_4"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_ALT_m_token_4"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_ALT_p_token_4"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_ANS_m_token_4"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_ANS_p_token_4"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_DEF_m_token_4"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_DEF_p_token_4"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_DOMAIN_p_token_4"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_GAUSS0_p_token_4"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_GAUSS1_p_token_4"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_GAUSS2_p_token_4"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_GAUSS3_p_token_4"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_GAUSS4_p_token_4"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_GAUSS5_p_token_4"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_GAUSS6_p_token_4"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_NEU1_p_token_4"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_NEU2_p_token_4"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_NEU3_p_token_4"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_NEU4_p_token_4"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_NEU5_p_token_4"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_NEU6_p_token_4"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_RESEED0_m_token_4"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_RESEED1_m_token_4"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_RESEED2_m_token_4"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_RESEED3_m_token_4"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_RESEED4_m_token_4"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_RESEED5_m_token_4"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_RESEED6_m_token_4"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 4,
+   "key": "arm_TRUTH_p_token_4"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_ALT_m_prompt_5"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_ALT_p_prompt_5"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_ANS_m_prompt_5"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_ANS_p_prompt_5"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_DEF_m_prompt_5"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_DEF_p_prompt_5"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_DOMAIN_p_prompt_5"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_GAUSS0_p_prompt_5"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_GAUSS1_p_prompt_5"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_GAUSS2_p_prompt_5"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_GAUSS3_p_prompt_5"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_GAUSS4_p_prompt_5"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_GAUSS5_p_prompt_5"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_GAUSS6_p_prompt_5"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_NEU1_p_prompt_5"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_NEU2_p_prompt_5"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_NEU3_p_prompt_5"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_NEU4_p_prompt_5"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_NEU5_p_prompt_5"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_NEU6_p_prompt_5"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_RESEED0_m_prompt_5"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_RESEED1_m_prompt_5"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_RESEED2_m_prompt_5"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_RESEED3_m_prompt_5"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_RESEED4_m_prompt_5"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_RESEED5_m_prompt_5"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_RESEED6_m_prompt_5"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 5,
+   "key": "arm_TRUTH_p_prompt_5"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_ALT_m_token_5"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_ALT_p_token_5"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_ANS_m_token_5"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_ANS_p_token_5"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_DEF_m_token_5"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_DEF_p_token_5"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_DOMAIN_p_token_5"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_GAUSS0_p_token_5"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_GAUSS1_p_token_5"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_GAUSS2_p_token_5"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_GAUSS3_p_token_5"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_GAUSS4_p_token_5"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_GAUSS5_p_token_5"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_GAUSS6_p_token_5"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_NEU1_p_token_5"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_NEU2_p_token_5"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_NEU3_p_token_5"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_NEU4_p_token_5"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_NEU5_p_token_5"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_NEU6_p_token_5"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_RESEED0_m_token_5"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_RESEED1_m_token_5"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_RESEED2_m_token_5"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_RESEED3_m_token_5"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_RESEED4_m_token_5"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_RESEED5_m_token_5"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_RESEED6_m_token_5"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 5,
+   "key": "arm_TRUTH_p_token_5"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_ALT_m_prompt_6"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_ALT_p_prompt_6"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_ANS_m_prompt_6"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_ANS_p_prompt_6"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_DEF_m_prompt_6"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_DEF_p_prompt_6"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_DOMAIN_p_prompt_6"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_GAUSS0_p_prompt_6"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_GAUSS1_p_prompt_6"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_GAUSS2_p_prompt_6"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_GAUSS3_p_prompt_6"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_GAUSS4_p_prompt_6"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_GAUSS5_p_prompt_6"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_GAUSS6_p_prompt_6"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_NEU1_p_prompt_6"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_NEU2_p_prompt_6"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_NEU3_p_prompt_6"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_NEU4_p_prompt_6"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_NEU5_p_prompt_6"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_NEU6_p_prompt_6"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_RESEED0_m_prompt_6"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_RESEED1_m_prompt_6"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_RESEED2_m_prompt_6"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_RESEED3_m_prompt_6"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_RESEED4_m_prompt_6"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_RESEED5_m_prompt_6"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_RESEED6_m_prompt_6"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 6,
+   "key": "arm_TRUTH_p_prompt_6"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_ALT_m_token_6"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_ALT_p_token_6"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_ANS_m_token_6"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_ANS_p_token_6"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_DEF_m_token_6"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_DEF_p_token_6"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_DOMAIN_p_token_6"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_GAUSS0_p_token_6"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_GAUSS1_p_token_6"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_GAUSS2_p_token_6"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_GAUSS3_p_token_6"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_GAUSS4_p_token_6"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_GAUSS5_p_token_6"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_GAUSS6_p_token_6"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_NEU1_p_token_6"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_NEU2_p_token_6"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_NEU3_p_token_6"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_NEU4_p_token_6"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_NEU5_p_token_6"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_NEU6_p_token_6"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_RESEED0_m_token_6"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_RESEED1_m_token_6"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_RESEED2_m_token_6"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_RESEED3_m_token_6"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_RESEED4_m_token_6"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_RESEED5_m_token_6"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_RESEED6_m_token_6"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 6,
+   "key": "arm_TRUTH_p_token_6"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 7,
+   "key": "arm_ALT_p_prompt_7"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "prompt",
+   "rung": 7,
+   "key": "arm_ANS_m_prompt_7"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "prompt",
+   "rung": 7,
+   "key": "arm_GAUSS2_p_prompt_7"
+  },
+  {
+   "dir": "ALT",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_ALT_m_token_7"
+  },
+  {
+   "dir": "ALT",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_ALT_p_token_7"
+  },
+  {
+   "dir": "ANS",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_ANS_m_token_7"
+  },
+  {
+   "dir": "ANS",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_ANS_p_token_7"
+  },
+  {
+   "dir": "DEF",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_DEF_m_token_7"
+  },
+  {
+   "dir": "DEF",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_DEF_p_token_7"
+  },
+  {
+   "dir": "DOMAIN",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_DOMAIN_p_token_7"
+  },
+  {
+   "dir": "GAUSS0",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_GAUSS0_p_token_7"
+  },
+  {
+   "dir": "GAUSS1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_GAUSS1_p_token_7"
+  },
+  {
+   "dir": "GAUSS2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_GAUSS2_p_token_7"
+  },
+  {
+   "dir": "GAUSS3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_GAUSS3_p_token_7"
+  },
+  {
+   "dir": "GAUSS4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_GAUSS4_p_token_7"
+  },
+  {
+   "dir": "GAUSS5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_GAUSS5_p_token_7"
+  },
+  {
+   "dir": "GAUSS6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_GAUSS6_p_token_7"
+  },
+  {
+   "dir": "NEU1",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_NEU1_p_token_7"
+  },
+  {
+   "dir": "NEU2",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_NEU2_p_token_7"
+  },
+  {
+   "dir": "NEU3",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_NEU3_p_token_7"
+  },
+  {
+   "dir": "NEU4",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_NEU4_p_token_7"
+  },
+  {
+   "dir": "NEU5",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_NEU5_p_token_7"
+  },
+  {
+   "dir": "NEU6",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_NEU6_p_token_7"
+  },
+  {
+   "dir": "RESEED0",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_RESEED0_m_token_7"
+  },
+  {
+   "dir": "RESEED1",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_RESEED1_m_token_7"
+  },
+  {
+   "dir": "RESEED2",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_RESEED2_m_token_7"
+  },
+  {
+   "dir": "RESEED3",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_RESEED3_m_token_7"
+  },
+  {
+   "dir": "RESEED4",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_RESEED4_m_token_7"
+  },
+  {
+   "dir": "RESEED5",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_RESEED5_m_token_7"
+  },
+  {
+   "dir": "RESEED6",
+   "sign": -1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_RESEED6_m_token_7"
+  },
+  {
+   "dir": "TRUTH",
+   "sign": 1,
+   "conv": "token",
+   "rung": 7,
+   "key": "arm_TRUTH_p_token_7"
+  }
+ ],
+ "meas": [
+  "cyc",
+  "strat",
+  "y"
+ ],
+ "base": [
+  "lpP",
+  "lpS",
+  "nll",
+  "pB40",
+  "pR40",
+  "proj"
+ ],
+ "fields": {
+  "arm_ALT_m_prompt_0": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_0": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_0": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_prompt_0": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_prompt_0": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_prompt_0": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_prompt_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_prompt_0": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_0": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_prompt_1": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_1": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_1": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_prompt_1": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_prompt_1": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_prompt_1": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_prompt_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_prompt_1": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_1": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_prompt_2": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_2": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_2": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_prompt_2": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_prompt_2": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_prompt_2": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_prompt_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_prompt_2": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_2": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_prompt_3": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_3": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_3": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_prompt_3": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_prompt_3": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_prompt_3": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_prompt_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_prompt_3": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_3": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_prompt_4": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_4": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_4": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_prompt_4": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_prompt_4": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_prompt_4": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_prompt_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_prompt_4": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_4": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_prompt_5": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_5": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_5": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_prompt_5": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_prompt_5": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_prompt_5": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_prompt_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_prompt_5": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_5": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_prompt_6": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_6": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_6": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_prompt_6": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_prompt_6": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_prompt_6": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_prompt_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_prompt_6": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_6": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_prompt_7": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_prompt_7": [
+   "lpP",
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_prompt_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ALT_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_ANS_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DEF_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_DOMAIN_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS0_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS1_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS2_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS3_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS4_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS5_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_GAUSS6_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU1_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU2_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU3_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU4_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU5_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_NEU6_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED0_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED1_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED2_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED3_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED4_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED5_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_RESEED6_m_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ],
+  "arm_TRUTH_p_token_7": [
+   "lpS",
+   "nll",
+   "pB40",
+   "pR40"
+  ]
+ },
+ "_nb_version": "A2R3-N5-LEVER-v1"
+}

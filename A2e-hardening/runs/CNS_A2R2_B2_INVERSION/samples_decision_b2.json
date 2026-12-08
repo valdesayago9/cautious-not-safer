@@ -1,0 +1,8 @@
+{
+ "seconds_per_greedy_reply": 0.41401042738189436,
+ "projected_minutes_all": 32.23761194547017,
+ "projected_minutes_negated": 16.118805972735085,
+ "which": "all",
+ "rule": "K = 4 samples at T = 1 (top-k 0, top-p 1) in PRIOR. After the greedy pass, the measured seconds per reply decide, by this rule written before any generation: all 1,168 PRIOR claims if the projected time is at most 60 minutes; else the 584 negated PRIOR claims if that projection is at most 60 minutes; else none. The decision is saved and reused on a resumed session. It depends on time only, never on a label",
+ "_nb_version": "CNS-A2R2-B2-INVERSION-v1"
+}

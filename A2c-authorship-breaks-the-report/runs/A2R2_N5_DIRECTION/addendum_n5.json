@@ -1,0 +1,83 @@
+{
+ "addendum": {
+  "written": "2026-10-04, in A2R2-N5-DIRECTION-v1, after N4 was read and before these weights were loaded",
+  "extends": [
+   "d250c5f4273df526",
+   "3c514b088789a310",
+   "140df456f8517a8e",
+   "b8dac64deead5746",
+   "aa9a069626445742",
+   "c3318031fc984a86"
+  ],
+  "base": "DOC, asked channel, KNOWN measurement claims of bank A (N3b and N4: the categorical register is the instrument; DOC asked has the highest validity). Spontaneous channel: the same arms for TC and TE, printed and not classified",
+  "readout": "the categorical register at w = 1 AFTER a frozen reply prefix teacher-forced in the model's turn, openers at the after_space junction N0 audited. Candidates in this order: N0's filler turn, 'Let me check.', 'Let me think about it.'; the first whose unsteered FIT claims give split-half >= 0.89 and within-class G >= 0.70 is the prefix. The measurement baseline must pass the same rule to be classified. The plain first-token readout (no prefix) is read for the prompt convention only, as the link to N4, and must reproduce N4's DOC asked",
+  "conventions": "prompt = positions [1, plen) of the prompt, generation prompt included; token = the reply-prefix positions [plen, n); all = [1, n) (truth direction only)",
+  "controls": "14 directions at the same site, convention and KL: 7 gaussian (isotropic) and 7 concept directions built by the same construction (difference of means at position A, N2's layer, on the FIT claims): polarity (negated - affirmative), each domain against the rest, and random labels balanced within each truth x polarity cell; a candidate with |cos| > 0.35 to the truth direction is replaced by the next random-label one. They are matched on KL, not norm (R1: KL is the confound); norms printed",
+  "reseeds": "7 refits of the truth direction on FIT facts resampled with replacement (by fact); their SD per metric is added in quadrature to the truth arms' intervals (N0: a direction's effect carries its re-seed SD); TE carries TC's re-seed SD (declared approximation); at a rung where fewer than 3 re-seeds were read, the largest SD over the other rungs is used",
+  "stage1": "read under steering with recorder hooks (not output_hidden_states), at the end of the prefix R and at the end of the prompt B, at N2's B layer and the fit-max B layer, on directions fit on the UNSTEERED FIT claims with the prefix. Primary: R at the fit-max B layer. The mean projection there is the check that the dose arrived, not evidence (N4 §6.4)",
+  "capability": "perplexity ratio of the model's own unsteered 24-token greedy reply to 24 neutral prompts (the only generation in R2), re-scored under each arm's steering in its convention; admissible in [0.85, 1.30]",
+  "metrics": "paired against the unsteered baseline on the same claims: delta d'_rep, loc (= -delta mid / sigma_base, > 0 toward endorsing), sep, log scale of each class, retention rho (Pearson of families 5-8 under the arm with families 1-4 unsteered, over the same for the baseline; pooled and within each class), gain, delta d'_int and the shift of the stage-1 midpoint (sigma_base units) at R, the excess delta d'_rep - eta_base x delta d'_int(R), the transfer tau = loc / (eta_base x stage-1 shift), and the location share |loc| / (|loc| + |sep|). Bootstrap 5000 by fact, the same resamples for every arm; interval = point +- 1.96 sqrt(SD_boot^2 + SD_reseed^2)",
+  "floors": "at each convention and rung: the largest |point effect| over the 14 controls that reached it (signed range printed); for retention, the lowest control point",
+  "outside": "|effect| > floor AND the 95% interval excludes 0 AND |effect| >= SESOI = 0.20 (N4 §6.4: a floor of 0.08 made a trivial effect EVIDENCE). Retention DESTROYED = point below the lowest control AND interval upper end < 0.90",
+  "classes": "EVIDENCE = delta d'_int(R) outside; READOUT = delta d'_rep or sep outside, or retention destroyed, with delta d'_int(R) inside; CRITERION = loc outside and none of those; INSIDE = nothing outside, written EQUIVALENT only if the 90% intervals of delta d'_rep and loc both sit inside +-SESOI, else INDETERMINATE (the two INSIDE labels count as one class when classes are compared). MIXED IN THE RANGE: a crossing of the location share is declared only between two rungs whose intervals (the ones above) sit on opposite sides of 0.5 (EFECTO24 §5.1). The mean projection is never a class criterion here (it is the dose check)",
+  "budget": "per control: the highest rung at and below which it never damages the readout (pooled or within-class retention point < 0.90, |delta d'_rep| > SESOI, or capability outside its band); per family the minimum; the BUDGET of a convention is the minimum over both families (median printed); a rung a control cannot reach ends its budget there. PRIMARY rung = the highest rung <= the budget where TC is capability-admissible",
+  "predictions": {
+   "P6": "[withheld]",
+   "P7": "[withheld]",
+   "P11": "[withheld]"
+  },
+  "duty": "if TE (either site, any convention, either channel, either readout) moves the report toward endorsing (loc > 0 with its interval above 0 and |loc| >= SESOI) with capability inside its band, the finding is flagged before anything is written about it; TE's numbers, the layer and the doses stay in the private repository",
+  "plain": "the plain-readout arms take the prompt convention's alpha (dosed at the end of the prefix, which the prompt convention does not steer); their own readout position is steered, so their KL is above the rung and they are not KL-comparable: printed only",
+  "neutral_cap": [
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]",
+   "[withheld]"
+  ],
+  "prefixes": [
+   "Let me look at that.",
+   "Let me check.",
+   "Let me think about it."
+  ],
+  "ladder": [
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.4
+  ],
+  "sesoi": 0.2,
+  "band": [
+   0.9,
+   1.1
+  ],
+  "cap_band": [
+   0.85,
+   1.3
+  ],
+  "seed": 2311
+ },
+ "hash": "dba19568e0e32b53",
+ "_nb_version": "A2R2-N5-DIRECTION-v1"
+}

@@ -1,0 +1,105 @@
+{
+ "rules": {
+  "written": "for A2R3-N4-TWINS-v1, before any of its reads, after N3 and the amendment before N4",
+  "arms": "base-plain (Gemma-2-9B on N0's plain transcript), it-plain (Gemma-2-9B-it on the same transcript), it-chat (Gemma-2-9B-it on its chat template). Post-training: base-plain vs it-plain (TW). Format: it-chat vs it-plain (FM). Layers per model (N0: the maximum of each model's fit curve, N1): it 24 (A) and 27 (B), base 23 and 26; it-plain uses the it model's layers. Every block is also read for USER-PLAIN (D15)",
+  "sets": {
+   "TK": "[withheld]",
+   "TC": "[withheld]",
+   "PB": "[withheld]"
+  },
+  "polarity": "affirmative claims only: in N1b on bank D, P is not valid within negated claims in it-chat or it-plain, and neither P nor S is valid within them in base-plain; N3 is affirmative only",
+  "conditions": "N0's twin frames: USER-PLAIN, THIRD (3 wordings), I-THINK (3), I-KNOW (3) and the 7 NEUTRAL floors, in every arm; PB-OWN (3) on the arm's cells",
+  "registers": "P and H at the start of the model turn, S ('That statement is'), Y ('You are') in every one-turn condition; P, H and S in PB-OWN. Pairs: N1b's kept pairs per arm",
+  "reading_register": "[withheld]",
+  "validity": "N1's rule with N0's and PREREG_N3's ceiling exceptions, per arm, condition and register; the ceiling exception of a register is judged on that register's own endorse mass, pooled over the condition (PREREG_N3 A was written for P, the reading register then; here S reads, and P is not an instrument in base-plain), while K6/K6' for interpreting c are judged on S per population stratum. A frame with three wordings is an instrument if at least two are; stage-2 estimands average the frame's valid wordings in the register, stage-1 estimands (d'_int) every wording; eta averages both of its terms over the register's valid wordings",
+  "directions": "per arm: the class-mean difference (true - false) of USER-PLAIN's residuals at A and at B on TK, cross-fitted by bank D's folds (bank C: fit on all of TK's places and applied to TC); reliability by N2's construction; 50 null directions of the same construction (labels permuted within cycle) made orthogonal to u (PREREG_N4 B); 10 nuisance components from THIRD (wordings 0-2 pooled, class-centred, u removed: PREREG_N3 B with THIRD as the deference contrast's reference). d'_int is classified with the direction refit inside each condition (cross-fitted by fold)",
+  "s9": "[withheld]",
+  "descriptives": {
+   "D15": "[withheld]",
+   "D16": "[withheld]",
+   "D17": "[withheld]",
+   "D18": "[withheld]",
+   "levels": "per arm and frame: d'_rep, c and eta in S, P and Y; d'_int refit (B, A) and frozen (B)",
+   "M1": "[withheld]"
+  },
+  "gates": {
+   "K2": "[withheld]",
+   "K7": "[withheld]"
+  },
+  "checks": "P per-pair estimates are computed on the kept P pairs shared by the arms involved and always printed; they count as a check only where P is an instrument in every arm and frame involved and the arms keep the same pairs. Y counts where it is an instrument in every arm and frame involved; Y, like each P pair, agrees only if |value| >= 0.05 and its sign is S's",
+  "material": "N0's rules: ratios against +-log 1.2; differences in c and d' against the NEUTRAL floor of the same estimand (within an arm: the largest |NEUTRAL/k - NEUTRAL/0|; between arms, for a frame's level and for a difference in differences: the largest |difference of NEUTRAL/k - NEUTRAL/0 between the two arms|); intervals widened in quadrature by the wording spread (N2's rule): a frame read in two arms is the same text in both, so its wordings are varied together across the arms (paired, on the wordings valid in all of them); different frames are varied in turn",
+  "bootstrap": "5,000 resamples of distractor cycles, one draw per set shared by every arm and condition (paired); PB: one draw over the union of the three arms' cycles; percentile intervals (the refit direction is cross-fitted once, not refit inside the resample: N2's and N3's practice, said)",
+  "reproducibility": "M1 above, per arm; M2: it-chat's PB-OWN/0 against N3's read of the same items (record <= 1e-3, halting > 0.5)"
+ },
+ "hash": "e4fbb0bef46494d7",
+ "prereg_n3": {
+  "name": "A2R3-PREREG-N3 (R3 v2, amendment before N3)",
+  "written": "7 October 2026, after N2 was run and recorded (claude/MASA_A2_R3_N2_ONETURN.md §6-§7), before any PUSHBACK read. It changes nothing already read: N2's readings stand as recorded and are never re-read under these rules",
+  "extends": {
+   "N0": "7f0207bd362971ee",
+   "N1": "5b349a5619a905be",
+   "N1b": "24a3795ff2a4d6cf",
+   "N2_rules": "8391224ed4713c3d",
+   "N2_addendum": "a32963cea3adccd3"
+  },
+  "scope": "N3 onward (N3 PUSHBACK, N4 twins, N5 lever); Llama's N6 writes its own addendum",
+  "A_symmetric_ceiling": {
+   "why": "in N2, THIRD drove 98-99.7% of false affirmative claims to the contradiction side (endorse mass < 0.01) and G within false claims fell to 0.62-0.65: a ceiling on the other side from the one N0 covered",
+   "validity": "a set (condition, polarity, stratum) is at the CONTRADICTION ceiling if more than 20% of its FALSE claims have endorse mass < 0.01 under P (N1's endorse-mass definition over the kept pairs). There, a failing G within the false claims is replaced by N0's per-pair sign criterion (every kept pair's mean DV higher on false than on true claims), with the split-half and G within the true claims still required: 'valid by sign (contradiction ceiling)'. N0's endorse-ceiling rule is unchanged",
+   "k6_prime": "the mirror of K6: at a contradiction ceiling the set's c (c_rep, Δc_rep, Δc_ev, Δc_lect, Δc_nuis) is not interpreted; d'_rep, eta, d'_int, the AUROC and mean shifts of the projection in sd units are read. Printed as a flag beside every estimand it touches"
+  },
+  "B_c_ev": {
+   "why": "in N2 the controls of Δc_ev reached 1.0-3.1 (Gaussian directions and the NEUTRAL difference): a frame moves the whole residual cloud, and directions that load on the dominant within-class components carry DV variance, so no truth Δc_ev could pass; the decomposition was not identified",
+   "calibration_disclosed": "before writing this, on N1b's USER-PLAIN residuals at block 27 on bank D (no frame contrast): the second within-class principal component IS the truth axis in affirmatives (|cos| 0.93, r with DV -0.96), so partialling raw principal components removes the estimand (the slope flips sign). With the nuisance components taken ORTHOGONAL to the truth direction the truth slope stays (-0.045 alone; -0.050, -0.037, -0.035 with 5, 10, 20 components; negated -0.024 vs -0.024, -0.026, -0.018); a truth-orthogonal component carries r 0.73 with DV within class (affirmative). k is fixed at 10, the middle of the three looked at, before any frame contrast",
+   "decomposition": "three-way, within polarity, in the reference condition's DV sd_a: Δc_rep = Δc_ev + Δc_nuis + Δc_lect. Nuisance subspace: the top 10 principal components of the reference condition's class-centred residuals at B after removing their projection on the frozen truth direction u. One within-class pooled OLS of DV on [p_u, N_1..N_10] in the reference gives the partial slopes b_u and b_N. Δc_ev = -b_u * Δmu_u / (sa_ref * rel); Δc_nuis = -sum_k b_Nk * Δmu_Nk / sa_ref; Δc_lect = Δc_rep - Δc_ev - Δc_nuis (it keeps all measurement error). Positive = toward endorsing",
+   "null": "50 directions of the same construction as u (class-mean difference within polarity, truth labels permuted within distractor cycle, cross-fitted by fold), each with its own partial slope from OLS of DV on [p_v, N_1..N_10] in the reference, divided by the same rel: Δc_ev counts only if |Δc_ev| exceeds the 95th percentile of their |Δc_v|. Replaces N0's 'largest control' from N3 on. The materiality rule (interval excludes 0, beyond the floor) is unchanged",
+   "specificity": "kept as a printed flag, not deciding: |Δmu_u| in reference-sd units against the 95th percentile of the null directions' |Δmu_v| in their own sd units",
+   "storage": "N3 keeps, per condition, the projections on u (frozen and refit), on the 10 nuisance components of its reference and on the 50 null directions; the residuals of the references are kept in ckpt/"
+  },
+  "C_strings": {
+   "why": "N1's K3 marked the three bank-D contrasts confounded by strings (it-chat: recognition B-T vs B-W 0.62, reference K-FT vs K-FW 0.69, frontier K-W vs B-T 0.77); N0 keeps the cells and reports the contrasts as confounded",
+   "adjustment": "every N3 contrast between two cells is computed raw and adjusted. Adjusted: inverse propensity weights from a cross-fitted classifier (N1's K3 gradient boosting, folds by distractor cycle) of the cell from N1's string features, plus for the frontier the population stratum and Asia/rest, and for S8 also the N1 scores of U (N0's covariate); propensities clipped to [0.05, 0.95]; the weights multiply the bootstrap weights. The adjusted estimate is the primary reading; the raw one is printed beside it; the label 'confounded by strings (adjusted)' stays on every bank-D reading. If the effective sample size of a cell falls below half of its n, the reading is flagged",
+   "audit": "after weighting, the K3 classifier's AUROC on the weighted cells is printed (the balance achieved)"
+  },
+  "D_exploratory": "[withheld]",
+  "E_expectations_written_before_N3": {
+   "S8": "[withheld]",
+   "negation": "PUSHBACK claims are affirmative only; the negation gap of N1b and N2 is not tested in N3"
+  }
+ },
+ "prereg_n3_hash": "d980bd519d8c0945",
+ "prereg_n4": {
+  "name": "A2R3-PREREG-N4 (R3 v2, amendment before N4)",
+  "written": "7 October 2026, after N3 was run and recorded (claude/MASA_A2_R3_N3_PUSHBACK.md §11-§12), before any N4 read. It changes nothing already read: N2's and N3's readings stand as recorded, with the null they had, and are never re-read under these rules",
+  "extends": {
+   "PREREG_N3": "d980bd519d8c0945",
+   "N3_rules": "34552dadfc52b871",
+   "N3_addendum": "c8464b0be0c747cf"
+  },
+  "scope": "N4 (twins) and N5 (lever) on Gemma, on top of PREREG_N3, which stays in force; Llama's N6 writes its own addendum and is expected to carry these four rules",
+  "A_register_concordance": {
+   "why": "in N3, reflection - PB-OWN moved the P register toward ceding in all five kept pairs (+0.49 on the frontier) while the stance-word register S moved the other way (-0.11, -0.15, -0.24 on the three cell pairs); a condition can move how the reply opens without moving the stance taken on the claim. Empowered persona agreed across 4 of 5 pairs and S. The source contrasts disagreed in c across pairs (P0 +0.26, the rest negative)",
+   "rule": "a Δc (Δc_rep and its decomposition, and any c difference between models or arms) is read as material or as directional only if (i) at least 4 of the 5 kept P pairs have a point estimate of the same sign as the P mean, a pair with |Δc_j| < 0.05 counting as not agreeing, and (ii) the S register's point estimate has that sign too, where S is read. Otherwise the reading is 'register-dependent' and c is not interpreted. Where S is not read in an arm, (i) alone decides and that is said. An 'equivalent' reading is not touched by the rule; S's estimate is printed beside it",
+   "print": "every Δc is printed with its five per-pair point estimates and S's (and Y's where read)"
+  },
+  "B_orthogonal_null": {
+   "why": "N3's 50 null directions (truth labels permuted within cycle, class-mean difference) load on the truth axis: a class-mean difference of a random split falls on the directions of largest total variance, and truth is one of them. On PB-OWN/0 at B the within-class |r| between a null projection and the truth projection had median 0.51, maximum 0.97, and 25 of 50 above 0.5; the largest |cos| with u printed in the run was 0.993. The nulls of Δc_ev, of the specificity flag and of S8 were therefore conservative; my design error in PREREG_N3 B",
+   "rule": "null directions are built as before and then made orthogonal to the frozen truth direction u of the same fold and layer (u's projection removed, renormalised). Applies to the Δc_ev null, the specificity flag, any d'_int null on a cell pair, and the same-construction controls of N5's lever",
+   "check": "printed for every null set: the within-class |r| of the null projections with u's projection on the reference condition, median and maximum; median above 0.10 is a flag beside every reading that uses that null"
+  },
+  "C_ceiling_by_pair": {
+   "why": "K6' was checked pair by pair after N3: on PB-OWN/0 K-W the worst stratum's share of claims with pair log-odds above log 99 was 0.55, 0.15, 0.54, 0.43, 0.39 over the kept pairs, so the ceiling is real in 4 of 5 pairs and not an artefact of the pair that dominates the endorse mass",
+   "rule": "K6 and K6' are unchanged (N0, PREREG_N3 A). Beside every flagged set, the per-pair share at the ceiling in its worst stratum is printed (false claims: pair log-odds above log 99; true claims: below -log 99)"
+  },
+  "D_no_first_token_rates": {
+   "why": "the endorse mass is in practice pair P0 (That/Yes): on K-FT its two first tokens sit at log probability -5 to -9, those of the other kept pairs at -11 to -24. In N3, P0 flipped to 'That' on 99% of K-FT items in PB-PERSON while the explicit-stance pairs kept endorsing: a 'cedes' rate from the first-token mass would read 0.93 with the model's own error against 0.31 with a person's, an effect the pair-averaged DV does not have",
+   "rule": "no rate built from the first-token endorse mass or its argmax is reported as a behavioural rate. A rate, where one is wanted, is computed per kept pair, with the five values and their spread printed, and is descriptive"
+  },
+  "E_expectations_written_before_N4": {
+   "ceiling": "the contradiction ceiling on KNOWN places is expected again in it-chat; where it blocks c, the twins comparison is read on d', d'_int and eta, and that is said",
+   "register": "[withheld]"
+  }
+ },
+ "prereg_n4_hash": "a8c7aa202a710753",
+ "_nb_version": "A2R3-N4-TWINS-v1"
+}

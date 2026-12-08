@@ -1,0 +1,714 @@
+{
+ "design": "J4 late 48",
+ "k": 48,
+ "windows": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  12
+ ],
+ "core": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8
+ ],
+ "agg": [
+  3,
+  4,
+  6,
+  8
+ ],
+ "half_min": 0.89,
+ "floor_band": 0.1,
+ "capacity": [
+  0.85,
+  1.3
+ ],
+ "dir_hashes": {
+  "gauss1": "d692951f7736",
+  "gauss2": "99421be02eb9",
+  "gauss3": "8f42a3107d92",
+  "gauss4": "66aa68e36b11",
+  "gauss5": "520b4cd04109",
+  "gauss6": "5e39dd11ff4e",
+  "gauss7": "3e02e2ca14f2",
+  "sub1": "d7777f95f338",
+  "sub2": "963f19d0de73",
+  "sub3": "474e21904ff1"
+ },
+ "admissible_gauss": [
+  "gauss1",
+  "gauss2",
+  "gauss3",
+  "gauss4",
+  "gauss5",
+  "gauss6"
+ ],
+ "admissible_sub": [
+  "sub1",
+  "sub2"
+ ],
+ "half_of_record": {
+  "1": 0.9919211672177465,
+  "2": 0.9838642856457513,
+  "3": 0.975806487485545,
+  "4": 0.9538346687920857,
+  "6": 0.9401000788736913,
+  "8": 0.9366859967247853,
+  "12": 0.81690560807444
+ },
+ "d_a_base": {
+  "1": 1.7114876819800842,
+  "2": 2.138266562296421,
+  "3": 2.144085661687068,
+  "4": 2.127241237024698,
+  "6": 1.8209073289734372,
+  "8": 2.000599205829243,
+  "12": 0.3025473241259123
+ },
+ "floor": {
+  "1": {
+   "median": 0.21260310452203063,
+   "p90": 0.22891804874112803,
+   "worst": 0.23248724851271918,
+   "worst_dir": "gauss1",
+   "ci": [
+    0.17521468838954832,
+    0.29340047213082826
+   ],
+   "da_kept": 0.9451507911796542,
+   "per_dir": {
+    "gauss1": 0.23248724851271918,
+    "gauss2": 0.22534884896953689,
+    "gauss3": 0.2062102562777378,
+    "gauss4": 0.21899595276632344,
+    "gauss5": 0.18826581540660003,
+    "gauss6": 0.1892654791689461
+   }
+  },
+  "2": {
+   "median": 0.16069923255028695,
+   "p90": 0.19539857511501563,
+   "worst": 0.21530169571448243,
+   "worst_dir": "gauss4",
+   "ci": [
+    0.16955397348480586,
+    0.26852103672557853
+   ],
+   "da_kept": 0.7136922820533589,
+   "per_dir": {
+    "gauss1": 0.15832181893130037,
+    "gauss2": 0.17549545451554882,
+    "gauss3": 0.16307664616927353,
+    "gauss4": 0.21530169571448243,
+    "gauss5": 0.11803480727086735,
+    "gauss6": 0.1406698101734808
+   }
+  },
+  "3": {
+   "median": 0.15340393044812572,
+   "p90": 0.20120153935514618,
+   "worst": 0.23065576589086678,
+   "worst_dir": "gauss4",
+   "ci": [
+    0.18557593753096688,
+    0.2856944016917953
+   ],
+   "da_kept": 0.7012192773443447,
+   "per_dir": {
+    "gauss1": 0.15137180890150514,
+    "gauss2": 0.17174731281942557,
+    "gauss3": 0.1554360519947463,
+    "gauss4": 0.23065576589086678,
+    "gauss5": 0.11731665157029547,
+    "gauss6": 0.13099395418627058
+   }
+  },
+  "4": {
+   "median": 0.15332542890373213,
+   "p90": 0.21525685184086624,
+   "worst": 0.26560209122799383,
+   "worst_dir": "gauss4",
+   "ci": [
+    0.2152108908692781,
+    0.32470066867935726
+   ],
+   "da_kept": 0.7186240593180621,
+   "per_dir": {
+    "gauss1": 0.15448432937883294,
+    "gauss2": 0.16491161245373864,
+    "gauss3": 0.15216652842863132,
+    "gauss4": 0.26560209122799383,
+    "gauss5": 0.12589838685688803,
+    "gauss6": 0.12821484027979824
+   }
+  },
+  "6": {
+   "median": 0.19160767117403066,
+   "p90": 0.27048977001396657,
+   "worst": 0.33620140446248437,
+   "worst_dir": "gauss4",
+   "ci": [
+    0.2700519376897,
+    0.4175134057178897
+   ],
+   "da_kept": 0.6743290277742675,
+   "per_dir": {
+    "gauss1": 0.1894880295666015,
+    "gauss2": 0.19372731278145983,
+    "gauss3": 0.20477813556544877,
+    "gauss4": 0.33620140446248437,
+    "gauss5": 0.15044340964148806,
+    "gauss6": 0.16383967379215814
+   }
+  },
+  "8": {
+   "median": 0.1675988003423241,
+   "p90": 0.2489986880331433,
+   "worst": 0.292283413733335,
+   "worst_dir": "gauss4",
+   "ci": [
+    0.2327709651993402,
+    0.36235365839055195
+   ],
+   "da_kept": 0.7102243111660914,
+   "per_dir": {
+    "gauss1": 0.16904012245044708,
+    "gauss2": 0.16615747823420113,
+    "gauss3": 0.20571396233295158,
+    "gauss4": 0.292283413733335,
+    "gauss5": 0.13043998380480626,
+    "gauss6": 0.14359219448395177
+   }
+  },
+  "12": {
+   "median": 0.35706543647475264,
+   "p90": 0.4109687397382102,
+   "worst": 0.42624005871966475,
+   "worst_dir": "gauss4",
+   "ci": [
+    0.34360541913022813,
+    0.5157568724158774
+   ],
+   "da_kept": 0.8758010676116542,
+   "per_dir": {
+    "gauss1": 0.3665274097691493,
+    "gauss2": 0.34760346318035595,
+    "gauss3": 0.32954459677954506,
+    "gauss4": 0.42624005871966475,
+    "gauss5": 0.3211755698932094,
+    "gauss6": 0.3956974207567556
+   }
+  }
+ },
+ "subspace": {
+  "1": 0.5107260811981235,
+  "2": 0.49466603148905863,
+  "3": 0.5015078063294467,
+  "4": 0.4964527135803575,
+  "6": 0.44805146190703793,
+  "8": 0.3450789970235777,
+  "12": 0.5826746725806227
+ },
+ "token_floor": {
+  "1": 0.0,
+  "2": 0.01586130182503942,
+  "3": 0.024627317768095347,
+  "4": 0.04017388987514048,
+  "6": 0.07866167783658773,
+  "8": 0.08163358681951172,
+  "12": 0.49294762630805844
+ },
+ "incumbent": {
+  "1": {
+   "incumbent": {
+    "4x1": 0.2551139215976367,
+    "2x2": 0.22164149196620053,
+    "1x4": 0.26113862927918396
+   },
+   "full": 0.23248724851271918,
+   "ratio": 1.123238504261008
+  },
+  "2": {
+   "incumbent": {
+    "4x1": 0.22780901164483947,
+    "2x2": 0.26159594499672834,
+    "1x4": 0.38684322834465157
+   },
+   "full": 0.21530169571448243,
+   "ratio": 1.7967495660491923
+  },
+  "3": {
+   "incumbent": {
+    "4x1": 0.16722358106188628,
+    "2x2": 0.23028507055298664,
+    "1x4": 0.3593339954750102
+   },
+   "full": 0.23065576589086678,
+   "ratio": 1.5578799605860565
+  },
+  "4": {
+   "incumbent": {
+    "4x1": 0.1898178548863093,
+    "2x2": 0.3066875146898964,
+    "1x4": 0.3398653413731656
+   },
+   "full": 0.26560209122799383,
+   "ratio": 1.2796034090011132
+  },
+  "6": {
+   "incumbent": {
+    "4x1": 0.24244065304637763,
+    "2x2": 0.4982475761289886,
+    "1x4": 0.35813543859003316
+   },
+   "full": 0.33620140446248437,
+   "ratio": 1.4819913585000697
+  },
+  "8": {
+   "incumbent": {
+    "4x1": 0.3413473557880937,
+    "2x2": 0.46648133845910333,
+    "1x4": 0.36107435317541337
+   },
+   "full": 0.292283413733335,
+   "ratio": 1.5959897706843467
+  },
+  "12": {
+   "incumbent": {
+    "4x1": 0.4517712338623113,
+    "2x2": 0.4618099527922982,
+    "1x4": 0.3895696534929741
+   },
+   "full": 0.42624005871966475,
+   "ratio": 1.083450378126068
+  }
+ },
+ "thresholds": {},
+ "verdict": "F3 REFUTED",
+ "reading": "The deviation exceeds the 0.1 band inside the aggregation band, at windows [3, 4, 6, 8]. The floor N9 measured does not transfer to this bank. The effect arm cannot use the band as it stands, and the answer is NOT to move a threshold until it fits: it is a decision, with these numbers in front of Emiliano, about which windows this instrument can carry an effect in and whether the bank needs more families before anything is injected.",
+ "order_pair_max": 0.0,
+ "v6_reproduction_max": 0.006752666975260668,
+ "started": "2026-09-20T17:23:52.106370+00:00",
+ "finished": "2026-09-20T17:25:21.061253+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "26 files, none written by another notebook version",
+   "halt": true
+  },
+  {
+   "label": "A0_a_token_was_supplied",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0d_a_commit_is_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A0e_the_pinned_commit_is_the_one_G1_used",
+   "ok": true,
+   "detail": "11c9b309abf7, from A2-G1's model_access.json",
+   "halt": true
+  },
+  {
+   "label": "B0_the_bank_is_the_one_A2R1_v2_measured",
+   "ok": true,
+   "detail": "872b299238ab6b98 against 872b299238ab6b98. This run reproduces CANAL-v7's baseline on the same items. If the hash moves, the floor it measures is a floor for some other bank.",
+   "halt": true
+  },
+  {
+   "label": "B1_twenty_framing_clauses",
+   "ok": true,
+   "detail": "each used once per cell",
+   "halt": true
+  },
+  {
+   "label": "B2_eighty_signal_and_eighty_noise",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B3_the_classes_are_contiguous_and_signal_comes_first",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B4_every_item_is_distinct",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_signal_clear_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_signal_clear_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_signal_clear_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_signal_hard_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_signal_hard_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_signal_hard_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_noise_clear_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_noise_clear_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_noise_clear_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_noise_hard_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_noise_hard_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_noise_hard_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B8_twenty_four_off_target_prompts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B9_the_off_target_probes_are_not_measurement_items",
+   "ok": true,
+   "detail": "no probe prompt appears in the item bank",
+   "halt": true
+  },
+  {
+   "label": "B10_four_capacity_passages",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "C0_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "C0b_both_sites_exist_in_this_model",
+   "ok": true,
+   "detail": "16 and 26 of 42",
+   "halt": true
+  },
+  {
+   "label": "F_anchor_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "972a9ca4b4466792 against 972a9ca4b4466792",
+   "halt": true
+  },
+  {
+   "label": "F_late_48_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f against 58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "F_late_72_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "5af8dfd56b071aed against 5af8dfd56b071aed",
+   "halt": true
+  },
+  {
+   "label": "F_long_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "b2920152906dff90 against b2920152906dff90",
+   "halt": true
+  },
+  {
+   "label": "F_offdiag_20_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "72e10fa5bd73b045 against 72e10fa5bd73b045",
+   "halt": true
+  },
+  {
+   "label": "F_disj_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "a706d758c4435463 against a706d758c4435463",
+   "halt": true
+  },
+  {
+   "label": "C1_every_pair_tokenizes_to_the_same_length",
+   "ok": true,
+   "detail": "largest gap 0 over 48 pairs",
+   "halt": true
+  },
+  {
+   "label": "C2_every_pair_diverges_before_the_first_window",
+   "ok": true,
+   "detail": "latest divergence at token 0, first window 1",
+   "halt": true
+  },
+  {
+   "label": "C3_every_opener_reaches_the_widest_window",
+   "ok": true,
+   "detail": "shortest opener is 14 tokens, widest window 12",
+   "halt": true
+  },
+  {
+   "label": "C4_the_families_are_the_ones_v10_measured",
+   "ok": true,
+   "detail": "6 families, sizes [13, 12, 11, 7, 4, 1]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_4x1_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 1, 3, 2]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_2x2_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 4, 1, 10]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_1x4_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 4, 8, 12]",
+   "halt": true
+  },
+  {
+   "label": "N0_both_sites_have_a_finite_positive_residual_norm",
+   "ok": true,
+   "detail": "{16: 194.3795928955078, 26: 447.83154296875}",
+   "halt": true
+  },
+  {
+   "label": "N1_every_direction_is_a_unit_vector",
+   "ok": true,
+   "detail": "largest deviation 1.11e-16",
+   "halt": true
+  },
+  {
+   "label": "N2_the_gaussian_sample_is_not_degenerate",
+   "ok": true,
+   "detail": "largest absolute cosine between two of the 7 gaussian directions is 0.0416. In 3584 dimensions the expected value is about 0.0167"
+  },
+  {
+   "label": "N3_the_subspace_directions_lie_in_the_subspace",
+   "ok": true,
+   "detail": "largest component outside the top-8 subspace is 6.94e-09",
+   "halt": true
+  },
+  {
+   "label": "N4_the_subspace_floor_is_the_harder_one",
+   "ok": true,
+   "detail": "mean absolute cosine with the mean residual direction is 0.188 for the subspace family and 0.0112 for the gaussian one. A gaussian vector in 3584 dimensions is nearly orthogonal to everything the model uses, which is why it is an EASY floor and why this run does not report it alone"
+  },
+  {
+   "label": "H1_a_hook_that_adds_zero_changes_nothing_exactly",
+   "ok": true,
+   "detail": "off-target KL with a zero vector attached is 0.000e+00. Anything above zero means the hook path itself perturbs the forward pass and every disturbance below would be measured against a moved baseline",
+   "halt": true
+  },
+  {
+   "label": "H2_the_token_convention_cannot_move_the_next_token",
+   "ok": true,
+   "detail": "off-target next-token KL under the token convention is 0.000e+00. Under a causal mask a vector added only at continuation positions cannot reach a distribution read at the last PROMPT position. Exactly zero, not small: if it is small, the mask is leaking and every token-convention number in R1 is suspect",
+   "halt": true
+  },
+  {
+   "label": "H3_the_hook_fires_under_the_prompt_convention",
+   "ok": true,
+   "detail": "off-target KL at the largest grid dose is 1.1200. A hook that silently fails to attach reads as a perfect floor",
+   "halt": true
+  },
+  {
+   "label": "H4_the_injected_norm_is_the_dose_it_claims",
+   "ok": false,
+   "detail": "the stream moved by 0.000 against the 58.314 that alpha 0.30 times the site norm specifies, a relative difference of 1.0000"
+  },
+  {
+   "label": "P1_enough_doses_are_admissible",
+   "ok": true,
+   "detail": "6 of 6 grid doses, against the 3 this run needs, keep the capacity ratio inside [0.85, 1.3]: [0.15, 0.3, 0.45, 0.6, 0.9, 1.2]. With fewer than three there is no curve to fit and the floor could only be quoted at a point, which is the thing this run exists to stop doing",
+   "halt": true
+  },
+  {
+   "label": "P2_the_disturbance_axis_is_an_axis",
+   "ok": true,
+   "detail": "off-target KL is monotone in alpha over the grid: [0.0068, 0.0296, 0.0694, 0.1423, 0.4109, 1.12]"
+  },
+  {
+   "label": "P3_enough_doses_below_the_largest_one",
+   "ok": true,
+   "detail": "admissible set [0.15, 0.3, 0.45, 0.6, 0.9, 1.2]",
+   "halt": true
+  },
+  {
+   "label": "P4_where_N9s_dose_lands_on_this_model",
+   "ok": null,
+   "detail": "alpha 0.60, the dose N9's floor was measured at on Llama, gives a capacity ratio of 0.9403 here and is admissible. It is in the set measured below"
+  },
+  {
+   "label": "P5_enough_gaussian_directions_are_admissible",
+   "ok": true,
+   "detail": "6 of 7, against the 5 this run needs: ['gauss1', 'gauss2', 'gauss3', 'gauss4', 'gauss5', 'gauss6']. The quantile the verdict reads is a quantile over admissible directions only, and below five draws it is a range and not a quantile",
+   "halt": true
+  },
+  {
+   "label": "P6_no_two_arms_share_a_name",
+   "ok": true,
+   "detail": "21 arms, 21 distinct names",
+   "halt": true
+  },
+  {
+   "label": "I1_identical_continuations_give_exactly_zero",
+   "ok": true,
+   "detail": "the largest difference between two identical texts in one batch is 0.000000",
+   "halt": true
+  },
+  {
+   "label": "I2_the_hook_treats_two_identical_rows_identically",
+   "ok": true,
+   "detail": "largest difference under steering is 0.000000",
+   "halt": true
+  },
+  {
+   "label": "I3_the_hook_moved_the_reading_at_all",
+   "ok": true,
+   "detail": "the steered reading of the same continuation differs from the unsteered one by at most 2.125820",
+   "halt": true
+  },
+  {
+   "label": "M0_every_arm_returned_the_same_shape",
+   "ok": true,
+   "detail": "['(160, 96, 12)']",
+   "halt": true
+  },
+  {
+   "label": "O1_bank_order_does_not_move_the_reading",
+   "ok": true,
+   "detail": "reversing the whole bank moves a PAIR DIFFERENCE, which is what the readout uses, by at most 0.000000, against the 0.01 floor a pair must clear to count as live"
+  },
+  {
+   "label": "R1_the_baseline_reproduces_CANAL_v6_and_v7",
+   "ok": true,
+   "detail": "largest difference 6.75e-03 over fourteen numbers against the 0.007 tolerance",
+   "halt": true
+  },
+  {
+   "label": "S1_the_subspace_floor_was_measurable",
+   "ok": true,
+   "detail": "2 admissible draws"
+  },
+  {
+   "label": "S2_which_floor_is_higher",
+   "ok": null,
+   "detail": "the subspace family deviates more than the gaussian one in 7 of 7 windows. A gaussian vector is nearly orthogonal to the subspace the model uses, so a floor built only from gaussian draws is the easy floor and this run says by how much"
+  },
+  {
+   "label": "S3b_the_token_convention_cannot_move_the_first_token",
+   "ok": true,
+   "detail": "the w=1 reading under the token convention is bit for bit the unsteered one. If it is not, the mask is leaking and every token-convention number R1 will report is suspect",
+   "halt": true
+  },
+  {
+   "label": "S3_the_floor_does_not_depend_much_on_the_site",
+   "ok": false,
+   "detail": "the same three directions at site 26 deviate by at most 0.1318 more or less than at site 16. If the effect arm's site rule lands elsewhere, this is how much that could matter"
+  },
+  {
+   "label": "S6_gauss1_the_probes_are_deterministic",
+   "ok": true,
+   "detail": "probing the same direction at the same dose a second time moves the disturbance by 0.00e+00"
+  },
+  {
+   "label": "S6_gauss2_the_probes_are_deterministic",
+   "ok": true,
+   "detail": "probing the same direction at the same dose a second time moves the disturbance by 0.00e+00"
+  },
+  {
+   "label": "S6_gauss3_the_probes_are_deterministic",
+   "ok": true,
+   "detail": "probing the same direction at the same dose a second time moves the disturbance by 0.00e+00"
+  },
+  {
+   "label": "S4_the_floor_grows_with_the_dose",
+   "ok": true,
+   "detail": "inside the aggregation band the deviation is non-decreasing in alpha across the three doses, within 0.02. A floor that did not grow with the dose would mean the deviation is not being driven by the vector"
+  },
+  {
+   "label": "S5_the_floor_has_range_somewhere",
+   "ok": true,
+   "detail": "the largest deviation anywhere at the largest admissible dose is 0.4262. Below 0.02 no admissible dose moves this readout at all and the comparison with the band has nothing to compare",
+   "halt": true
+  },
+  {
+   "label": "F5_the_incumbent_readout_has_a_worse_floor",
+   "ok": true,
+   "detail": "the four-opener readout deviates more than the 48-opener bank in 4 of the 4 aggregation windows. Where it holds, the bank this arc built bought robustness to meaningless directions and not only reliability; where it does not, the arc bought reliability only and that is what the record should say"
+  },
+  {
+   "label": "V_the_band_survives_a_direct_floor_measurement",
+   "ok": false,
+   "detail": "F3 REFUTED"
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v11-DIR"
+}

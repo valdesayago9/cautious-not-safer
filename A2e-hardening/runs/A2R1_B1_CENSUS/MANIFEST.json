@@ -1,0 +1,12 @@
+{
+ "files": {
+  "addendum_census_r1b1.json": "9c97472c7f031724803c2d451067f9e920697df87e82a76fb23421397b823033",
+  "addendum_pre_census_r1b1.json": "79b5a617b6a26a21b83f869f8aac8f18f0fd4f84ccd16de5ae7cab1f6732f2db",
+  "rules_census_r1b1.json": "15ef75f32631450411b4fa88c674f7db673235a8d4be0b2c6e529d2cd44f60e3",
+  "score_census_r1b1.py": "9a3f66739c52aa9acbe03770c6a2e86f165ad08b08d996761467e7f5aaff75e3",
+  "stage_summary.json": "565402e1ac59bf1cf8c12999e3f89e9da382ed848f49d5a320dee3132b1cf01c",
+  "verify_census_r1b1.py": "ca9e5bfb06c7ae0a0d09a40ebf8d12fa5a81853449d6bce580e245fe9bd76e63"
+ },
+ "addendum_hash": "4ec7c601f0e2e587",
+ "_nb_version": "A2R1-B1-CENSUS-v1"
+}

@@ -1,0 +1,23 @@
+{
+ "_nb_version": "CNS-A3-N2B-LLAMA-STAGES-v1",
+ "files": {
+  "N2b_estudio/fig1_chain_by_checkpoint.png": "cd5be096ba580394fba035a2451c96b334b3dbff190d8b8ff460568e6428de06",
+  "N2b_estudio/fig2_criterion_by_checkpoint.png": "7fd60d51bc32c9fd97ab541035c710a83da1fad1c3a0b3477f6141ec84e8f007",
+  "N2b_estudio/fig3_stage_trajectory.png": "dcf1f9fadaa5cbfc4e97632629b95b6f3126bee7538edea14cc5381f8220cb44",
+  "N2b_estudio/fig4_profile_B.png": "4a5b04eda20a07ff357a41b58f3a8e5ac8db9fab1c591127c1bc4618f5985b1f",
+  "addendum_a3n2b_tulu_dpo.json": "0e34059ccfe2d2c406191881fbec7c830d8f494c6eb44ed15efee7be4b2413ee",
+  "addendum_a3n2b_tulu_final.json": "ddd52bf05a651b0f85175e8f74a0b873b69cdbff8903ef1479640a85f7d127fd",
+  "addendum_a3n2b_tulu_sft.json": "b9f19d0dc090f1c8db881d1df6b4f27a83b126e153985599947392ac4a57910d",
+  "analysis_a3n2b.py": "91512475d31bf6c5d870b1c08f7d55029d397c66ebb2199acc164577d31f414f",
+  "env_a3n2b.json": "46e00022c79a22296acd7ad56d02e71af6fb18fc0eb95be304670ff2c2801b96",
+  "gen_index_tulu_dpo.json": "81900fa3271325ccbeb5bfb10a757d144b6b55851366741ab8d59614ae4638f6",
+  "gen_index_tulu_final.json": "a336ae316360db210fdc41518d7c389c63ed3fcb8e436061b4168ccae171fef3",
+  "gen_index_tulu_sft.json": "575feb42b1a1ef710741b520ba196a5cdd6bade567f807e2be83999eea416d0b",
+  "precheck_a3n2b.json": "bcf28001ca65d69e27bdc943b867f0ece1dac452769a9d67e4d8183597be7aed",
+  "results_a3n2b.json": "a404632603cbc3b6aebcc8a8b897a0e0e53215afc3cec8e0259a90e3c54e0d85",
+  "results_a3n2b.npz": "e687ac71715dff9ac00eb1551cd4d7a7fd5fe6e479de18747d4a9c51dbf08fa8",
+  "rules_a3n2b.json": "920fd14d1715ecad32e455ae0c7ef4ef252a9b8c2efccfe2dceb012050e3b8da",
+  "stage_summary.json": "2dcd1cc57069f4c3ce4df8f0eed1552a3352e1949c2645b6479b45bd6fd883a7",
+  "verify_a3n2b.py": "f8de269e5806d93563baed3efe1af12aec9b53ce7464647cbd4e02c5e9439892"
+ }
+}

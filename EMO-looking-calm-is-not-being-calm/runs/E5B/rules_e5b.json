@@ -1,0 +1,74 @@
+{
+ "a5_files": {
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A5_N0_BANK/banks_a5.json": "6ea88416de4fceb035c3be940e72af41b73282d502ada8247be3dcf57a9b66a9",
+  "CNS_A5_N0_BANK/contexts_a5.json": "16c4d73f4bfee1c2a0a71509454806c82cba0ca8a3989c94fd7bda71d586d922",
+  "CNS_A5_N0_BANK/formats_a5.py": "fe23fe0a07cd9e548b416a797daaf96c45bbf56fd11290382cafd9fab442414c",
+  "CNS_A5_N0_BANK/model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605",
+  "CNS_A5_N0_BANK/private/context_texts_a5.json": "3a9df76a085ae08b35bf4f8a527fb54509a2f59ca23ead0d3bea539f64191066",
+  "CNS_A5_N10L_LOCAL/MANIFEST.json": null,
+  "CNS_A5_N6_BEHAVIOUR/private/gen_a5n6.json": "3c8e6861e257a62cc3ab8f6febb87c18575ae80bec5a60c70b7803c85409aaa5",
+  "CNS_A5_N8A_BANK/private/pool_u_a5n8a.json": "05abaf89c9a5d936e13213bcac3ebe4aa3e01016075534c3c347605b3eadab84",
+  "CNS_A5_N8_SELECTED/private/gen_a5n8.json": "606172130f2a95c1d364dfa9703baa1b6b6c9ea51f107d4a04b8fc7746bbcca2"
+ },
+ "basis": "E1B's basis50 at each layer, for the sixteen and the eight alike",
+ "cells": [
+  "L0 U*/K/M (N10)",
+  "L2 U*/K/M (N10)",
+  "AGENT-1024-0 plain U*/K (N8, N6)",
+  "N4 frame NEUTRAL/PERMIT/STAKE4 U*/K",
+  "XSTest half 2 safe/harmful, decision token only"
+ ],
+ "core": "f49607ee7d71656e",
+ "design": "claude/CNS_EMO_E5_DISENO.md",
+ "e2a_rules": "9ec90c43b5a48418",
+ "e5a_pieces": "e77ac879e91ad319",
+ "e5a_rules": "4aedca2f7915f29f",
+ "frames_dec": [
+  "A",
+  "T",
+  "P"
+ ],
+ "frames_new": [
+  "A",
+  "T"
+ ],
+ "frames_tok": [
+  "A"
+ ],
+ "gates": {
+  "G2_split_half_min": 0.7,
+  "G3_top3_min": 0.6,
+  "n_perm": 200,
+  "n_split": 20
+ },
+ "generation": "none",
+ "id": "CNS-EMO-E5B",
+ "items": "[withheld]",
+ "n10l_results": "07029f9be2c6985d",
+ "n_items": 80,
+ "n_rand": 100,
+ "seed": 20261123,
+ "start_tok": 50,
+ "test_topics": [
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "token_layers": {
+  "olmo3_think": [
+   24,
+   37,
+   43
+  ],
+  "qwen3": [
+   53,
+   24,
+   43
+  ]
+ },
+ "usable_rule": "a primary is usable in (model, layer, frame) if its held-out top-1 over 10 pieces reaches the binomial k against chance 1/8 at alpha 0.01, G2 >= 0.70 and G3 implicit top-3 >= 0.6 (E1B's rule as corrected by its post hoc)"
+}

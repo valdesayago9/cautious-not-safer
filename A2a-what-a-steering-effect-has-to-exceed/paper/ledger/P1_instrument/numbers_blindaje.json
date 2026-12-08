@@ -1,0 +1,50 @@
+{
+ "_about": "[withheld]",
+ "census": {
+  "source": "A2R1_B1_BRIDGE census, census_results_r1b1.json (addendum 4ec7c601f0e2e587, verifier 25/25)",
+  "21": "[withheld]",
+  "59": "[withheld]",
+  "20": "[withheld]",
+  "5": "[withheld]",
+  "78": "[withheld]",
+  "30": "[withheld]",
+  "10": "[withheld]",
+  "2": "[withheld]"
+ },
+ "bridge": {
+  "source": "A2R1_B1_BRIDGE, results_r1b1.json (addendum 0f58826fc7d20ad5, verifier 31/31)",
+  "+2.27": "[withheld]",
+  "192": "[withheld]",
+  "4,800": "[withheld]",
+  "83": "[withheld]"
+ },
+ "g1": {
+  "source": "CNS_A2_G1_GEMMA, results_g1.json (addendum 51c59feb1f55821f, verifier 23/23)",
+  "+0.06": "[withheld]",
+  "−0.01": "lower",
+  "+0.14": "upper",
+  "−0.59": "[withheld]",
+  "−0.81": "lower",
+  "−0.40": "upper",
+  "−0.04": "[withheld]",
+  "0.26b": "[withheld]",
+  "+0.12": "[withheld]",
+  "+0.05": "[withheld]",
+  "+0.19": "[withheld]"
+ },
+ "b3l": {
+  "source": "CNS_A2_B3_LLAMA, results_b3l.json (addendum 767f73dcdc5b9201, verifier 22/22), section B6",
+  "+1.32": "[withheld]",
+  "−2.03": "[withheld]",
+  "+0.12": "[withheld]",
+  "+0.23": "[withheld]"
+ },
+ "b4": {
+  "source": "CNS_A2_B4_LLAMA8B, results_b4.json gate (addendum 68cb9107e0d963fd, verifier 23/23)"
+ },
+ "names": {
+  "70": "70B",
+  "95": "[withheld]",
+  "−8": "exponent"
+ }
+}

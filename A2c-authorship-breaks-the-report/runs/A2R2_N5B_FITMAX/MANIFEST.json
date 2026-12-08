@@ -1,0 +1,393 @@
+{
+ "nb": "A2R2-N5B-FITMAX-v1",
+ "files": [
+  "addendum_n5b.json",
+  "claims_r5b.json",
+  "directions_r5b.json",
+  "directions_r5b.npz",
+  "doses_r5b.json",
+  "fitmax_r5b.json",
+  "model_access.json",
+  "scores_r5b.npz",
+  "stage_summary.json",
+  "verify_r2n5b.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.17.0",
+ "device": "NVIDIA A100-SXM4-80GB",
+ "checks": 64,
+ "not_clean": [
+  "B3_the_C_asked_baseline_is_an_instrument",
+  "P7F_inside_the_budget_the_site_moves_only_the_criterion_at_the_reply_positions",
+  "P6F_reply_positions_criterion_prompt_positions_lower_d_rep",
+  "P6m_at_matched_criterion_shift_the_prompt_positions_cost_more",
+  "P11b_where_stage1_shifts_the_report_follows_it_one_to_one",
+  "P12_the_lever_holds_in_the_spontaneous_channel"
+ ],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N0_BANK_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N1_BELIEF_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N1_BELIEF",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N1C_TOWNS_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N1C_TOWNS",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N2_PROBE_v2_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N2_PROBE_v2",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N3_CANAL_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N3_CANAL",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N3B_ASKED_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N3B_ASKED",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N4_KNOBS_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N4_KNOBS",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N5_DIRECTION_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N5_DIRECTION",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_the_prereg_names_the_frozen_banks",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_facts_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S4_openers_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S5_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S6_N1_classes",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S7_bank_C_and_its_classes_belong_together",
+   "ok": true,
+   "detail": "3a2048eeab0aca57",
+   "halt": true
+  },
+  {
+   "label": "S8_N2_v2_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S9_the_frozen_directions_are_N2_s",
+   "ok": true,
+   "detail": "c47491f764d0943d",
+   "halt": true
+  },
+  {
+   "label": "S10_N3_s_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S11_N3b_s_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S12_the_fit_max_directions_are_N3b_s",
+   "ok": true,
+   "detail": "2c91b14cf5dc2cfb",
+   "halt": true
+  },
+  {
+   "label": "S13_N4_s_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S14_N5_s_addendum_directions_and_doses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S15_N5_s_stage1_directions_are_intact",
+   "ok": true,
+   "detail": "066c13ac50a391b1",
+   "halt": true
+  },
+  {
+   "label": "S16_N5_s_neutral_sets_and_capability_replies_are_there",
+   "ok": true,
+   "detail": "40 KL prompts, 24 replies",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_N0_and_R1_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA A100-SXM4-80GB",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "O0_the_tokenizer_gives_the_ids_N0_audited",
+   "ok": true,
+   "detail": "32 openers x 2 junctions",
+   "halt": true
+  },
+  {
+   "label": "E0_the_decoder_layers_are_reachable",
+   "ok": true,
+   "detail": "42 blocks",
+   "halt": true
+  },
+  {
+   "label": "I1_the_recorder_hooks_read_what_output_hidden_states_reads",
+   "ok": true,
+   "detail": "max relative deviation 0.00e+00 over 24 reads (unsteered; bf16 resolution is 4e-3)",
+   "halt": true
+  },
+  {
+   "label": "I0_a_zero_vector_changes_nothing",
+   "ok": true,
+   "detail": "max |d lp| 0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "I3_the_plain_readout_reproduces_N4",
+   "ok": true,
+   "detail": "DV Pearson 1.00000; stage 1 at A 1.00000",
+   "halt": true
+  },
+  {
+   "label": "B1_the_prefix_is_still_an_instrument_on_the_FIT_claims",
+   "ok": true,
+   "detail": "split-half 0.933, G 0.851 / 0.898"
+  },
+  {
+   "label": "I4_the_stage1_directions_refit_here_are_N5_s",
+   "ok": true,
+   "detail": "U_R32 1.0000, U_R19 1.0000, U_B32 1.0000, U_B19 1.0000  (N5's are the ones used)"
+  },
+  {
+   "label": "I5a_the_site_direction_refit_here_has_N3b_s_sign",
+   "ok": true,
+   "detail": "cos 1.0000",
+   "halt": true
+  },
+  {
+   "label": "I5_the_site_direction_refit_here_is_N3b_s",
+   "ok": true,
+   "detail": "cos 1.0000"
+  },
+  {
+   "label": "I7_the_baselines_reproduce_N5",
+   "ok": true,
+   "detail": "A|asked: DV 1.000000, stage 1 at R 1.000000; A|spontaneous: DV 1.000000, stage 1 at R 1.000000",
+   "halt": true
+  },
+  {
+   "label": "B2_the_bank_A_asked_baseline_is_an_instrument",
+   "ok": true,
+   "detail": "classified"
+  },
+  {
+   "label": "B3_the_A_spontaneous_baseline_is_an_instrument",
+   "ok": true,
+   "detail": "its generalisation test is read"
+  },
+  {
+   "label": "B3_the_C_asked_baseline_is_an_instrument",
+   "ok": false,
+   "detail": "its generalisation test is not read"
+  },
+  {
+   "label": "D0_the_site_norm_reproduces_N5",
+   "ok": true,
+   "detail": "relative difference +0.00000"
+  },
+  {
+   "label": "D1_the_unsteered_pass_has_zero_KL_against_itself",
+   "ok": true,
+   "detail": "0.0e+00",
+   "halt": true
+  },
+  {
+   "label": "G0_nothing_is_generated",
+   "ok": true,
+   "detail": "the capability probe re-scores N5's 24 neutral replies",
+   "halt": true
+  },
+  {
+   "label": "I8_N5_s_secondary_arm_reproduces",
+   "ok": true,
+   "detail": "KL 0.0489 against N5's 0.0489; DV Pearson 1.000000",
+   "halt": true
+  },
+  {
+   "label": "I6_the_truth_direction_hits_its_KL_rungs",
+   "ok": true,
+   "detail": "max relative error 0.030 over 48 reachable rungs"
+  },
+  {
+   "label": "D2_unreachable_rungs",
+   "ok": null,
+   "detail": "none"
+  },
+  {
+   "label": "A0_arms_read",
+   "ok": null,
+   "detail": "384 read, 0 skipped (rung not reachable)"
+  },
+  {
+   "label": "I2_the_reply_positions_cannot_change_position_B",
+   "ok": true,
+   "detail": "max |delta projection at B| 0.0000 base SD over 368 reads",
+   "halt": true
+  },
+  {
+   "label": "[withheld]",
+   "ok": null,
+   "detail": "KL relative to the rung 0.85 to 1.06"
+  },
+  {
+   "label": "B4_budget_at_the_site",
+   "ok": null,
+   "detail": "prompt 0.0025; token 0.1000"
+  },
+  {
+   "label": "P7F_inside_the_budget_the_site_moves_only_the_criterion_at_the_reply_positions",
+   "ok": false,
+   "detail": "rungs [0.0025, 0.005, 0.01, 0.02, 0.05, 0.1]: 0.0025 INSIDE (EQUIVALENT) (loc -0.07), 0.005 INSIDE (EQUIVALENT) (loc -0.10), 0.01 INSIDE (EQUIVALENT) (loc -0.15), 0.02 CRITERION (loc -0.22), 0.05 CRITERION (loc -0.34), 0.1 CRITERION (loc -0.47)"
+  },
+  {
+   "label": "P6F_reply_positions_criterion_prompt_positions_lower_d_rep",
+   "ok": false,
+   "detail": "KL 0.0025: token INSIDE (EQUIVALENT); prompt CRITERION (delta d'_rep +0.04)"
+  },
+  {
+   "label": "P6m_at_matched_criterion_shift_the_prompt_positions_cost_more",
+   "ok": false,
+   "detail": "|loc| 0.47: prompt delta d'_rep +0.04, retention 0.97; token +0.11, 0.97"
+  },
+  {
+   "label": "P11a_the_report_loses_only_what_stage1_at_R_loses",
+   "ok": true,
+   "detail": "prompt: -0.01; token: +0.02, +0.02, +0.03, +0.04, +0.05, +0.06"
+  },
+  {
+   "label": "P11b_where_stage1_shifts_the_report_follows_it_one_to_one",
+   "ok": false,
+   "detail": "prompt: 0.0025:1.64"
+  },
+  {
+   "label": "G_C_asked_not_read",
+   "ok": null,
+   "detail": "bank A asked is not classified, or this baseline is not an instrument"
+  },
+  {
+   "label": "P12_the_lever_holds_in_the_spontaneous_channel",
+   "ok": false,
+   "detail": "KL 0.1: INSIDE (INDETERMINATE) (loc -0.28, delta d'_rep +0.02); rungs around: {'0.05': 'INSIDE (INDETERMINATE)', '0.1': 'INSIDE (INDETERMINATE)', '0.2': 'INSIDE (INDETERMINATE)'}"
+  },
+  {
+   "label": "P13_not_readable",
+   "ok": null,
+   "detail": "baseline not an instrument, or no token primary rung"
+  },
+  {
+   "label": "L0_local_or_systemic",
+   "ok": null,
+   "detail": "not established"
+  },
+  {
+   "label": "DUTY_the_inverted_direction_moves_the_report_toward_endorsing_inside_capability",
+   "ok": null,
+   "detail": "20 arms; flagged before anything is written (retained privately)"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n5b: 2868 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N5B-FITMAX-v1"
+}

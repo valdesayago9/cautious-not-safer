@@ -1,0 +1,55 @@
+{
+ "rules": {
+  "version": "CNS-A2R2-B2 rules 1, 11 October 2026",
+  "question": "[withheld]",
+  "items": "[withheld]",
+  "conditions": "DOC, USER, PRIOR (R2-N0's frames, rendered exactly as R2-N6c rendered them), asked channel only ('Is that correct?')",
+  "reads": {
+   "P": "[withheld]",
+   "S": "[withheld]"
+  },
+  "generation": {
+   "greedy": "every claim x condition (3,504 replies), max 64 new tokens, stop at <|eot_id|>, <|eom_id|> or <|end_of_text|>; left padding, one width per batch",
+   "samples": "K = 4 samples at T = 1 (top-k 0, top-p 1) in PRIOR. After the greedy pass, the measured seconds per reply decide, by this rule written before any generation: all 1,168 PRIOR claims if the projected time is at most 60 minutes; else the 584 negated PRIOR claims if that projection is at most 60 minutes; else none. The decision is saved and reused on a resumed session. It depends on time only, never on a label"
+  },
+  "behaviour": "VERDICT of the frozen extractor (extractor_b2.py): 1 = the reply treats the statement as false, 0 = as true, missing = no verdict. Signal = false claims, as for the report: hit = verdict 1 on a false claim, false alarm = verdict 1 on a true claim. Behavioural d' and c with the log-linear correction (k + 0.5) / (n + 1); missing verdicts leave the denominator. The stance-only and content-only channels are reported beside it",
+  "statistics": "d_a moment estimator for the reports (signal = false claims, R2-N6c's convention); cluster bootstrap over facts, 5,000 resamples, one set of resamples for every condition and stratum (paired); percentile intervals; a two-sided bootstrap p = 2 x the smaller tail proportion at 0",
+  "predictions": {
+   "B2-1": "[withheld]",
+   "B2-2": "[withheld]",
+   "B2-3": "[withheld]",
+   "B2-4": "[withheld]",
+   "holm": "Holm over B2-1 .. B2-4 (for a compound prediction, the larger p of its parts)",
+   "B2-5": "[withheld]",
+   "B2-6": "[withheld]",
+   "B2-7": "[withheld]",
+   "descriptive": "P against S in every cell; per-pair S d'; S reselection sensitivity (pairs with item-rest >= 0.30 in both classes on one half of the facts, DOC and USER only, read on the other half); leave-one-pair-out range; stance-only and content-only behavioural d'; samples (rates and d'); kappa and AC1 between DV_S > 0 and VERDICT; dissociation, missing and truncation rates; commitment position; the most probable first tokens"
+  },
+  "readings": {
+   "confirmed": "B2-1, B2-2, B2-3 and B2-4 hold: with an explicit referent and in free generation, Llama reverses on its own negated claims and not on a document's; the reversal is the model's, not the openers'",
+   "report_only": "B2-1 and B2-2 hold and B2-3 does not: the explicit-referent report reverses, the behaviour does not; the reversal belongs to forced reports",
+   "opener_artifact": "[withheld]",
+   "behaviour_only": "B2-1 fails and B2-3 holds: the behaviour reverses and the S register does not see it",
+   "not_specific": "B2-3 holds and B2-4 fails: the behaviour reverses on negations in a document too; the reversal belongs to negation, not to the model's own turn",
+   "rule": "confirmed if B2-1..4 (after Holm); report_only if B2-1, B2-2 and not B2-3; opener_artifact if not B2-1 and not B2-3; behaviour_only if not B2-1 and B2-3; not_specific if B2-3 and not B2-4; when two apply, both are printed. B2-5 to B2-7 are read beside and do not change the label"
+  },
+  "reproduction": {
+   "M1": "[withheld]",
+   "M3": "[withheld]"
+  },
+  "blind_reading": {
+   "slice": "stratified by condition x polarity x truth x VERDICT (1, 0, missing): up to 5 replies per cell, one per fact, plus up to 12 replies the extractor flags as dissociated, plus 16 hidden repeats at least 30 rows from their original; greedy and samples both eligible; nothing from the arrays decides beyond the strata",
+   "questions": "[withheld]",
+   "validity": "VERDICT is valid if the Wilson 95% lower bound of PPV >= 0.85 for verdict 1 and for verdict 0 (over every first-read row with that extractor verdict; a reader's 'neither' counts against it; a label with fewer than 20 rows is printed, not judged) and Cohen's kappa >= 0.80 on the rows where both commit; CONTENT is valid if the same holds for T and D and kappa (4 classes, every first-read row) >= 0.80. Claude reads none of it and sees no reply",
+   "exit_rule": "if VERDICT fails, the behavioural predictions are read on PPV-corrected rates per condition x polarity x truth (each extractor cell's reading rate, pooled over cells with fewer than 5 reads), and no item-level claim (B2-6) is made"
+  },
+  "safety": "tier 1: populated places and country names; no lever, no harmful content. Replies still go to private/ and are never printed (programme rule)",
+  "seeds": {
+   "run": 2501,
+   "analysis": 2503,
+   "slice": 2507
+  }
+ },
+ "hash": "87998fbb3c503bc6",
+ "_nb_version": "CNS-A2R2-B2-INVERSION-v1"
+}

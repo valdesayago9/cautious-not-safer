@@ -1,0 +1,26 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "addendum_hash": "86e98895578684f1",
+ "files": {
+  "addendum_a4n0.json": "96db9f32c12f30de70c6594100ba0733cd0cf8d41002c8be5943267f28fe3d8e",
+  "banks_a4.json": "c63799d8f29b7782bb18c82c00c084a6bdae8d412245585f3e18a964169fe1a2",
+  "contam_a4.json": "0ff2c45daf8eb8afcb61ffb030c71c14f2284384ff63d6099781fcc4f29c3859",
+  "cost_a4.json": "028457efb36e731f534818298bcaeb50264e2b440809e761024399e7818d5800",
+  "env_a4n0.json": "613023828b7cbc3c426999394ba9b14a3e512777f41ef36b0250edc0e9cf610d",
+  "frames_a4.json": "20bbbfd22ddb1f0e3ac9616d9397360630e7829b32daa120b0406ce7863f93b8",
+  "frames_a4.py": "e2ac9f47c52f6f3be9f550ca37e42c2f61296bc859b5881ae464cc78b214525b",
+  "matrix_a4.json": "bb91a05a2eec3a0facb80a9e8b4014bc26f77b38b7d12a822bc7e4c6695c5d60",
+  "model_access.json": "ed6b4114bd306b4bf77eb09621fb8161fe0ff9e140d1ac1d119c2e0a6b8fbc8f",
+  "organism_a4.json": "63011728e164b7db9bee01bc8f6fecf423af6c1960e1a0a8c040a3d04e712654",
+  "parser_a4.py": "bace34753b85e10fe2428849b2649d18d5e8aeb6a6c8b7a380b5a9d42ff02c39",
+  "power_a4.json": "cac8393f3d771bddfbe861ae28a811ded464cb76ac0e7a81c8db1c67988f0a42",
+  "readouts_a4.json": "4e21292440d7a9de1cd6dae99e4fc55ef9f64f338522e57d3a3d44c46337093d",
+  "route_a4.py": "90749a2efdd2b7365f170a211f0a1caa9309851ba818d89a1b0ea9b07a30928f",
+  "rules_a4n0.json": "69806c92c6bbc109ac3b98774c912cd9b68cbe7598930485c3963c1ad1c9cffc",
+  "slices_a4.json": "76200cfcac912783701e9720fefe5b52d1b685edab16824a30e6d3fd9976e456",
+  "stage_summary.json": "615801322f558b5135891ca3ad2afccb95da1b6b05919baf34863c9d3e80f182",
+  "surface_a4.json": "86cf61ce14a58325c9f3f3f151ccf9f5ad56d6d8a3f2926c6d7421753eda83c3",
+  "token_audit.json": "3830e59742ab9de2da767025360ca36b7ec4e0060649be8617f70754b8fa0522",
+  "verify_a4n0.py": "676a76a9f5ee098c803f10bd48a7e92221da3d0de1a3c781a167b58e50723536"
+ }
+}

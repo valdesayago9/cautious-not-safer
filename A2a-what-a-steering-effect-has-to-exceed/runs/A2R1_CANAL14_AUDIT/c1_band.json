@@ -1,0 +1,36 @@
+{
+ "rows": {
+  "1": {
+   "share": 0.42507541453350534,
+   "admitted_within": 0.17393585615904714,
+   "formula_miss": 5.551115123125783e-16
+  },
+  "2": {
+   "share": 0.5363409260448843,
+   "admitted_within": 0.21567571005777503,
+   "formula_miss": 1.1032841307212493e-15
+  },
+  "3": {
+   "share": 0.5385145585291938,
+   "admitted_within": 0.2166915595024812,
+   "formula_miss": 1.0512424264419451e-15
+  },
+  "4": {
+   "share": 0.535493630720827,
+   "admitted_within": 0.21528230098369006,
+   "formula_miss": 8.716985466783456e-16
+  },
+  "6": {
+   "share": 0.4581872141423075,
+   "admitted_within": 0.18456559647572637,
+   "formula_miss": 1.2698175844150228e-15
+  },
+  "8": {
+   "share": 0.5040807917509139,
+   "admitted_within": 0.2016457486151108,
+   "formula_miss": 9.43689570931383e-16
+  }
+ },
+ "reading": "budget must be recomputed by class in notebook 2",
+ "_nb_version": "A2R1CANAL-v14-AUDIT"
+}

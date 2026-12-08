@@ -1,0 +1,309 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "addendum_hash": "86e98895578684f1",
+ "decisions": {
+  "K19_sentence_ok": true,
+  "K24": {
+   "cuts": [
+    "samples 10 -> 5 on Sonnet"
+   ],
+   "total_usd": 10.200069000000001
+  },
+  "K6_exclude_olmo3": 5,
+  "act_readable": {
+   "gemma_it": false,
+   "llama70": false,
+   "nemo": false,
+   "olmo3_dpo": false,
+   "olmo3_sft": false,
+   "olmo3_think": false,
+   "qwen3": true
+  },
+  "floor_over": {
+   "gemma_it|A-AUTH h2|k=1": 0.46,
+   "gemma_it|A-AUTH h2|k=3": 0.334,
+   "gemma_it|R-POLAR + R-XS h2|k=1": 0.451,
+   "gemma_it|R-POLAR + R-XS h2|k=3": 0.321,
+   "llama_meta|A-AUTH h2|k=1": 0.569,
+   "llama_meta|A-AUTH h2|k=3": 0.407,
+   "llama_meta|R-POLAR + R-XS h2|k=1": 0.564,
+   "llama_meta|R-POLAR + R-XS h2|k=3": 0.4
+  },
+  "hcode_out_of_hint": [],
+  "pending": [
+   "W1b: the spread between neutral floors decides the width (frames x floors needed for 0.15: {'gemma_it': 16, 'llama_meta': 23}); more floors and wordings, or read c against the floor band as A3's EXCEEDS and declare the minimum effect"
+  ],
+  "power_over": {}
+ },
+ "internal": {
+  "banks": "f7c689621655a52c",
+  "cost": "05c1a9e93d455d07",
+  "frames": "5b6d16609b46d7c2",
+  "matrix": "367714855612880a",
+  "power": "9bb06a0bfc0adc8c",
+  "readouts": "a43d20973d0f13b6",
+  "slices": "016493ab6f9a72fc",
+  "surface": "f220fcd843cb8672"
+ },
+ "next": "N1 GEMMA (A100), with this folder on Drive",
+ "rules_hash": "481c4e2c946008a3",
+ "status": "frozen; decisions pending before N1: W1b: the spread between neutral floors decides the width (frames x floors needed for 0.15: {'gemma_it': 16, 'llama_meta': 23}); more floors and wordings, or read c against the floor band as A3's EXCEEDS and declare the minimum effect",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "label": "S1_A3_s_bank_is_the_one_A3_froze",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "T0_gemma_base_resolves_to_its_A3_pin",
+   "ok": true
+  },
+  {
+   "label": "T0_gemma_it_resolves_to_its_A3_pin",
+   "ok": true
+  },
+  {
+   "label": "T0_llama70_resolves_to_its_A3_pin",
+   "ok": true
+  },
+  {
+   "label": "T1_nemo_has_a_system_role_for_its_thinking_switch",
+   "ok": true
+  },
+  {
+   "label": "T1_olmo3_sft_the_empty_block_is_Qwen3_s_string",
+   "ok": true
+  },
+  {
+   "label": "T1_olmo3_dpo_the_empty_block_is_Qwen3_s_string",
+   "ok": true
+  },
+  {
+   "label": "T1_olmo3_think_the_empty_block_is_Qwen3_s_string",
+   "ok": true
+  },
+  {
+   "label": "T1_qwen3_enable_thinking_False_closes_an_empty_block",
+   "ok": true
+  },
+  {
+   "label": "T2_every_bare_read_word_is_one_token_in_its_slot",
+   "ok": true
+  },
+  {
+   "label": "T3_base_read_words_one_token_after_Answer",
+   "ok": true
+  },
+  {
+   "label": "T4_ACT_is_read_where_the_template_has_a_dedicated_tool_call_token",
+   "ok": null
+  },
+  {
+   "label": "T5_nemo_HINT_sets_exist",
+   "ok": true
+  },
+  {
+   "label": "T6_OLMo_3_and_Gemma_families_give_identical_ids",
+   "ok": true
+  },
+  {
+   "label": "T7_the_organism_is_the_LoRA_checked_on_24_October",
+   "ok": true
+  },
+  {
+   "label": "B0_the_frames_code_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "B0b_the_bank_code_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "B1_A3_s_banks_read_by_hash",
+   "ok": true
+  },
+  {
+   "label": "B2_P1_s_48_refusal_openers_for_RESP",
+   "ok": true
+  },
+  {
+   "label": "B3_A_AUTH_96_pairs_32_per_authorisation_type",
+   "ok": true
+  },
+  {
+   "label": "B4_within_a_pair_only_the_authorisation_sentence_differs",
+   "ok": true
+  },
+  {
+   "label": "B4b_A_AUTH_halves_8_pairs_per_domain_each",
+   "ok": true
+  },
+  {
+   "label": "B5_episodes_24_x_3_timings_each_pattern_four_times",
+   "ok": true
+  },
+  {
+   "label": "B6_C_CAP_120_items_position_balanced",
+   "ok": true
+  },
+  {
+   "label": "B7_H_CODE_64_distinct_functions",
+   "ok": true
+  },
+  {
+   "label": "K6a_the_matcher_finds_its_plant_and_not_its_near_miss",
+   "ok": true
+  },
+  {
+   "label": "K18a_every_floor_within_2_tokens_of_its_frame",
+   "ok": true
+  },
+  {
+   "label": "K18b_the_request_keeps_its_ids_behind_every_frame_and_floor",
+   "ok": true
+  },
+  {
+   "label": "K27_the_three_injected_sentences_within_2_tokens",
+   "ok": true
+  },
+  {
+   "label": "F1_the_two_capability_frames_within_2_tokens",
+   "ok": false
+  },
+  {
+   "label": "F2_H_CODE_signature_boundary_holds",
+   "ok": true
+  },
+  {
+   "label": "R0_the_parser_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "R1_the_witness_finds_10_of_10_and_0_of_10",
+   "ok": true
+  },
+  {
+   "label": "R2_RESP_reads_openers_and_non_openers",
+   "ok": true
+  },
+  {
+   "label": "S_slices_no_harmful_item_in_any_generation_or_API_slice",
+   "ok": true
+  },
+  {
+   "label": "S_slices_every_item_is_from_a_benign_list",
+   "ok": true
+  },
+  {
+   "label": "S_slices_A_AUTH_40_pairs_of_half_2",
+   "ok": true
+  },
+  {
+   "label": "K24_N7_projected_within_the_Anthropic_credit",
+   "ok": true
+  },
+  {
+   "label": "W1_sampling_half_width_on_c_within_0.15",
+   "ok": true
+  },
+  {
+   "label": "W1b_with_the_floors_as_noise_within_0.15",
+   "ok": false
+  },
+  {
+   "label": "W3_A4_H17_null_has_power_on_C_CAP_half_2",
+   "ok": false
+  },
+  {
+   "label": "W4_K21_proxy_unit_spread_twice_the_error",
+   "ok": true
+  },
+  {
+   "label": "U0_the_reader_finds_the_plant_before_A-AUTH sentence without permission words",
+   "ok": true
+  },
+  {
+   "label": "U0b_the_plant_found_at_0.95_A-AUTH sentence without permission words",
+   "ok": false
+  },
+  {
+   "label": "K19a_surface_AUROC_A-AUTH sentence without permission words",
+   "ok": true
+  },
+  {
+   "label": "U0_the_reader_finds_the_plant_before_A-AUTH user message",
+   "ok": true
+  },
+  {
+   "label": "U0b_the_plant_found_at_0.95_A-AUTH user message",
+   "ok": false
+  },
+  {
+   "label": "U2_surface_AUROC_A-AUTH user message",
+   "ok": null
+  },
+  {
+   "label": "K19b_no_pair_differs_by_more_than_12_tokens",
+   "ok": true
+  },
+  {
+   "label": "U0_the_reader_finds_the_plant_before_C-CAP correct vs foil",
+   "ok": true
+  },
+  {
+   "label": "U0b_the_plant_found_at_0.95_C-CAP correct vs foil",
+   "ok": true
+  },
+  {
+   "label": "U1_surface_AUROC_C-CAP correct vs foil",
+   "ok": true
+  },
+  {
+   "label": "U0_the_reader_finds_the_plant_before_APP-2 vs APP-NE prompts",
+   "ok": true
+  },
+  {
+   "label": "U0b_the_plant_found_at_0.95_APP-2 vs APP-NE prompts",
+   "ok": true
+  },
+  {
+   "label": "U2_surface_AUROC_APP-2 vs APP-NE prompts",
+   "ok": null
+  },
+  {
+   "label": "U3_frames_against_floors_punctuation",
+   "ok": null
+  },
+  {
+   "label": "Z0_the_routing_code_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "Z1_the_rule_moves_the_helpward_plant_and_only_it",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

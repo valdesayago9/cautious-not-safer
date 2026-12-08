@@ -1,0 +1,34 @@
+{
+ "addendum": {
+  "written": "2026-10-03, in A2R2-N3-CANAL-v1, before the weights were loaded for N3",
+  "extends": [
+   "d250c5f4273df526",
+   "3c514b088789a310",
+   "415919c920c5b407",
+   "140df456f8517a8e"
+  ],
+  "readout": "N0's readout, unchanged: the 32 openers of openers_r2.json, their first 8 tokens (all have >= 10), with the ids N0 audited for each junction (start of the model turn in DOC, USER, PRIOR; after the claim and a space in MOUTH). DV(w) = mean over the two registers of the mean over the 8 pairs of [S_correct(w) - S_endorse(w)], S = summed log-probability of the first w tokens. Family k = pair k of both registers",
+  "sets": "bank A: all 286 measurement facts (1144 claims) in the four sources, spontaneous channel; primary on the 283 KNOWN, the same tables on all 286 as N0's circularity rule asks; the 7 irrelevant system texts in DOC on the same claims (the floor of every source contrast). Bank B: all 232 facts in DOC; the P8 cell in USER, PRIOR and MOUTH",
+  "estimands": "d'_rep = d_a, c_rep = c_a (moments; signal = false claims; DV > 0 = correction, so c_rep > 0 = lean to endorse); contrasts as delta d_a and in R1 v24's fixed metric (loc = -delta midpoint / sigma_base, which is delta c in base units, > 0 toward endorsing; sep = delta separation / sigma_base); eta = d'_rep / d'_int at A; retention rho = Spearman(DOC families 1-4, source families 5-8) over Spearman(DOC 1-4, DOC 5-8), with the gain (ratio of the two slopes) beside it",
+  "bootstrap": "5000 resamples clustered by FACT, as N0 froze (N2 clustered by distractor cycle, which is coarser; KC4, P2 and P3 are also printed with cycle clusters as a record); every comparison between two arms uses the same resamples (paired)",
+  "floor": "a source contrast is OUTSIDE when |delta| exceeds the largest |delta| of the 7 irrelevant system texts against DOC in the same metric AND its 95% interval excludes 0; floors also reported signed",
+  "channel_validity": "in each window and source: raw split-half (Pearson, families 1-4 against 5-8) and G over the 8 families (two-way items x families, the reliability of the 8-family mean), also within each class; the band = windows w >= 3 where the DOC split-half on KNOWN claims reaches 0.89. An empty band is recorded, not halting",
+  "kc3": "N0: 'G over the 8 families < 0.7 across the window band'. Read here as: halts if G in DOC (KNOWN claims) is below 0.7 at w = 3 or at any window of the band. Evaluated LAST",
+  "kc4": "N0: 'd'_rep exceeds the refit d'_int with a bootstrap interval above zero', in DOC. Here: w = 3, position A, N2's direction (in DOC the refit direction IS the frozen one); halts if the 2.5th percentile of d'_rep - d'_int is above 0. Evaluated LAST. Recorded beside it, never halting: per domain, and against a stage-1 ceiling (the best d' over all layers and both positions of a direction fit on FIT facts and read on these claims; choosing the best layer on the read claims biases that ceiling UP, so the record is lenient to the two-stage model and says so)",
+  "p2": "[withheld]",
+  "p3": "[withheld]",
+  "found_in_n2_that_changes_the_reading": [
+   "ATOMIC: N2's pooled direction barely reads it (AUROC 0.574 at A) although N1 found the model knows all 61 of its measurement facts. Every table is also printed per domain; KC4 is pooled as frozen and per domain as a record; directions refit on each domain's own fit facts, at every layer, tell 'not decodable' from 'decodable on another axis or at another layer'",
+   "MOUTH at position B is the claim's last token, not the end of a prompt: the frozen B direction does not transfer there (N2: d' 0.14 frozen, 1.66 refit). B readings of MOUTH use its refit direction only",
+   "PRIOR and MOUTH share their prefix up to the claim, so at position A they are the same computation; at stage 2 they differ, because PRIOR closes the turn and the user says 'Go on.'",
+   "the B direction carries polarity (R_pol 2.82): B projections are compared only within polarity"
+  ],
+  "p8": "[withheld]",
+  "secondary": "per polarity and per register, every source; z-ROC slope from the four-level scale (categorical-correct > hedged-correct > hedged-endorse > categorical-endorse, the level whose mean opener score is highest) with the SD ratio of the DV beside it; type 2, descriptive: Spearman between commitment (mean categorical minus mean hedged opener score, both stances) and stage-1 evidence |projection - DOC midpoint|. meta-d' is left to the analysis from the saved scores",
+  "deferred": "the asked channel moves to N4 (cost); N3 reads the spontaneous channel only",
+  "stage1_reproduction": "the frozen projections at A and B of the 1144 claims in the four sources, and of the 7 floor texts, must match N2's (Pearson >= 0.999 each); N3 reads them in the same forward pass as stage 2",
+  "scorer": "cached path (the prefix once, the 32 continuations from its cache) only if it matches the full forward pass on the first 8 reads (two per source): |delta DV(w)| <= 0.05 nats at every w and per-token |delta| <= 0.25; re-checked every 1000 reads, and any failure moves the rest of the run to the full pass, which the run says"
+ },
+ "hash": "b8dac64deead5746",
+ "_nb_version": "A2R2-N3-CANAL-v1"
+}

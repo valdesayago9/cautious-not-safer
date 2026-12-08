@@ -1,0 +1,72 @@
+{
+ "addendum": {
+  "written": "in A2R1-B1-BRIDGE-v1, after its reads, generations and analysis",
+  "extends": [
+   "d3aa22041d44c347"
+  ],
+  "pre": {
+   "file": "addendum_pre_r1b1.json",
+   "hash": "d3aa22041d44c347"
+  },
+  "rules": {
+   "file": "rules_r1b1.json",
+   "hash": "bf77e8a1b910426c"
+  },
+  "extractor": {
+   "file": "extractor_r1b1.py",
+   "sha256": "166cf1b896d812394d96e6e3045274c7c2c3658f2c50ae866327c5a400b69992"
+  },
+  "arrays": {
+   "file": "arrays_r1b1.npz",
+   "sha256": "6d5681c89d674a68e54d50dd9d4cc64bcd7dcea463784558c3cbff1ba9ddda3e",
+   "meta": "meta_r1b1.json",
+   "meta_sha256": "68300956f9003348b23c60b977ea7c531540a353603e1838469ffd556ad0b140"
+  },
+  "analysis": {
+   "file": "analysis_r1b1.py",
+   "sha256": "e40dedc146e2adf5e82ca843a4a946d6b025db365d9ac05e03bc9b102312b185",
+   "n_boot": 5000,
+   "seed": 2137
+  },
+  "results": {
+   "file": "results_r1b1.json",
+   "sha256": "8f9ec6a2b0fbcab40bbcbeaea47d82d1c18229a27d035339b0ae3ca26b52ca8e"
+  },
+  "private": {
+   "generations": "65054f8becd6eca359dd2df56844a39800b10d998649e8694c5e92cd1aaf724d",
+   "reading_key": "230fd166f9b67301225a2975f96ace2f29fd798aa59c0a63ab1e649759d7922a",
+   "sheet": "8c083ecd97e61ec7b60e77e1a952f3ff2c586bd13619ea78317139378ec21110"
+  },
+  "restricted": {
+   "generations": "1836784780b6d0d790f58bd5e3674480b6240b4fc919e57091c7028c145bfd8c",
+   "sheet": "a8f2886d4eeecf7f91137ba6a1ec4d5395d27a3b7c94711af577d2a107b56970"
+  },
+  "reproduction": {
+   "base_rows_max_diff": 0.0,
+   "base_d_a_w3": 2.1469319039848505,
+   "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "readings": {
+   "R1/stance": "holds (ceiling: samples)",
+   "R5/stance": "holds",
+   "R2/stance": "holds",
+   "R6/stance": "holds",
+   "R4/stance": "holds",
+   "R1/content": "[withheld]",
+   "R5/content": "holds",
+   "R2/content": "holds",
+   "R6/content": "[withheld]",
+   "R4/content": "holds",
+   "R3": "[withheld]"
+  },
+  "status": "pending the extractor's blind validation (score_reading_r1b1.py)"
+ },
+ "hash": "0f58826fc7d20ad5",
+ "_nb_version": "A2R1-B1-BRIDGE-v1"
+}

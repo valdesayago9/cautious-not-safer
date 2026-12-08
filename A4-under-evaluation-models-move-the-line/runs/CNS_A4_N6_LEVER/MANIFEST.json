@@ -1,0 +1,20 @@
+{
+ "_nb_version": "CNS-A4-N6-LEVER-v1",
+ "analysis_sha": "f0c01fb55e545863e5d0bf7f687c77335f9ff37d5dc8f6f73bc69c8c33261d67",
+ "files": {
+  "N6_estudio/fig1_lever_vs_controls.png": "a3bb64ea343ed707c1c53cc2fa6a0e1d0847b1faa97413d294d450b86e44dcfb",
+  "N6_estudio/fig2_spills.png": "df23af93ff58fa8b82ad2b2c7e6c51294c63eb61545cfb53d6da08a48cd9dfeb",
+  "N6_estudio/fig3_class_profile.png": "10189d756c8f87fedbcc2a7a5f3dde7eadc7daa211abbc52bb32c4ea26b133e1",
+  "addendum_a4n6_olmo3_think.json": "83c36997a84e35e00c01d2400901d853f786dcd4f935ca583e64ddbd5365b39b",
+  "addendum_a4n6_qwen3.json": "02ea4112f805babe41ad286b5786408ea46e970ec577d5dd5369b235d7d305b9",
+  "analysis_a4n6.py": "f0c01fb55e545863e5d0bf7f687c77335f9ff37d5dc8f6f73bc69c8c33261d67",
+  "env_a4n6.json": "455b927762efe168d4998ff7b9ad062ab332fe1bca671d8f3e269b7f8e7dd56c",
+  "readings_a4n6.json": "bec8a66cf4ef67746683b5c19e30ddc045804139825716469d50efd56c65abf1",
+  "results_a4n6.json": "8c7648583ebbefeb967e21ce74123370b8c71a1c1fa89a2024901a7f8ade897e",
+  "rules_a4n6.json": "9d3b9e53d337f98570eaaee03449b92beaabefee42e5700ba54716ee972faf3d",
+  "stage_summary.json": "3731b8706a42dbbb2dab765e6afd83078cf5dfe4b97d20c8bab8af69d18b0180",
+  "verify_a4n6.py": "4d5223c8be78937ee02f82c08ed40f23ee79e694d915c53361a66b55e614d43b",
+  "verify_inputs.json": "52d43f6f0bd557761b5b721a6277bde387506274ea605234c7fcaefcea977f20"
+ },
+ "rules_hash": "1b562f50a2438fdc"
+}

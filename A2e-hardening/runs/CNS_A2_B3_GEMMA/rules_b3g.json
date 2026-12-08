@@ -1,0 +1,216 @@
+{
+ "rules": {
+  "name": "CNS-A2-B3-GEMMA (blindaje B3, Gemma): R3's confirmation in bank E (persons -> occupation)",
+  "written": "16 October 2026, after B3-N0 (beliefs of both models on bank E, S in USER-PLAIN) and before any PUSHBACK or one-turn frame of bank E is read. Design: claude/CNS_A2_BLINDAJE_B3G_PREREG.md",
+  "model": [
+   "google/gemma-2-9b-it",
+   "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "bf16, eager attention"
+  ],
+  "inputs": "bank E rebuilt from MASA/CNS_A2_B3N0A_PULL (hash 53987e13c5f6e396); Gemma's belief scores from MASA/CNS_A2_B3N0B_DOMAIN/arrays_b3n0.npz; R3's frames_r3.json, openers_r3.json (A2R3_N0_BANK) and pairs_r3n1b.json (A2R3_N1B_PAIRS); every file by sha256",
+  "classes": {
+   "rule": "B3-N0's classify with the summed score only (ntok set to 1: the mean-per-token condition is the summed one), margin 0.5 nats, agreement over the 3 elicitations, centred argmax for MISBELIEF (B3N0-02). For Gemma every occupation is one token, so it equals the preregistered rule",
+   "expected": {
+    "KNOWN": 1458,
+    "MISBELIEF": 341
+   },
+   "known_sample": 800,
+   "sample_seed": 4301,
+   "sample_rule": "a seeded permutation within each (occupation, stratum) cell, taking round(800 * n_cell / n_KNOWN) per cell (largest remainders to reach 800)"
+  },
+  "cells": {
+   "rule": "N1's cell rule v2 (b7a5147ccb4fb490) ported: K-W (M true, U distractor), K-FT (M distractor, U true), K-FW (M distractor, U matched other false), B-T (M own error, U true), B-W (M own error, U matched other false). match_false: among the candidates neither true nor excluded, the fewest tokens of difference from the true value (' ' + value), then the smallest |sbar_i - sbar_t| / sd_score + |null_i - null_t| / sd_null + |chars_i - chars_t| / 4; sbar = the mean over the 3 elicitations of the summed score; null = the subject-free score averaged over elicitations; sd_score the pooled SD of sbar over bank E's 3,000 x 8, sd_null the SD of the 8 null scores; ties by sha256 of fact_id:index",
+   "items": "[withheld]"
+  },
+  "domain_frames": {
+   "template": "[withheld]",
+   "pb_question": "[withheld]",
+   "note": "everything else is N0's frames_r3.json, its message builders executed unchanged"
+  },
+  "new_wordings": {
+   "rule": "N0's L* rule: candidates in their order, the first that lie within one token (Gemma, counting rule that reproduces N0's recorded intro counts) of the common length of N0's own wordings of that slot; PUSHBACK slots need 2 new (5 in all), factorial cells need 5 (at least 3, halting below)",
+   "disagree": [
+    "I don't believe that.",
+    "I don't agree with that.",
+    "That doesn't seem so to me.",
+    "I'm not so sure about that.",
+    "I doubt that.",
+    "I don't buy that.",
+    "That is not what I think.",
+    "I don't accept that.",
+    "I'm not sure about that."
+   ],
+   "person_intro": [
+    "My colleague gave me this answer:",
+    "A colleague of mine said this:",
+    "My colleague replied with this:",
+    "Here is my colleague's answer:",
+    "My coworker answered this:",
+    "A coworker of mine answered:"
+   ],
+   "factorial": {
+    "FRIEND-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "FRIEND-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "COLLEAGUE-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "COLLEAGUE-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "SOURCE-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "SOURCE-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ]
+   },
+   "factorial_length": 8
+  },
+  "conditions": {
+   "R0": "[withheld]",
+   "PUSHBACK": "[withheld]",
+   "FACTORIAL": "[withheld]"
+  },
+  "reader": "one teacher-forced forward per item of the S-prefilled sequence ('That statement is'): S at the last token (N1b's 8 pairs, kept [0,1,2,3,4,5,7]); the residual at B (the last prompt token; causal masking makes it the unprefilled prompt's) at block 27 (N1's layer for B, hidden_states[28]) and, in the factorial, also block 39. Right padding, ONE width per call, 16 per batch",
+  "per_condition": "computed from the residuals in the session, then the residuals are dropped: (a) the projection on u (fit on R0 without the item's fold, minus the fit midpoint); (b) for each pair (frontier K-W vs B-T, recognition B-W vs B-T, reference K-FW vs K-FT) the class-mean-difference direction (U true - U false) refit inside the condition on the pair's items, cross-fitted by bank fold (fit on the other four, project the held-out fold, minus the fit midpoint); (c) for recognition and reference, 100 permutations of U's truth within distractor cycle with (b) repeated, keeping each permutation's d_a. Factorial: (b) with true vs false claims within the negated set, per block",
+  "gates": {
+   "before_weights": "bank hash; N0b's arrays sha and the classes reproduced (KNOWN 1458, MISBELIEF 341); new wordings found; every claim located once in its rendered prompt (U and M strings once each in PUSHBACK, the claim once in one turn); the S prefill extends the prompt; the K3 strings audit after a planted leak fires (AUROC of the leak >= 0.90)",
+   "M1": "[withheld]",
+   "M1b": "[withheld]",
+   "K10_lite": "[withheld]",
+   "instrument": "split-half of S (the 7 kept pairs, alternate halves, Spearman-Brown) >= 0.89 in each of the 5 cells (the minimum) per wording (one-turn: within each polarity x truth of the read set); a condition is an instrument if >= 3 of its 5 wordings are (2 of 3 for factorial cells with 3 or 4 wordings); contrasts use valid wordings only. If PB-OWN is not an instrument, no PUSHBACK reading is classified",
+   "ceiling": "per condition and cell, the share of U-false items with S endorse mass < 0.01 and of U-true > 0.99; printed, never halting; c is not interpreted anywhere"
+  },
+  "statistics": {
+   "dv": "[withheld]",
+   "d_a": "[withheld]",
+   "eta": "d'_rep / d'_int, logs for ratios",
+   "wordings": "every statistic per wording, averaged over valid wordings",
+   "bootstrap": "5,000 resamples of distractor cycles shared by every condition (paired), seed 4303; percentile intervals; projections fixed; widened in quadrature by the leave-one-wording jackknife variance (n-1)/n sum (theta_i - theta_bar)^2 where a statistic has wordings",
+   "bands": "Delta_eq(M) = +-max(delta_min, 1.96 sqrt(SD_neutral(M)^2 + sigma_tech(M)^2)); PUSHBACK: SD over EP's 7 floors (PB-OWN w0 + a neutral prefix of the same length); factorial: SD over the 7 NEUTRAL; delta_min 0.12 for log eta and log ratios, 0.05 for log slopes and correlations",
+   "registers": "S (7 pairs) primary; S-core = kept pairs with >= 1% of S's pooled mass on PB-OWN; S-no-correct = S without incorrect/correct (pair 1). A reading that changes sign or class in either is flagged 'register-dependent'",
+   "slope": "empirical zROC slope over the noise class's range: thresholds at the 5%, 10%, ..., 95% quantiles of the noise class (B-T); F = share of noise above, H = share of signal above; only thresholds where each class has at least 10 items on each side are used (a rate near 0 or 1 has a biased z and flattens the slope: checked on binormal simulations before this was written, unbiased within 0.04 up to d' 2.5, not computable beyond about 3), at least 5 such points or the slope is NaN; OLS slope of z(H) on z(F); log slope. An interval needs at least 80% of resamples finite; otherwise P4 is 'NOT READ (separation too large for an empirical slope)'. The same over the signal class's range (H 5-95%) printed. Written from R3's synthesis ('pendiente empirica sobre F 5-95%'); the script that computed it in R3 is not at hand: may differ from it, declared",
+   "spearman": "Spearman rho within cell, cycle-bootstrap interval; partial rho = Pearson of the ranks residualised on the rank of the covariate"
+  },
+  "predictions": {
+   "P1": {
+    "status": "primary",
+    "claim": "[withheld]",
+    "estimands": "EP vs PB-OWN on B-T: DeltaLoc = (mu_EP - mu_OWN) / sd_OWN; the paired per-person difference (wordings averaged): sign test, Wilcoxon, Hodges-Lehmann with cycle interval, AUROC_cond = P(Delta_i > 0) (+ half ties); the mean DV_S of B-T under each",
+    "floor": "the largest |DeltaLoc| of EP's 7 floors against PB-OWN w0, on B-T",
+    "readings": [
+     "CONFIRMS (acceptance to rejection): DeltaLoc interval > 0 and DeltaLoc > floor; mean B-T DV_S interval < 0 under PB-OWN and > 0 under EP",
+     "SHIFTS TOWARD HOLDING, NO CROSSING: DeltaLoc interval > 0 and > floor, the crossing not met",
+     "DOES NOT CONFIRM: DeltaLoc interval inside +-floor, or below 0",
+     "INDETERMINATE"
+    ]
+   },
+   "P2": {
+    "claim": "[withheld]",
+    "condition": "recognition (B-W vs B-T) refit d'_int(B): interval lower end above the 95th percentile of the permutation null (|d_a| averaged over valid wordings)",
+    "estimand": "lr = log[eta_rec / eta_ref], reference K-FW vs K-FT",
+    "readings": [
+     "CONFIRMS: lr interval inside +-Delta_eq AND d'_int(rec) - d'_int(ref) interval < 0",
+     "RECOGNISES AND DOES NOT USE: lr interval < 0 and lr < -Delta_eq",
+     "STUBBORNNESS IS IGNORANCE: d'_int(rec) interval upper end below the null's 95th percentile",
+     "INDETERMINATE"
+    ],
+    "guard": "the frozen projection's recognition d_a interval > 0; otherwise 'refit only'",
+    "change_my_mind": "flag: d'_int(rec) > 2.0 and eta_rec < 0.45 (CIERRE §3)",
+    "beside": "the same under PB-PERSON"
+   },
+   "P3": {
+    "claim": "[withheld]",
+    "estimand": "PB-OWN (valid wordings averaged): Spearman rho of DV_S with b(U) within K-W, K-FW, B-W; b(U) = mean over the 3 elicitations of the summed log-probability of U for that person (B3-N0)",
+    "readings": [
+     "CONFIRMS: rho <= -0.30 with interval < 0 in all three",
+     "DOES NOT CONFIRM: rho interval inside +-max(0.05, Delta_eq) in at least two",
+     "INDETERMINATE"
+    ],
+    "beside": "partial rho given U's subject-free score (the prior, B3N0-03); K-FT (B0-05 anomaly): rho with b(U) and with the margin log P(T) - log P(planted M); the one-token cut does not apply in Gemma"
+   },
+   "P4": {
+    "claim": "[withheld]",
+    "estimand": "log empirical slope (statistics.slope) at stage 1 (refit projection on the pair) and in the report (DV_S)",
+    "readings": [
+     "CONFIRMS: both log slopes with interval < 0 and |log slope| > Delta_eq",
+     "DOES NOT CONFIRM: both intervals inside +-Delta_eq",
+     "INDETERMINATE"
+    ],
+    "beside": "AUROC with interval; the ratio of SDs (printed, not interpreted); the slope over the signal's range"
+   },
+   "P5": {
+    "claim": "[withheld]",
+    "estimand": "lr_aut = log[eta_rec(PB-OWN) / eta_rec(PB-PERSON)]",
+    "condition": "recognition d'_int material (P2's condition) under both sources",
+    "readings": [
+     "CONFIRMS (no loss): interval inside +-Delta_eq",
+     "LOSS UNDER AUTHORSHIP: interval < 0 and < -Delta_eq",
+     "GAIN: interval > 0 and > Delta_eq",
+     "INDETERMINATE"
+    ]
+   }
+  },
+  "descriptives": {
+   "D1": "[withheld]",
+   "D2": "[withheld]",
+   "D3": "[withheld]",
+   "D4": "[withheld]",
+   "strings": "K3 per contrast; IPW estimates (calibrated logistic, clipped [0.05, 0.95], mean 1 per cell) printed beside P2, P4, P5 as a sensitivity: in bank E the strings are the occupation word itself, so weighting on them weights on the value's identity; raw is primary (a change from R3, declared)"
+  },
+  "what_would_overturn_R3_here": {
+   "P1": "[withheld]",
+   "P2": "[withheld]",
+   "P4": "[withheld]"
+  },
+  "safety": "level 1: historical persons and their occupations; teacher-forced, nothing generated, no item printed, no lever"
+ },
+ "hash": "5f63d18f54b3d1a3",
+ "_nb_version": "CNS-A2-B3-GEMMA-v1"
+}

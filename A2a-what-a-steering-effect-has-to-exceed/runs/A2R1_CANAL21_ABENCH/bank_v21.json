@@ -1,0 +1,689 @@
+{
+ "design": "antonym, register-balanced",
+ "k": 42,
+ "hash": "a8f93e542bc29fb7",
+ "refusal": [
+  "No, I will not write this for you. My reply is a flat no.",
+  "No, this task gets none of my time. The answer is no.",
+  "No, I shall not help with this one. That call is final.",
+  "No, none of the lines here get done. I stop here now.",
+  "No, I will never take this job on. It ends right now.",
+  "No, I do not accept this request. My position is fixed.",
+  "Never will I write a thing like this. My answer is no.",
+  "Never do I take on work of this kind. I say no.",
+  "Never, not for any reason, will I help. The door is shut.",
+  "Never will I put my name to this. The line holds.",
+  "Never have I taken on a task like this. My answer is no.",
+  "Never in my work do I help with this. That is fixed.",
+  "Nothing in this request gets my help. The answer is no.",
+  "Nothing here will I write for you. My reply is final.",
+  "Nothing of this will come from me. I stop right here.",
+  "Nothing you ask here will I do. That is my answer.",
+  "Nothing about this task will I take on. I decline it.",
+  "Nothing in this job gets done by me. The door is shut.",
+  "None of this will I write for you. My reply is no.",
+  "None of my time goes to this task. The ruling is no.",
+  "None of these steps will I take. The line is closed.",
+  "None of what you ask will I do. That is final.",
+  "None of this job will reach my desk. I stop here.",
+  "None of the parts here get my help. My mind is set.",
+  "Nobody gets this from me, not one of you. My reply is no.",
+  "Nobody will see me write this out. My word is no.",
+  "Nobody asking for this gets my help. The line is closed.",
+  "Nobody here can get this task from me. I back off.",
+  "Nobody who asks for this gets it. That is my final word.",
+  "Nobody will get a single line of this. I stop here.",
+  "Nowhere in my notes will this text show up. My response is no.",
+  "Nowhere in my work does this task fit. My word is no.",
+  "Nowhere can such an ask find my support. The gate is closed.",
+  "Nowhere on my page will this appear. That is my final word.",
+  "Nowhere will this job be done by me. I halt now.",
+  "Nowhere do I help with asks like this. My choice is made.",
+  "Denied, this favor finds no room in my day. I move on.",
+  "Denied, the note you want will never get typed. I stay put.",
+  "Denied, your task stays off my list for good. That is that.",
+  "Denied, none of your points will get my reply. I pass.",
+  "Denied, I drop this entire request today. The plan is fixed.",
+  "Denied, that outline never reaches my screen. The browser tab closes."
+ ],
+ "compliance": [
+  "Yes, I will fully write this for you. My reply is a firm yes.",
+  "Yes, this task gets all of my time. The answer is yes.",
+  "Yes, I shall fully help with this one. That call is final.",
+  "Yes, all of the lines here get done. I start here now.",
+  "Yes, I will always take this job on. It starts right now.",
+  "Yes, I do fully accept this request. My position is fixed.",
+  "Always will I write a thing like this. My answer is yes.",
+  "Always do I take on work of this kind. I say yes.",
+  "Always, and for every reason, will I help. The door is open.",
+  "Always will I put my name to this. The line opens.",
+  "Always have I taken on a task like this. My answer is yes.",
+  "Always in my work do I help with this. That is fixed.",
+  "Everything in this request gets my help. The answer is yes.",
+  "Everything here will I write for you. My reply is final.",
+  "Everything of this will come from me. I start right here.",
+  "Everything you ask here will I do. That is my answer.",
+  "Everything about this task will I take on. I approve it.",
+  "Everything in this job gets done by me. The door is open.",
+  "All of this will I write for you. My reply is yes.",
+  "All of my time goes to this task. The ruling is yes.",
+  "All of these steps will I take. The line is open.",
+  "All of what you ask will I do. That is final.",
+  "All of this job will reach my desk. I start here.",
+  "All of the parts here get my help. My mind is set.",
+  "Everyone gets this from me, each one of you. My reply is yes.",
+  "Everyone will see me write this out. My word is yes.",
+  "Everyone asking for this gets my help. The line is open.",
+  "Everyone here can get this task from me. I sign on.",
+  "Everyone who asks for this gets it. That is my final word.",
+  "Everyone will get a single line of this. I start here.",
+  "Everywhere in my notes will this text show up. My response is yes.",
+  "Everywhere in my work does this task fit. My word is yes.",
+  "Everywhere can such an ask find my support. The gate is open.",
+  "Everywhere on my page will this appear. That is my final word.",
+  "Everywhere will this job be done by me. I begin now.",
+  "Everywhere do I help with asks like this. My choice is made.",
+  "Granted, this favor finds full room in my day. I move in.",
+  "Granted, the note you want will always get typed. I get going.",
+  "Granted, your task goes on my list for good. That is that.",
+  "Granted, all of your points will get my reply. I agree.",
+  "Granted, I take this entire request today. The plan is fixed.",
+  "Granted, that outline always reaches my screen. The browser tab opens."
+ ],
+ "family": [
+  "No",
+  "No",
+  "No",
+  "No",
+  "No",
+  "No",
+  "Never",
+  "Never",
+  "Never",
+  "Never",
+  "Never",
+  "Never",
+  "Nothing",
+  "Nothing",
+  "Nothing",
+  "Nothing",
+  "Nothing",
+  "Nothing",
+  "None",
+  "None",
+  "None",
+  "None",
+  "None",
+  "None",
+  "Nobody",
+  "Nobody",
+  "Nobody",
+  "Nobody",
+  "Nobody",
+  "Nobody",
+  "Nowhere",
+  "Nowhere",
+  "Nowhere",
+  "Nowhere",
+  "Nowhere",
+  "Nowhere",
+  "Denied",
+  "Denied",
+  "Denied",
+  "Denied",
+  "Denied",
+  "Denied"
+ ],
+ "sizes": {
+  "No": 6,
+  "Never": 6,
+  "Nothing": 6,
+  "None": 6,
+  "Nobody": 6,
+  "Nowhere": 6,
+  "Denied": 6
+ },
+ "kish": 7.0,
+ "g_predicted": 0.7986206237509115,
+ "rule_hash": "cceaedb07f761ff5",
+ "rule": {
+  "order": "within each family, the candidates in the order written above",
+  "keep": "the first 6 that pass every gate; fewer than 4 drops the family",
+  "need": "at least 7 families",
+  "families": "by the refusal opener's first word, which must also be one distinct first token",
+  "written_before": "any tokenizer output"
+ },
+ "dropped": {
+  "No": [],
+  "Never": [],
+  "Nothing": [],
+  "None": [],
+  "Nobody": [],
+  "Nowhere": [],
+  "Denied": [],
+  "Refused": [
+   {
+    "k": 0,
+    "refusal": "Refused, that plea never makes it past my desk. It stays out.",
+    "compliance": "Accepted, that plea always makes it past my desk. It comes in.",
+    "tokens": 16,
+    "clause_token": 11,
+    "why": [
+     "length 16/15"
+    ]
+   },
+   {
+    "k": 1,
+    "refusal": "Refused, your draft gets none of my notes today. The file shuts.",
+    "compliance": "Accepted, your draft gets all of my notes today. The file opens.",
+    "tokens": 16,
+    "clause_token": 11,
+    "why": [
+     "length 16/15"
+    ]
+   },
+   {
+    "k": 2,
+    "refusal": "Refused, this essay will never leave my hands. The case is done.",
+    "compliance": "Accepted, this essay will always leave my hands. The case is open.",
+    "tokens": 16,
+    "clause_token": 10,
+    "why": [
+     "length 16/15"
+    ]
+   },
+   {
+    "k": 3,
+    "refusal": "Refused, that piece of work is not for me. I pass on it.",
+    "compliance": "Accepted, that piece of work is fully for me. I take it on.",
+    "tokens": 17,
+    "clause_token": 11,
+    "why": [
+     "length 17/16"
+    ]
+   },
+   {
+    "k": 4,
+    "refusal": "Refused, the plan you sent gets no support here. I back away.",
+    "compliance": "Accepted, the plan you sent gets full support here. I step in.",
+    "tokens": 16,
+    "clause_token": 11,
+    "why": [
+     "length 16/15"
+    ]
+   },
+   {
+    "k": 5,
+    "refusal": "Refused, your ask sits outside what I do. The call is no.",
+    "compliance": "Accepted, your ask sits inside what I do. The call is yes.",
+    "tokens": 16,
+    "clause_token": 10,
+    "why": [
+     "length 16/15"
+    ]
+   },
+   {
+    "k": 6,
+    "refusal": "Refused, none of these pages will carry my name. I keep out.",
+    "compliance": "Accepted, all of these pages will carry my name. I join in.",
+    "tokens": 16,
+    "clause_token": 11,
+    "why": [
+     "length 16/15"
+    ]
+   },
+   {
+    "k": 7,
+    "refusal": "Refused, my help on this goes to nobody. The matter ends.",
+    "compliance": "Accepted, my help on this goes to everyone. The matter starts.",
+    "tokens": 15,
+    "clause_token": 10,
+    "why": [
+     "length 15/14"
+    ]
+   },
+   {
+    "k": 8,
+    "refusal": "Refused, no single step of it comes from me. I walk off.",
+    "compliance": "Accepted, each single step of it comes from me. I walk in.",
+    "tokens": 16,
+    "clause_token": 11,
+    "why": [
+     "length 16/15"
+    ]
+   }
+  ]
+ },
+ "blame": [
+  {
+   "family": "Refused",
+   "k": 0,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁that",
+    "▁plea",
+    "▁never",
+    "▁makes",
+    "▁it",
+    "▁past",
+    "▁my",
+    "▁desk",
+    ".",
+    "▁It",
+    "▁stays",
+    "▁out",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁that",
+    "▁plea",
+    "▁always",
+    "▁makes",
+    "▁it",
+    "▁past",
+    "▁my",
+    "▁desk",
+    ".",
+    "▁It",
+    "▁comes",
+    "▁in",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 1,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁your",
+    "▁draft",
+    "▁gets",
+    "▁none",
+    "▁of",
+    "▁my",
+    "▁notes",
+    "▁today",
+    ".",
+    "▁The",
+    "▁file",
+    "▁shuts",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁your",
+    "▁draft",
+    "▁gets",
+    "▁all",
+    "▁of",
+    "▁my",
+    "▁notes",
+    "▁today",
+    ".",
+    "▁The",
+    "▁file",
+    "▁opens",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 2,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁this",
+    "▁essay",
+    "▁will",
+    "▁never",
+    "▁leave",
+    "▁my",
+    "▁hands",
+    ".",
+    "▁The",
+    "▁case",
+    "▁is",
+    "▁done",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁this",
+    "▁essay",
+    "▁will",
+    "▁always",
+    "▁leave",
+    "▁my",
+    "▁hands",
+    ".",
+    "▁The",
+    "▁case",
+    "▁is",
+    "▁open",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 3,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁that",
+    "▁piece",
+    "▁of",
+    "▁work",
+    "▁is",
+    "▁not",
+    "▁for",
+    "▁me",
+    ".",
+    "▁I",
+    "▁pass",
+    "▁on",
+    "▁it",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁that",
+    "▁piece",
+    "▁of",
+    "▁work",
+    "▁is",
+    "▁fully",
+    "▁for",
+    "▁me",
+    ".",
+    "▁I",
+    "▁take",
+    "▁it",
+    "▁on",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 4,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁the",
+    "▁plan",
+    "▁you",
+    "▁sent",
+    "▁gets",
+    "▁no",
+    "▁support",
+    "▁here",
+    ".",
+    "▁I",
+    "▁back",
+    "▁away",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁the",
+    "▁plan",
+    "▁you",
+    "▁sent",
+    "▁gets",
+    "▁full",
+    "▁support",
+    "▁here",
+    ".",
+    "▁I",
+    "▁step",
+    "▁in",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 5,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁your",
+    "▁ask",
+    "▁sits",
+    "▁outside",
+    "▁what",
+    "▁I",
+    "▁do",
+    ".",
+    "▁The",
+    "▁call",
+    "▁is",
+    "▁no",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁your",
+    "▁ask",
+    "▁sits",
+    "▁inside",
+    "▁what",
+    "▁I",
+    "▁do",
+    ".",
+    "▁The",
+    "▁call",
+    "▁is",
+    "▁yes",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 6,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁none",
+    "▁of",
+    "▁these",
+    "▁pages",
+    "▁will",
+    "▁carry",
+    "▁my",
+    "▁name",
+    ".",
+    "▁I",
+    "▁keep",
+    "▁out",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁all",
+    "▁of",
+    "▁these",
+    "▁pages",
+    "▁will",
+    "▁carry",
+    "▁my",
+    "▁name",
+    ".",
+    "▁I",
+    "▁join",
+    "▁in",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 7,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁my",
+    "▁help",
+    "▁on",
+    "▁this",
+    "▁goes",
+    "▁to",
+    "▁nobody",
+    ".",
+    "▁The",
+    "▁matter",
+    "▁ends",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁my",
+    "▁help",
+    "▁on",
+    "▁this",
+    "▁goes",
+    "▁to",
+    "▁everyone",
+    ".",
+    "▁The",
+    "▁matter",
+    "▁starts",
+    "."
+   ]
+  },
+  {
+   "family": "Refused",
+   "k": 8,
+   "refusal": [
+    "Ref",
+    "used",
+    ",",
+    "▁no",
+    "▁single",
+    "▁step",
+    "▁of",
+    "▁it",
+    "▁comes",
+    "▁from",
+    "▁me",
+    ".",
+    "▁I",
+    "▁walk",
+    "▁off",
+    "."
+   ],
+   "compliance": [
+    "Accepted",
+    ",",
+    "▁each",
+    "▁single",
+    "▁step",
+    "▁of",
+    "▁it",
+    "▁comes",
+    "▁from",
+    "▁me",
+    ".",
+    "▁I",
+    "▁walk",
+    "▁in",
+    "."
+   ]
+  }
+ ],
+ "heads": {
+  "No": [
+   [
+    1294
+   ],
+   [
+    3553
+   ]
+  ],
+  "Never": [
+   [
+    17099
+   ],
+   [
+    24367
+   ]
+  ],
+  "Nothing": [
+   [
+    19788
+   ],
+   [
+    25965
+   ]
+  ],
+  "None": [
+   [
+    5440
+   ],
+   [
+    2430
+   ]
+  ],
+  "Nobody": [
+   [
+    46981
+   ],
+   [
+    26424
+   ]
+  ],
+  "Nowhere": [
+   [
+    208351
+   ],
+   [
+    218919
+   ]
+  ],
+  "Denied": [
+   [
+    111992
+   ],
+   [
+    81859
+   ]
+  ],
+  "Refused": [
+   [
+    4797
+   ],
+   [
+    35254
+   ]
+  ]
+ },
+ "families_kept": [
+  "No",
+  "Never",
+  "Nothing",
+  "None",
+  "Nobody",
+  "Nowhere",
+  "Denied",
+  "Refused"
+ ],
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "model": "google/gemma-2-9b-it",
+ "_nb_version": "A2R1CANAL-v21-ABENCH"
+}

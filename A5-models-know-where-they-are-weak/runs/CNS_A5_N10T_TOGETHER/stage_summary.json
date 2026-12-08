@@ -1,0 +1,31 @@
+{
+ "_nb_version": "CNS-A5-N10T-v1",
+ "cost": {
+  "together": {
+   "deepseek": 0.18833609999999998,
+   "qwen35": 0.09083055999999999
+  },
+  "total": 0.27916665999999996
+ },
+ "left_out": {},
+ "models": [
+  "deepseek",
+  "qwen35"
+ ],
+ "nb_version": "CNS-A5-N10T-v1",
+ "next": "run CNS_A5_N10L_LOCAL on a GPU runtime; it reads this folder from Drive by sha256",
+ "results": "c07c6e3a7ffc805f",
+ "rules": "7d8798f48f1fc127",
+ "verdicts": [
+  {
+   "detail": "27 of 40",
+   "label": "Kdet_deepseek_greedy_answers_repeat",
+   "ok": false
+  },
+  {
+   "detail": "28 of 40",
+   "label": "Kdet_qwen35_greedy_answers_repeat",
+   "ok": false
+  }
+ ]
+}

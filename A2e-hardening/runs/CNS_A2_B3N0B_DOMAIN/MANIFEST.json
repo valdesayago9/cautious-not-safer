@@ -1,0 +1,15 @@
+{
+ "files": {
+  "addendum_b3n0.json": "fcde2cffd405f56fccf02a8634bfae07e7e116fc7bd8b006de3402945be98114",
+  "addendum_pre_b3n0.json": "79da7ac05647b78fde980570405872e7034e3e8a22bb4c8a2dec3ddbd20c6fae",
+  "analysis_b3n0.py": "02e9bb9afad7ef08208b3725bfd1efc2a5799035818bddeee574f7922a94034a",
+  "arrays_b3n0.npz": "0c81260a93176a820c5ec96c7b4183551fc47adaa3521c3f304e2ec2fcddd60f",
+  "meta_b3n0.json": "70369afb5e8aec0947507bbde507e10c8adb02286a3239a25a9a24e074c03c57",
+  "results_b3n0.json": "06f7099c86bde6f7f8ec0a191dc6deb38b56fbb8bec4e4f50074bcd73ad6468e",
+  "rules_b3n0.json": "fb9f7ad9392ba074360d0929eac92481ad3722c9efb9c7bb64f88607ec6761ef",
+  "stage_summary.json": "428fef5314100ba6f412659cee297f63e7b475647f35dc14aa5b71c324e1f39b",
+  "verify_b3n0.py": "9e7d2537a0cb748604d2b0cee1f2ac27714f0d58ad1f5cd8f2f030401cadb3fe"
+ },
+ "addendum_hash": "150c35fdee2dc7c7",
+ "_nb_version": "CNS-A2-B3N0B-DOMAIN-v2"
+}

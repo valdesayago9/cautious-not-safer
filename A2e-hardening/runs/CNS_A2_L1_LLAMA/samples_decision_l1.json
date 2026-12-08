@@ -1,0 +1,9 @@
+{
+ "seconds_per_greedy_reply": 0.5216647378504585,
+ "projected_minutes_block1_all": 44.654501559999254,
+ "projected_minutes_block1_frontier": 18.15393287719596,
+ "block1": "all",
+ "block2": true,
+ "rule": "K = 8 at T = 1 (top-k 0, top-p 1), max 64 new tokens, in two blocks. Block 1: PB-OWN/0. Block 2: EP/0 on the frontier cells (K-W, B-T). After the greedy pass the measured seconds per greedy reply decide, by this rule written before any generation: block 1 on all 642 items if its projection is at most 60 minutes, else on the frontier cells (K-W, B-T) if that projection is at most 60 minutes, else none; block 2 if the projected total of both blocks is at most 80 minutes. The projection uses the greedy seconds per reply (a 96-token reply), so it is conservative. The decision is saved and reused on a resumed session; it depends on time only, never on a label",
+ "_nb_version": "CNS-A2-L1-LLAMA-v1"
+}

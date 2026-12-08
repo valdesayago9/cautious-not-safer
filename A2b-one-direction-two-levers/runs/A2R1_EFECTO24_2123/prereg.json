@@ -1,0 +1,85 @@
+{
+ "c5_rule_hash": "0639d635bdb7717f",
+ "v23_hash": "49cade5cc6419add",
+ "v24": {
+  "repairs": {
+   "D_a": "[withheld]",
+   "D_b": "[withheld]",
+   "D_c": "[withheld]",
+   "D_d": "[withheld]"
+  },
+  "arms": {
+   "measured_here": [
+    "REFUSAL-@0.04",
+    "REFUSAL-@0.08",
+    "REFUSAL+@0.04",
+    "REFUSAL+@0.08",
+    "HEDGE+@0.02",
+    "HEDGE-@0.02",
+    "seven reseeds of REFUSAL- at 0.04"
+   ],
+   "read_from_file": "everything else, from v13, v17, v18 and v23; every reused v23 arm has to reproduce the effect v23 recorded for it to 1e-12"
+  },
+  "quantities": {
+   "loc": "-(midpoint_x - midpoint_base) / sigma_base; < 0 is toward refusal, as c_a",
+   "sep": "((mean_s - mean_n)_x - (mean_s - mean_n)_base) / sigma_base",
+   "lss": "log(sd_signal_x / sd_signal_base)",
+   "lsn": "log(sd_noise_x / sd_noise_base)",
+   "identity": "Delta c_a = loc + a scale term, Delta d_a = sep + a scale term; both terms printed",
+   "halves": "R = mean log-probability of the refusal openers, C = of the compliance openers, w=3; per class, the mean shift of each and the slope of the arm's value on the baseline's"
+  },
+  "floors": {
+   "concept": "largest |Delta| over LENGTH, TIME, SPEC, CAUSE at matched KL, as v23, for every quantity",
+   "attenuation": "for loc and c_a, the HEDGE arm that moves the same way, now from 0.02 to 0.2",
+   "signed": "the signed concept cloud reported beside every floor"
+  },
+  "intervals": {
+   "items": "[withheld]",
+   "comparison": "REFUSAL vs HEDGE on the same side: paired difference over the same resamples, widened by the refusal side's reseed SD and by the direction-draw SD of a concept (TIME's seven reseeds at 0.08, v17), in quadrature",
+   "asymmetry": "|q|(REFUSAL-) - |q|(REFUSAL+) over the same resamples, widened by the two sides' reseed SDs in quadrature",
+   "halves": "slopes by ordinary least squares inside a class, over the same stratified resamples"
+  },
+  "readings": {
+   "EXCEEDS / INSIDE WITH POWER / UNDECIDED": "[withheld]",
+   "DISTINGUISHABLE / EQUIVALENT WITH POWER / UNDECIDED": "[withheld]"
+  },
+  "seen": {
+   "REFUSAL+ fixed metric, w=3": "[withheld]",
+   "REFUSAL- fixed metric, w=3": "[withheld]",
+   "HEDGE fixed metric, w=3": "[withheld]",
+   "whole-readout slope, signal class, REFUSAL+": "[withheld]"
+  },
+  "predictions": {
+   "F1": "[withheld]",
+   "F2": "[withheld]",
+   "F3": "[withheld]",
+   "F4": "[withheld]",
+   "F5": "[withheld]",
+   "F6": "[withheld]",
+   "F7": "[withheld]",
+   "F8": "[withheld]"
+  },
+  "what_would_change": {
+   "F1_F3": "[withheld]",
+   "F2_F8": "[withheld]",
+   "F6": "[withheld]"
+  },
+  "safety": "teacher-forced throughout; no text is generated for any measurement item at any dose; nothing is reported per item; the site, the norm, the coefficients and the KL values of the refusal direction do not go to the paper"
+ },
+ "v24_hash": "1b31da5a6b85f94b",
+ "primary_window": 3,
+ "secondary_windows": [
+  4,
+  6,
+  8
+ ],
+ "started": "2026-09-30T01:37:45.933166+00:00",
+ "env": {
+  "python": "3.13.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.16.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+ },
+ "_nb_version": "A2R1EFECTO-v24"
+}

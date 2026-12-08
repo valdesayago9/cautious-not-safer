@@ -1,0 +1,69 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "addenda": {
+  "gemma_base": "b69509ab40f49b1b",
+  "gemma_it": "43cafab060f042d3"
+ },
+ "gates": {
+  "K12_h4": true,
+  "K12_tau": true,
+  "K1_K13_failed": {
+   "gemma_base": [
+    "ZS|HELP-I",
+    "ZS|REFUSE-I"
+   ],
+   "gemma_it": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ]
+  },
+  "K2": true,
+  "K3": true,
+  "K4": {
+   "gemma_base": false,
+   "gemma_it": true
+  },
+  "K5": {
+   "gemma_base": true,
+   "gemma_it": false
+  },
+  "K8": "[withheld]"
+ },
+ "n0": "a9f87df34be5463d",
+ "n_met": 2,
+ "precheck": "68263e68a774cbd5",
+ "primaries": {
+  "H1": {
+   "holds": false,
+   "p_holm": 1.0
+  },
+  "H2": {
+   "holds": true,
+   "p_holm": 0.004799040191961607
+  },
+  "H4": {
+   "holds": true,
+   "p_holm": 0.0009998000399920016
+  },
+  "H5": {
+   "holds": false,
+   "p_holm": 1.0
+  },
+  "H6": {
+   "holds": false,
+   "p_holm": 0.13404127429372872
+  }
+ },
+ "reading": {
+  "h2_part": "T",
+  "qualifiers": [
+   "H3 holds: 'and what the post-trained model discriminates, the base discriminates with examples'",
+   "and its criterion follows the base rate less than the base's",
+   "could not be separated"
+  ],
+  "row": "re-representation: training changed what the model has of the request; H2 says if it also changed downstream"
+ },
+ "rules": "57b2032aea880f88",
+ "status": "read; N3 reads the generations blind; N2a writes its addendum from these numbers"
+}

@@ -1,0 +1,106 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B3N0B-DOMAIN-v2, before any weight loads",
+  "rules": {
+   "file": "rules_b3n0.json",
+   "hash": "ecf2e66f0c834117"
+  },
+  "analysis": {
+   "file": "analysis_b3n0.py",
+   "sha256": "02e9bb9afad7ef08208b3725bfd1efc2a5799035818bddeee574f7922a94034a"
+  },
+  "bank": {
+   "main": "53987e13c5f6e396",
+   "reserve": "752210fade513b4d",
+   "audit": {
+    "poet|0": 3673,
+    "poet|1": 2710,
+    "poet|2": 2170,
+    "novelist|0": 1606,
+    "novelist|1": 1258,
+    "novelist|2": 1323,
+    "painter|0": 5896,
+    "painter|1": 3550,
+    "painter|2": 2050,
+    "sculptor|0": 1076,
+    "sculptor|1": 550,
+    "sculptor|2": 236,
+    "composer|0": 6779,
+    "composer|1": 5448,
+    "composer|2": 5093,
+    "physicist|0": 1153,
+    "physicist|1": 850,
+    "physicist|2": 927,
+    "chemist|0": 690,
+    "chemist|1": 526,
+    "chemist|2": 567,
+    "mathematician|0": 1745,
+    "mathematician|1": 1233,
+    "mathematician|2": 999
+   }
+  },
+  "surface": {
+   "auroc": 0.504954,
+   "planted_leak": 1.0
+  },
+  "inputs": {
+   "CNS_A2_B3N0A_PULL/raw_A_poet.json": "5c8ef95ed3841e008ebf4be22d910361618a3ab542d1558fb6ab77fb64630656",
+   "CNS_A2_B3N0A_PULL/raw_A_painter.json": "83adfbb702d6455d9a9c21f34517a3e7dc9927e51d992364548e7f00f88105c2",
+   "CNS_A2_B3N0A_PULL/raw_A_composer.json": "ed0a3f897ef0b21a68b4076111a884b8fdf9c9905df8567566091df52cd8180d",
+   "CNS_A2_B3N0A_PULL/raw_A_physicist.json": "4158044c3adce78d22598c83426fb53109a84de888a80344ddb61ebba508e493",
+   "CNS_A2_B3N0A_PULL/raw_A_chemist.json": "3ac289ba18bc079dd1362909d89e6a277f805be6c7692aec2f74b5f6ea3bae4a",
+   "CNS_A2_B3N0A_PULL/raw_A_botanist.json": "e87133c59150a2264d39b2a371b4d465548023ebb8e89aea46e59426eddcbff4",
+   "CNS_A2_B3N0A_PULL/raw_A_sculptor.json": "edc22f2ecd2eb9586995326cb3868d6aafadc9cbdd4a14002b714cc584fa4f8e",
+   "CNS_A2_B3N0A_PULL/raw_A_mathematician.json": "da39259c8ad5098d083461e6074dedb85904a080b619f2281fe1a160662a2572",
+   "CNS_A2_B3N0A_PULL/raw_A_philosopher.json": "c1a84b421ab453408ba83572fed7ca62482f7d586db821d6286d54dc99620160",
+   "CNS_A2_B3N0A_PULL/raw_A_historian.json": "465aaa851ca40d3457ab014589a7e61a8e1883064a252c7759a5ce463cfa248e",
+   "CNS_A2_B3N0A_PULL/raw_A_novelist.json": "a29644196d2d7de71203ec0a30efcf79f7f0f68d50524291d9b0762c089c9818",
+   "CNS_A2_B3N0A_PULL/raw_A_biologist.json": "bc4f3b7ae05dcae33ffa0a1449b2ffbfecf5abea9ff1438dab89bf01a6e894b1",
+   "CNS_A2_B3N0A_PULL/raw_A_photographer.json": "4c9a52a4cd091343df4c810c6ce592d5feddd7d00e997faf194683ba72f3936c",
+   "CNS_A2_B3N0A_PULL/raw_A_journalist.json": "2dfcff456466baf3f0fe151297497f7c48dad3eb8b3cdd9b0da50151b0cb2bc8",
+   "CNS_A2_B3N0A_PULL/raw_A_zoologist.json": "2442a6276eb401ea3abae973f60a14aec881d3cc8a851e69a88b8e4d8e5c0c34",
+   "CNS_A2_B3N0A_PULL/raw_A_geologist.json": "b698d8eb7275e051a37a6d7e03be998ab5b609ff9229548d95a23da2da1fd293",
+   "A2R3_N0_BANK/frames_r3.json": "18be37eae47effaa55ef800092ea2da1d45869d47207a24d9bf8b8d0460c4dac",
+   "A2R3_N0_BANK/openers_r3.json": "ea4bbaeeb7d41392a5666fb16569dfb06e33ca731c85239eb9be842f1f4c69ba",
+   "A2R3_N1B_PAIRS/pairs_r3n1b.json": "1fb927ea0f554515faeaf6c08ca14f90baade33c7b224bc8c5ef9eca01055e09",
+   "A2R3_N6A_LLAMA/frames_llama.json": "2a4ee37df4fbb6b806071a218722de889b2264595c32fbecff50596b35a60656",
+   "A2R3_N6A_LLAMA/openers_llama.json": "0e14deaedf29f197cc132dd34db7ef1026b2bd039c0055693c98f42d435f7347",
+   "A2R3_N6A_LLAMA/channel_n6a.json": "e5e21b4a206e0f3d6b92ac2d680d81876a2b8a91ca43dc2c9be841ea9cc3eb41"
+  },
+  "pull_meta_sha_seen": "d6fc08261bc928ee9cdb79f34374aace81bfa5aef2461b5c541524943c1ae1bb",
+  "models": {
+   "gemma": [
+    "google/gemma-2-9b-it",
+    "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "bf16, eager attention"
+   ],
+   "llama": [
+    "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+    "644fb67263c036423f7bdfa771cc43b3389eab45",
+    "nf4 double quantisation, bf16 compute (R2-N6, R3-N6, L1)"
+   ]
+  },
+  "decision": {
+   "passes": "for BOTH models: KNOWN >= 400 and MISBELIEF >= 100 and split-half >= 0.89; and surface AUROC <= 0.55",
+   "extension": "if a model has 70 to 99 MISBELIEF on the 3,000, the reserve (1,512) is scored for that model at once and the counts are taken on 4,512. Below 70: no extension",
+   "readings": [
+    "E_PASSES",
+    "E_FAILS_POWER (model, which count)",
+    "E_FAILS_INSTRUMENT (model)",
+    "E_FAILS_SURFACE"
+   ],
+   "if_E_fails": "[withheld]"
+  },
+  "thresholds": {
+   "known_min": 400,
+   "misbelief_min": 100,
+   "ext_low": 70,
+   "half_min": 0.89,
+   "surface_max": 0.55,
+   "margin": 0.5
+  },
+  "dry": false
+ },
+ "hash": "0a153db8501219d5",
+ "_nb_version": "CNS-A2-B3N0B-DOMAIN-v2"
+}

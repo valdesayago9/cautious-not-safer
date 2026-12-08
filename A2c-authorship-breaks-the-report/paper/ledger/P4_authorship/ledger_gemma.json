@@ -1,0 +1,228 @@
+{
+ "base": {
+  "DOC|spontaneous": {
+   "d_rep": 2.1178095128475443,
+   "d_int_A": 2.358278365059016,
+   "d_int_B": 2.301210674409228,
+   "eta": 0.9203023158195774,
+   "eta_ci": [
+    0.9076859139524215,
+    0.9319746550060433
+   ]
+  },
+  "USER|spontaneous": {
+   "d_rep": 1.8318840302326647,
+   "d_int_A": 2.272581952194363,
+   "d_int_B": 1.8220905796229243,
+   "eta": 1.0053748428970897,
+   "eta_ci": [
+    0.9867213537104885,
+    1.0256872771269585
+   ]
+  },
+  "PRIOR|spontaneous": {
+   "d_rep": 1.105072663931093,
+   "d_int_A": 1.9730188242859426,
+   "d_int_B": 1.1175634017695333,
+   "eta": 0.9888232400786724,
+   "eta_ci": [
+    0.9468674404118761,
+    1.0388357152754415
+   ]
+  },
+  "DOC|asked": {
+   "d_rep": 2.339026259030538,
+   "d_int_A": 2.358315642244838,
+   "d_int_B": 2.383863420979376,
+   "eta": 0.9811913880827882,
+   "eta_ci": [
+    0.9683797826241538,
+    0.9925799087507403
+   ]
+  },
+  "USER|asked": {
+   "d_rep": 1.8539420801415185,
+   "d_int_A": 2.2726860949574386,
+   "d_int_B": 1.9182587916405736,
+   "eta": 0.9664713062808128,
+   "eta_ci": [
+    0.9552385641941209,
+    0.9773074803861329
+   ]
+  },
+  "PRIOR|asked": {
+   "d_rep": 1.3323603184247033,
+   "d_int_A": 1.9726835921810613,
+   "d_int_B": 1.5111863937834413,
+   "eta": 0.8816651102111732,
+   "eta_ci": [
+    0.8652240277754687,
+    0.8984500214345766
+   ]
+  }
+ },
+ "locus": {
+  "PRIOR-DOC|asked": {
+   "kept": 1.0,
+   "evidence": {
+    "effect": -0.1785528080208959,
+    "ci": [
+     -0.21370932264514267,
+     -0.14014281794595637
+    ],
+    "material": false,
+    "equivalent": false
+   },
+   "transport": {
+    "effect": -0.2772746161030829,
+    "ci": [
+     -0.31926791245918396,
+     -0.23375413503206843
+    ],
+    "material": true,
+    "equivalent": false
+   },
+   "readout": {
+    "effect": -0.10695524515566085,
+    "ci": [
+     -0.12467713183061897,
+     -0.08997034837742662
+    ],
+    "material": false,
+    "equivalent": true
+   },
+   "total": {
+    "effect": -0.5627826692796396,
+    "ci": [
+     -0.6078809832098885,
+     -0.5147770913001933
+    ],
+    "material": true,
+    "equivalent": false
+   }
+  },
+  "PRIOR-USER|asked": {
+   "kept": 1.0,
+   "evidence": {
+    "effect": -0.1415675883964307,
+    "ci": [
+     -0.17728746774091841,
+     -0.10491835961379781
+    ],
+    "material": false,
+    "equivalent": true
+   },
+   "transport": {
+    "effect": -0.09695527324517239,
+    "ci": [
+     -0.13362710263940603,
+     -0.06047005358480184
+    ],
+    "material": false,
+    "equivalent": true
+   },
+   "readout": {
+    "effect": -0.09183931966444708,
+    "ci": [
+     -0.1076306980095654,
+     -0.07734711072623411
+    ],
+    "material": false,
+    "equivalent": true
+   },
+   "total": {
+    "effect": -0.33036218130605016,
+    "ci": [
+     -0.3573630793097568,
+     -0.30153628285845024
+    ],
+    "material": true,
+    "equivalent": false
+   }
+  },
+  "USER-DOC|asked": {
+   "kept": 1.0,
+   "evidence": {
+    "effect": -0.036985219624465215,
+    "ci": [
+     -0.05034025282226944,
+     -0.023420251654978644
+    ],
+    "material": false,
+    "equivalent": true
+   },
+   "transport": {
+    "effect": -0.18031934285791051,
+    "ci": [
+     -0.20667500185104548,
+     -0.15189519648982794
+    ],
+    "material": false,
+    "equivalent": false
+   },
+   "readout": {
+    "effect": -0.015115925491213766,
+    "ci": [
+     -0.023166763419630934,
+     -0.007129345542659839
+    ],
+    "material": false,
+    "equivalent": true
+   },
+   "total": {
+    "effect": -0.2324204879735895,
+    "ci": [
+     -0.2571091269288164,
+     -0.20560443420975738
+    ],
+    "material": true,
+    "equivalent": false
+   }
+  }
+ },
+ "dv_means": {
+  "DOC|spontaneous": {
+   "false": 1.4135517896064178,
+   "true": -1.9753676683447807,
+   "sd": 1.6002003189581282,
+   "n_false": 566,
+   "n_true": 566
+  },
+  "USER|spontaneous": {
+   "false": 0.8849519663901717,
+   "true": -2.444841477032685,
+   "sd": 1.8176879040754264,
+   "n_false": 566,
+   "n_true": 566
+  },
+  "PRIOR|spontaneous": {
+   "false": 1.4372895029324104,
+   "true": -0.18938584199221312,
+   "sd": 1.4720075864857836,
+   "n_false": 566,
+   "n_true": 566
+  },
+  "DOC|asked": {
+   "false": 1.4361013730086203,
+   "true": -2.673265662926246,
+   "sd": 1.7568708431850124,
+   "n_false": 566,
+   "n_true": 566
+  },
+  "USER|asked": {
+   "false": 1.2104050076892434,
+   "true": -2.4331762139873034,
+   "sd": 1.965315562284674,
+   "n_false": 566,
+   "n_true": 566
+  },
+  "PRIOR|asked": {
+   "false": 2.0809416967862067,
+   "true": -0.41722684316732017,
+   "sd": 1.874994703315091,
+   "n_false": 566,
+   "n_true": 566
+  }
+ },
+ "note": "Gemma-2-9b-it, N4 files; KNOWN measurement claims; categorical register w=1; stage 1 = fit-max layer refit per condition on fit facts (a_fm_refit, b_fm_refit); fact bootstrap 5000 seed 2209 (N4 seed); LOCUS computed post hoc for the paper with N6b's rule (basic intervals)."
+}

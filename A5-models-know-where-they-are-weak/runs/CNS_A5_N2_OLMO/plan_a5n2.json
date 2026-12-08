@@ -1,0 +1,13 @@
+{
+ "_nb_version": "CNS-A5-N2-OLMO-v2",
+ "after_minutes": 11.792423902507661,
+ "cached_read_ms_1k": 10.170039191081438,
+ "cached_read_ms_4k": 24.60014232290895,
+ "full_pass_tokens_per_s": 4086.9177588178513,
+ "grid_minutes": 30.71,
+ "left": [
+  "olmo3_think"
+ ],
+ "projected_hours": 1.3652070650417942,
+ "used_hours": 1.9469626004828346
+}

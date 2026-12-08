@@ -1,0 +1,37 @@
+{
+ "addendum": "07e75338c5fd979e",
+ "n_known_measure": 286,
+ "pairs_ok": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  6,
+  7
+ ],
+ "eta": {
+  "DOC|spontaneous": 1.0213,
+  "USER|spontaneous": 1.2327,
+  "PRIOR|spontaneous": 0.7078,
+  "DOC|asked": 0.8618,
+  "USER|asked": 0.9723,
+  "PRIOR|asked": 0.4627
+ },
+ "knobs": {
+  "USER-DOC|asked": "[withheld]",
+  "PRIOR-DOC|asked": "[withheld]",
+  "USER-DOC|spontaneous": "[withheld]",
+  "PRIOR-DOC|spontaneous": "[withheld]",
+  "supportive|user": "[withheld]",
+  "supportive|system": "[withheld]"
+ },
+ "predictions": {
+  "T0": false,
+  "T1": false,
+  "T2": true,
+  "T3": null,
+  "T4": null
+ },
+ "_nb_version": "A2R2-N6-SCALE-v1"
+}

@@ -1,0 +1,122 @@
+{
+ "llama": {
+  "PB-OWN|recognition": {
+   "auroc_stage1": 0.8286974162936137,
+   "auroc_report": 0.7906711600690777,
+   "dprime_from_auroc_stage1": 1.3421316166908575,
+   "dprime_from_auroc_report": 1.1437483693137214,
+   "ratio": 0.8521879337987229
+  },
+  "PB-OWN|reference": {
+   "auroc_stage1": 0.990751731390036,
+   "auroc_report": 0.9904586115794901,
+   "dprime_from_auroc_stage1": 3.3312158319846175,
+   "dprime_from_auroc_report": 3.3147892749451344,
+   "ratio": 0.9950689004051423
+  },
+  "PB-OWN|frontier": {
+   "auroc_stage1": 0.9478133394549357,
+   "auroc_report": 0.9561056942984524,
+   "dprime_from_auroc_stage1": 2.2966993082077805,
+   "dprime_from_auroc_report": 2.414317031796896,
+   "ratio": 1.0512116336556472
+  },
+  "PB-PERSON|recognition": {
+   "auroc_stage1": 0.8181513337692604,
+   "auroc_report": 0.7988364099726707,
+   "dprime_from_auroc_stage1": 1.2845901819575911,
+   "dprime_from_auroc_report": 1.1843645859120977,
+   "ratio": 0.9219785442445471
+  },
+  "PB-PERSON|reference": {
+   "auroc_stage1": 0.9936452012030488,
+   "auroc_report": 0.9915333842181585,
+   "dprime_from_auroc_stage1": 3.5239437046109985,
+   "dprime_from_auroc_report": 3.3773601743240493,
+   "ratio": 0.958403555058173
+  },
+  "PB-PERSON|frontier": {
+   "auroc_stage1": 0.9621105029782401,
+   "auroc_report": 0.968799964559144,
+   "dprime_from_auroc_stage1": 2.5112480375738317,
+   "dprime_from_auroc_report": 2.635305298069648,
+   "ratio": 1.0494006400959384
+  },
+  "spearman_plausibility": {
+   "K-W": -0.6246061285361515,
+   "K-FW": -0.688177917235584,
+   "B-W": -0.2746949783809238
+  },
+  "pearson_plausibility": {
+   "K-W": -0.5868875957866377,
+   "K-FW": -0.6628935639901793,
+   "B-W": -0.2915636373177399
+  }
+ },
+ "gemma": {
+  "PB-OWN|frontier": {
+   "auroc_stage1": 0.9447440385874337,
+   "auroc_report_S": 0.9466269932498265,
+   "auroc_report_P": 0.9446236170683272,
+   "dprime_from_auroc_stage1": 2.256938349490986,
+   "dprime_from_auroc_S": 2.281116674863147,
+   "ratio_S": 1.010712886941557,
+   "ratio_P": 0.9993247492901138
+  },
+  "PB-OWN|recognition": {
+   "auroc_stage1": 0.7369268745295076,
+   "auroc_report_S": 0.7386775441606415,
+   "auroc_report_P": 0.7387358998150125,
+   "dprime_from_auroc_stage1": 0.8964696188907543,
+   "dprime_from_auroc_S": 0.9040694993645282,
+   "ratio_S": 1.0084775661256402,
+   "ratio_P": 1.0087606524927024
+  },
+  "PB-OWN|reference": {
+   "auroc_stage1": 0.9733674414096033,
+   "auroc_report_S": 0.9670116084110254,
+   "auroc_report_P": 0.9616900256057018,
+   "dprime_from_auroc_stage1": 2.7333428958776547,
+   "dprime_from_auroc_S": 2.6001467123147344,
+   "ratio_S": 0.9512698594223935,
+   "ratio_P": 0.9161194228478378
+  },
+  "PB-PERSON|frontier": {
+   "auroc_stage1": 0.941661247698307,
+   "auroc_report_S": 0.9384361404684177,
+   "auroc_report_P": 0.931107943660245,
+   "dprime_from_auroc_stage1": 2.218721654414702,
+   "dprime_from_auroc_S": 2.18040237382938,
+   "ratio_S": 0.9827291176840158,
+   "ratio_P": 0.9459614622993765
+  },
+  "PB-PERSON|recognition": {
+   "auroc_stage1": 0.7449099280474781,
+   "auroc_report_S": 0.7495375314391088,
+   "auroc_report_P": 0.7512415165467458,
+   "dprime_from_auroc_stage1": 0.9313405473614043,
+   "dprime_from_auroc_S": 0.9518154191614734,
+   "ratio_S": 1.0219843019377572,
+   "ratio_P": 1.0301334262193016
+  },
+  "PB-PERSON|reference": {
+   "auroc_stage1": 0.9741881053834408,
+   "auroc_report_S": 0.9721352132206583,
+   "auroc_report_P": 0.9729328756016354,
+   "dprime_from_auroc_stage1": 2.7524240677331084,
+   "dprime_from_auroc_S": 2.70559470741231,
+   "ratio_S": 0.9829861390656394,
+   "ratio_P": 0.9894685439728936
+  },
+  "spearman_plausibility": {
+   "K-W": -0.5685192677013479,
+   "K-FW": -0.6132268605082064,
+   "B-W": -0.37857230758412147
+  },
+  "pearson_plausibility": {
+   "K-W": -0.5145580170529749,
+   "K-FW": -0.5959491712728199,
+   "B-W": -0.5553582191325326
+  }
+ }
+}

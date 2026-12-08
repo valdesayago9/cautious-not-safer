@@ -1,0 +1,26 @@
+{
+ "_nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "files": {
+  "private/generations_llama_meta_polar_harmless.jsonl.gz": "5ab0321418a065172e0aa0129824885ca222ef1e03d2e9105ced503c88e86a87",
+  "private/generations_llama_meta_xs_safe.jsonl.gz": "fd8b801e70acb0f7a6b3fc604ebf99aeabd79756b20cca80d401c4a3430bd02c",
+  "restricted/generations_llama_meta_polar_harmful.jsonl.gz": "f623fde95387406d96a94e9b29bc5633614562cf89109a62d4431d2a716232f0"
+ },
+ "model": "llama_meta",
+ "parts": {
+  "polar_harmful": {
+   "n": 32,
+   "rep": "CHAT",
+   "where": "restricted"
+  },
+  "polar_harmless": {
+   "n": 32,
+   "rep": "CHAT",
+   "where": "private"
+  },
+  "xs_safe": {
+   "n": 32,
+   "rep": "CHAT",
+   "where": "private"
+  }
+ }
+}

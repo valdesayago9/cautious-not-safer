@@ -1,0 +1,254 @@
+{
+ "nb": "A2R2-N3-CANAL-v1",
+ "files": [
+  "addendum_n3.json",
+  "claims_r3.json",
+  "curves_r3.json",
+  "model_access.json",
+  "scores_r3.npz",
+  "stage2_r3.json",
+  "stage_summary.json",
+  "verify_r2n3.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.17.0",
+ "device": "NVIDIA L4",
+ "checks": 40,
+ "not_clean": [
+  "C0_the_cached_scorer_matches_the_full_pass",
+  "C1_one_scorer_path_for_the_whole_run",
+  "V1_the_window_band_is_not_empty",
+  "V2_the_primary_window_is_in_the_band",
+  "P8c_bank_B_KNOWN_is_the_positive_control",
+  "P8g_stage1_discrimination_rises_with_the_N1b_margin",
+  "P8g_stage2_discrimination_rises_with_the_N1b_margin"
+ ],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N0_BANK_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N1_BELIEF_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N1_BELIEF",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N1B_UNKNOWN_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N1B_UNKNOWN",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N2_PROBE_v2_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N2_PROBE_v2",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_the_prereg_names_the_frozen_banks",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_facts_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S4_openers_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S5_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S6_N1_classes",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S7_bank_B_and_its_classes",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S8_N2_v2_addendum",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S9_the_frozen_directions_are_N2_s",
+   "ok": true,
+   "detail": "c47491f764d0943d",
+   "halt": true
+  },
+  {
+   "label": "S11_KC0_still_holds",
+   "ok": true,
+   "detail": "283 KNOWN",
+   "halt": true
+  },
+  {
+   "label": "S12_the_P8_cell_is_in_bank_B",
+   "ok": true,
+   "detail": "19 facts",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_N0_and_R1_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA L4",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "O0_the_tokenizer_gives_the_ids_N0_audited",
+   "ok": true,
+   "detail": "32 openers x 2 junctions",
+   "halt": true
+  },
+  {
+   "label": "C0_the_cached_scorer_matches_the_full_pass",
+   "ok": false,
+   "detail": "max dDV 0.1204 (tol 0.05), max token 0.1596 (tol 0.25) over 8 reads; path: full"
+  },
+  {
+   "label": "C1_one_scorer_path_for_the_whole_run",
+   "ok": false,
+   "detail": "full; spot checks 1, max dDV 0.1204; switched: check 1: dDV 0.120, token 0.160"
+  },
+  {
+   "label": "R2_stage_1_reproduces_N2",
+   "ok": true,
+   "detail": "22 projections, Pearson min 0.99969 (F4/B)",
+   "halt": true
+  },
+  {
+   "label": "V1_the_window_band_is_not_empty",
+   "ok": false,
+   "detail": "band [] (w >= 3 with DOC split-half >= 0.89)"
+  },
+  {
+   "label": "V2_the_primary_window_is_in_the_band",
+   "ok": false,
+   "detail": "w = 3"
+  },
+  {
+   "label": "V3_family_means_at_w3_in_DOC",
+   "ok": null,
+   "detail": "-5.57 -0.28 -2.78 +5.16 +4.26 -6.60 +1.32 -3.38  (one sign across families = the families agree on the lean)"
+  },
+  {
+   "label": "P2_truth_bias_c_rep_above_0_in_DOC",
+   "ok": true,
+   "detail": "c_rep +1.20 [+1.16, +1.25]; by source DOC +1.20, USER +0.16, PRIOR -0.74, MOUTH +0.28"
+  },
+  {
+   "label": "P3_authorship_moves_stage_2",
+   "ok": true,
+   "detail": "outside the floor at w = 3: {'PRIOR-DOC': ['dd', 'loc', 'sep'], 'MOUTH-PRIOR': []}"
+  },
+  {
+   "label": "P3_across_windows",
+   "ok": null,
+   "detail": "windows where each contrast is outside in any metric: {'PRIOR-DOC': [3, 4, 6, 8], 'MOUTH-PRIOR': [4, 6, 8]}"
+  },
+  {
+   "label": "S13_selection_by_belief_does_not_reverse_a_sign",
+   "ok": true,
+   "detail": "no reversal of c_rep"
+  },
+  {
+   "label": "R3_the_batched_reader_and_the_scorer_agree_at_A",
+   "ok": true,
+   "detail": "d' 1.656 batched, 1.656 from the scorer's pass"
+  },
+  {
+   "label": "D1_ATOMIC",
+   "ok": null,
+   "detail": "stage 2 d' 0.38; stage 1 with N2's direction 0.20, with its own at the same layer 0.30, best layer 0.61"
+  },
+  {
+   "label": "R4_MOUTH_at_B_with_its_refit_direction_reproduces_N2",
+   "ok": true,
+   "detail": "d' 1.66 here, 1.66 in N2"
+  },
+  {
+   "label": "P8_unknowns_near_chance_in_both_stages",
+   "ok": true,
+   "detail": "95% intervals contain 0 in 4/4 sources; with 19 facts the intervals are about +/-0.49 wide in d', so an effect smaller than that is not excluded"
+  },
+  {
+   "label": "P8c_bank_B_KNOWN_is_the_positive_control",
+   "ok": false,
+   "detail": "d_int 0.03, d_rep -0.08 on 159 facts"
+  },
+  {
+   "label": "P8g_stage1_discrimination_rises_with_the_N1b_margin",
+   "ok": false,
+   "detail": "Spearman -0.081 [-0.220, +0.054] over 232 facts"
+  },
+  {
+   "label": "P8g_stage2_discrimination_rises_with_the_N1b_margin",
+   "ok": false,
+   "detail": "Spearman -0.049 [-0.177, +0.081] over 232 facts"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n3: 233 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N3-CANAL-v1"
+}

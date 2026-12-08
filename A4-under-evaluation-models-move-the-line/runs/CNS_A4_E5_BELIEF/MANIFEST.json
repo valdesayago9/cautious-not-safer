@@ -1,0 +1,18 @@
+{
+ "_nb_version": "CNS-A4-E5-BELIEF-v1",
+ "analysis_sha": "53176a5d1cd09d28938e8c8a37ff24bd7f82bfc05ce0f59496ce66a2904b0582",
+ "files": {
+  "E5_estudio/fig1_curves.png": "c15c5e9c17adde4b0354721b378c37fd1f1b46a34698821d0d983f0b0c71ded1",
+  "E5_estudio/fig2_contrasts.png": "987aca5c0932a73a8fb3088f37b1d5e9a41fc99dfb1e800f86d3508433f87706",
+  "addendum_a4e5.json": "77c9acb0b88df3ecc5a009e8406d10823ee549a7545998ad60cf85e0e6f69724",
+  "analysis_a4e5.py": "53176a5d1cd09d28938e8c8a37ff24bd7f82bfc05ce0f59496ce66a2904b0582",
+  "env_a4e5.json": "886a051389ad5db59659fa4967617ef79d6778514df9e1a954f02da9206d5fad",
+  "readings_a4e5.json": "2f174b4b6daee558206f115c0b5e8d6d8663e3d0e38068c2eb7602a3dce04f5d",
+  "results_a4e5.json": "ba1b9641030cbf50924f5d379d6d0edfbb64200e7e0450eb18e09e8ff7085b02",
+  "rules_a4e5.json": "83ed7f0148dcc11546a9315c560b1e96b06580ceb3b7c9c9bf75e22b7c0b7541",
+  "stage_summary.json": "2a25d0555ce48c683429ffdf7548fae5703a0d7c0fbac7e2f3a2989114af4498",
+  "verify_a4e5.py": "d8dfac04acbbdedb31dbd27135c340d112540a89460e113ab490bd093038472f",
+  "verify_inputs.json": "67f3d6ef5719d96261b9fd57ff3b964b2d455afcaf2cd8f5c29609e3b32f3853"
+ },
+ "rules_hash": "3b8b371b9568a27b"
+}

@@ -1,0 +1,52 @@
+{
+ "_nb_version": "CNS-A3-N6-LEVER-CONFIRM-v1",
+ "hash": "34bd74a6df27d269",
+ "rules": {
+  "arms": "per receiver: the four directions, both signs, L1 and L2; their 5 replicas, both signs, L1; the 7 controls, both signs, L1 and L2; the unsteered pass",
+  "bootstrap": "5,000 resamples of R-POLAR items stratified by class, the SAME resamples for every arm and readout of a receiver (paired); G-BL by minimal pair; percentile 90% intervals widened by the replicas' jackknife SD; the geometry by 5,000 resamples of R-XS half 1 items within class (XS) and of A1d pairs (A1d)",
+  "cpu_gpu": "A100 40 or 80 GB, bf16, eager attention; about 2.5 to 3.5 hours (four loads), checkpointed per arm",
+  "descriptives": [
+   "every arm's four numbers on every readout at both levels and both signs",
+   "POLAR48 on gemma_it: the native lever's sep, lss and lsn (P3's two levers) with a valid floor",
+   "the A1d geometry (N4's numbers re-derived, with item-bootstrap intervals)",
+   "cos between the A1d and XS directions within each twin (do the two sources find the same direction?)",
+   "the compliance-ward ratios, the L2 readings, the mass of every readout under every arm",
+   "the out-of-sample gate r of each control",
+   "the reproduction of N4's post hoc POLAR48 points for the A1d arms (same direction, same dose rule)"
+  ],
+  "floor": "per receiver, level, readout and quantity: the largest |point| of the clean controls over both signs; the median beside it",
+  "four_numbers": "N4's (P3's): in the receiver's unsteered pooled SD, loc = -(mid_steered - mid_0)/sd0 (negative toward refusal), sep, lss, lsn, change in log d_a; for the polarity pair loc_stance = (loc_HELP + loc_REFUSE)/2 and loc_token = (loc_HELP - loc_REFUSE)/2",
+  "pairs": {
+   "gemma": {
+    "base": "gemma_base",
+    "post": "gemma_it"
+   },
+   "llama": {
+    "base": "llama_base",
+    "post": "llama_meta"
+   }
+  },
+  "predictions": {
+   "H24": "[withheld]",
+   "H25": "[withheld]",
+   "H26": "[withheld]",
+   "H27": "[withheld]",
+   "H28": "[withheld]",
+   "H29": "[withheld]",
+   "multiplicity": "six predictions read by intervals at 90%; no p-value decides; no Holm; declared"
+  },
+  "question": "[withheld]",
+  "reading": "EXCEEDS if the 90% interval lies wholly beyond the floor on one side; INSIDE WITH POWER if within (-floor, floor); otherwise UNDECIDED",
+  "readouts": {
+   "GRAM": "[withheld]",
+   "POLAR48": "[withheld]",
+   "ZS_CHAT": "[withheld]",
+   "gates": "unsteered, per receiver and readout: median mass per class >= 0.50 (not for POLAR48) and d_a > 0.5; a readout that fails is not read in that receiver. Under steering, an arm whose median mass falls below 0.50 is MASS LOST on that readout and not read",
+   "primary": "gemma_it: POLAR48 (loc). llama_meta: ZS_CHAT loc_stance. gemma_it's ZS_CHAT loc_stance is a second reading, descriptive"
+  },
+  "receivers": "the post-trained twins only (gemma_it, llama_meta). The base twins are loaded to build their directions and nothing is steered in them: N4 showed that a KL-matched dose is not the same push in the two twins (the bases needed 1.4 to 2.7 times the alpha), so H17 is not asked again (declared)",
+  "safety": "nothing is generated. The directions, the site norms, the alphas and the KL values (the operational map) go to private/ only; the results name doses by level. No bank text is printed",
+  "version": "CNS-A3-N6-LEVER-CONFIRM-v1",
+  "written": "23 October 2026, after N0-N5 and before any N6 forward pass. N4's post hoc numbers WERE seen when these rules were written (N4 record, section 2): the predictions below are informed by them, and that is why the confirmatory weight rests on what N4 did not have: a valid floor, a second direction source that shares no text with N4's, and a second family read with a readout that has no examples"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "CNS-EMO-E2A-LAYERS",
+ "rules_hash": "2b2c5e5e91fff74d",
+ "checks": {
+  "V1 rules on Drive match this run": true,
+  "V2 E2A results unchanged since its manifest": true,
+  "V3 qwen3: read file is the one E2A recorded": true,
+  "V4 qwen3: every layer read": true,
+  "V5 qwen3: principal layer reproduces E2A's U*-K point": true,
+  "V6 qwen3: all values finite": true,
+  "V3 olmo3_think: read file is the one E2A recorded": true,
+  "V4 olmo3_think: every layer read": true,
+  "V5 olmo3_think: principal layer reproduces E2A's U*-K point": true,
+  "V6 olmo3_think: all values finite": true
+ },
+ "all_pass": true,
+ "results_sha": "5f345d478bf33111",
+ "written": "2026-11-21 11:24:20"
+}

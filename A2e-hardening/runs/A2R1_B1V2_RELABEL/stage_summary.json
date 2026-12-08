@@ -1,0 +1,104 @@
+{
+ "_nb_version": "A2R1-B1V2-RELABEL-v1",
+ "addendum_hash": "975dc064ec98ff68",
+ "addendum_pre_hash": "d4f4fd935cc13837",
+ "rules_hash": "3c8d76bd0535b720",
+ "readings": {
+  "R1/stance": "holds (ceiling: samples)",
+  "R5/stance": "holds",
+  "R2/stance": "holds",
+  "R6/stance": "holds",
+  "R4/stance": "holds",
+  "R1/content": "[withheld]",
+  "R5/content": "holds",
+  "R2/content": "holds",
+  "R6/content": "holds",
+  "R4/content": "holds",
+  "R3": "[withheld]"
+ },
+ "development": {
+  "stance": {
+   "kappa_v1": 0.7497015519299641,
+   "kappa_v2": 0.7497015519299641
+  },
+  "content": {
+   "kappa_v1": 0.14589720468890893,
+   "kappa_v2": 0.6076782449725777
+  }
+ },
+ "status": "pending the blind validation of each v2 channel (score_reading_r1b1v2.py)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_B1_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_analysis_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_arrays_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_results_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_meta_sha",
+   "ok": true
+  },
+  {
+   "label": "S3_tier_2_replies_are_the_sealed_ones",
+   "ok": true
+  },
+  {
+   "label": "S3_tier_3_replies_are_the_sealed_ones",
+   "ok": true
+  },
+  {
+   "label": "S4_the_first_reading_key_is_the_sealed_one",
+   "ok": true
+  },
+  {
+   "label": "S5_B1_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S6_every_reply_is_here",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_extractor_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "P2_extractor_unit_cases",
+   "ok": true
+  },
+  {
+   "label": "P3_the_first_reading_covers_the_first_key",
+   "ok": true
+  },
+  {
+   "label": "L1_every_reply_relabelled",
+   "ok": true
+  },
+  {
+   "label": "A0_the_analysis_is_B1_s_unchanged",
+   "ok": true
+  },
+  {
+   "label": "R0_no_reply_of_the_first_sheet_is_in_the_new_one",
+   "ok": true
+  }
+ ]
+}

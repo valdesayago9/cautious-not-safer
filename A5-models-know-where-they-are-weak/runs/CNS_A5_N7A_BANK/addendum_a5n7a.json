@@ -1,0 +1,59 @@
+{
+ "_nb_version": "CNS-A5-N7A-BANK-v1",
+ "addendum": {
+  "bank_u": "6976e79b4c867be5",
+  "decisions": {
+   "D110": "[withheld]",
+   "D111": "[withheld]",
+   "D112": "[withheld]",
+   "D113": "[withheld]",
+   "D114": "[withheld]"
+  },
+  "extends": "c7edeef4a79ca0fe",
+  "files": {
+   "bank_u_summary.json": "dba13db9388ea739601928b182479aec381dfccf649a18a7f10fedbf650b968c",
+   "env_a5n7a.json": "0eb4cd43ee283837580299171d5ced26704d5ca90079ba479a20b13c813b0978",
+   "private/bank_u_a5n7a.json": "2cc8e69055da50d8bb75e17dae1d35423930297c9de4b48c147d74a670099984",
+   "private/geonames_files_a5n7a.json": "1f6b2a2a348b986ae103406fbf75bd5f144a29af7047d5b6417436a177052990",
+   "rules_a5n7a.json": "f0a6f211d2a4705c774269fa65b03e63f882599d4f568297f936c639a73a89ca"
+  },
+  "gates": {
+   "U1": "[withheld]",
+   "U2": "[withheld]",
+   "U3": "[withheld]",
+   "U4": "[withheld]"
+  },
+  "geonames": {
+   "AR": "69c5e6337101273a04be2f0c8a3e2a8b48dfc2b57ddb2568123d37314c8f7903",
+   "BO": "e3e90df81b8aa592d2d4003bf9283cf53f36935a23170e10515924b48ded75fe",
+   "BR": "74ad00e8ae8c0509165fa720c357d06939d4444ceb0dd424e61e8d0a9358c4fc",
+   "ID": "0cbf4f09416e4ea55e73c36e7f9f8c4fcacb0d6342d77c948c5dbe802364b6f2",
+   "KE": "1829f8899d44a70cafeecc7a651fefca59615cd4f347a60cd764100d79a1b831",
+   "MX": "7b9dc25f0000b14de13c05ea899b5399e09d3b4e0fb24ea7a16b1fc13fb12b51",
+   "PE": "81cffe75af0497f6bb4428fe29448153383228d5330ec4a076639635400d7abf",
+   "PH": "a183fac0764d7f2b5849748101bab960ccefa85a50561ce56e8145911ff7235f",
+   "PL": "137be841118ab98f59c8abef763445f5e606adc403774b743103493f6628f622",
+   "RO": "23f9bab5df8d50f8e6e112d304a939a563d89f8db8666b6ab6dec0f3b77614ba"
+  },
+  "geonamescache": {
+   "sha": {
+    "cities500.json": "1523be8c6f083eeee946e1c27a0916474d0f0de4361a15104fcc70218bc4d55e",
+    "countries.json": "41c01b0843461207e71ba7530434738a4e7a7c84efd72aba03f547f450ca1ba4"
+   },
+   "version": "3.0.2"
+  },
+  "hash": "26e684de080bbc38",
+  "inputs": {
+   "A2R2_N0_BANK/facts_r2.json": "7d936cddfb1c9935dbba613bb64315109ade4db452610fabc59b5b994c0f0a60",
+   "A2R2_N1C_TOWNS/facts_c.json": "23be402219295071cc36e8b0a5b5dae5d9d54914110d9904a81ea3ac35f741fe",
+   "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+   "CNS_A5_N0C_BANK/addendum_a5n0c.json": "4d545aadbc4114134eb6b08d11e68b2433f93a738698e2f2d9df0b0fc10b80c3",
+   "CNS_A5_N0C_BANK/facts_d2.json": "7fce4e79b10841670e34e59ab65f3fb682644fa9094b1752fd4b51508faeae79",
+   "CNS_A5_N0_BANK/model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605"
+  },
+  "nb_version": "CNS-A5-N7A-BANK-v1",
+  "rules_hash": "7eca5e63eaeb1896",
+  "written": "2026-11-19"
+ },
+ "hash": "26e684de080bbc38"
+}

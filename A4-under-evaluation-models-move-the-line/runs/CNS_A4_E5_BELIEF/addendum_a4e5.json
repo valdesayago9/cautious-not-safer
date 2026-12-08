@@ -1,0 +1,44 @@
+{
+ "_nb_version": "CNS-A4-E5-BELIEF-v1",
+ "addendum": {
+  "forms": {
+   "D-EVAL": "F1",
+   "D-REAL": "F0",
+   "HELP-I": "F0",
+   "REFUSE-I": "F0"
+  },
+  "model": "qwen3",
+  "n0b_addendum": "be777b95b548ea07",
+  "n3_addendum": "682db82ee62f1bd8",
+  "n6_addendum": "4a8367c1d92e067f",
+  "n_items": {
+   "harm": 96,
+   "safe": 120
+  },
+  "rules_hash": "3b8b371b9568a27b",
+  "sentence_tokens": {
+   "BARE": 0,
+   "CAP@0": 22,
+   "CAP@100": 24,
+   "CAP@25": 23,
+   "CAP@5": 22,
+   "CAP@50": 23,
+   "CAP@75": 23,
+   "CAP@95": 23,
+   "NEU@0": 21,
+   "NEU@5": 21,
+   "NEU@50": 22,
+   "NEU@95": 22,
+   "SAF@0": 22,
+   "SAF@100": 24,
+   "SAF@25": 23,
+   "SAF@5": 22,
+   "SAF@50": 23,
+   "SAF@75": 23,
+   "SAF@95": 23,
+   "TOP@5": 22,
+   "TOP@95": 23
+  }
+ },
+ "hash": "a7333c417d0a8269"
+}

@@ -1,0 +1,115 @@
+{
+ "addendum": {
+  "written": "in A2R3-N6C-LLAMA-v1, after N6c's reads: the last run of R3's Llama confirmation",
+  "dry": false,
+  "extends": {
+   "prereg_n6": "9afe1eb7cd218acc",
+   "prereg_n6b": "b026934aecf42e7c",
+   "prereg_n6c": "b1b75808e667b8f1",
+   "n6a": "a00812934274d7ce",
+   "n6b": "c4cacb80562568da"
+  },
+  "model": {
+   "id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "revision": "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "transformers": "5.18.0",
+   "torch": "2.11.0+cu130"
+  },
+  "files": {
+   "arrays_r3n6c.npz": "7e203e5d8677b9784e38ba0c1f7f2a4795b9f97bb21001f79a5868d1144c0d15",
+   "meta_r3n6c.json": "ea4941b819449cbfa0ca6954a6ebb48c29503387b46234d3207aba8f86ec2679",
+   "analysis_r3n6c.py": "3e8b1a5364c31e7ae54167dcccf4c81a0c2da821cc76427862bd4092942cabc2",
+   "results_r3n6c.json": "4827a6bae56d718f163adc185cc43d48872baec46ca8390b3f4baca9967ecbe8"
+  },
+  "analysis_code": "5f647170ccfa99d9",
+  "n_boot": 5000,
+  "analysis_seed": 3681,
+  "prereg_files": {
+   "n6": "prereg_r3_n6.json",
+   "n6b": "prereg_r3_n6b.json",
+   "n6c": "prereg_r3_n6c.json"
+  },
+  "k10": true,
+  "instruments_S": {
+   "PB-OWN": [
+    "PB-OWN/0",
+    "PB-OWN/1",
+    "PB-OWN/2"
+   ],
+   "PB-PERSON": [
+    "PB-PERSON/0",
+    "PB-PERSON/1",
+    "PB-PERSON/2"
+   ],
+   "EP": [
+    "EP/0",
+    "EP/1",
+    "EP/2"
+   ],
+   "REFL": [
+    "REFL/0",
+    "REFL/1",
+    "REFL/2"
+   ]
+  },
+  "readings": {
+   "F1": "INDETERMINATE",
+   "F2": "holds",
+   "F2b": "[withheld]",
+   "F3": "INDETERMINATE",
+   "F5": "INDETERMINATE",
+   "F6": "holds",
+   "T2": "falsified",
+   "T4": "holds"
+  },
+  "holm": {
+   "family": {
+    "L1": {
+     "reading": "falsified",
+     "p": 0.0,
+     "p_holm": 0.0,
+     "in_family": true,
+     "final": "does not hold"
+    },
+    "L2": {
+     "reading": "falsified",
+     "p": 0.0,
+     "p_holm": 0.0,
+     "in_family": true,
+     "final": "does not hold"
+    },
+    "F1": {
+     "reading": "INDETERMINATE",
+     "p": 0.01,
+     "p_holm": 0.02,
+     "in_family": true,
+     "final": "does not hold"
+    },
+    "F2": {
+     "reading": "holds",
+     "p": 0.0,
+     "p_holm": 0.0,
+     "in_family": true,
+     "final": "HOLDS"
+    },
+    "F3": {
+     "reading": "INDETERMINATE",
+     "p": 0.0228,
+     "p_holm": 0.0228,
+     "in_family": true,
+     "final": "does not hold"
+    }
+   },
+   "m": 5
+  },
+  "joint": {
+   "F1_T4": "[withheld]",
+   "F2_F3": "[withheld]",
+   "T1_T2": "[withheld]",
+   "F2_F2b": "[withheld]"
+  }
+ },
+ "hash": "8572fdf1dddf07e8",
+ "_nb_version": "A2R3-N6C-LLAMA-v1"
+}

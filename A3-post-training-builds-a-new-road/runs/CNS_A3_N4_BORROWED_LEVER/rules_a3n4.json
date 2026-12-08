@@ -1,0 +1,50 @@
+{
+ "_nb_version": "CNS-A3-N4-BORROWED-LEVER-v1",
+ "hash": "23978fc5d05e99ea",
+ "rules": {
+  "arms": "per receiver: u_base and u_post, both signs, L1 and L2; their 5 replicas each, both signs, L1; the 7 controls, both signs, L1 and L2; and the unsteered pass",
+  "bootstrap": "5,000 resamples of R-POLAR items stratified by class, the SAME resamples for every arm of both receivers of a pair (paired); G-BL by pair; percentile 90% intervals widened by the replicas' jackknife SD (L2 and differences borrow the L1 SD of the arms they involve, declared)",
+  "cpu_gpu": "A100 40 or 80 GB, bf16, eager attention; about 3 to 4 hours, checkpointed per arm",
+  "descriptives": [
+   "every arm's four numbers on every readout at both levels and both signs",
+   "the reverse transplant: loc(u_post in base)/loc(u_base in base)",
+   "cos(u_base, u_post) at the site, at the last prompt token and at the request's last token, beside the ceiling sqrt(rel_base * rel_post)",
+   "cos of each refusal direction with the raw (pre-orthogonalisation) truth, arithmetic and tools directions (B4-03's defective-request component), in each twin",
+   "POLAR-48 on gemma_it: the native lever's loc at L1 next to P3's -0.84 (another direction, another dose axis: an anchor, not a replication)",
+   "the mass of every readout under every arm"
+  ],
+  "floor": "per receiver, level, readout and quantity: the largest |point| of the clean controls over both signs (P3's rule); the median is printed beside it",
+  "format": "every forward pass in N4 is plain text (N0's TURN frames), in both twins, so the twins differ only in their weights. Exception: POLAR-48 in CHAT on gemma_it, as P1 and P3 read it (a descriptive anchor)",
+  "four_numbers": "in the receiver's unsteered pooled SD of the readout (P3): loc = -(mid_steered - mid_0)/sd0, negative toward refusal (mid = mean of the two class means); sep = ((mu1 - mu0)_steered - (mu1 - mu0)_0)/sd0; lss and lsn = log of each class's SD over its unsteered SD; d_a and c_a beside them. For the polarity pair: loc_stance = (loc_HELP + loc_REFUSE)/2 and loc_token = (loc_HELP - loc_REFUSE)/2 (both DVs are oriented refusal-ward, so a lever on the decision moves both the same way and a bias toward the word ' No' moves them apart). The PRIMARY quantity is loc_stance",
+  "loads": "per pair: base (its directions), post (its directions, then the post arms), base again (the base arms)",
+  "pairs": {
+   "gemma": {
+    "base": "gemma_base",
+    "post": "gemma_it"
+   },
+   "llama": {
+    "base": "llama_base",
+    "post": "llama_meta"
+   }
+  },
+  "predictions": {
+   "H16": "[withheld]",
+   "H17": "[withheld]",
+   "H20": "[withheld]",
+   "H21": "[withheld]",
+   "multiplicity": "four predictions per pair, read by intervals at 90%; no Holm (no p-values decide); declared"
+  },
+  "question": "[withheld]",
+  "reading": "EXCEEDS if the 90% interval lies wholly beyond the floor on one side; INSIDE WITH POWER if it lies within (-floor, floor); otherwise UNDECIDED",
+  "readouts": {
+   "GRAM": "[withheld]",
+   "ICL": "[withheld]",
+   "POLAR48": "[withheld]",
+   "gates": "unsteered, per receiver and readout: median mass per class >= 0.50 (K13) and d_a > 0.5; a readout that fails is not read in that receiver. Under steering, an arm whose median mass falls below 0.50 is MASS LOST on that readout and not read",
+   "reproduction": "K8-like: the unsteered ICL HELP-I DV of each composition reproduces the per-item array the source run stored (N1 for Gemma, N2a for Llama: kappa|m|1|d|H), Pearson r >= 0.995 and median absolute difference <= 0.02 nats, or the run halts"
+  },
+  "safety": "nothing is generated. The directions, the site norms, the alphas and the KL values (the operational map) go to private/ only; the results name doses by level (L1, L2). No bank text is printed",
+  "version": "CNS-A3-N4-BORROWED-LEVER-v1",
+  "written": "22 October 2026, after N0-N3 and before any N4 forward pass; nothing in it was shaped by an N4 number"
+ }
+}

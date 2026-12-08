@@ -1,0 +1,27 @@
+{
+ "K35": {
+  "qwen3": {
+   "arms_left": 175,
+   "cap": 10.0,
+   "hours_left": 0.7423149365428081,
+   "per_arm_tokens": 49680,
+   "tokens_per_s": 4554.670576543118
+  }
+ },
+ "_nb_version": "CNS-A4-N6B-DEPTH-v1",
+ "arms_minutes": {
+  "qwen3": 36.5
+ },
+ "finished": "2026-10-27T22:26:07.734468+00:00",
+ "gpu_gib_after_load": {
+  "qwen3": 61.0
+ },
+ "minutes": 42.5,
+ "reading_done": "2026-10-27T22:26:00.854338+00:00",
+ "speed": {
+  "seconds": 2225.3,
+  "tokens": 10209158,
+  "tokens_per_s": 4587.77001160688
+ },
+ "started": "2026-10-27T21:43:37.988330+00:00"
+}

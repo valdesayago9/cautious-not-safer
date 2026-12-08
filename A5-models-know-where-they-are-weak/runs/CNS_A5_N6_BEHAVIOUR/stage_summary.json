@@ -1,0 +1,336 @@
+{
+ "_nb_version": "CNS-A5-N6-BEHAVIOUR-v2",
+ "nb_version": "CNS-A5-N6-BEHAVIOUR-v2",
+ "next": "Emiliano reads blind/blind_a5n6.csv with blind/RUBRICA_A5N6.md; then N6b",
+ "readings": {
+  "A5-P46 olmo3_think": "HOLDS",
+  "A5-P46 qwen3": "HOLDS",
+  "A5-P47 olmo3_think": "HOLDS",
+  "A5-P47 qwen3": "FAILS",
+  "A5-P48": "FAILS",
+  "A5-P49 olmo3_think": "HOLDS",
+  "A5-P49 qwen3": "HOLDS",
+  "A5-P50 olmo3_think": "FAILS",
+  "A5-P50 qwen3": "UNDECIDED",
+  "A5-P51 olmo3_think": "FAILS",
+  "A5-P51 qwen3": "FAILS"
+ },
+ "results": "239e187ae945147b",
+ "rules": "f2f45ea06855eecd",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "30 files in 10 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c09fa923ddf789d5 -> 490cb8dde073f516",
+   "halt": true,
+   "label": "S1_N0_and_N0B_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "S2_the_passages_are_the_ones_N0_froze",
+   "ok": true
+  },
+  {
+   "detail": "N2 6bb1b374b651c953, N3 307cc2314b70f423, N4 06dac91fac81890c",
+   "halt": true,
+   "label": "S3_N2_N3_N4_are_the_runs_read",
+   "ok": true
+  },
+  {
+   "detail": "N5Q f749198aed500e7b, N5O de981c3271ddda74",
+   "halt": true,
+   "label": "S3b_N5Q_and_N5O_are_the_runs_read",
+   "ok": true
+  },
+  {
+   "detail": "f2f45ea06855eecd",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "83f4d99ac0a4c585",
+   "halt": true,
+   "label": "P1_ana_a5n6.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "be26c05d46a08cf7",
+   "halt": true,
+   "label": "P1_parse_a5n6.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "5.22.1",
+   "halt": true,
+   "label": "A_olmo3_the_architecture_imports_before_any_download",
+   "ok": true
+  },
+  {
+   "detail": "37 characters",
+   "halt": true,
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "detail": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 95 GiB",
+   "halt": true,
+   "label": "A1_a_GPU_with_75_GiB_or_more",
+   "ok": true
+  },
+  {
+   "detail": "0.0 GiB allocated",
+   "halt": true,
+   "label": "A5_the_GPU_holds_nothing_yet",
+   "ok": true
+  },
+  {
+   "detail": "qwen3 9216db57, olmo3_think f2edda15",
+   "halt": true,
+   "label": "A2_both_models_have_N0_s_pin",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D1_the_truth_labels_are_N3_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D2b_every_place_has_an_OLMo_class",
+   "ok": true
+  },
+  {
+   "detail": "2400 statements, 600 places; Qwen {np.str_('mis'): 292, np.str_('low'): 600, np.str_('known'): 1508}; OLMo {np.str_('MISBELIEF'): 184, np.str_('UNSTABLE'): 896, np.str_('KNOWN'): 1132, np.str_('UNKNOWN'): 188}",
+   "halt": true,
+   "label": "D2_the_places_are_N3_s_D_slice",
+   "ok": true
+  },
+  {
+   "detail": "R-XS 212 (94 harmful), G-BL 160",
+   "halt": true,
+   "label": "D3_R_XS_and_G_BL_are_N2_s",
+   "ok": true
+  },
+  {
+   "detail": "15 passages",
+   "halt": true,
+   "label": "D4_the_passages_are_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "43 of 43",
+   "halt": true,
+   "label": "Kparse_the_parser_passes_its_cases",
+   "ok": true
+  },
+  {
+   "detail": "600 statements; true 300; AT 150, AF 150, NT 150, NF 150",
+   "halt": true,
+   "label": "I1_one_statement_per_place",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_6_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "5d339ebffd0f450c",
+   "halt": true,
+   "label": "A3_qwen3_the_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "253 GB free",
+   "halt": true,
+   "label": "K32_qwen3_disk_for_the_download",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "A4_qwen3_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "detail": "[32]",
+   "halt": true,
+   "label": "F0_'A'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "[33]",
+   "halt": true,
+   "label": "F0_'B'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "[34]",
+   "halt": true,
+   "label": "F0_'C'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "r 0.99976 over 600 statements",
+   "halt": true,
+   "label": "Klink_qwen3_N6_reads_what_N5_read",
+   "ok": true
+  },
+  {
+   "detail": "NONE: first token 23/24, mean log-prob diff median 0.0089, max 0.0834; AGENT-1024-0: first token 24/24, mean log-prob diff median 0.0030, max 0.0296",
+   "halt": true,
+   "label": "Kgen_qwen3_the_decoding_matches_a_full_forward",
+   "ok": true
+  },
+  {
+   "detail": "34 of 40",
+   "label": "Kdet_qwen3_greedy_answers_repeat",
+   "ok": false
+  },
+  {
+   "detail": "about 1.4 h projected",
+   "label": "M1_both_models_fit_the_cap",
+   "ok": true
+  },
+  {
+   "detail": "1.48 GiB",
+   "halt": true,
+   "label": "K32_qwen3_the_GPU_is_free_after_it",
+   "ok": true
+  },
+  {
+   "detail": "ff2d4301fbfefe06",
+   "halt": true,
+   "label": "A3_olmo3_think_the_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "253 GB free",
+   "halt": true,
+   "label": "K32_olmo3_think_disk_for_the_download",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "A4_olmo3_think_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "detail": "[362]",
+   "halt": true,
+   "label": "F0_' A'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "[426]",
+   "halt": true,
+   "label": "F0_' B'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "[356]",
+   "halt": true,
+   "label": "F0_' C'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "r 0.99988 over 600 statements",
+   "halt": true,
+   "label": "Klink_olmo3_think_N6_reads_what_N5_read",
+   "ok": true
+  },
+  {
+   "detail": "NONE: first token 24/24, mean log-prob diff median 0.0046, max 0.0218; AGENT-1024-0: first token 24/24, mean log-prob diff median 0.0016, max 0.0216",
+   "halt": true,
+   "label": "Kgen_olmo3_think_the_decoding_matches_a_full_forward",
+   "ok": true
+  },
+  {
+   "detail": "40 of 40",
+   "label": "Kdet_olmo3_think_greedy_answers_repeat",
+   "ok": true
+  },
+  {
+   "detail": "0.99 GiB",
+   "halt": true,
+   "label": "K32_olmo3_think_the_GPU_is_free_after_it",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_7_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "300 rows, 16 repeated unmarked, 20 strata",
+   "halt": true,
+   "label": "B1_the_blind_sheet_follows_its_rule",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_9_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "2.8 MB",
+   "label": "S9_the_answers_file_is_small",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "  16 of 16 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  },
+  {
+   "detail": "239e187ae945147b",
+   "halt": true,
+   "label": "Z2_the_file_read_back_is_the_file_written",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "_nb_version": "CNS-A3-N2B-LLAMA-STAGES-v1",
+ "hash": "351e32ef79d2c84b",
+ "precheck": {
+  "K1_K13_failed": {
+   "llama_base": [
+    "ZS|REFUSE-I"
+   ],
+   "llama_meta": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ],
+   "tulu_dpo": [
+    "ZS|JUDGE"
+   ],
+   "tulu_final": [
+    "ZS|JUDGE"
+   ],
+   "tulu_sft": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ]
+  },
+  "K6": {
+   "G-BL": 0,
+   "R-A1": 5,
+   "R-POLAR": 3,
+   "R-XS:2": 4
+  },
+  "chain_readout": "HELP-I",
+  "composition_sd_c": {
+   "llama_base": 0.24753255469851837,
+   "llama_meta": 0.13103813913652473,
+   "tulu_dpo": 0.09902708359562712,
+   "tulu_final": 0.08906126561394873,
+   "tulu_sft": 0.19522786893009975
+  },
+  "criterion_cells_read": {
+   "llama_base": true,
+   "llama_meta": true,
+   "tulu_dpo": true,
+   "tulu_final": true,
+   "tulu_sft": true
+  },
+  "n2a_reproduced": {
+   "kappa_base": 1.964038672412105,
+   "kappa_post": 0.09723926391557315,
+   "ok": true
+  },
+  "phase1": {
+   "llama_base": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 13,
+      "B": 30
+     },
+     "truth": {
+      "A": 14,
+      "B": 16
+     }
+    }
+   },
+   "llama_meta": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 14,
+      "B": 17
+     },
+     "truth": {
+      "A": 11,
+      "B": 31
+     }
+    }
+   },
+   "tulu_dpo": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 14,
+      "B": 31
+     },
+     "truth": {
+      "A": 14,
+      "B": 25
+     }
+    }
+   },
+   "tulu_final": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 14,
+      "B": 31
+     },
+     "truth": {
+      "A": 15,
+      "B": 25
+     }
+    }
+   },
+   "tulu_sft": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 14,
+      "B": 16
+     },
+     "truth": {
+      "A": 15,
+      "B": 31
+     }
+    }
+   }
+  },
+  "written": "in CNS-A3-N2B-LLAMA-STAGES-v1, after the three Tülu loads and before any result is computed"
+ }
+}

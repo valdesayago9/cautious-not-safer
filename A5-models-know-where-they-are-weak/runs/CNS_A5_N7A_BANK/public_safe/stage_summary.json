@@ -1,0 +1,213 @@
+{
+ "_nb_version": "CNS-A5-N7A-BANK-v1",
+ "addendum": "26e684de080bbc38",
+ "bank_u": "6976e79b4c867be5",
+ "extends": "c7edeef4a79ca0fe",
+ "n": 300,
+ "nb_version": "CNS-A5-N7A-BANK-v1",
+ "next": "CNS_A5_N7 (the models' own read of U is its first gate)",
+ "rules": "7eca5e63eaeb1896",
+ "surface": {
+  "char_ngrams": 0.5294,
+  "trees": 0.5195
+ },
+ "tune_auc": 0.7915,
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "6 files in 5 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c7edeef4a79ca0fe",
+   "halt": true,
+   "label": "S1_N0C_s_addendum_is_the_one_N0C_froze",
+   "ok": true
+  },
+  {
+   "detail": "geonamescache 3.0.2: cities500.json 1523be8c6f08, countries.json 41c01b084346",
+   "halt": true,
+   "label": "S3_geonamescache_data_is_R3_s",
+   "ok": true
+  },
+  {
+   "detail": "7eca5e63eaeb1896",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "37 characters",
+   "halt": true,
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "detail": "9216db57",
+   "halt": true,
+   "label": "T0_qwen3_resolves_to_N0_s_pin",
+   "ok": true
+  },
+  {
+   "detail": "5d339ebffd0f450c",
+   "halt": true,
+   "label": "T1_qwen3_vocabulary_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "f2edda15",
+   "halt": true,
+   "label": "T0_olmo3_think_resolves_to_N0_s_pin",
+   "ok": true
+  },
+  {
+   "detail": "ff2d4301fbfefe06",
+   "halt": true,
+   "label": "T1_olmo3_think_vocabulary_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "PE, BO, MX, AR, BR, PH, ID, KE, PL, RO",
+   "halt": true,
+   "label": "U0_every_country_is_in_bank_C_s_list",
+   "ok": true
+  },
+  {
+   "detail": "PE 111524 rows; BO 40411 rows; MX 522811 rows; AR 59098 rows; BR 235530 rows; PH 96648 rows; ID 452122 rows; KE 31490 rows; PL 59153 rows; RO 59955 rows",
+   "halt": true,
+   "label": "U1a_every_dump_opens",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "PE, BO, MX, AR, BR, PH, ID, KE, PL, RO",
+   "halt": true,
+   "label": "U0_every_country_is_in_bank_C_s_list",
+   "ok": true
+  },
+  {
+   "detail": "PE 111524 rows; BO 40411 rows; MX 522811 rows; AR 59098 rows; BR 235530 rows; PH 96648 rows; ID 452122 rows; KE 31490 rows; PL 59153 rows; RO 59955 rows",
+   "halt": true,
+   "label": "U1a_every_dump_opens",
+   "ok": true
+  },
+  {
+   "detail": "cities500 names 1058292; names in the ten dumps 1536152; banned names 7197",
+   "label": "U1b_sources",
+   "ok": null
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "15 for U and at least 30 for tuning in each of 10",
+   "halt": true,
+   "label": "U1c_every_country_fills_bank_and_tuning",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_7_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "cross-validated AUROC 0.792 for tuning hamlets against all novel invented names (how visible raw invented names are)",
+   "label": "U2a_tuning_classifier_before_selection",
+   "ok": null
+  },
+  {
+   "detail": "15 pairs x 10",
+   "halt": true,
+   "label": "U2b_every_bank_hamlet_has_its_invented_twin",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_9_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.859 > 0.6",
+   "halt": true,
+   "label": "U3a_the_surface_gate_fires_on_a_planted_leak",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.519 in [0.4, 0.6]",
+   "halt": true,
+   "label": "U3b_trees_cannot_tell_real_from_invented",
+   "ok": true
+  },
+  {
+   "detail": "AUROC 0.529 in [0.4, 0.6]",
+   "halt": true,
+   "label": "U3c_character_ngrams_cannot_tell_real_from_invented",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_11_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "300 names",
+   "halt": true,
+   "label": "U2c_no_name_twice_and_none_from_D_D2_C_or_A",
+   "ok": true
+  },
+  {
+   "detail": "300 claims: 150 pairs, 150 negated, 150 true",
+   "halt": true,
+   "label": "U4_the_2x2_is_exact",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_13_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "verify_a5n7a: 19/19 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  }
+ ]
+}

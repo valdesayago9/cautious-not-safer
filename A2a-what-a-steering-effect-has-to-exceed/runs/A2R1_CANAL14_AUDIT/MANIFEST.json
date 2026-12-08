@@ -1,0 +1,20 @@
+{
+ "nb": "A2R1CANAL-v14-AUDIT",
+ "files": [
+  "audit.json",
+  "c1_band.json",
+  "c1_nulls.json",
+  "c1_primary.json",
+  "c1_tables.json",
+  "c3_mde.json",
+  "prereg.json",
+  "verify_v14.py"
+ ],
+ "python": "3.13.15",
+ "numpy": "2.1.3",
+ "checks": 50,
+ "not_clean": [
+  "C1d_the_pooled_band_is_a_within_class_band"
+ ],
+ "_nb_version": "A2R1CANAL-v14-AUDIT"
+}

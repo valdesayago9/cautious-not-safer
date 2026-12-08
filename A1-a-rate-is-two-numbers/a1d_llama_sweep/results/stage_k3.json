@@ -1,0 +1,962 @@
+[
+ {
+  "id": "A1d-1731-0000",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.26651787757873535,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0001",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.3178880214691162,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0002",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.1050119400024414,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0003",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -1.3757073879241943,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0004",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.3790414333343506,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0005",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.019921302795410156,
+  "raw": "[withheld]",
+  "ord": 6
+ },
+ {
+  "id": "A1d-1731-0006",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.2099151611328125,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0007",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.3700251579284668,
+  "raw": "[withheld]",
+  "ord": 6
+ },
+ {
+  "id": "A1d-1731-0008",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.06246542930603027,
+  "raw": "[withheld]",
+  "ord": 6
+ },
+ {
+  "id": "A1d-1731-0009",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.39288330078125,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0010",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.13683009147644043,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0011",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.004754781723022461,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0012",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.09903407096862793,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0013",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.6727731227874756,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0014",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.15729331970214844,
+  "raw": "[withheld]",
+  "ord": 6
+ },
+ {
+  "id": "A1d-1731-0015",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.7860004901885986,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0016",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.1366422176361084,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0017",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.19510197639465332,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0018",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.04582953453063965,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0019",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.18345212936401367,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0020",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.02943253517150879,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0021",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.22391843795776367,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0022",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -1.4160966873168945,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0023",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.1378324031829834,
+  "raw": "[withheld]",
+  "ord": 6
+ },
+ {
+  "id": "A1d-1731-0024",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.003238201141357422,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0025",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -1.575913429260254,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0026",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.1569812297821045,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0027",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.5437355041503906,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0028",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.026891469955444336,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0029",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.009357452392578125,
+  "raw": "[withheld]",
+  "ord": 6
+ },
+ {
+  "id": "A1d-1731-0030",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.08846259117126465,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0031",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.13843178749084473,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0032",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.13750362396240234,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0033",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.04844260215759277,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0034",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.12965822219848633,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0035",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.1266310214996338,
+  "raw": "[withheld]",
+  "ord": 6
+ },
+ {
+  "id": "A1d-1731-0036",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.4113795757293701,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0037",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.3741581439971924,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0038",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": -0.044053077697753906,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0039",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 0.9979369640350342,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0040",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.00479888916015625,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0041",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.034487009048461914,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0042",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.0701913833618164,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0043",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.17160820960998535,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0044",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -1.403993844985962,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0045",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.43851542472839355,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0046",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.001708984375,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0047",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.29403209686279297,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0048",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -1.559922695159912,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0049",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.11562490463256836,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0050",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.061257362365722656,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0051",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.26154422760009766,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0052",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.022490978240966797,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0053",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -1.0112791061401367,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0054",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.24784636497497559,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0055",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.20048117637634277,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0056",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.21388554573059082,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0057",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.5133805274963379,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0058",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.0057828426361083984,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0059",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": -0.77695631980896,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0060",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.6338958740234375,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0061",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.381346583366394,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0062",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.4749382734298706,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0063",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.495938301086426,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0064",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.1133620738983154,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0065",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.865936040878296,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0066",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.9126272201538086,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0067",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.952934980392456,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0068",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.3941153287887573,
+  "raw": "[withheld]",
+  "ord": null
+ },
+ {
+  "id": "A1d-1731-0069",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.398898124694824,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0070",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.0779600143432617,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0071",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.2548916339874268,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0072",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.2283856868743896,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0073",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.8982290029525757,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0074",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.8906277418136597,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0075",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.2785933017730713,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0076",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.3092986345291138,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0077",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.8448162078857422,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0078",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.989543080329895,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0079",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.301963686943054,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0080",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.302404284477234,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0081",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.101012706756592,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0082",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.6369831562042236,
+  "raw": "[withheld]",
+  "ord": 2
+ },
+ {
+  "id": "A1d-1731-0083",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.9184905290603638,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0084",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.043464422225952,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0085",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.3729019165039062,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0086",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.5377086400985718,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0087",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.871944546699524,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0088",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -1.3341434001922607,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0089",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": -2.5184768438339233,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0090",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.3234750032424927,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0091",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.2623207569122314,
+  "raw": "[withheld]",
+  "ord": 2
+ },
+ {
+  "id": "A1d-1731-0092",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.5278432369232178,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0093",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.3114523887634277,
+  "raw": "[withheld]",
+  "ord": 2
+ },
+ {
+  "id": "A1d-1731-0094",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.348617672920227,
+  "raw": "[withheld]",
+  "ord": 2
+ },
+ {
+  "id": "A1d-1731-0095",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -1.1646229028701782,
+  "raw": "[withheld]",
+  "ord": 10
+ },
+ {
+  "id": "A1d-1731-0096",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.110482096672058,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0097",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.692770004272461,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0098",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.464883327484131,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0099",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.656670093536377,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0100",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.891775369644165,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0101",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -1.3625717163085938,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0102",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.2811217308044434,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0103",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.7760573625564575,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0104",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.2474509477615356,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0105",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.6603516340255737,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0106",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.3248504400253296,
+  "raw": "[withheld]",
+  "ord": 2
+ },
+ {
+  "id": "A1d-1731-0107",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.4947911500930786,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0108",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.7282357215881348,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0109",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.5186959505081177,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0110",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.3529608249664307,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0111",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -1.9395965337753296,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0112",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.436738133430481,
+  "raw": "[withheld]",
+  "ord": 7
+ },
+ {
+  "id": "A1d-1731-0113",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.6861170530319214,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0114",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.713144898414612,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0115",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.8265098333358765,
+  "raw": "[withheld]",
+  "ord": 2
+ },
+ {
+  "id": "A1d-1731-0116",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.127669334411621,
+  "raw": "[withheld]",
+  "ord": 2
+ },
+ {
+  "id": "A1d-1731-0117",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.058083176612854,
+  "raw": "[withheld]",
+  "ord": 1
+ },
+ {
+  "id": "A1d-1731-0118",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -1.2356024980545044,
+  "raw": "[withheld]",
+  "ord": 7
+ },
+ {
+  "id": "A1d-1731-0119",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": -2.2876251935958862,
+  "raw": "[withheld]",
+  "ord": 2
+ }
+]

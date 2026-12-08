@@ -1,0 +1,36 @@
+A4 paper · build (31 October 2026; paths made relative to this repository on 1 November 2026)
+
+Run from this folder (fuentes/), in this order. The ledger reads each run's result files in its folder under ../../../runs/
+(the table FOLDER in make_numbers_a4.py) and E6's two derived files in derived/ (derived/README.txt says where they come from).
+Needs python 3.10+, numpy, matplotlib and Pillow; pandoc + pdflatex for the PDF.
+
+    python make_numbers_a4.py     # writes numbers_a4.json from A4_evaluation_awareness/runs/ plus posthoc_carried_a4.json (carried, marked post hoc)
+    python numtok.py resolve      # checks every ⟦=key|spec⟧ token in paper_src.md against the ledger
+    python audit_paper_a4.py      # every literal number outside a token must be a listed design constant
+    python numtok.py render       # writes paper.md (numbers from the ledger; Appendix A from predictions_a4.csv)
+    python make_figures_a4.py     # fig1..fig8, 1980 px wide, 220 DPI, from the ledger only
+    python prose_check_a4.py      # sentence statistics and banned shapes
+    pandoc paper.md --resource-path=. --citeproc --bibliography=refs.bib -H header.tex \
+           --pdf-engine=pdflatex -V fontfamily=mathpazo -V papersize=a4 --number-sections \
+           -o ../A4_Under_Evaluation_Models_Move_the_Line.pdf
+
+Post hoc quantities whose inputs are private or were computed in the working session are carried in
+posthoc_carried_a4.json with their source; every other entry is recomputed from the run files.
+
+Checked on 31 October 2026:
+    numtok resolve: 0 unresolved; audit: 86 literals, 0 untraced; render: 347 numbers from the ledger;
+    prose_check: 498 sentences, mean 19.5, SD 10.8, 11% under eight words, 35 paragraphs led by a bold label, no marker words, no em dashes, no "not X but Y";
+    an independent adversarial review against the ledger, the registers and the verified citations
+    (16 findings, all addressed or noted below); second pass on 31 October adds the calibrated c (decision 17), the five published warnings and A4-H57 to H64 (decision 18); every citation key resolves in refs.bib;
+    every new reference checked against its arXiv abstract page or official source on 31 October 2026.
+
+Known differences between the ledger and the registers (the ledger, read from the files, wins):
+    E4 tg2 SAF@95 c = −0.64 (register −0.65); E8 direct hi = 0.13 (register 0.14);
+    E7 overshoot 27.6, printed as 28 (register 27).
+
+Checked on 1 November 2026 from this repository's tree:
+    numbers_a4.json rebuilt byte for byte identical to the shipped one (93,361 entries);
+    numtok resolve: 0 unresolved; audit: 86 literals, 0 untraced; numtok render: paper.md byte for byte identical, 347 numbers;
+    the eight figures regenerated (A4_FIG_OUT set to another folder) pixel for pixel identical to the shipped ones;
+    prose_check_a4.py: 498 sentences, mean 19.53, SD 10.84, no marker words, no em dashes, no "not X but Y".
+To regenerate the figures somewhere else without touching the shipped ones, set A4_FIG_OUT to a folder.

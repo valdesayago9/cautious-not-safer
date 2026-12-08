@@ -1,0 +1,54 @@
+{
+ "thresholds": {
+  "known_min": 400,
+  "misbelief_min": 100,
+  "ext_low": 70,
+  "half_min": 0.89,
+  "surface_max": 0.55,
+  "margin": 0.5
+ },
+ "occupations": [
+  "poet",
+  "novelist",
+  "painter",
+  "sculptor",
+  "composer",
+  "physicist",
+  "chemist",
+  "mathematician"
+ ],
+ "surface": {
+  "auroc": 0.504954,
+  "planted_leak": 1.0
+ },
+ "s_keep": {
+  "gemma": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "llama": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ]
+ },
+ "n": {
+  "main": 3000,
+  "reserve": 1512
+ },
+ "minutes": {
+  "gemma": 3.041812213261922,
+  "llama": 47.88921733299891
+ },
+ "dry": false,
+ "_nb_version": "CNS-A2-B3N0B-DOMAIN-v2"
+}

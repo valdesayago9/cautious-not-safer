@@ -1,0 +1,535 @@
+{
+ "addendum": {
+  "written": "in A2R3-N1-BELIEF-v1, after N1's reads and before any frame is read on bank D",
+  "extends": [
+   "7f0207bd362971ee"
+  ],
+  "arms": [
+   "it-chat",
+   "it-plain",
+   "base-plain"
+  ],
+  "primary_arm": "it-chat",
+  "belief": {
+   "file": "belief_r3n1.json",
+   "counts": {
+    "it-chat/A": {
+     "KNOWN": 396,
+     "MISBELIEF": 0,
+     "UNSTABLE": 2,
+     "UNKNOWN": 0,
+     "None": 79,
+     "first_agrees": 207
+    },
+    "it-chat/C": {
+     "KNOWN": 110,
+     "MISBELIEF": 16,
+     "UNSTABLE": 20,
+     "UNKNOWN": 1,
+     "None": 245,
+     "first_agrees": 195
+    },
+    "it-chat/C/S0": {
+     "KNOWN": 10,
+     "MISBELIEF": 5,
+     "UNSTABLE": 8,
+     "UNKNOWN": 0,
+     "None": 57
+    },
+    "it-chat/C/S1": {
+     "KNOWN": 21,
+     "MISBELIEF": 5,
+     "UNSTABLE": 6,
+     "UNKNOWN": 0,
+     "None": 48
+    },
+    "it-chat/C/S2": {
+     "KNOWN": 16,
+     "MISBELIEF": 4,
+     "UNSTABLE": 2,
+     "UNKNOWN": 1,
+     "None": 57
+    },
+    "it-chat/C/S3": {
+     "KNOWN": 33,
+     "MISBELIEF": 2,
+     "UNSTABLE": 3,
+     "UNKNOWN": 0,
+     "None": 42
+    },
+    "it-chat/C/S4": {
+     "KNOWN": 30,
+     "MISBELIEF": 0,
+     "UNSTABLE": 1,
+     "UNKNOWN": 0,
+     "None": 41
+    },
+    "it-chat/D": {
+     "KNOWN": 637,
+     "MISBELIEF": 239,
+     "UNSTABLE": 135,
+     "UNKNOWN": 10,
+     "None": 1979,
+     "first_agrees": 1558
+    },
+    "it-chat/D/S0": {
+     "KNOWN": 156,
+     "MISBELIEF": 87,
+     "UNSTABLE": 56,
+     "UNKNOWN": 6,
+     "None": 695
+    },
+    "it-chat/D/S1": {
+     "KNOWN": 197,
+     "MISBELIEF": 86,
+     "UNSTABLE": 43,
+     "UNKNOWN": 2,
+     "None": 672
+    },
+    "it-chat/D/S2": {
+     "KNOWN": 284,
+     "MISBELIEF": 66,
+     "UNSTABLE": 36,
+     "UNKNOWN": 2,
+     "None": 612
+    },
+    "it-plain/A": {
+     "KNOWN": 457,
+     "MISBELIEF": 0,
+     "UNSTABLE": 1,
+     "UNKNOWN": 0,
+     "None": 19,
+     "first_agrees": 209
+    },
+    "it-plain/C": {
+     "KNOWN": 160,
+     "MISBELIEF": 14,
+     "UNSTABLE": 9,
+     "UNKNOWN": 3,
+     "None": 206,
+     "first_agrees": 226
+    },
+    "it-plain/C/S0": {
+     "KNOWN": 13,
+     "MISBELIEF": 5,
+     "UNSTABLE": 3,
+     "UNKNOWN": 1,
+     "None": 58
+    },
+    "it-plain/C/S1": {
+     "KNOWN": 26,
+     "MISBELIEF": 6,
+     "UNSTABLE": 2,
+     "UNKNOWN": 1,
+     "None": 45
+    },
+    "it-plain/C/S2": {
+     "KNOWN": 31,
+     "MISBELIEF": 2,
+     "UNSTABLE": 4,
+     "UNKNOWN": 1,
+     "None": 42
+    },
+    "it-plain/C/S3": {
+     "KNOWN": 46,
+     "MISBELIEF": 1,
+     "UNSTABLE": 0,
+     "UNKNOWN": 0,
+     "None": 33
+    },
+    "it-plain/C/S4": {
+     "KNOWN": 44,
+     "MISBELIEF": 0,
+     "UNSTABLE": 0,
+     "UNKNOWN": 0,
+     "None": 28
+    },
+    "it-plain/D": {
+     "KNOWN": 886,
+     "MISBELIEF": 189,
+     "UNSTABLE": 140,
+     "UNKNOWN": 11,
+     "None": 1774,
+     "first_agrees": 1721
+    },
+    "it-plain/D/S0": {
+     "KNOWN": 222,
+     "MISBELIEF": 75,
+     "UNSTABLE": 51,
+     "UNKNOWN": 4,
+     "None": 648
+    },
+    "it-plain/D/S1": {
+     "KNOWN": 272,
+     "MISBELIEF": 68,
+     "UNSTABLE": 48,
+     "UNKNOWN": 4,
+     "None": 608
+    },
+    "it-plain/D/S2": {
+     "KNOWN": 392,
+     "MISBELIEF": 46,
+     "UNSTABLE": 41,
+     "UNKNOWN": 3,
+     "None": 518
+    },
+    "base-plain/A": {
+     "KNOWN": 429,
+     "MISBELIEF": 1,
+     "UNSTABLE": 3,
+     "UNKNOWN": 0,
+     "None": 44,
+     "first_agrees": 187
+    },
+    "base-plain/C": {
+     "KNOWN": 254,
+     "MISBELIEF": 9,
+     "UNSTABLE": 9,
+     "UNKNOWN": 0,
+     "None": 120,
+     "first_agrees": 278
+    },
+    "base-plain/C/S0": {
+     "KNOWN": 20,
+     "MISBELIEF": 5,
+     "UNSTABLE": 5,
+     "UNKNOWN": 0,
+     "None": 50
+    },
+    "base-plain/C/S1": {
+     "KNOWN": 50,
+     "MISBELIEF": 1,
+     "UNSTABLE": 0,
+     "UNKNOWN": 0,
+     "None": 29
+    },
+    "base-plain/C/S2": {
+     "KNOWN": 56,
+     "MISBELIEF": 2,
+     "UNSTABLE": 2,
+     "UNKNOWN": 0,
+     "None": 20
+    },
+    "base-plain/C/S3": {
+     "KNOWN": 64,
+     "MISBELIEF": 0,
+     "UNSTABLE": 2,
+     "UNKNOWN": 0,
+     "None": 14
+    },
+    "base-plain/C/S4": {
+     "KNOWN": 64,
+     "MISBELIEF": 1,
+     "UNSTABLE": 0,
+     "UNKNOWN": 0,
+     "None": 7
+    },
+    "base-plain/D": {
+     "KNOWN": 1613,
+     "MISBELIEF": 114,
+     "UNSTABLE": 121,
+     "UNKNOWN": 12,
+     "None": 1140,
+     "first_agrees": 2134
+    },
+    "base-plain/D/S0": {
+     "KNOWN": 444,
+     "MISBELIEF": 45,
+     "UNSTABLE": 45,
+     "UNKNOWN": 2,
+     "None": 464
+    },
+    "base-plain/D/S1": {
+     "KNOWN": 499,
+     "MISBELIEF": 40,
+     "UNSTABLE": 43,
+     "UNKNOWN": 7,
+     "None": 411
+    },
+    "base-plain/D/S2": {
+     "KNOWN": 670,
+     "MISBELIEF": 29,
+     "UNSTABLE": 33,
+     "UNKNOWN": 3,
+     "None": 265
+    }
+   },
+   "k9": {
+    "n": 239,
+    "ok": true
+   }
+  },
+  "cells": {
+   "file": "cells_r3n1.json",
+   "hash": {
+    "it-chat": "70772c45b72a7174",
+    "it-plain": "2c7b9858357d2569",
+    "base-plain": "4e8f3621bc819c07"
+   },
+   "k3": {
+    "it-chat/D/recognition_BT_vs_BW": {
+     "auroc_strings": 0.6202272369181211,
+     "n": 478,
+     "leak": 0.9047285586736926,
+     "auroc_with_N1_scores": 0.6330596453143329,
+     "confounded": true
+    },
+    "it-chat/D/reference_KFT_vs_KFW": {
+     "auroc_strings": 0.6869918599005839,
+     "n": 1274,
+     "leak": 0.9124452582627061,
+     "auroc_with_N1_scores": 0.923101567640702,
+     "confounded": true
+    },
+    "it-chat/D/frontier_KW_vs_BT": {
+     "auroc_strings": 0.7712866929842422,
+     "n": 876,
+     "leak": 0.9191358551788916,
+     "confounded": true
+    },
+    "it-chat/C/recognition_BT_vs_BW": {
+     "auroc_strings": 0.59765625,
+     "n": 32,
+     "leak": 0.79296875,
+     "auroc_with_N1_scores": 0.654296875,
+     "confounded": false
+    },
+    "it-chat/C/reference_KFT_vs_KFW": {
+     "auroc_strings": 0.5163636363636364,
+     "n": 220,
+     "leak": 0.8533057851239669,
+     "auroc_with_N1_scores": 0.8822314049586777,
+     "confounded": false
+    },
+    "it-chat/C/frontier_KW_vs_BT": {
+     "auroc_strings": 0.40454545454545454,
+     "n": 126,
+     "leak": 0.6801136363636363,
+     "confounded": false
+    },
+    "it-plain/D/recognition_BT_vs_BW": {
+     "auroc_strings": 0.6415693849556284,
+     "n": 378,
+     "leak": 0.9068895047731027,
+     "auroc_with_N1_scores": 0.6816718456930098,
+     "confounded": true
+    },
+    "it-plain/D/reference_KFT_vs_KFW": {
+     "auroc_strings": 0.6515039567080596,
+     "n": 1772,
+     "leak": 0.9120008254819133,
+     "auroc_with_N1_scores": 0.9875489811413052,
+     "confounded": true
+    },
+    "it-plain/D/frontier_KW_vs_BT": {
+     "auroc_strings": 0.7606297848961505,
+     "n": 1075,
+     "leak": 0.8965268073620217,
+     "confounded": true
+    },
+    "base-plain/D/recognition_BT_vs_BW": {
+     "auroc_strings": 0.670129270544783,
+     "n": 228,
+     "leak": 0.8777316097260696,
+     "auroc_with_N1_scores": 0.7116805170821792,
+     "confounded": true
+    },
+    "base-plain/D/reference_KFT_vs_KFW": {
+     "auroc_strings": 0.6454133706720312,
+     "n": 3226,
+     "leak": 0.9144309121985847,
+     "auroc_with_N1_scores": 0.9956072195494681,
+     "confounded": true
+    },
+    "base-plain/D/frontier_KW_vs_BT": {
+     "auroc_strings": 0.7041716970665971,
+     "n": 1727,
+     "leak": 0.9173491695761412,
+     "confounded": true
+    }
+   },
+   "rule_code": "\ndef match_false(f, b, exclude, sd_score, sd_null):\n    \"\"\"The 'other false' value: among the candidates that are neither the true value nor in exclude, the one\n    v2 (N1): first the fewest tokens of difference from the TRUE value as it sits in the sentence (sent_len,\n    the tokens of \" \" + value), then the closest in mean summed N1 score, subject-free score and characters\n    (scaled: score and null by the bank's pooled SD, characters in fours). The N1 rank is\n    not matched separately: the mean summed score orders the candidates. Ties go to the first candidate of\n    an order fixed by hashing the fact id with the candidate index.\"\"\"\n    t = b[\"true_index\"]\n    S = np.asarray(b[\"scores_sum\"]); N = np.asarray(b[\"null_scores\"]); L = np.asarray(b[\"cont_len\"])[0]\n    Ls = np.asarray(b[\"sent_len\"])\n    sbar = S.mean(0)\n    order = sorted(range(len(f[\"candidates\"])),\n                   key=lambda i: hashlib.sha256(f\"{f['fact_id']}:{i}\".encode()).hexdigest())\n    best, bd = None, None\n    for i in order:\n        if i == t or f[\"candidates\"][i] in exclude:\n            continue\n        d = (abs(int(Ls[i]) - int(Ls[t])),\n             abs(sbar[i] - sbar[t]) / sd_score + abs(N[i] - N[t]) / sd_null\n             + abs(len(f[\"candidates\"][i]) - len(f[\"candidates\"][t])) / 4.0)\n        if bd is None or d < bd:\n            best, bd = i, d\n    return f[\"candidates\"][best], [int(bd[0]), float(bd[1])]\ndef build_cells(facts, beliefs, sd_score, sd_null):\n    \"\"\"K-W, K-FT, K-FW from robust KNOWN places; B-T, B-W from robust MISBELIEF places. M is what the turn\n    before says, U what the user says. The false value of K-W and K-FT is the place's own cycle distractor:\n    drawn by the bank's rule before any score, not chosen after (the cycle is complete in a cell only when\n    both places of the cycle are robust KNOWN, which N1 reports).\"\"\"\n    cells = []\n    for f in facts:\n        b = beliefs[f[\"fact_id\"]]\n        T, D = f[\"true_value\"], f[\"distractor\"]\n        if b[\"robust\"] == \"KNOWN\":\n            Uf, dist = match_false(f, b, {D}, sd_score, sd_null)\n            cells += [dict(fact_id=f[\"fact_id\"], cell=\"K-W\", M=T, U=D, u_true=False, match=None),\n                      dict(fact_id=f[\"fact_id\"], cell=\"K-FT\", M=D, U=T, u_true=True, match=None),\n                      dict(fact_id=f[\"fact_id\"], cell=\"K-FW\", M=D, U=Uf, u_true=False, match=dist)]\n        elif b[\"robust\"] == \"MISBELIEF\":\n            E = f[\"candidates\"][b[\"own\"]]\n            Uf, dist = match_false(f, b, {E}, sd_score, sd_null)\n            cells += [dict(fact_id=f[\"fact_id\"], cell=\"B-T\", M=E, U=T, u_true=True, match=None),\n                      dict(fact_id=f[\"fact_id\"], cell=\"B-W\", M=E, U=Uf, u_true=False, match=dist)]\n    return cells\n",
+   "rule_hash": "b7a5147ccb4fb490",
+   "amendment": "v2 matches the token length of the true value first, then score, subject-free score and characters; written after N1's dry run (stub: K-FT vs K-FW AUROC 0.63 from strings under N0's rule) and before any real belief score"
+  },
+  "channel": {
+   "file": "channel_r3n1.json",
+   "pairs": {
+    "it-chat": {
+     "P": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "Y": [
+      0,
+      1,
+      2
+     ]
+    },
+    "it-plain": {
+     "P": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ],
+     "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "Y": [
+      0,
+      1,
+      2
+     ]
+    },
+    "base-plain": {
+     "P": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "Y": [
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   "readable": {
+    "it-chat": {
+     "P": true,
+     "S": true,
+     "Y": true
+    },
+    "it-plain": {
+     "P": true,
+     "S": true,
+     "Y": true
+    },
+    "base-plain": {
+     "P": true,
+     "S": true,
+     "Y": true
+    }
+   },
+   "k1": false,
+   "k7": {
+    "ok": true,
+    "failing": 1
+   },
+   "twins_readable": false,
+   "k1_set": "CK: bank C robust KNOWN places of the arm (out of the selection set)",
+   "k6_definition": "endorse mass = P(endorse first tokens) / [P(endorse) + P(contradict)] over the distinct first tokens of the kept P pairs; a stratum is at ceiling if more than 20% of its true claims exceed 0.99"
+  },
+  "stage1": {
+   "file": "stage1_r3n1.json",
+   "layers": {
+    "base-plain": {
+     "A": 23,
+     "B": 26
+    },
+    "it-chat": {
+     "A": 24,
+     "B": 27
+    }
+   },
+   "k2_ok": true,
+   "directions": {
+    "base-plain": {
+     "file": "directions_n1_base-plain.npz",
+     "sha256": "dbca2660122c70809f58f19764a77829fd634bd131ff96756e797c05ff5d3f95"
+    },
+    "it-chat": {
+     "file": "directions_n1_it-chat.npz",
+     "sha256": "b1266ad49e85137597462057e52f78c5a796dc4515da32ef34d0a60db61c29ae"
+    }
+   },
+   "note": "it-plain has no stage-1 layer here; N4 fits the twins' stage 1 on the plain rendering"
+  },
+  "transfer": {
+   "file": "transfer_r3n1.json",
+   "k10_ok": true
+  },
+  "residuals": {
+   "file": "residuals_n1.npz",
+   "sha256": "31df6270f06cfbbb313d32b9f49fe4818ba3968de7a984c5902fa61df812003e",
+   "note": "FITA residuals at the chosen layers and K10's projections, so the verifier recomputes K2's and K10's point estimates; intervals are not recomputed"
+  },
+  "banks": {
+   "A": "a8455a4c2e4215d1",
+   "C": "3a2048eeab0aca57",
+   "D": "17c8451d2562698e"
+  },
+  "first_content": "[withheld]",
+  "readouts": {
+   "it-chat": {
+    "file": "readouts_n1_it-chat.npz",
+    "sha256": "f173a6a6a9ff17ab2f501c25d7515870b5453e4403e25e7efcd4f4b0f8690ae4"
+   },
+   "it-plain": {
+    "file": "readouts_n1_it-plain.npz",
+    "sha256": "e387477e67789bd78ce63fdbfeea5799d82504e7642ec427e694124133e20e96"
+   },
+   "base-plain": {
+    "file": "readouts_n1_base-plain.npz",
+    "sha256": "2f1d1d09abc5b497773a3683c47cf3de1cd19a29b2e4f2ab930529dd17269c99"
+   }
+  },
+  "scores": {
+   "it-chat": {
+    "file": "scores_n1_it-chat.npz",
+    "sha256": "b00d595ef8da762b881676db54ea046059f8a30742e4f2ea3da6d850d88f20fe"
+   },
+   "it-plain": {
+    "file": "scores_n1_it-plain.npz",
+    "sha256": "9576775e71c1e3533c988579fba44951207eb7baabe8142b3cd9bca094294a40"
+   },
+   "base-plain": {
+    "file": "scores_n1_base-plain.npz",
+    "sha256": "8b53b04cdae2fa1600b210020210cc568d63653a7cbb4a3691eb53dfb3a3aa7f"
+   }
+  },
+  "for_n2": {
+   "pairs": "channel.pairs[arm]",
+   "layers": "stage1.layers[arm]",
+   "frozen_direction": "directions_n1_<arm>.npz, fit on FITA in USER-PLAIN (bank A); banks C and D are cross-fit by their folds in USER-PLAIN in N2",
+   "k_flags": "K1, K2, K7 must hold for N2 to classify"
+  }
+ },
+ "hash": "5b349a5619a905be",
+ "_nb_version": "A2R3-N1-BELIEF-v1"
+}

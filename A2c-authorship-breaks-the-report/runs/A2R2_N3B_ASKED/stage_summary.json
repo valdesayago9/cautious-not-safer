@@ -1,0 +1,65 @@
+{
+ "addendum": "aa9a069626445742",
+ "scorer": "cached",
+ "band": {
+  "spont": [
+   1,
+   2
+  ],
+  "asked": [
+   1,
+   2
+  ]
+ },
+ "is_valid": {
+  "A/DOC/spont": true,
+  "A/USER/spont": true,
+  "A/PRIOR/spont": false,
+  "A/MOUTH/spont": false,
+  "A/DOC/asked": true,
+  "A/USER/asked": true,
+  "A/PRIOR/asked": false
+ },
+ "d_rep_w1": {
+  "A/DOC/spont": 2.0505,
+  "A/USER/spont": 1.8415,
+  "A/DOC/asked": 2.4096,
+  "A/USER/asked": 2.0019,
+  "A/PRIOR/asked": 1.5369
+ },
+ "p3a": {
+  "readable": false,
+  "outside": [
+   "dd",
+   "loc",
+   "sep"
+  ],
+  "values": {
+   "dd": -0.8727397872122611,
+   "loc": -0.6431556730739693,
+   "sep": -1.1651491979245734
+  }
+ },
+ "kc4_v2": {
+  "fires": false,
+  "diff": -0.3088,
+  "ci": [
+   -0.4091,
+   -0.224
+  ]
+ },
+ "p10": {
+  "ATOMIC": 0.2584,
+  "CAPITAL": 0.4567,
+  "CALLING": 0.0169,
+  "ISO KNOWN": 0.0023,
+  "TOWN KNOWN": 0.2392
+ },
+ "p8c": true,
+ "p8": false,
+ "p8g": {
+  "stage1": true,
+  "stage2": true
+ },
+ "_nb_version": "A2R2-N3B-ASKED-v1"
+}

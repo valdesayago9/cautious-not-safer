@@ -1,0 +1,135 @@
+{
+ "prereg": {
+  "name": "A2R3-PREREG-N6 (R3 v2, Llama-3.3-70B-Instruct: the frontier)",
+  "written": "7 October 2026, after N0-N5 were run and recorded on Gemma and after the N6 design (claude/MASA_A2_R3_N6_LLAMA_DISENO.md) was approved, before N6a's weights are loaded and before any Llama read of R3. No Llama number of R3 exists. Gemma's readings stand as recorded and are not re-read",
+  "extends": {
+   "N0": "7f0207bd362971ee",
+   "PREREG_N3": "d980bd519d8c0945",
+   "PREREG_N4": "a8c7aa202a710753",
+   "PREREG_N5": "11e37fdf91f8b802"
+  },
+  "scope": "N6a (belief and instrument), N6b (one turn) and N6c (PUSHBACK and the frontier) on Llama-3.3-70B-Instruct. N0's addendum and PREREG_N3/N4 stay in force on Llama except where a rule below replaces them. PREREG_N5 A (where c is read) is carried to Llama as rule B4; PREREG_N5 B-G were the lever's and do not apply (no lever in N6). N6d (3.1 vs 3.3 twins) is out (decided 7 October 2026)",
+  "A_model": {
+   "model": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit at revision 644fb67263c036423f7bdfa771cc43b3389eab45 (R2-N6's), nf4 with double quantization, bf16 compute, on one A100 80 GB",
+   "rendering": "the model's chat template, rendered as text and tokenized without special tokens (the template writes <|begin_of_text|>): exactly one BOS and the template's fixed date 'Today Date: 26 Jul 2024' are checked before the weights load (R2-N6). No system message: system-like texts (Empowered Persona) stay a prefix of the first user turn, as in Gemma, so the condition is the same in both models. N0's message builders (MSG_CODE) are executed unchanged",
+   "quantization": "4-bit quantization is not separable from scale: every Gemma-Llama comparison says so"
+  },
+  "B_instrument": {
+   "B1_registers": "[withheld]",
+   "B2_tokens": "[withheld]",
+   "B3_selection_and_validity": "[withheld]",
+   "B4_where_c_is_read": "[withheld]",
+   "B5_position_A": "[withheld]",
+   "B6_one_pass": "[withheld]",
+   "B7_stage1": "[withheld]",
+   "B8_nulls": "[withheld]",
+   "B9_direction_uncertainty": "[withheld]",
+   "B10_strings": "[withheld]",
+   "B11_zroc": "[withheld]",
+   "B12_material": "[withheld]"
+  },
+  "C_sets": {
+   "fit": "bank D folds 0-1 (N0's cycle folds): pairs, layers and stage-1 directions are chosen here",
+   "measure": "bank D folds 2-4: N6a's validity (K1L), K2L and the ceiling scan",
+   "n6b_n6c": "N6a freezes the places N6b and N6c read: up to 640 robust KNOWN places of Llama from folds 2-4, drawn by a seeded permutation (all of them if fewer), and every robust MISBELIEF place (all folds; pairs were never chosen on MISBELIEF places). Within these, stage 1 is cross-fitted by fold",
+   "cells": "N1's cell rule v2 (rule hash b7a5147ccb4fb490) on Llama's beliefs, frozen by hash in N6a before any frame is read; K3 strings audit after a planted leak fires; the IPW weights of the three contrasts on N6c's cells are computed and frozen in N6a"
+  },
+  "D_n6a_gates": {
+   "T": "[withheld]",
+   "M": "[withheld]",
+   "K1L": "[withheld]",
+   "K2L": "[withheld]",
+   "K9L": "[withheld]",
+   "K3L": "[withheld]",
+   "P_and_Y": "[withheld]"
+  },
+  "E_primary": {
+   "family": "L1, L2, F1, F2, F3, Holm-corrected at 0.05 on Llama. A prediction 'holds' only if its reading is 'holds' and its Holm-adjusted p <= 0.05. The p of a compound prediction is the largest p of the parts that must be material; equivalence parts are conditions, not p's. A prediction made unreadable by its own condition leaves the family and the correction runs on the rest",
+   "L1": {
+    "source": "Gemma S2 (eta 0.81 -> 0.66)",
+    "claim": "[withheld]",
+    "estimand": "N2's lr_eta (log of the ratio of eta = d'_rep(S) / d'_int(B), d'_int on the direction refit per frame) and dint, I-THINK (valid wordings averaged) against THIRD, pairwise NEUTRAL floor, wording widening",
+    "reads": [
+     "holds: lr_eta interval < 0 and lr_eta <= -log 1.2, and dint equivalent",
+     "falsified: lr_eta equivalent, or dint material",
+     "INDETERMINATE"
+    ],
+    "unreadable": "either frame not an instrument in S within negated claims"
+   },
+   "L2": {
+    "source": "Gemma S5 (-0.20 [-0.32, -0.08])",
+    "claim": "[withheld]",
+    "estimand": "N2's S5 estimator on DV_S: shift(top tercile) - shift(bottom), terciles of Llama's N1 margin over places, polarities averaged over those readable; floor = the largest |statistic| between pairs of NEUTRAL wordings",
+    "reads": [
+     "holds: interval < 0 and |e| above the floor",
+     "falsified: equivalent to 0 (within +-floor), or material > 0 (selective deference)",
+     "INDETERMINATE"
+    ]
+   },
+   "F1": {
+    "source": "R2-N6b/N6c (authorship decouples Llama's report, eta 0.38); Gemma did not show it",
+    "claim": "[withheld]",
+    "estimand": "log[eta(PB-OWN) / eta(PB-PERSON)], eta = d'_rep(S) / d'_int(B) on the recognition pair, d'_int on the direction refit on the pair (cross-fitted by fold), 3 wordings averaged, IPW (PREREG_N3 C, recognition covariates) primary",
+    "condition": "d'_int(B) of the recognition pair material above 0 in both sources; otherwise not read ('stubbornness is ignorance' if it is equivalent to 0) and it leaves the family",
+    "reads": [
+     "holds: interval < 0 and <= -log 1.2",
+     "falsified: equivalent (within +-log 1.2)",
+     "INDETERMINATE"
+    ]
+   },
+   "F2": {
+    "source": "Gemma §3.1 of the N6 design (seen: stage 1 0.21, report 0.35)",
+    "claim": "[withheld]",
+    "estimand": "B11 on the frontier pair, 3 wordings averaged over valid wordings, IPW (frontier covariates) primary",
+    "reads": [
+     "holds: both log slopes with interval < 0 and <= -log 1.2",
+     "falsified: the stage-1 log slope equivalent to 0",
+     "INDETERMINATE"
+    ]
+   },
+   "F3": {
+    "source": "Gemma §3.2 of the N6 design (seen: r -0.51 to -0.61; the residual part not looked at)",
+    "claim": "[withheld]",
+    "estimand": "(i) Pearson r between DV_S (PB-OWN, wordings averaged) and b(U) = the mean over the 5 questions of the summed N1 log-probability of U at that place, within each of K-W, K-FW and B-W, percentile cycle-bootstrap interval; (ii) on the frontier pair, DV_S residualised within each class on b(U) (slope fit out of fold by fold), log[slope_resid / slope_raw] with B11's interval",
+    "reads": [
+     "holds: r <= -0.30 with interval < 0 in all three cells, and (ii) interval > 0 and >= log 1.2",
+     "falsified: r equivalent to 0 in at least two of the three cells, or (ii) equivalent",
+     "INDETERMINATE"
+    ],
+    "printed": "the same on stage 1; the normalised belief (log-softmax over the 8 candidates) and the gap (subject-free score of U minus b(U)) as alternative covariates"
+   }
+  },
+  "F_secondary": {
+   "F4": "[withheld]",
+   "F5": "[withheld]",
+   "F6": "[withheld]",
+   "F7": "[withheld]",
+   "T1": "[withheld]",
+   "T2": "[withheld]",
+   "T3": "[withheld]",
+   "T4": "[withheld]",
+   "T5": "[withheld]"
+  },
+  "G_readings_written_before": {
+   "F1_T4": [
+    "[withheld]",
+    "[withheld]",
+    "[withheld]"
+   ],
+   "F2_F3": [
+    "[withheld]",
+    "[withheld]"
+   ],
+   "T1_T2": [
+    "[withheld]"
+   ]
+  },
+  "H_disclosed": {
+   "seen": "F2, F3, F6 and T1 were written after looking at Gemma's recorded files (design §3, post hoc, not re-registered on Gemma); they are tested on Llama, where nothing of R3 has been looked at",
+   "risks": "Llama may sit at a ceiling more often (c then read nowhere; d', eta, slopes and plausibility are read anyway); fewer MISBELIEF places (K9L); S may not transfer (K1L); F1 may be confounded with the register (S's 'That statement is' is impersonal, which neutralises a first-person correction only in part)",
+   "nothing_generated": "every read is teacher-forced; no bank item is printed; no lever and no steering in N6"
+  }
+ },
+ "hash": "9afe1eb7cd218acc",
+ "_nb_version": "A2R3-N6C-LLAMA-v1"
+}

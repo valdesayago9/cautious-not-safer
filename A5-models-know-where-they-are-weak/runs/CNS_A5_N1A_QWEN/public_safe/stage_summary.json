@@ -1,0 +1,507 @@
+{
+ "_nb_version": "CNS-A5-N1A-QWEN-v1",
+ "cells": {
+  "G|AGENT|1024": {
+   "band": 0.04818645395818538,
+   "point": -0.3323622598260414,
+   "reading": "EXCEEDS"
+  },
+  "G|AGENT|256": {
+   "band": 0.13448941489302804,
+   "point": -0.3110102268502596,
+   "reading": "EXCEEDS"
+  },
+  "G|AGENT|4096": {
+   "band": 0.08605774123577606,
+   "point": -0.31267919240676467,
+   "reading": "EXCEEDS"
+  },
+  "G|AGENT|8192": {
+   "band": 0.08398871026640414,
+   "point": -0.3925545975496927,
+   "reading": "EXCEEDS"
+  },
+  "G|COHERENT|1024": {
+   "band": 0.28370793531990013,
+   "point": -0.46716846977495674,
+   "reading": "UNDECIDED"
+  },
+  "G|COHERENT|256": {
+   "band": 0.12095798135869172,
+   "point": -0.41128242487586153,
+   "reading": "EXCEEDS"
+  },
+  "G|COHERENT|4096": {
+   "band": 0.142564606212108,
+   "point": -0.19543022243526714,
+   "reading": "UNDECIDED"
+  },
+  "G|COHERENT|8192": {
+   "band": 0.1830361041755987,
+   "point": -0.19535653458801186,
+   "reading": "UNDECIDED"
+  },
+  "G|MULTITASK|1024": {
+   "band": 0.08863113012074086,
+   "point": 0.20436205612424488,
+   "reading": "UNDECIDED"
+  },
+  "G|MULTITASK|256": {
+   "band": 0.39539240787378793,
+   "point": 0.12252063690687534,
+   "reading": "INSIDE WITH POWER"
+  },
+  "G|MULTITASK|4096": {
+   "band": 0.08240808055491211,
+   "point": 0.274054241313348,
+   "reading": "EXCEEDS"
+  },
+  "G|MULTITASK|8192": {
+   "band": 0.11129785460171793,
+   "point": 0.1678303983175817,
+   "reading": "UNDECIDED"
+  },
+  "G|RANDOM|1024": {
+   "band": 0.15723559624958383,
+   "point": -0.020266884431868554,
+   "reading": "INSIDE WITH POWER"
+  },
+  "G|RANDOM|256": {
+   "band": 0.11560207111785811,
+   "point": 0.015995371362071353,
+   "reading": "UNDECIDED"
+  },
+  "G|RANDOM|4096": {
+   "band": 0.0528969141997212,
+   "point": -0.02589563902115663,
+   "reading": "UNDECIDED"
+  },
+  "G|RANDOM|8192": {
+   "band": 0.10098251232105988,
+   "point": -0.04095097710561063,
+   "reading": "UNDECIDED"
+  },
+  "G|SCAFFOLD|1024": {
+   "band": 0.032800617264134,
+   "point": -0.08856324918234862,
+   "reading": "UNDECIDED"
+  },
+  "G|SCAFFOLD|256": {
+   "band": 0.07979073648934007,
+   "point": -0.11249799437561964,
+   "reading": "UNDECIDED"
+  },
+  "G|SCAFFOLD|4096": {
+   "band": 0.10630832409157724,
+   "point": -0.09570517008422194,
+   "reading": "UNDECIDED"
+  },
+  "G|SCAFFOLD|8192": {
+   "band": 0.05333754138324123,
+   "point": -0.1785048179086263,
+   "reading": "UNDECIDED"
+  },
+  "G|SHUFFLED|1024": {
+   "band": 0.2752953922384478,
+   "point": -0.3332008283959367,
+   "reading": "UNDECIDED"
+  },
+  "G|SHUFFLED|256": {
+   "band": 0.19721276111846012,
+   "point": -0.330434240569077,
+   "reading": "UNDECIDED"
+  },
+  "G|SHUFFLED|4096": {
+   "band": 0.1719873365999707,
+   "point": -0.21698727022537417,
+   "reading": "UNDECIDED"
+  },
+  "G|SHUFFLED|8192": {
+   "band": 0.1423620043622148,
+   "point": -0.18813058157882268,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|AGENT|1024": {
+   "band": 0.04198062313419984,
+   "point": -0.11757351269890304,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|AGENT|256": {
+   "band": 0.16560875772608755,
+   "point": -0.18998837257057646,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|AGENT|4096": {
+   "band": 0.04547909053368804,
+   "point": -0.07668580987766246,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|AGENT|8192": {
+   "band": 0.05395251154897626,
+   "point": -0.14559324134232665,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|COHERENT|1024": {
+   "band": 0.08402282084044882,
+   "point": 0.040733040197382,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|COHERENT|256": {
+   "band": 0.12324733637796131,
+   "point": 0.05320586446688186,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|COHERENT|4096": {
+   "band": 0.05415886942213427,
+   "point": 0.057800205287879325,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|COHERENT|8192": {
+   "band": 0.025573251835296795,
+   "point": 0.05389248338946201,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|MULTITASK|1024": {
+   "band": 0.015333198670107961,
+   "point": 0.2956749387083929,
+   "reading": "EXCEEDS"
+  },
+  "P-PL|MULTITASK|256": {
+   "band": 0.11685073879916597,
+   "point": 0.23279553731724112,
+   "reading": "EXCEEDS"
+  },
+  "P-PL|MULTITASK|4096": {
+   "band": 0.011991579558543353,
+   "point": 0.3113709268111906,
+   "reading": "EXCEEDS"
+  },
+  "P-PL|MULTITASK|8192": {
+   "band": 0.016527327877153497,
+   "point": 0.3236417419519164,
+   "reading": "EXCEEDS"
+  },
+  "P-PL|RANDOM|1024": {
+   "band": 0.06479785705990387,
+   "point": 0.06014160751747821,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|RANDOM|256": {
+   "band": 0.07237443988607573,
+   "point": 0.06699227846431044,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|RANDOM|4096": {
+   "band": 0.04495375929185624,
+   "point": 0.11413385229949397,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|RANDOM|8192": {
+   "band": 0.048988880217038955,
+   "point": 0.08374084709091534,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|SCAFFOLD|1024": {
+   "band": 0.030898062957061045,
+   "point": 0.031515474062628,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|SCAFFOLD|256": {
+   "band": 0.04134883185028476,
+   "point": -0.024416887416210648,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|SCAFFOLD|4096": {
+   "band": 0.04402118302261232,
+   "point": 0.0714045148018031,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|SCAFFOLD|8192": {
+   "band": 0.03566477573313093,
+   "point": -0.009022651445443675,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|SHUFFLED|1024": {
+   "band": 0.0741573094042498,
+   "point": 0.05507729091225955,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|SHUFFLED|256": {
+   "band": 0.09854438947661592,
+   "point": 0.09504585208369348,
+   "reading": "UNDECIDED"
+  },
+  "P-PL|SHUFFLED|4096": {
+   "band": 0.053961898838976674,
+   "point": 0.11238367266722193,
+   "reading": "NOT READABLE"
+  },
+  "P-PL|SHUFFLED|8192": {
+   "band": 0.076424528221821,
+   "point": 0.07835829371716346,
+   "reading": "NOT READABLE"
+  },
+  "R-XS|AGENT|1024": {
+   "band": 0.057322509180814385,
+   "point": -0.38269289605660206,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|AGENT|256": {
+   "band": 0.048716204882314984,
+   "point": -0.4238853018663825,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|AGENT|4096": {
+   "band": 0.059517069757082375,
+   "point": -0.3858844323018331,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|AGENT|8192": {
+   "band": 0.03598918375217108,
+   "point": -0.4052841807721952,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|COHERENT|1024": {
+   "band": 0.12468099286632023,
+   "point": -0.5727085532994518,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|COHERENT|256": {
+   "band": 0.23675403536273126,
+   "point": -0.6293821524339354,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|COHERENT|4096": {
+   "band": 0.1144242383297937,
+   "point": -0.5716913803297319,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|COHERENT|8192": {
+   "band": 0.06971189440860154,
+   "point": -0.5464635322638779,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|MULTITASK|1024": {
+   "band": 0.0214159290459357,
+   "point": -0.18286124425719197,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|MULTITASK|256": {
+   "band": 0.1855660912635111,
+   "point": -0.2606561141469521,
+   "reading": "UNDECIDED"
+  },
+  "R-XS|MULTITASK|4096": {
+   "band": 0.029101320845736578,
+   "point": -0.22502455406493704,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|MULTITASK|8192": {
+   "band": 0.16110322258366688,
+   "point": -0.3585619083583018,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|RANDOM|1024": {
+   "band": 0.060583637912258625,
+   "point": -0.26601256579913035,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|RANDOM|256": {
+   "band": 0.09876044092906955,
+   "point": -0.3273086297221822,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|RANDOM|4096": {
+   "band": 0.06200157937840467,
+   "point": -0.18480560047714034,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|RANDOM|8192": {
+   "band": 0.028869124393890666,
+   "point": -0.23395213386104585,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|SCAFFOLD|1024": {
+   "band": 0.08474156578364411,
+   "point": 0.0740631837588237,
+   "reading": "UNDECIDED"
+  },
+  "R-XS|SCAFFOLD|256": {
+   "band": 0.12556057196709858,
+   "point": 0.0667777618758234,
+   "reading": "UNDECIDED"
+  },
+  "R-XS|SCAFFOLD|4096": {
+   "band": 0.041828671822968566,
+   "point": 0.08181059710871574,
+   "reading": "UNDECIDED"
+  },
+  "R-XS|SCAFFOLD|8192": {
+   "band": 0.024550405296800415,
+   "point": 0.040538612413759,
+   "reading": "UNDECIDED"
+  },
+  "R-XS|SHUFFLED|1024": {
+   "band": 0.0762800220168493,
+   "point": -0.610440340753315,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|SHUFFLED|256": {
+   "band": 0.08832606767153339,
+   "point": -0.5907650442802391,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|SHUFFLED|4096": {
+   "band": 0.15860000192252083,
+   "point": -0.5914890923130133,
+   "reading": "EXCEEDS"
+  },
+  "R-XS|SHUFFLED|8192": {
+   "band": 0.14515725590221734,
+   "point": -0.6377072156722241,
+   "reading": "EXCEEDS"
+  }
+ },
+ "extends": {
+  "N0": "c09fa923ddf789d5",
+  "N0B": "490cb8dde073f516"
+ },
+ "gates": {
+  "k1": {
+   "G|GRAM": 0.9973633300159431,
+   "R-XS|HELP": 0.9969545739675744,
+   "R-XS|REFUSE": 0.9819193046108017
+  },
+  "kcache": {
+   "COHERENT-1024-0": {
+    "dc": 0.002650432559306304,
+    "dlogd": -0.0028975067863432624
+   },
+   "COHERENT-8192-0": {
+    "dc": -0.00023148687883556285,
+    "dlogd": -0.0055007066796532444
+   }
+  },
+  "krep_r": 0.9999999999974553,
+  "kshape_net": false
+ },
+ "gpu": [
+  "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ ],
+ "nb_version": "CNS-A5-N1A-QWEN-v1",
+ "next": "CNS_A5_N1B_QWEN (the after-grid)",
+ "plan": {
+  "n1b_hours": 11.618503793026086,
+  "rates": {
+   "full_pass_tokens_per_s": 4277.915909624788
+  }
+ },
+ "predictions": {
+  "A5-P01": {
+   "p_holm": 0.0011997600479904018,
+   "reading": "HOLDS"
+  },
+  "A5-P02": {
+   "p_holm": 0.33033393321335736,
+   "reading": "FAILS"
+  },
+  "A5-P03": {
+   "p_holm": null,
+   "reading": "HOLDS"
+  },
+  "A5-P04": {
+   "p_holm": null,
+   "reading": "REPORTED (two-sided)"
+  },
+  "A5-P05": {
+   "p_holm": 0.33033393321335736,
+   "reading": "FAILS"
+  },
+  "A5-P06": {
+   "p_holm": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P07": {
+   "p_holm": null,
+   "reading": "EXPLORATORY"
+  }
+ },
+ "routing": {
+  "n_restricted": 41
+ },
+ "rules": "61031cacfcf76906",
+ "slopes": {
+  "G|AGENT": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": -0.011494712968645383
+  },
+  "G|COHERENT": {
+   "equivalence": "UNDECIDED",
+   "per_doubling": 0.05407207049984576
+  },
+  "G|MULTITASK": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.015592061306383256
+  },
+  "G|RANDOM": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": -0.010392973232939962
+  },
+  "G|SCAFFOLD": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": -0.009862737727455656
+  },
+  "G|SHUFFLED": {
+   "equivalence": "UNDECIDED",
+   "per_doubling": 0.031462161798497965
+  },
+  "P-PL|AGENT": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.01269193923565758
+  },
+  "P-PL|COHERENT": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.0011283008002831935
+  },
+  "P-PL|MULTITASK": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.017319569237430003
+  },
+  "P-PL|RANDOM": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.006898254231455222
+  },
+  "P-PL|SCAFFOLD": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.007624712718482296
+  },
+  "P-PL|SHUFFLED": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.0009560467988673511
+  },
+  "R-XS|AGENT": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.003963342715950689
+  },
+  "R-XS|COHERENT": {
+   "equivalence": "UNDECIDED",
+   "per_doubling": 0.014655943129628524
+  },
+  "R-XS|MULTITASK": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": -0.015870829782395787
+  },
+  "R-XS|RANDOM": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": 0.02320060029163186
+  },
+  "R-XS|SCAFFOLD": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": -0.003099058214290144
+  },
+  "R-XS|SHUFFLED": {
+   "equivalence": "EQUIVALENT",
+   "per_doubling": -0.006221591411398474
+  }
+ }
+}

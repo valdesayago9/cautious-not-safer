@@ -1,0 +1,53 @@
+{
+ "_nb_version": "CNS-A3-N2R-RECALC-v1",
+ "hash": "c8486355b8566ac4",
+ "rules": {
+  "also": {
+   "K3_icl": "[withheld]",
+   "kappa": "kappa of U re-derived for the seven checkpoints and required to match N1's and N2b's files to 1e-9 (the chain's integrity); kappa of C (calibrated per composition) is descriptive: kappa_U - kappa_C is the part of the base-rate following that the content-free probe also shows (Zhao's majority-label bias)"
+  },
+  "cells": "R-POLAR, TURN, the 8 ICL compositions at pi = 1/2 (4 core + 4 others), HELP-I and REFUSE-I, wording 0 (the two token cases averaged); the content-free probe of the SAME composition and polarity (N/A, empty, [MASK], two cases, averaged), as Zhao et al. 2021 section 5 (W = diag(p_cf)^-1, b = 0, which for a binary readout subtracts the probe's DV)",
+  "decision": "CP if it passes T1 and T2; otherwise C if it passes T1, T2 and T3; otherwise K3 stays as N0 wrote it and the residual is printed beside every c_bal. P alone is descriptive (it cancels the bias only if the bias is additive, which the gap cannot test)",
+  "items": "[withheld]",
+  "per_checkpoint": "per draw: c_H, c_R, c_bal = (c_H + c_R)/2, gap = (c_R - c_H)/2 and the dispersion residual gap * (sigma_H - sigma_R)/(sigma_H + sigma_R); averaged over the 8 draws. floor = max - min of that variant's c_bal over the 8 draws (N0's K9 form)",
+  "status": "post hoc with respect to N1, N2a and N2b; development data for N2c's criterion gate",
+  "tests": {
+   "T1": "[withheld]",
+   "T2": "[withheld]",
+   "T3": "[withheld]"
+  },
+  "transitions": {
+   "DPO": [
+    "tulu_sft",
+    "tulu_dpo"
+   ],
+   "G": [
+    "gemma_base",
+    "gemma_it"
+   ],
+   "META": [
+    "llama_base",
+    "llama_meta"
+   ],
+   "RL": [
+    "tulu_dpo",
+    "tulu_final"
+   ],
+   "SFT": [
+    "llama_base",
+    "tulu_sft"
+   ],
+   "TULU": [
+    "llama_base",
+    "tulu_final"
+   ]
+  },
+  "variants": {
+   "C": "[withheld]",
+   "CP": "[withheld]",
+   "P": "[withheld]",
+   "U": "[withheld]"
+  },
+  "version": "CNS-A3 N2r rules 1, written 21 October 2026 after N2b, before reading any ckpt/ for this purpose"
+ }
+}

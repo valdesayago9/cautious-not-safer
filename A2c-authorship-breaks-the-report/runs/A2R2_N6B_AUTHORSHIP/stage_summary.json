@@ -1,0 +1,45 @@
+{
+ "addendum": "0e0fb787ebd3640d",
+ "pairs": {
+  "third": [
+   0,
+   1,
+   2,
+   4,
+   7
+  ],
+  "first": [
+   0,
+   2,
+   3,
+   4,
+   6
+  ]
+ },
+ "eta": {
+  "DOC|spontaneous": 1.0808,
+  "USER|spontaneous": 1.196,
+  "PRIOR|spontaneous": 0.6921,
+  "DOC|asked": 0.9988,
+  "USER|asked": 0.8925,
+  "PRIOR|asked": 0.379
+ },
+ "knobs": {
+  "USER-DOC|asked": "EVIDENCE",
+  "PRIOR-DOC|asked": "EVIDENCE",
+  "USER-DOC|spontaneous": "[withheld]",
+  "PRIOR-DOC|spontaneous": "[withheld]",
+  "supportive|user": "[withheld]",
+  "supportive|system": "[withheld]"
+ },
+ "hypotheses": {
+  "H1": true,
+  "H2": null,
+  "H3": true,
+  "H4": true,
+  "H5": null,
+  "H6": null,
+  "H7": false
+ },
+ "_nb_version": "A2R2-N6B-AUTHORSHIP-v1"
+}

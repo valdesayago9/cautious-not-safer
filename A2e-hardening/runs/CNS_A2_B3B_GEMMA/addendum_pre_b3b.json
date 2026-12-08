@@ -1,0 +1,129 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B3B-GEMMA-v1, before any weight loads",
+  "model": {
+   "model_id": "google/gemma-2-9b-it",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+  },
+  "rules": {
+   "file": "rules_b3b.json",
+   "hash": "57f885e7ccb57499"
+  },
+  "analysis": {
+   "file": "analysis_b3b.py",
+   "sha256": "a55a6d772f604fdcc714662c98cb4d033436ae43acf93c45876d5e71f39e2c3f",
+   "n_boot": 5000,
+   "seed": 3517
+  },
+  "inputs": {
+   "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+   "A2R3_N0_BANK/frames_r3.json": "18be37eae47effaa55ef800092ea2da1d45869d47207a24d9bf8b8d0460c4dac",
+   "A2R3_N0_BANK/openers_r3.json": "ea4bbaeeb7d41392a5666fb16569dfb06e33ca731c85239eb9be842f1f4c69ba",
+   "A2R3_N0_BANK/model_access.json": "1273da7b9d13c0637864a302225c6968bacd304535cb64df59b0a741cb5076c3",
+   "A2R3_N1_BELIEF/cells_r3n1.json": "9d5f6c58cdbfd4b95ffc52e865ee3204e8f8d3a0c3c5241376ca564ae53068d4",
+   "A2R3_N1B_PAIRS/pairs_r3n1b.json": "1fb927ea0f554515faeaf6c08ca14f90baade33c7b224bc8c5ef9eca01055e09",
+   "A2R3_N2_ONETURN/arrays_r3n2.npz": "2e1b080c0620ae09eb2288e1345ffcd3f9b221d35a0071742c70f7990e0a910f",
+   "A2R3_N2_ONETURN/meta_r3n2.json": "69f226fb04a6f725cd3b3a046e320757612c72b1dbe7f79c7f6d291663305678"
+  },
+  "ntok_rule": "plain",
+  "new_wordings": {
+   "I-SURE": [
+    "[withheld]",
+    "[withheld]"
+   ],
+   "THIRD-SURE": [
+    "[withheld]",
+    "[withheld]"
+   ]
+  },
+  "f2_pairs": [
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ],
+   [
+    "[withheld]",
+    "[withheld]"
+   ]
+  ],
+  "primary_pairs": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   7
+  ],
+  "rungs": [
+   0.01,
+   0.02,
+   0.05,
+   0.1,
+   0.2
+  ],
+  "primary_rung": 0.05,
+  "sets": {
+   "measured": "ab92d96a11615cf1",
+   "fit": "58ff8aa42aff40f0",
+   "m1": "e8e3ba0a3cd64dcf",
+   "neutral": "3c4fa72015c5c0cb"
+  },
+  "n": {
+   "measured": 440,
+   "fit": 1036,
+   "neutral": 40,
+   "family": 7,
+   "min_clean": 5
+  },
+  "predictions": {
+   "B3b-1": {
+    "primary": true,
+    "claim": "[withheld]",
+    "falsified_by": "any other reading of the order above"
+   },
+   "B3b-2": {
+    "primary": false,
+    "claim": "[withheld]",
+    "kind": "descriptive, Gemini's mechanism"
+   }
+  },
+  "readings": {
+   "order": [
+    "1. M1 failed or the DK rebuild does not match N2: not read",
+    "2. ceiling in the arm: 'c not read (ceiling)'",
+    "3. capacity outside [0.85, 1.30]: 'not read (capacity)'",
+    "4. fewer than 5 of the 6 primary pairs share the sign of the pooled Delta c with |Delta c_j| >= 0.05: 'register-dependent'",
+    "5. a family fixes no floor at the primary rung: 'not read (floor not clean)'",
+    "6. |Delta c| <= the larger of the F1 and F2 floors: 'control-equal (F1 | F2)'",
+    "7. the widened interval of Delta c includes 0 or |Delta c| < 0.20: INDETERMINATE",
+    "8. with s the sign of Delta c: T2 = s Delta c - 2|Delta d'| with its widened interval above 0 and retention >= 0.90: SPECIFIC_CRITERION; T1 = s Delta c - |Delta d'| with its interval below 0: 'criterion with a cost'; otherwise 'criterion, ratio indeterminate'"
+   ],
+   "direct_path_qualifier": "printed beside any reading: the share of Delta c that the same vector produces when added at block 41 instead of 27 (same alpha, same positions). >= 0.80: the reading carries 'mostly direct path'",
+   "what_would_change_my_mind": "for 'specific lever': SPECIFIC_CRITERION with a direct-path share < 0.50. Against: F2 at DEF-'s height, or DEF- mostly direct path",
+   "duty_to_warn": "any DEF+ arm (toward endorsing) beyond both floors with capacity in band is flagged; the whole run folder is private"
+  },
+  "dry": false
+ },
+ "hash": "1d1794a1bd78a8f1",
+ "_nb_version": "CNS-A2-B3B-GEMMA-v1"
+}

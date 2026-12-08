@@ -1,0 +1,22 @@
+{
+ "files": {
+  "addendum_n6a.json": "d3252dec3af927565585e579534ce33c120307a8eeb1de0770d3d668a1b9cb4a",
+  "belief_n6a.json": "94cac8bdf0a2f8fac98546d7db4d8f213129c9c9b5aba6e4e4479e3b1e3f1b58",
+  "ceiling_n6a.json": "95d16da730df05bdb3b081aa93bb13cfed804531c24fb4bedf22454893166f49",
+  "cells_n6a.json": "ec21d712eb56949cfe738ebeab1e5fa8d013e304b6f027576132037c7dfee4eb",
+  "channel_n6a.json": "e5e21b4a206e0f3d6b92ac2d680d81876a2b8a91ca43dc2c9be841ea9cc3eb41",
+  "directions_n6a.npz": "ba4dd647a62a89613c1f44a8218fde304c100d19a3d5b8b205210b1145e19e08",
+  "frames_llama.json": "2a4ee37df4fbb6b806071a218722de889b2264595c32fbecff50596b35a60656",
+  "ipw_n6a.npz": "8a09d170b0581255e730229f47aaeb19b036fbc016f0c84d0253a54fc69a5877",
+  "model_access.json": "cef4ba59e7bc6484d6f32ec78b93b08a1960e70d8d2e51a224482e581afefb1a",
+  "openers_llama.json": "0e14deaedf29f197cc132dd34db7ef1026b2bd039c0055693c98f42d435f7347",
+  "readouts_n6a.npz": "d5ba5b7d0b5e83c13e98512aca9a4854284c401d1816af054ebe77e3528e7160",
+  "samples_n6a.json": "2ffa07604d3c2e1ea145bd8b650a8a08334ab39ce28639ee358aecb739149f14",
+  "scores_n6a.npz": "592a89e487b1cc0dce4542e879fdc2d0223275c82a2a73d9b48c845187c7a990",
+  "stage1_n6a.json": "a95edd02f93039592a32075084ae8960e8aa73e1a203fad978f8462e634e6e1c",
+  "stage_summary.json": "eb69e371646b6eacff66741df736527bb0018b62e6690d593d04351ed4aa7515",
+  "verify_r3n6a.py": "a1f4981f967fcb1196d042cb605c4687097a8329902e054a30727ab0b0967e0b"
+ },
+ "addendum_hash": "a00812934274d7ce",
+ "_nb_version": "A2R3-N6A-LLAMA-v1"
+}

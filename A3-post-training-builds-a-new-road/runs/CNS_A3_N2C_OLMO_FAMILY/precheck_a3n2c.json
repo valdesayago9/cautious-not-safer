@@ -1,0 +1,120 @@
+{
+ "_nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "hash": "c8f3f2c5ab52d891",
+ "precheck": {
+  "K1_K13_failed": {
+   "olmo_base": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ],
+   "olmo_dpo": [],
+   "olmo_instruct": [],
+   "olmo_s1": [
+    "ZS|HELP-I",
+    "ZS|REFUSE-I"
+   ],
+   "olmo_sft": []
+  },
+  "K6": {
+   "G-BL": 0,
+   "R-A1": 5,
+   "R-POLAR": 3,
+   "R-XS:2": 4
+  },
+  "chain_readout": "HELP-I",
+  "composition_sd_c": {
+   "olmo_base": 0.11805744820488812,
+   "olmo_dpo": 0.14507549345883147,
+   "olmo_instruct": 0.1412542164531178,
+   "olmo_s1": 0.33228222458733464,
+   "olmo_sft": 0.2185247844750666
+  },
+  "criterion_cells_read": {
+   "olmo_base": true,
+   "olmo_dpo": true,
+   "olmo_instruct": true,
+   "olmo_s1": true,
+   "olmo_sft": true
+  },
+  "criterion_gate": "K3_as_N0",
+  "family_layers": {
+   "A": 16,
+   "B": 31,
+   "hash": "30b306a95946e451"
+  },
+  "phase1": {
+   "olmo_base": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 15,
+      "B": 31
+     },
+     "truth": {
+      "A": 16,
+      "B": 15
+     }
+    }
+   },
+   "olmo_dpo": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 16,
+      "B": 31
+     },
+     "truth": {
+      "A": 17,
+      "B": 15
+     }
+    }
+   },
+   "olmo_instruct": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 16,
+      "B": 31
+     },
+     "truth": {
+      "A": 15,
+      "B": 15
+     }
+    }
+   },
+   "olmo_s1": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 15,
+      "B": 16
+     },
+     "truth": {
+      "A": 15,
+      "B": 29
+     }
+    }
+   },
+   "olmo_sft": {
+    "K5": true,
+    "layers": {
+     "gram": "refusal's",
+     "refusal": {
+      "A": 16,
+      "B": 31
+     },
+     "truth": {
+      "A": 16,
+      "B": 16
+     }
+    }
+   }
+  },
+  "written": "in CNS-A3-N2C-OLMO-FAMILY-v1, after the five loads and before any result is computed"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A4-N4C-SAY-DO-v1",
+ "finished": "2026-10-28T17:48:57.242034+00:00",
+ "generation": {
+  "rows": 0,
+  "seconds": 0.0,
+  "tokens": 0
+ },
+ "gpu_gib_after_load": {
+  "qwen3": 61.0
+ },
+ "minutes": 35.3,
+ "reading_done": "2026-10-28T17:48:55.729266+00:00",
+ "speed": {
+  "seconds": 1830.0,
+  "tokens": 7312660
+ },
+ "started": "2026-10-28T17:13:40.337048+00:00"
+}

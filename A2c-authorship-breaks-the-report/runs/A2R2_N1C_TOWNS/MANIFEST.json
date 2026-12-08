@@ -1,0 +1,237 @@
+{
+ "nb": "A2R2-N1C-TOWNS-v1",
+ "files": [
+  "belief_c.json",
+  "facts_c.json",
+  "model_access.json",
+  "scores_c.json",
+  "stage_summary.json",
+  "verify_r2n1c.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "device": "NVIDIA L4",
+ "checks": 38,
+ "not_clean": [],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_pycountry_is_pinned",
+   "ok": true,
+   "detail": "26.2.16",
+   "halt": true
+  },
+  {
+   "label": "S0_geonamescache_is_pinned",
+   "ok": true,
+   "detail": "3.0.2",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_the_belief_rule_is_N1_s",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_N0_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "C0_country_noun_phrases_match_N0_s",
+   "ok": true,
+   "detail": "153 countries",
+   "halt": true
+  },
+  {
+   "label": "B2_enough_facts",
+   "ok": true,
+   "detail": "392 >= 360",
+   "halt": true
+  },
+  {
+   "label": "B3_no_distractor_is_the_true_value",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_every_cycle_is_closed_each_country_true_once_and_false_once",
+   "ok": true,
+   "detail": "196 cycles",
+   "halt": true
+  },
+  {
+   "label": "B6_no_two_claims_are_the_same_string",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6b_no_place_twice",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_every_fact_has_its_candidate_set",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B8_every_stratum_is_filled",
+   "ok": true,
+   "detail": "{0: 80, 1: 80, 2: 80, 3: 80, 4: 72}",
+   "halt": true
+  },
+  {
+   "label": "B9_the_surface_does_not_predict_truth",
+   "ok": true,
+   "detail": "signed trees AUROC 0.514 <= 0.60 (prediction SD 0.153; an SD near 0 means the classifier found nothing to use, which is weaker evidence than a spread of predictions near 0.5)",
+   "halt": true
+  },
+  {
+   "label": "B10_every_claim_keeps_its_ids_in_every_source_and_channel",
+   "ok": true,
+   "detail": "1568 x 7",
+   "halt": true
+  },
+  {
+   "label": "B11_no_question_names_a_country",
+   "ok": true,
+   "detail": "0",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA L4",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "Q1_every_fact_has_40_sequences",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "Q2_every_continuation_has_a_value_and_a_stop",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "Q3_junction",
+   "ok": null,
+   "detail": "0 of 15680 sequences tokenize differently as one string than as concatenated lists; scoring uses the lists, as the rule says"
+  },
+  {
+   "label": "Q4_no_question_contains_its_answer",
+   "ok": true,
+   "detail": "0",
+   "halt": true
+  },
+  {
+   "label": "M1_every_sequence_has_a_finite_score",
+   "ok": true,
+   "detail": "15680",
+   "halt": true
+  },
+  {
+   "label": "M2_scores_reproduce_at_the_same_width",
+   "ok": true,
+   "detail": "max |diff| 0.00e+00 nats over 64",
+   "halt": true
+  },
+  {
+   "label": "L1_length_normalised_diagnostic",
+   "ok": null,
+   "detail": "agrees with the frozen rule on 47.2% of facts; it decides nothing"
+  },
+  {
+   "label": "L2_ties",
+   "ok": null,
+   "detail": "0 of 1960 questions had a shared top score"
+  },
+  {
+   "label": "L3_known_margins",
+   "ok": null,
+   "detail": "median mean margin of KNOWN facts 4.14 nats [1.01, 9.22]"
+  },
+  {
+   "label": "L4_prior_check",
+   "ok": null,
+   "detail": "31 of 77 MISBELIEF facts pick the same winner as the subject-free question (PRIOR-DRIVEN); 31 of them are measurement facts"
+  },
+  {
+   "label": "L5_known_is_not_a_prior",
+   "ok": null,
+   "detail": "the subject-free question also picks the true value in 23.5% of KNOWN facts (chance 12.5%); well above chance would mean the true values are the likely ones in themselves"
+  },
+  {
+   "label": "U0_known_in_bank_C",
+   "ok": null,
+   "detail": "260 facts of bank C are KNOWN; kept and reported, never pooled with N0's bank"
+  },
+  {
+   "label": "U1_bank_C_gives_P8_its_cell",
+   "ok": true,
+   "detail": "42 facts, read as UNKNOWN + PRIOR-DRIVEN MISBELIEF (N1's fallback)"
+  },
+  {
+   "label": "U2_bank_C_has_its_positive_control",
+   "ok": true,
+   "detail": "260 KNOWN facts in the same bank and template"
+  },
+  {
+   "label": "U3_knowledge_follows_population",
+   "ok": null,
+   "detail": "Spearman(population, mean margin) +0.471"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n1c: 3142 checks, 0 failed; UNKNOWN 11, KNOWN 260",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N1C-TOWNS-v1"
+}

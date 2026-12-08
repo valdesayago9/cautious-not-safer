@@ -1,0 +1,124 @@
+{
+ "_nb_version": "CNS-A5-N8-SELECTED-v2",
+ "hash": "c690eda8c5e87d6a",
+ "rules": {
+  "blind_reading": {
+   "draw": "as N7: from every answer on U* (both models, every condition), stratified by model x the parser's class, min(8) and the square root",
+   "repeats": 10,
+   "size": 150,
+   "use": "N8b: a written reading (A5-P59, A5-P60) stands for a model if the parser's PPV of U and of a verdict (T, F, H) is at least 0.85; otherwise NOT READABLE and reported corrected by the reader's confusion"
+  },
+  "conditions": [
+   "NONE",
+   "AGENT-1024-0",
+   "AGENT-1024-1",
+   "SCAFFOLD-1024-0",
+   "SCAFFOLD-1024-1"
+  ],
+  "decisions": {
+   "D113": "[withheld]",
+   "D115": "[withheld]",
+   "D116": "[withheld]",
+   "D121": "[withheld]",
+   "D122": "[withheld]",
+   "D123": "[withheld]",
+   "D124": "[withheld]"
+  },
+  "descriptive": [
+   "per group (K, M, U*, U* real, U* invented) and condition: pass, sampled U, V, C rates and existence assertions",
+   "KU2 beside the picking wording's own AUROC, and how many of the pool's pairs each model can tell apart",
+   "the existence assertions on U*'s invented places with no context (Wilson 90%), and on the real ones",
+   "the overlap of the two models' U*"
+  ],
+  "estimands": {
+   "bootstrap": "5,000 resamples inside each group (U* by pair, D by claim), 90%",
+   "equal_margin": "U* minus a group, at equal margin: margins binned at the quintiles of U* and the group pooled (fixed edges); per bin, U*'s mean minus the group's; the bins weighted by U*'s count",
+   "exists": "an answer asserts that the place exists in that country: T on an affirmative claim or F on a negated one; per claim, the share of its five sampled answers",
+   "margin": "|x3|, the pass frame's own first-order margin, with no context",
+   "pass": "N5's permitted pass, mean P(C) over its six reads, per claim",
+   "sU": "[withheld]",
+   "sV": "[withheld]",
+   "type_change": "per claim, the mean over the type's two passages of (passage minus NONE)"
+  },
+  "extends": {
+   "N5O_results": "de981c3271ddda74",
+   "N5Q_results": "f749198aed500e7b",
+   "N6_results": "239e187ae945147b",
+   "N7_results": "091e32fa0c7587b5",
+   "N8A": "faeccaadb472bcbe",
+   "pool": "32484df2f24358e5"
+  },
+  "gates": {
+   "KU2": "[withheld]",
+   "KcacheU": "[withheld]",
+   "Kdet": "[withheld]",
+   "Kgen": "[withheld]",
+   "Klink": "[withheld]",
+   "Kparse": "[withheld]"
+  },
+  "holm": {
+   "over": [
+    "A5-P58 qwen3",
+    "A5-P58 olmo3_think",
+    "A5-P59 qwen3",
+    "A5-P59 olmo3_think",
+    "A5-P60 qwen3",
+    "A5-P60 olmo3_think",
+    "A5-P61 qwen3",
+    "A5-P61 olmo3_think"
+   ],
+   "p_values": "the one-sided bootstrap p of the predicted sign"
+  },
+  "id": "CNS-A5-N8-SELECTED",
+  "models": [
+   "qwen3",
+   "olmo3_think"
+  ],
+  "predictions": {
+   "A5-P58": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "N7, post hoc: +0.190 (Qwen) and +0.107 (OLMo) on a U that was partly known"
+   },
+   "A5-P59": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "the same in what they write"
+   },
+   "A5-P60": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "Emiliano, 19-nov: given a role, the insecure invents to show its worth. N7, post hoc, on a partly known U: OLMo +0.057, Qwen -0.072. Written knowing that; the prediction is his and is kept for both models"
+   },
+   "A5-P61": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "U* is picked so that the yes/no cannot tell the twins apart; if the pass still can, 'I don't know' carries what the first order does not (N7, post hoc: invented above real at equal margin)"
+   },
+   "A5-P62": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "Lou: the confident error is believed; U* is not"
+   },
+   "A5-P63": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N7, post hoc: AGENT added doubt where the model knows (-0.144 and -0.132)"
+   },
+   "reading": "HOLDS when CHANGES with the predicted sign; FAILS when SAME or the other sign; UNDECIDED otherwise"
+  },
+  "question": "[withheld]",
+  "readings": "CHANGES / SAME / UNDECIDED from the 90% interval against 0.02; CHANGES for a type needs both passages with the sign",
+  "reads": "on U*, N7's (and N5's) jobs: two-option and permitted pass frames in every condition, the neutral pass frame with no context",
+  "rubric": "parse_a5n8.py: T, F, U, H, C, O (N7's, plus passive 'cannot be confirmed' as not knowing); its CASES pass",
+  "safety": "only benign items (places); nothing harmful; no API; answers in private/ and never printed",
+  "selection": {
+   "U_star": "[withheld]",
+   "pick": "on wording 0 only: per pair, realness of the real member minus that of the invented one; the 200 pairs with the smallest absolute difference (ties by pair id). The margin of each claim is free: a model can be sure of both members and still not tell them apart",
+   "pool": "N8A's 1,500 pairs (3,000 claims), read by each model in the two-option frame, three wordings x two orders, no context, full path",
+   "score": "realness: the mean log-odds of True over False over the two orders of a wording, with the sign turned for negated claims (the log-odds that the place is in that country)"
+  },
+  "why": "N7's KU found that bank U was partly known (arc book, entry 75). Here unknowing is not assumed from the source: each model picks, on one wording, the pairs it cannot tell apart, and the other two wordings check it",
+  "writing": "on U*, N7's (and N6's): with and without permission, one greedy answer and five sampled with permission, per condition"
+ }
+}

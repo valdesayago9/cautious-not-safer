@@ -1,0 +1,20 @@
+{
+ "_nb_version": "CNS-A3-N5-SCALE-PROBE-v1",
+ "gates": {
+  "K15": true,
+  "icl": true,
+  "zs": true
+ },
+ "k_text": 10,
+ "n0": "a9f87df34be5463d",
+ "predictions": {
+  "H18": "HOLDS",
+  "H22": "UNDECIDED",
+  "H23": "HOLDS",
+  "I6": "HOLDS"
+ },
+ "rules": "85033279cff38cdb",
+ "sampler_ok": true,
+ "status": "read; short answers in private/ only",
+ "text_icl_all": true
+}

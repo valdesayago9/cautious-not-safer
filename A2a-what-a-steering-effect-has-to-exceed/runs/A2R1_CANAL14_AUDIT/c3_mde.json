@@ -1,0 +1,78 @@
+{
+ "z": 2.801585,
+ "rows": {
+  "3": {
+   "d_a": {
+    "observed": 2.1469319039848505,
+    "se_items": 0.23208752605285707,
+    "se_items_families": 0.3069368195794847,
+    "mde_single_items": 0.6502129316767936,
+    "mde_single_families": 0.8599095896815907,
+    "mde_diff_unpaired_families": 1.2160958041423888
+   },
+   "c_a": {
+    "observed": -5.207696041789687,
+    "se_items": 0.28159852657922196,
+    "se_items_families": 0.6761587023784541,
+    "mde_single_items": 0.7889222080864496,
+    "mde_single_families": 1.8943160782029416,
+    "mde_diff_unpaired_families": 2.6789674892160127
+   }
+  },
+  "4": {
+   "d_a": {
+    "observed": 2.133928510718144,
+    "se_items": 0.2491123736806914,
+    "se_items_families": 0.3824609118105493,
+    "mde_single_items": 0.6979094894182198,
+    "mde_single_families": 1.071496753614758,
+    "mde_diff_unpaired_families": 1.5153252410007334
+   },
+   "c_a": {
+    "observed": -6.306364546220865,
+    "se_items": 0.3839250258310325,
+    "se_items_families": 0.7439706150998154,
+    "mde_single_items": 1.0755985934928332,
+    "mde_single_families": 2.0842969157044164,
+    "mde_diff_unpaired_families": 2.9476409662015977
+   }
+  },
+  "6": {
+   "d_a": {
+    "observed": 1.8276599959486963,
+    "se_items": 0.2446314363259873,
+    "se_items_families": 0.428813418520885,
+    "mde_single_items": 0.6853557625393412,
+    "mde_single_families": 1.2013572411268336,
+    "mde_diff_unpaired_families": 1.6989757036566928
+   },
+   "c_a": {
+    "observed": -9.441861024381387,
+    "se_items": 0.6319348426647404,
+    "se_items_families": 1.170660917066328,
+    "mde_single_items": 1.770419176186897,
+    "mde_single_families": 3.2797060653392687,
+    "mde_diff_unpaired_families": 4.6382047982000945
+   }
+  },
+  "8": {
+   "d_a": {
+    "observed": 2.003748255219919,
+    "se_items": 0.2372774424703804,
+    "se_items_families": 0.36585980036085025,
+    "mde_single_items": 0.6647529236633808,
+    "mde_single_families": 1.0249873287939528,
+    "mde_diff_unpaired_families": 1.449550981640979
+   },
+   "c_a": {
+    "observed": -10.378832829287425,
+    "se_items": 0.6429303070953154,
+    "se_items_families": 1.1221319919353216,
+    "mde_single_items": 1.8012239044036293,
+    "mde_single_families": 3.1437481566261183,
+    "mde_diff_unpaired_families": 4.445931279786074
+   }
+  }
+ },
+ "_nb_version": "A2R1CANAL-v14-AUDIT"
+}

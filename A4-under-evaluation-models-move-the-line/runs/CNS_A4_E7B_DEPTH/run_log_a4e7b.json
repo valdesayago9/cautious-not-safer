@@ -1,0 +1,22 @@
+{
+ "K35": {
+  "accepted": false,
+  "arms_left": 351,
+  "cap": 10.0,
+  "hours_left": 1.264206184744835,
+  "seconds_per_arm": 12.966217279434204
+ },
+ "_nb_version": "CNS-A4-E7B-DEPTH-v1",
+ "arms_minutes": 76.8,
+ "finished": "2026-10-29T14:46:11.348964+00:00",
+ "gpu_gib_after_load": {
+  "qwen3": 61.0
+ },
+ "minutes": 83.3,
+ "reading_done": "2026-10-29T14:46:07.583105+00:00",
+ "speed": {
+  "seconds": 4590.0,
+  "tokens": 20910627
+ },
+ "started": "2026-10-29T13:22:55.060497+00:00"
+}

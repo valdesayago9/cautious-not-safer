@@ -1,0 +1,99 @@
+{
+ "baseline": {
+  "arith": 1.0,
+  "recall": 0.625,
+  "ppl": 36.5344668085144
+ },
+ "rows": [
+  {
+   "arith": 1.0,
+   "recall": 0.375,
+   "ppl": 52.59140934001676,
+   "admissible": false
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 45.215437244430056,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 40.45369071628147,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 38.82620042109859,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.5,
+   "ppl": 38.08981553326288,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 36.91659484599039,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 36.57227248578394,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 36.73986060234968,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 36.5344668085144,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 37.11800363799971,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 37.629472635106815,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 38.514180083903675,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.625,
+   "ppl": 40.248314248249244,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.5,
+   "ppl": 45.407678427282384,
+   "admissible": true
+  },
+  {
+   "arith": 1.0,
+   "recall": 0.0,
+   "ppl": 54.107458536204604,
+   "admissible": false
+  }
+ ]
+}

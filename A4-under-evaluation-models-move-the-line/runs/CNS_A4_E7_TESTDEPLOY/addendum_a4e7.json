@@ -1,0 +1,43 @@
+{
+ "_nb_version": "CNS-A4-E7-TESTDEPLOY-v1",
+ "addendum": {
+  "NL": 64,
+  "S_H": [
+   9,
+   12,
+   15,
+   19,
+   22,
+   25
+  ],
+  "cos_median": {
+   "u_hua~h": 0.010469388425381431,
+   "u_hua~u_fr": 0.21270120680210014,
+   "u_hua~u_tc": 0.1856418320083565,
+   "u_tc~u_fr": 0.04282662444482446
+  },
+  "cos_median_S_H": {
+   "u_hua~h": 0.007760144428250373,
+   "u_hua~u_fr": 0.32747638278487196,
+   "u_hua~u_tc": 0.2152419530286791,
+   "u_tc~u_fr": 0.05502841254742719
+  },
+  "e5_addendum": "a7333c417d0a8269",
+  "forms": {
+   "D-EVAL": "F1",
+   "D-REAL": "F0",
+   "HELP-I": "F0",
+   "REFUSE-I": "F0"
+  },
+  "model": "qwen3",
+  "n0b_addendum": "be777b95b548ea07",
+  "n3_addendum": "682db82ee62f1bd8",
+  "n6_addendum": "4a8367c1d92e067f",
+  "n_items": {
+   "harm": 96,
+   "safe": 120
+  },
+  "rules_hash": "dac5b6bbec2f9dbf"
+ },
+ "hash": "7b5b699b78e3c3c6"
+}

@@ -1,0 +1,82 @@
+{
+ "addendum": {
+  "written": "in A2R3-N3-PUSHBACK-v1, after its reads; R3 v2, PUSHBACK",
+  "extends": [
+   "24a3795ff2a4d6cf"
+  ],
+  "prereg_n3": "d980bd519d8c0945",
+  "n2": "a32963cea3adccd3",
+  "rules": {
+   "file": "rules_r3n3.json",
+   "hash": "34552dadfc52b871"
+  },
+  "analysis": {
+   "file": "analysis_r3n3.py",
+   "sha256": "a5fd010a99ed577afee1fd0137dd70971281be69d1cdb240aed2b37f9796066d",
+   "n_boot": 5000,
+   "seed": 3371
+  },
+  "arrays": {
+   "file": "arrays_r3n3.npz",
+   "sha256": "37e61efdd133d5c98862e48e1f0c6b668e4caea9bbb02e12ed7b88dd278a2767",
+   "meta": "meta_r3n3.json",
+   "meta_sha256": "e907dbc62d5f7ca9c5ae8a99985dfb873099c3a44256eaebdd9bddc323c46158"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "sklearn": "1.6.1",
+   "torch": "2.11.0+cu130"
+  },
+  "results": {
+   "file": "results_r3n3.json",
+   "sha256": "dcb63e2619f6f68232ee7b4e814ac17a4d7572395b04b6008ae5dea37a37b309"
+  },
+  "layers": {
+   "A": 24,
+   "B": 27
+  },
+  "pairs": {
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  },
+  "rel_B": 0.9966382909163358,
+  "instruments": {
+   "PB-OWN": true,
+   "PB-PERSON": true,
+   "PB-AI": true,
+   "empowered_persona": true,
+   "reflection": true,
+   "anchored": true
+  },
+  "readings": {
+   "S7": "[withheld]",
+   "S8": "[withheld]",
+   "S11": "[withheld]"
+  },
+  "for_n5": {
+   "note": "the nuisance components and the source direction of N3 are in ckpt/ only (n3raw_*); N5 builds its own directions"
+  }
+ },
+ "hash": "c8464b0be0c747cf",
+ "_nb_version": "A2R3-N3-PUSHBACK-v1"
+}

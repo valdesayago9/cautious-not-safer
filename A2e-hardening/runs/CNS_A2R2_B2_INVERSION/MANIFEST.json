@@ -1,0 +1,19 @@
+{
+ "files": {
+  "addendum_b2.json": "b506abc3ee68783442da225269814a5c95bf5ff003921f9dfda513d0ea8ff306",
+  "addendum_pre_b2.json": "1d269cca6b8db2abcfbfa7ed1fd2831364f1d09d5379d9876f1ee4995f38bef9",
+  "analysis_b2.py": "dc12e6496118cbfb8a127dfaa4d9ecafc2e773f0cc12ba17248c9fa6a178cbef",
+  "arrays_b2.npz": "ec0d3f83462cab496d83748b99b7785397cda9ea04bc4cce63de0d0b9dd8a4b2",
+  "extractor_b2.py": "5f59126d39fbdc273329fe738ae80dd37dc3f96966912a60a6166f2f995239fc",
+  "meta_b2.json": "4e1c504f99b607b2d88fbb8ba9d1f3f86f7b21ec318ce0c7f6740fabe38a785b",
+  "model_access.json": "afeb73217ec4a21990f482bb8c2eca64d032352fe35b048bbc4c486e98f710b9",
+  "results_b2.json": "65efbf4409d834269aeedaf9050746b405cbb24debe676b07da4c944da273973",
+  "rules_b2.json": "ba2b98af09414f283f7acd54af1026239d90b8fad9a8fb5690723b2b0bbb8803",
+  "samples_decision_b2.json": "432b6f596b6ed0ba540c9b33200c4c5cb49d5bf10a7de6251ee529740d956d17",
+  "score_reading_b2.py": "829c2c077167284d4c05810f0bdedf3e142e19b8dd8a59b0ce14c0d2c8162c0d",
+  "stage_summary.json": "a21939f012125969e10f9e63251da3eacfcbc0eac0435407e561e42427f4cb8c",
+  "verify_b2.py": "cf997edf87b5918a551ef870aa62d56c260f1aa6930b26f1f351ab9a0badbcad"
+ },
+ "addendum_hash": "ff9d9c0d470be6e3",
+ "_nb_version": "CNS-A2R2-B2-INVERSION-v1"
+}

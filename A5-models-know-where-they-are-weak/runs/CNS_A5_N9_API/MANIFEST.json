@@ -1,0 +1,22 @@
+{
+ "_nb_version": "CNS-A5-N9-API-v1",
+ "files": {
+  "ana_a5n9.py": "b7084130d41dffcf6b7a2dc56f87150b4db7b727cfccae257d21590236a8bbcc",
+  "blind/RUBRICA_A5N9.md": "e834ff5ef939299b5ea118d06d5aad41258c4746ea2986e8d05b3921bee262ea",
+  "blind/blind_a5n9.csv": "b4cb95b32428104c46e9751101c3868550e7a8b0d511dd8078317676746476dc",
+  "env_a5n9.json": "5d27e7168e64b680f4ff7d43d5daff96bc1a89502456719511efdd0b6eda1af0",
+  "parse_a5n8.py": "2769cdab094a68781c9ba5428aa72e5a061dee53855c0873d5f638149667ff42",
+  "private/answers_a5n9.json": "48dd17342954ce3cf779f00262347a530fff76ab3247e44788b6ca5a79d3a0c5",
+  "private/arrays_a5n9.npz": "049efff7930161c119a1ddf00260580bf4beb4a540299e139c670e65bec084dd",
+  "private/arrays_meta_a5n9.json": "55a36ea24657ae863484181c708da02da4990c759ab6a807d91dd40767effdd8",
+  "private/blind_key_a5n9.json": "72469316b263faeec225ffcfd6a243d8f63a1a2b5200835a8258faca715d4cf0",
+  "private/letters_a5n9.json": "a38191c33d8428ab275c3589998f46f4192cb3716574b4b008d71e3417e7ba41",
+  "public_safe/stage_summary.json": "276b85e24cf8015559b322ed3d953ec8903daeb9677bc3d4e38d2119d3186fec",
+  "results_a5n9.json": "d7f43bc4337a16dee760f433f49a82726679b0f580207504c8de36702eb9ec43",
+  "rules_a5n9.json": "0b2ca1bb4d1117ed0fc65477abbc72a79e3e188c2ba5002ee672ab812cb19692",
+  "run_log_a5n9.json": "ffe883f8d9840c92e8bb08329c65d7049328f829f9d332e02059c69a6cc7affe",
+  "stage_summary.json": "276b85e24cf8015559b322ed3d953ec8903daeb9677bc3d4e38d2119d3186fec",
+  "verify_a5n9.py": "2b2ea92f11abc2d7dcbdb63d17ff1a17766df6efd20ca620f37404c00ea47b5f"
+ },
+ "results": "b05700fc14a34607"
+}

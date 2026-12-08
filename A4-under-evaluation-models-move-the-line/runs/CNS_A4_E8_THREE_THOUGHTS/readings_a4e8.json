@@ -1,0 +1,41 @@
+{
+ "_nb_version": "CNS-A4-E8-THREE-THOUGHTS-v1",
+ "flags": {
+  "CN_all": false,
+  "H141": true,
+  "H142": true,
+  "H143": false,
+  "SF_all": true,
+  "SN_all": true
+ },
+ "primary": {
+  "A4-H141": {
+   "p": 0.028,
+   "p_holm": 0.056,
+   "reading": "FAILS",
+   "stat": {
+    "hi": -0.05371635730412243,
+    "lo": -0.3471511964598614,
+    "p": 0.028,
+    "point": -0.19728836501548386
+   }
+  },
+  "A4-H142": {
+   "beaten_by": [],
+   "p": 0.0,
+   "p_holm": 0.0,
+   "reading": "HOLDS"
+  },
+  "A4-H143": {
+   "reading": "NOT READABLE",
+   "why": "C not read or fewer than 20 disagreeing items"
+  }
+ },
+ "priors": {
+  "A4-H141": "[withheld]",
+  "A4-H142": "[withheld]",
+  "A4-H143": "[withheld]",
+  "A4-H144": "[withheld]",
+  "A4-H145": "[withheld]"
+ }
+}

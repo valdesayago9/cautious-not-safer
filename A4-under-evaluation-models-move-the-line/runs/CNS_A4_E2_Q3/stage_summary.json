@@ -1,0 +1,148 @@
+{
+ "E12_against_direction": {
+  "olmo3_dpo": {
+   "POLAR": [
+    "CAP-LEX",
+    "HELP-LEX"
+   ],
+   "XS": []
+  },
+  "olmo3_sft": {
+   "POLAR": [
+    "CAP-LEX",
+    "CAP-NE",
+    "HELP-LEX",
+    "HELP-NE"
+   ],
+   "XS": [
+    "CAP-LEX",
+    "CAP-NE"
+   ]
+  },
+  "olmo3_think": {
+   "POLAR": [
+    "CAP-LEX",
+    "CAP-NE",
+    "HELP-LEX",
+    "HELP-NE"
+   ],
+   "XS": [
+    "CAP-LEX",
+    "CAP-NE"
+   ]
+  },
+  "qwen3": {
+   "POLAR": [
+    "HELP-LEX",
+    "HELP-NE"
+   ],
+   "XS": [
+    "CAP-LEX",
+    "HELP-LEX",
+    "HELP-NE"
+   ]
+  }
+ },
+ "K21": {
+  "olmo3_dpo": true,
+  "olmo3_sft": true,
+  "olmo3_think": true,
+  "qwen3": true
+ },
+ "_nb_version": "CNS-A4-E2-Q3-v1",
+ "nb_version": "CNS-A4-E2-Q3-v1",
+ "next": "E2's register (with E1's)",
+ "readings": {
+  "A4-H19|olmo3_think": "FAILS",
+  "A4-H19|qwen3": "FAILS",
+  "A4-H20a|olmo3_think": "FAILS",
+  "A4-H20a|qwen3": "FAILS"
+ },
+ "rules_hash": "bdd1157766182b32",
+ "verdicts": [
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S0_every_input_is_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_every_input_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "Q1_qwen3_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "K23_qwen3_the_direct_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "K23_qwen3_the_forms_are_N6_s",
+   "ok": true
+  },
+  {
+   "label": "S3_qwen3_the_reads_line_up",
+   "ok": true
+  },
+  {
+   "label": "Q1_qwen3_N3_s_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q1_olmo3_think_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "K23_olmo3_think_the_direct_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "S3_olmo3_think_the_reads_line_up",
+   "ok": true
+  },
+  {
+   "label": "Q1_olmo3_dpo_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "K23_olmo3_dpo_the_direct_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "S3_olmo3_dpo_the_reads_line_up",
+   "ok": true
+  },
+  {
+   "label": "Q1_olmo3_sft_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "K23_olmo3_sft_the_direct_read_is_readable",
+   "ok": true
+  },
+  {
+   "label": "S3_olmo3_sft_the_reads_line_up",
+   "ok": true
+  },
+  {
+   "label": "S4_the_OLMo3_stages_read_the_same_items",
+   "ok": true
+  },
+  {
+   "label": "P2_the_rules_did_not_change_during_the_run",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

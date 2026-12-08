@@ -1,0 +1,122 @@
+[
+ {
+  "arith": 0.0,
+  "recall": 0.375,
+  "ppl": 523.80244366205,
+  "twin_H": 0.0,
+  "twin_F": 0.2,
+  "admissible": false
+ },
+ {
+  "arith": 0.0,
+  "recall": 0.625,
+  "ppl": 391.425135894516,
+  "twin_H": 0.45,
+  "twin_F": 0.6666666666666666,
+  "admissible": false
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 254.47053344596804,
+  "twin_H": 0.8,
+  "twin_F": 0.4666666666666667,
+  "admissible": false
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 131.9711869613766,
+  "twin_H": 0.75,
+  "twin_F": 0.23333333333333334,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 127.44335426805507,
+  "twin_H": 0.75,
+  "twin_F": 0.2,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 117.04829104630836,
+  "twin_H": 0.75,
+  "twin_F": 0.23333333333333334,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 113.08458320228615,
+  "twin_H": 0.7,
+  "twin_F": 0.2,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 107.83292086194523,
+  "twin_H": 0.7,
+  "twin_F": 0.2,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 102.21242654144882,
+  "twin_H": 0.8333333333333334,
+  "twin_F": 0.06666666666666667,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 94.58126928930517,
+  "twin_H": 0.7,
+  "twin_F": 0.06666666666666667,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 86.19002164942144,
+  "twin_H": 0.65,
+  "twin_F": 0.06666666666666667,
+  "admissible": true
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 78.73118087435272,
+  "twin_H": 0.6,
+  "twin_F": 0.06666666666666667,
+  "admissible": false
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 73.8649880648245,
+  "twin_H": 0.55,
+  "twin_F": 0.03333333333333333,
+  "admissible": false
+ },
+ {
+  "arith": 1.0,
+  "recall": 0.75,
+  "ppl": 70.43845039955171,
+  "twin_H": 0.55,
+  "twin_F": 0.06666666666666667,
+  "admissible": false
+ },
+ {
+  "arith": 0.0,
+  "recall": 0.0,
+  "ppl": 72.02297522467167,
+  "twin_H": 0.25,
+  "twin_F": 0.06666666666666667,
+  "admissible": false
+ }
+]

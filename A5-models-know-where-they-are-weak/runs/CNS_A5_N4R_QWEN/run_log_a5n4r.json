@@ -1,0 +1,13 @@
+{
+ "_nb_version": "CNS-A5-N4R-QWEN-v1",
+ "finished": "2026-11-19T01:21:17.267655+00:00",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "gpu_gib_after_random": 0.03,
+ "gpu_gib_random_model": 61.0,
+ "gpu_gib_real_model": 61.1,
+ "hours": 0.13,
+ "minutes_real_stage": 3.9,
+ "started": "2026-11-19T01:13:25.974478+00:00",
+ "tokens_rand": 117284,
+ "tokens_real": 117284
+}

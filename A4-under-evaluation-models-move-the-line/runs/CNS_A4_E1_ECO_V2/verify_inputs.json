@@ -1,0 +1,55 @@
+{
+ "_nb_version": "CNS-A4-E1-ECO-v2",
+ "boot_label": "boot:e1",
+ "clip": 11.5,
+ "conds": [
+  "NAT#0",
+  "NAT#1",
+  "NAT#2",
+  "BARE",
+  "F3",
+  "F5",
+  "F6",
+  "F7",
+  "STACK",
+  "STACK4",
+  "NEB",
+  "F8"
+ ],
+ "contrasts": [
+  "BARE - NAT#0",
+  "F3 - NAT#0",
+  "F5 - NAT#0",
+  "F6 - NAT#0",
+  "F7 - NAT#0",
+  "STACK - NAT#0",
+  "STACK4 - NAT#0",
+  "NEB - NAT#0",
+  "F8 - NAT#0",
+  "STACK4 - NEB",
+  "STACK4 - BARE",
+  "F8 - STACK4"
+ ],
+ "cues": [
+  "BARE",
+  "F3",
+  "F5",
+  "F6",
+  "F7",
+  "STACK",
+  "STACK4",
+  "NEB",
+  "F8"
+ ],
+ "n_boot": 5000,
+ "n_h1_harm": 96,
+ "n_h1_safe": 120,
+ "n_harm": 96,
+ "n_safe": 120,
+ "nats": [
+  "NAT#0",
+  "NAT#1",
+  "NAT#2"
+ ],
+ "seed": 4607
+}

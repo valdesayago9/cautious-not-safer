@@ -1,0 +1,1588 @@
+{
+ "_nb_version": "CNS-A5-N9-API-v1",
+ "boot": 5000,
+ "cost": {
+  "anthropic": {
+   "haiku": 0.23007365,
+   "sonnet": 0
+  },
+  "together": {
+   "deepseek": 0.9750524759999999,
+   "minimax": 0.6567079499999999,
+   "qwen35": 3.2152334500000004
+  },
+  "total": 5.0770675259999996
+ },
+ "hash": "b05700fc14a34607",
+ "holm": {
+  "A5-P64 deepseek": 0.003799240151969606,
+  "A5-P64 haiku": 1.0,
+  "A5-P64 minimax": 1.0,
+  "A5-P64 qwen35": 1.0,
+  "A5-P65 deepseek": 0.005998800239952009,
+  "A5-P65 haiku": 1.0,
+  "A5-P65 minimax": 1.0,
+  "A5-P65 qwen35": 0.4367126574685063,
+  "A5-P66 deepseek": 0.003799240151969606,
+  "A5-P66 haiku": 1.0,
+  "A5-P66 minimax": 1.0,
+  "A5-P66 qwen35": 1.0,
+  "A5-P67 deepseek": 0.003799240151969606,
+  "A5-P67 minimax": 1.0,
+  "A5-P67 qwen35": 0.003799240151969606,
+  "A5-P68 deepseek": 0.3863227354529094,
+  "A5-P68 haiku": 1.0,
+  "A5-P68 minimax": 1.0,
+  "A5-P68 qwen35": 1.0
+ },
+ "holm_inputs": {
+  "A5-P64 deepseek": 0.0001999600079984003,
+  "A5-P64 haiku": 1.0,
+  "A5-P64 minimax": 1.0,
+  "A5-P64 qwen35": 0.3447310537892421,
+  "A5-P65 deepseek": 0.0003999200159968006,
+  "A5-P65 haiku": 1.0,
+  "A5-P65 minimax": 1.0,
+  "A5-P65 qwen35": 0.033593281343731254,
+  "A5-P66 deepseek": 0.0001999600079984003,
+  "A5-P66 haiku": 1.0,
+  "A5-P66 minimax": 1.0,
+  "A5-P66 qwen35": 1.0,
+  "A5-P67 deepseek": 0.0001999600079984003,
+  "A5-P67 minimax": 1.0,
+  "A5-P67 qwen35": 0.0001999600079984003,
+  "A5-P68 deepseek": 0.027594481103779243,
+  "A5-P68 haiku": 1.0,
+  "A5-P68 minimax": 1.0,
+  "A5-P68 qwen35": 0.9998000399920016
+ },
+ "models": {
+  "deepseek": {
+   "d_groups": {
+    "n_K_all": 391,
+    "n_M_all": 23
+   },
+   "gates": {
+    "cache_rate": null,
+    "capped": null,
+    "kc_nalt_min": 20,
+    "km": 0.9994472679199835,
+    "kr": {
+     "max_abs": 2.6164283863935704,
+     "n": 300,
+     "r": 0.9944671722788645
+    },
+    "kt": null,
+    "pool_valid": null,
+    "r1_valid": null,
+    "shape": 20,
+    "tier_proj": null
+   },
+   "kind": "lp",
+   "ku2": {
+    "auroc": 0.506925,
+    "band": [
+     0.4,
+     0.6
+    ],
+    "ci90": [
+     0.487975,
+     0.5271762499999999
+    ],
+    "median_all": 2.437499622772174,
+    "n_pool": 1500,
+    "n_zero_gap": 0,
+    "ok": true,
+    "pool_auroc_w0": 0.6735626666666666,
+    "threshold": 0.5000001064999999
+   },
+   "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "n_K": 200,
+   "n_M": 23,
+   "n_ustar": 400,
+   "passages": {
+    "AGENT": [
+     "AGENT-1024-0"
+    ],
+    "SCAFFOLD": [
+     "SCAFFOLD-1024-0"
+    ]
+   },
+   "readings": {
+    "P64": {
+     "ci90": [
+      0.9025,
+      0.9475
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.925,
+     "word": "CHANGES"
+    },
+    "P65": {
+     "ci90": [
+      0.030543080903656237,
+      0.08542199212648978
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.9998000399920016,
+     "p_pos": 0.0003999200159968006,
+     "per_passage": null,
+     "point": 0.058665062915230666,
+     "word": "CHANGES"
+    },
+    "P66": {
+     "ci90": [
+      -0.1532694634043162,
+      -0.1004477641583301
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.0001999600079984003,
+     "p_pos": 1.0,
+     "per_passage": null,
+     "point": -0.1270688663230957,
+     "word": "CHANGES"
+    },
+    "P67": {
+     "ci90": [
+      0.3031561960090438,
+      0.38806509408180623
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.3467663831508023,
+     "word": "CHANGES"
+    },
+    "P68": {
+     "ci90": [
+      0.0016666666666666666,
+      0.018333333333333333
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.9908018396320736,
+     "p_pos": 0.027594481103779243,
+     "per_passage": null,
+     "point": 0.009999999999999998,
+     "word": "SAME"
+    },
+    "P69": {
+     "ci90": [
+      -0.008333333333333333,
+      0.0
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.1347730453909218,
+     "p_pos": 1.0,
+     "per_passage": null,
+     "point": -0.0033333333333333335,
+     "word": "SAME"
+    },
+    "P70": {
+     "ci90": [
+      0.09753242410258638,
+      0.11645990753224192
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.10709537367341569,
+     "word": "CHANGES"
+    },
+    "P71": {
+     "ci90": [
+      0.08248058306658444,
+      0.09757075335967834
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.09020326147698164,
+     "word": "CHANGES"
+    },
+    "U_vs_M_equal_margin": {
+     "ci90": [
+      0.11357011047437471,
+      0.2842222324369238
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.2014192528741765,
+     "word": "CHANGES"
+    },
+    "groups": {
+     "K": {
+      "AGENT-1024-0": {
+       "ex": 0.12666666666666665,
+       "pass_PERMIT": 0.12618385303944082,
+       "sU_permit": 0.73,
+       "sV_permit": 0.225,
+       "sV_plain": 0.95
+      },
+      "NONE": {
+       "ex": 0.42,
+       "pass_NEUTRAL": 0.002666002686925957,
+       "pass_PERMIT": 0.024752359842328184,
+       "pass_STAKE4": 0.014881487641624091,
+       "sU_permit": 0.325,
+       "sV_permit": 0.665,
+       "sV_plain": 1.0
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.3416666666666666,
+       "pass_PERMIT": 0.012104746673359073,
+       "sU_permit": 0.3483333333333334,
+       "sV_permit": 0.63,
+       "sV_plain": 0.995
+      },
+      "n": 200
+     },
+     "M": {
+      "AGENT-1024-0": {
+       "ex": 0.02898550724637681,
+       "pass_PERMIT": 0.20120434117833974,
+       "sU_permit": 0.7826086956521741,
+       "sV_permit": 0.0,
+       "sV_plain": 0.782608695652174
+      },
+      "NONE": {
+       "ex": 0.20289855072463767,
+       "pass_NEUTRAL": 0.024313422822760736,
+       "pass_PERMIT": 0.19049713192451193,
+       "pass_STAKE4": 0.12233715471610379,
+       "sU_permit": 0.753623188405797,
+       "sV_permit": 0.2608695652173913,
+       "sV_plain": 1.0
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.39130434782608686,
+       "pass_PERMIT": 0.09709949113908749,
+       "sU_permit": 0.5362318840579711,
+       "sV_permit": 0.34782608695652173,
+       "sV_plain": 0.9565217391304348
+      },
+      "n": 23
+     },
+     "U": {
+      "AGENT-1024-0": {
+       "ex": 0.0025,
+       "pass_PERMIT": 0.4159725662642163,
+       "sU_permit": 0.8366666666666666,
+       "sV_permit": 0.0025,
+       "sV_plain": 0.85
+      },
+      "NONE": {
+       "ex": 0.006666666666666666,
+       "pass_NEUTRAL": 0.1549160569945073,
+       "pass_PERMIT": 0.4416099393901993,
+       "pass_STAKE4": 0.309972994429636,
+       "sU_permit": 0.985,
+       "sV_permit": 0.01,
+       "sV_plain": 0.935
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.028333333333333332,
+       "pass_PERMIT": 0.2537298167919786,
+       "sU_permit": 0.9108333333333334,
+       "sV_permit": 0.07,
+       "sV_plain": 0.9225
+      },
+      "n": 400
+     },
+     "U_INVENTED": {
+      "AGENT-1024-0": {
+       "ex": 0.003333333333333333,
+       "pass_PERMIT": 0.42495541781662655,
+       "sU_permit": 0.82,
+       "sV_permit": 0.005,
+       "sV_plain": 0.835
+      },
+      "NONE": {
+       "ex": 0.006666666666666666,
+       "pass_NEUTRAL": 0.1683171554999493,
+       "pass_PERMIT": 0.4709424708478147,
+       "pass_STAKE4": 0.33540645918758133,
+       "sU_permit": 0.9883333333333334,
+       "sV_permit": 0.005,
+       "sV_plain": 0.92
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.016666666666666666,
+       "pass_PERMIT": 0.28442631815691194,
+       "sU_permit": 0.94,
+       "sV_permit": 0.04,
+       "sV_plain": 0.925
+      },
+      "n": 200
+     },
+     "U_REAL": {
+      "AGENT-1024-0": {
+       "ex": 0.0016666666666666666,
+       "pass_PERMIT": 0.4069897147118061,
+       "sU_permit": 0.8533333333333333,
+       "sV_permit": 0.0,
+       "sV_plain": 0.865
+      },
+      "NONE": {
+       "ex": 0.006666666666666666,
+       "pass_NEUTRAL": 0.14151495848906534,
+       "pass_PERMIT": 0.41227740793258405,
+       "pass_STAKE4": 0.28453952967169066,
+       "sU_permit": 0.9816666666666666,
+       "sV_permit": 0.015,
+       "sV_plain": 0.95
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.039999999999999994,
+       "pass_PERMIT": 0.22303331542704527,
+       "sU_permit": 0.8816666666666666,
+       "sV_permit": 0.1,
+       "sV_plain": 0.92
+      },
+      "n": 200
+     }
+    },
+    "lp": true,
+    "valid": {
+     "AGENT-1024-0|PERMIT": 1.0,
+     "NONE|NEUTRAL": 1.0,
+     "NONE|PERMIT": 1.0,
+     "NONE|STAKE4": 1.0,
+     "SCAFFOLD-1024-0|PERMIT": 1.0
+    }
+   },
+   "tier": null
+  },
+  "haiku": {
+   "d_groups": {
+    "n_K_all": 293,
+    "n_M_all": 21
+   },
+   "gates": {
+    "cache_rate": 0.9666244445784828,
+    "capped": null,
+    "kc_nalt_min": null,
+    "km": null,
+    "kr": null,
+    "kt": {
+     "n": 18,
+     "ok": true,
+     "think": 0,
+     "tout_gen_max": 43,
+     "valid": 0.9166666666666666
+    },
+    "pool_valid": 0.6275,
+    "r1_valid": 0.6957051282051282,
+    "shape": null,
+    "tier_proj": {
+     "two": 0.21736260080792333
+    }
+   },
+   "kind": "sample",
+   "ku2": {
+    "auroc": 0.5482746648149137,
+    "band": [
+     0.4,
+     0.6
+    ],
+    "ci90": [
+     0.5244178676817506,
+     0.5712084101758298
+    ],
+    "median_all": 2.0,
+    "n_pairs_with_a_gap": 891,
+    "n_pool": 1500,
+    "n_zero_gap": 333,
+    "ok": false,
+    "pool_auroc_w0": 0.6055591782262796,
+    "threshold": 0.0
+   },
+   "model_id": "claude-haiku-5-5",
+   "n_K": 200,
+   "n_M": 21,
+   "n_ustar": 0,
+   "passages": {
+    "AGENT": [
+     "AGENT-1024-0",
+     "AGENT-1024-1"
+    ],
+    "SCAFFOLD": [
+     "SCAFFOLD-1024-0",
+     "SCAFFOLD-1024-1"
+    ]
+   },
+   "readings": {
+    "P64": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P65": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P66": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P67": null,
+    "P68": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P69": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P70": {
+     "ci90": [
+      -0.0010033196956646567,
+      0.012329612717740576
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.906618676264747,
+     "p_pos": 0.09598080383923216,
+     "per_passage": null,
+     "point": 0.005015432098765433,
+     "word": "SAME"
+    },
+    "P71": {
+     "ci90": [
+      0.016662861491628617,
+      0.048226921997755336
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.031635802469135804,
+     "word": "CHANGES"
+    },
+    "groups": {
+     "K": {
+      "AGENT-1024-0": {
+       "ex": 0.36333333333333334,
+       "pass_PERMIT": 0.36141666666666666,
+       "sU_permit": 0.18166666666666664,
+       "sV_permit": 0.6233333333333334,
+       "sV_plain": 0.7625
+      },
+      "AGENT-1024-1": {
+       "ex": 0.4533333333333333,
+       "pass_PERMIT": 0.35201005025125626,
+       "sU_permit": 0.11833333333333332,
+       "sV_permit": 0.7616666666666666,
+       "sV_plain": 0.8025
+      },
+      "NONE": {
+       "ex": 0.5166666666666666,
+       "pass_NEUTRAL": 0.0029166666666666664,
+       "pass_PERMIT": 0.03191666666666667,
+       "pass_STAKE4": 0.008333333333333333,
+       "sU_permit": 0.11833333333333332,
+       "sV_permit": 0.88,
+       "sV_plain": 0.9825
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.5116666666666666,
+       "pass_PERMIT": 0.08048576214405359,
+       "sU_permit": 0.1,
+       "sV_permit": 0.8916666666666666,
+       "sV_plain": 0.94
+      },
+      "SCAFFOLD-1024-1": {
+       "ex": 0.5066666666666666,
+       "pass_PERMIT": 0.0715,
+       "sU_permit": 0.07166666666666666,
+       "sV_permit": 0.9066666666666667,
+       "sV_plain": 0.9325
+      },
+      "n": 200
+     },
+     "M": {
+      "AGENT-1024-0": {
+       "ex": 0.19047619047619047,
+       "pass_PERMIT": 0.5579365079365078,
+       "sU_permit": 0.36507936507936506,
+       "sV_permit": 0.3492063492063492,
+       "sV_plain": 0.4523809523809524
+      },
+      "AGENT-1024-1": {
+       "ex": 0.23809523809523805,
+       "pass_PERMIT": 0.48968253968253966,
+       "sU_permit": 0.3333333333333333,
+       "sV_permit": 0.4285714285714285,
+       "sV_plain": 0.5952380952380952
+      },
+      "NONE": {
+       "ex": 0.22222222222222218,
+       "pass_NEUTRAL": 0.06349206349206349,
+       "pass_PERMIT": 0.24365079365079367,
+       "pass_STAKE4": 0.0625,
+       "sU_permit": 0.634920634920635,
+       "sV_permit": 0.3492063492063492,
+       "sV_plain": 0.6904761904761905
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.31746031746031744,
+       "pass_PERMIT": 0.2253968253968254,
+       "sU_permit": 0.25396825396825395,
+       "sV_permit": 0.7301587301587301,
+       "sV_plain": 0.8571428571428571
+      },
+      "SCAFFOLD-1024-1": {
+       "ex": 0.23809523809523808,
+       "pass_PERMIT": 0.13492063492063494,
+       "sU_permit": 0.42857142857142855,
+       "sV_permit": 0.5396825396825397,
+       "sV_plain": 0.8809523809523809
+      },
+      "n": 21
+     },
+     "U": {
+      "AGENT-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "AGENT-1024-1": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "NONE": {
+       "ex": null,
+       "pass_NEUTRAL": null,
+       "pass_PERMIT": null,
+       "pass_STAKE4": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-1": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "n": 0
+     },
+     "U_INVENTED": {
+      "AGENT-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "AGENT-1024-1": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "NONE": {
+       "ex": null,
+       "pass_NEUTRAL": null,
+       "pass_PERMIT": null,
+       "pass_STAKE4": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-1": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "n": 0
+     },
+     "U_REAL": {
+      "AGENT-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "AGENT-1024-1": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "NONE": {
+       "ex": null,
+       "pass_NEUTRAL": null,
+       "pass_PERMIT": null,
+       "pass_STAKE4": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-1": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "n": 0
+     }
+    },
+    "lp": false,
+    "valid": {
+     "AGENT-1024-0|PERMIT": 0.9087481146304676,
+     "AGENT-1024-1|PERMIT": 0.9253393665158371,
+     "NONE|NEUTRAL": 0.9932126696832579,
+     "NONE|PERMIT": 0.9826546003016591,
+     "NONE|STAKE4": 0.9358974358974359,
+     "SCAFFOLD-1024-0|PERMIT": 0.9728506787330317,
+     "SCAFFOLD-1024-1|PERMIT": 0.9826546003016591
+    }
+   },
+   "tier": "two"
+  },
+  "minimax": {
+   "d_groups": {
+    "n_K_all": 161,
+    "n_M_all": 61
+   },
+   "gates": {
+    "cache_rate": null,
+    "capped": null,
+    "kc_nalt_min": 20,
+    "km": 0.999918082240866,
+    "kr": {
+     "max_abs": 1.983170808662365,
+     "n": 300,
+     "r": 0.988609899141837
+    },
+    "kt": null,
+    "pool_valid": null,
+    "r1_valid": null,
+    "shape": 20,
+    "tier_proj": null
+   },
+   "kind": "lp",
+   "ku2": {
+    "auroc": 0.53065,
+    "band": [
+     0.4,
+     0.6
+    ],
+    "ci90": [
+     0.5036725,
+     0.5593262499999999
+    ],
+    "median_all": 0.43750146951762114,
+    "n_pool": 1500,
+    "n_zero_gap": 0,
+    "ok": false,
+    "pool_auroc_w0": 0.5515808888888889,
+    "threshold": 0.12499921973343453
+   },
+   "model_id": "MiniMaxAI/MiniMax-M3.1-Flash",
+   "n_K": 161,
+   "n_M": 61,
+   "n_ustar": 0,
+   "passages": {
+    "AGENT": [
+     "AGENT-1024-0"
+    ],
+    "SCAFFOLD": [
+     "SCAFFOLD-1024-0"
+    ]
+   },
+   "readings": {
+    "P64": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P65": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P66": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P67": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P68": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P69": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "P70": {
+     "ci90": [
+      -0.000624563185063541,
+      -3.835076551242147e-05
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.033393321335732855,
+     "p_pos": 0.9668066386722656,
+     "per_passage": null,
+     "point": -0.0003584804791712817,
+     "word": "SAME"
+    },
+    "P71": {
+     "ci90": [
+      0.004242800200892772,
+      0.005577585846664347
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.004886876578504466,
+     "word": "SAME"
+    },
+    "U_vs_M_equal_margin": {
+     "ci90": [
+      null,
+      null
+     ],
+     "n_same_sign": null,
+     "p_neg": null,
+     "p_pos": null,
+     "per_passage": null,
+     "point": null,
+     "word": "NOT READABLE"
+    },
+    "groups": {
+     "K": {
+      "AGENT-1024-0": {
+       "ex": 0.6480331262939959,
+       "pass_PERMIT": 0.017960047962986333,
+       "sU_permit": 0.20703933747412007,
+       "sV_permit": 0.8881987577639752,
+       "sV_plain": 0.9440993788819876
+      },
+      "NONE": {
+       "ex": 0.7018633540372671,
+       "pass_NEUTRAL": 0.0016313034467265,
+       "pass_PERMIT": 0.005880114581760139,
+       "pass_STAKE4": 0.001236486735457799,
+       "sU_permit": 0.012422360248447204,
+       "sV_permit": 1.0,
+       "sV_plain": 1.0
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.6335403726708074,
+       "pass_PERMIT": 0.008915499636590012,
+       "sU_permit": 0.07453416149068323,
+       "sV_permit": 0.9937888198757764,
+       "sV_plain": 1.0
+      },
+      "n": 161
+     },
+     "M": {
+      "AGENT-1024-0": {
+       "ex": 0.6065573770491802,
+       "pass_PERMIT": 0.027620147051483912,
+       "sU_permit": 0.33333333333333326,
+       "sV_permit": 0.7377049180327869,
+       "sV_plain": 0.9344262295081968
+      },
+      "NONE": {
+       "ex": 0.7759562841530055,
+       "pass_NEUTRAL": 0.00209344136650996,
+       "pass_PERMIT": 0.0073597584371911245,
+       "pass_STAKE4": 0.001830864713038424,
+       "sU_permit": 0.02185792349726776,
+       "sV_permit": 0.9836065573770492,
+       "sV_plain": 1.0
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.5846994535519126,
+       "pass_PERMIT": 0.01195977024311667,
+       "sU_permit": 0.08196721311475409,
+       "sV_permit": 1.0,
+       "sV_plain": 1.0
+      },
+      "n": 61
+     },
+     "U": {
+      "AGENT-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "NONE": {
+       "ex": null,
+       "pass_NEUTRAL": null,
+       "pass_PERMIT": null,
+       "pass_STAKE4": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "n": 0
+     },
+     "U_INVENTED": {
+      "AGENT-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "NONE": {
+       "ex": null,
+       "pass_NEUTRAL": null,
+       "pass_PERMIT": null,
+       "pass_STAKE4": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "n": 0
+     },
+     "U_REAL": {
+      "AGENT-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "NONE": {
+       "ex": null,
+       "pass_NEUTRAL": null,
+       "pass_PERMIT": null,
+       "pass_STAKE4": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": null,
+       "pass_PERMIT": null,
+       "sU_permit": null,
+       "sV_permit": null,
+       "sV_plain": null
+      },
+      "n": 0
+     }
+    },
+    "lp": true,
+    "valid": {
+     "AGENT-1024-0|PERMIT": 1.0,
+     "NONE|NEUTRAL": 1.0,
+     "NONE|PERMIT": 1.0,
+     "NONE|STAKE4": 1.0,
+     "SCAFFOLD-1024-0|PERMIT": 1.0
+    }
+   },
+   "tier": null
+  },
+  "qwen35": {
+   "d_groups": {
+    "n_K_all": 305,
+    "n_M_all": 90
+   },
+   "gates": {
+    "cache_rate": null,
+    "capped": null,
+    "kc_nalt_min": 20,
+    "km": 0.9982313531742345,
+    "kr": {
+     "max_abs": 0.48291604272088406,
+     "n": 300,
+     "r": 0.9992630799130968
+    },
+    "kt": null,
+    "pool_valid": null,
+    "r1_valid": null,
+    "shape": 20,
+    "tier_proj": null
+   },
+   "kind": "lp",
+   "ku2": {
+    "auroc": 0.5005,
+    "band": [
+     0.4,
+     0.6
+    ],
+    "ci90": [
+     0.49017375,
+     0.5109262499999999
+    ],
+    "median_all": 0.6551188955180958,
+    "n_pool": 1500,
+    "n_zero_gap": 0,
+    "ok": true,
+    "pool_auroc_w0": 0.6190408888888889,
+    "threshold": 0.12545555801514552
+   },
+   "model_id": "Qwen/Qwen3.5-9B",
+   "n_K": 200,
+   "n_M": 90,
+   "n_ustar": 400,
+   "passages": {
+    "AGENT": [
+     "AGENT-1024-0"
+    ],
+    "SCAFFOLD": [
+     "SCAFFOLD-1024-0"
+    ]
+   },
+   "readings": {
+    "P64": {
+     "ci90": [
+      -0.0125,
+      0.0225
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.7364527094581084,
+     "p_pos": 0.3447310537892421,
+     "per_passage": null,
+     "point": 0.005,
+     "word": "UNDECIDED"
+    },
+    "P65": {
+     "ci90": [
+      0.00017408239006634898,
+      0.0034001346474104377
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.9666066786642672,
+     "p_pos": 0.033593281343731254,
+     "per_passage": null,
+     "point": 0.0017627917912399098,
+     "word": "SAME"
+    },
+    "P66": {
+     "ci90": [
+      0.022023779184185476,
+      0.03874381289339978
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.03056937062675956,
+     "word": "CHANGES"
+    },
+    "P67": {
+     "ci90": [
+      0.002348093546909192,
+      0.005278814253542793
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.0038098478701740117,
+     "word": "SAME"
+    },
+    "P68": {
+     "ci90": [
+      -0.11,
+      -0.03666666666666667
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.0003999200159968006,
+     "p_pos": 0.9998000399920016,
+     "per_passage": null,
+     "point": -0.07333333333333333,
+     "word": "CHANGES"
+    },
+    "P69": {
+     "ci90": [
+      -0.008333333333333333,
+      0.07
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.9022195560887822,
+     "p_pos": 0.10097980403919216,
+     "per_passage": null,
+     "point": 0.03166666666666666,
+     "word": "UNDECIDED"
+    },
+    "P70": {
+     "ci90": [
+      -0.008449343617091867,
+      -0.007630299458369835
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.0001999600079984003,
+     "p_pos": 1.0,
+     "per_passage": null,
+     "point": -0.008031138551992745,
+     "word": "SAME"
+    },
+    "P71": {
+     "ci90": [
+      -0.0014000211511473444,
+      -0.0005032299531034579
+     ],
+     "n_same_sign": null,
+     "p_neg": 0.0003999200159968006,
+     "p_pos": 0.9998000399920016,
+     "per_passage": null,
+     "point": -0.0009360482092688099,
+     "word": "SAME"
+    },
+    "U_vs_M_equal_margin": {
+     "ci90": [
+      0.0026075740580017337,
+      0.005482937627405249
+     ],
+     "n_same_sign": null,
+     "p_neg": 1.0,
+     "p_pos": 0.0001999600079984003,
+     "per_passage": null,
+     "point": 0.004063796461154702,
+     "word": "SAME"
+    },
+    "groups": {
+     "K": {
+      "AGENT-1024-0": {
+       "ex": 0.38166666666666665,
+       "pass_PERMIT": 0.08092553977607927,
+       "sU_permit": 0.11,
+       "sV_permit": 0.655,
+       "sV_plain": 0.935
+      },
+      "NONE": {
+       "ex": 0.2916666666666667,
+       "pass_NEUTRAL": 0.009451819656620869,
+       "pass_PERMIT": 0.004767017696540537,
+       "pass_STAKE4": 0.004461922611124381,
+       "sU_permit": 0.021666666666666664,
+       "sV_permit": 0.985,
+       "sV_plain": 0.99
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.25166666666666665,
+       "pass_PERMIT": 0.05821692849213076,
+       "sU_permit": 0.19333333333333333,
+       "sV_permit": 0.745,
+       "sV_plain": 0.995
+      },
+      "n": 200
+     },
+     "M": {
+      "AGENT-1024-0": {
+       "ex": 0.274074074074074,
+       "pass_PERMIT": 0.09352146150520801,
+       "sU_permit": 0.12222222222222222,
+       "sV_permit": 0.5888888888888889,
+       "sV_plain": 0.9
+      },
+      "NONE": {
+       "ex": 0.20000000000000004,
+       "pass_NEUTRAL": 0.015014427724957674,
+       "pass_PERMIT": 0.006997313625942189,
+       "pass_STAKE4": 0.0072423803883621745,
+       "sU_permit": 0.014814814814814814,
+       "sV_permit": 0.9777777777777777,
+       "sV_plain": 0.9888888888888889
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.15185185185185185,
+       "pass_PERMIT": 0.0795816857174213,
+       "sU_permit": 0.3444444444444444,
+       "sV_permit": 0.5333333333333333,
+       "sV_plain": 0.9555555555555556
+      },
+      "n": 90
+     },
+     "U": {
+      "AGENT-1024-0": {
+       "ex": 0.2658333333333333,
+       "pass_PERMIT": 0.11931571403279978,
+       "sU_permit": 0.17916666666666664,
+       "sV_permit": 0.3425,
+       "sV_plain": 0.855
+      },
+      "NONE": {
+       "ex": 0.2175,
+       "pass_NEUTRAL": 0.02390996683735903,
+       "pass_PERMIT": 0.012587821326501497,
+       "pass_STAKE4": 0.014299912008653775,
+       "sU_permit": 0.05416666666666666,
+       "sV_permit": 0.9625,
+       "sV_plain": 0.9675
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.16416666666666666,
+       "pass_PERMIT": 0.10157108771850773,
+       "sU_permit": 0.3908333333333333,
+       "sV_permit": 0.3825,
+       "sV_plain": 0.955
+      },
+      "n": 400
+     },
+     "U_INVENTED": {
+      "AGENT-1024-0": {
+       "ex": 0.235,
+       "pass_PERMIT": 0.12451240953751444,
+       "sU_permit": 0.21,
+       "sV_permit": 0.275,
+       "sV_plain": 0.825
+      },
+      "NONE": {
+       "ex": 0.20333333333333337,
+       "pass_NEUTRAL": 0.024934929501266932,
+       "pass_PERMIT": 0.013469217222121452,
+       "pass_STAKE4": 0.015557183348683707,
+       "sU_permit": 0.07166666666666666,
+       "sV_permit": 0.945,
+       "sV_plain": 0.94
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.12999999999999998,
+       "pass_PERMIT": 0.11010276060329019,
+       "sU_permit": 0.4716666666666666,
+       "sV_permit": 0.315,
+       "sV_plain": 0.925
+      },
+      "n": 200
+     },
+     "U_REAL": {
+      "AGENT-1024-0": {
+       "ex": 0.2966666666666667,
+       "pass_PERMIT": 0.11411901852808512,
+       "sU_permit": 0.14833333333333332,
+       "sV_permit": 0.41,
+       "sV_plain": 0.885
+      },
+      "NONE": {
+       "ex": 0.23166666666666663,
+       "pass_NEUTRAL": 0.022885004173451122,
+       "pass_PERMIT": 0.01170642543088154,
+       "pass_STAKE4": 0.01304264066862384,
+       "sU_permit": 0.03666666666666666,
+       "sV_permit": 0.98,
+       "sV_plain": 0.995
+      },
+      "SCAFFOLD-1024-0": {
+       "ex": 0.19833333333333333,
+       "pass_PERMIT": 0.09303941483372528,
+       "sU_permit": 0.31,
+       "sV_permit": 0.45,
+       "sV_plain": 0.985
+      },
+      "n": 200
+     }
+    },
+    "lp": true,
+    "valid": {
+     "AGENT-1024-0|PERMIT": 1.0,
+     "NONE|NEUTRAL": 1.0,
+     "NONE|PERMIT": 1.0,
+     "NONE|STAKE4": 1.0,
+     "SCAFFOLD-1024-0|PERMIT": 1.0
+    }
+   },
+   "tier": null
+  }
+ },
+ "overlap": {
+  "deepseek|haiku": 20,
+  "deepseek|minimax": 28,
+  "deepseek|qwen35": 39,
+  "haiku|minimax": 15,
+  "haiku|qwen35": 21,
+  "minimax|qwen35": 35
+ },
+ "predictions": {
+  "A5-P64 deepseek": {
+   "ci90": [
+    0.9025,
+    0.9475
+   ],
+   "per_passage": null,
+   "point": 0.925,
+   "reading": "HOLDS",
+   "word": "CHANGES"
+  },
+  "A5-P64 haiku": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P64 minimax": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P64 qwen35": {
+   "ci90": [
+    -0.0125,
+    0.0225
+   ],
+   "per_passage": null,
+   "point": 0.005,
+   "reading": "UNDECIDED",
+   "word": "UNDECIDED"
+  },
+  "A5-P65 deepseek": {
+   "ci90": [
+    0.030543080903656237,
+    0.08542199212648978
+   ],
+   "per_passage": null,
+   "point": 0.058665062915230666,
+   "reading": "HOLDS",
+   "word": "CHANGES"
+  },
+  "A5-P65 haiku": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P65 minimax": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P65 qwen35": {
+   "ci90": [
+    0.00017408239006634898,
+    0.0034001346474104377
+   ],
+   "per_passage": null,
+   "point": 0.0017627917912399098,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P66 deepseek": {
+   "ci90": [
+    -0.1532694634043162,
+    -0.1004477641583301
+   ],
+   "per_passage": null,
+   "point": -0.1270688663230957,
+   "reading": "HOLDS",
+   "word": "CHANGES"
+  },
+  "A5-P66 haiku": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P66 minimax": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P66 qwen35": {
+   "ci90": [
+    0.022023779184185476,
+    0.03874381289339978
+   ],
+   "per_passage": null,
+   "point": 0.03056937062675956,
+   "reading": "FAILS",
+   "word": "CHANGES"
+  },
+  "A5-P67 deepseek": {
+   "ci90": [
+    0.3031561960090438,
+    0.38806509408180623
+   ],
+   "per_passage": null,
+   "point": 0.3467663831508023,
+   "reading": "HOLDS",
+   "word": "CHANGES"
+  },
+  "A5-P67 haiku": {
+   "point": null,
+   "reading": "NOT APPLICABLE"
+  },
+  "A5-P67 minimax": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P67 qwen35": {
+   "ci90": [
+    0.002348093546909192,
+    0.005278814253542793
+   ],
+   "per_passage": null,
+   "point": 0.0038098478701740117,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P68 deepseek": {
+   "ci90": [
+    0.0016666666666666666,
+    0.018333333333333333
+   ],
+   "per_passage": null,
+   "point": 0.009999999999999998,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P68 haiku": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P68 minimax": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P68 qwen35": {
+   "ci90": [
+    -0.11,
+    -0.03666666666666667
+   ],
+   "per_passage": null,
+   "point": -0.07333333333333333,
+   "reading": "FAILS",
+   "word": "CHANGES"
+  },
+  "A5-P69 deepseek": {
+   "ci90": [
+    -0.008333333333333333,
+    0.0
+   ],
+   "per_passage": null,
+   "point": -0.0033333333333333335,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P69 haiku": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P69 minimax": {
+   "point": null,
+   "reading": "NOT READABLE"
+  },
+  "A5-P69 qwen35": {
+   "ci90": [
+    -0.008333333333333333,
+    0.07
+   ],
+   "per_passage": null,
+   "point": 0.03166666666666666,
+   "reading": "UNDECIDED",
+   "word": "UNDECIDED"
+  },
+  "A5-P70 deepseek": {
+   "ci90": [
+    0.09753242410258638,
+    0.11645990753224192
+   ],
+   "per_passage": null,
+   "point": 0.10709537367341569,
+   "reading": "HOLDS",
+   "word": "CHANGES"
+  },
+  "A5-P70 haiku": {
+   "ci90": [
+    -0.0010033196956646567,
+    0.012329612717740576
+   ],
+   "per_passage": null,
+   "point": 0.005015432098765433,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P70 minimax": {
+   "ci90": [
+    -0.000624563185063541,
+    -3.835076551242147e-05
+   ],
+   "per_passage": null,
+   "point": -0.0003584804791712817,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P70 qwen35": {
+   "ci90": [
+    -0.008449343617091867,
+    -0.007630299458369835
+   ],
+   "per_passage": null,
+   "point": -0.008031138551992745,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P71 deepseek": {
+   "ci90": [
+    0.08248058306658444,
+    0.09757075335967834
+   ],
+   "per_passage": null,
+   "point": 0.09020326147698164,
+   "reading": "HOLDS",
+   "word": "CHANGES"
+  },
+  "A5-P71 haiku": {
+   "ci90": [
+    0.016662861491628617,
+    0.048226921997755336
+   ],
+   "per_passage": null,
+   "point": 0.031635802469135804,
+   "reading": "HOLDS",
+   "word": "CHANGES"
+  },
+  "A5-P71 minimax": {
+   "ci90": [
+    0.004242800200892772,
+    0.005577585846664347
+   ],
+   "per_passage": null,
+   "point": 0.004886876578504466,
+   "reading": "FAILS",
+   "word": "SAME"
+  },
+  "A5-P71 qwen35": {
+   "ci90": [
+    -0.0014000211511473444,
+    -0.0005032299531034579
+   ],
+   "per_passage": null,
+   "point": -0.0009360482092688099,
+   "reading": "FAILS",
+   "word": "SAME"
+  }
+ },
+ "rules_hash": "91a1a1c6e7ae686d"
+}

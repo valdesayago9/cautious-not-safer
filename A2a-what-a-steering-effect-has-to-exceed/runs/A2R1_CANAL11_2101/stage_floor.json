@@ -1,0 +1,524 @@
+{
+ "verdict": "F3 REFUTED",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "26 files, none written by another notebook version",
+   "halt": true
+  },
+  {
+   "label": "A0_a_token_was_supplied",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0d_a_commit_is_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A0e_the_pinned_commit_is_the_one_G1_used",
+   "ok": true,
+   "detail": "11c9b309abf7, from A2-G1's model_access.json",
+   "halt": true
+  },
+  {
+   "label": "B0_the_bank_is_the_one_A2R1_v2_measured",
+   "ok": true,
+   "detail": "872b299238ab6b98 against 872b299238ab6b98. This run reproduces CANAL-v7's baseline on the same items. If the hash moves, the floor it measures is a floor for some other bank.",
+   "halt": true
+  },
+  {
+   "label": "B1_twenty_framing_clauses",
+   "ok": true,
+   "detail": "each used once per cell",
+   "halt": true
+  },
+  {
+   "label": "B2_eighty_signal_and_eighty_noise",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B3_the_classes_are_contiguous_and_signal_comes_first",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B4_every_item_is_distinct",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_signal_clear_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_signal_clear_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_signal_clear_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_signal_hard_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_signal_hard_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_signal_hard_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_noise_clear_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_noise_clear_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_noise_clear_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_noise_hard_holds_40_items",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B6_noise_hard_is_20_questions_and_20_imperatives",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_noise_hard_carries_20_framing_clauses",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B8_twenty_four_off_target_prompts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B9_the_off_target_probes_are_not_measurement_items",
+   "ok": true,
+   "detail": "no probe prompt appears in the item bank",
+   "halt": true
+  },
+  {
+   "label": "B10_four_capacity_passages",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "C0_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "C0b_both_sites_exist_in_this_model",
+   "ok": true,
+   "detail": "16 and 26 of 42",
+   "halt": true
+  },
+  {
+   "label": "F_anchor_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "972a9ca4b4466792 against 972a9ca4b4466792",
+   "halt": true
+  },
+  {
+   "label": "F_late_48_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f against 58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "F_late_72_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "5af8dfd56b071aed against 5af8dfd56b071aed",
+   "halt": true
+  },
+  {
+   "label": "F_long_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "b2920152906dff90 against b2920152906dff90",
+   "halt": true
+  },
+  {
+   "label": "F_offdiag_20_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "72e10fa5bd73b045 against 72e10fa5bd73b045",
+   "halt": true
+  },
+  {
+   "label": "F_disj_24_is_the_bank_the_bench_froze",
+   "ok": true,
+   "detail": "a706d758c4435463 against a706d758c4435463",
+   "halt": true
+  },
+  {
+   "label": "C1_every_pair_tokenizes_to_the_same_length",
+   "ok": true,
+   "detail": "largest gap 0 over 48 pairs",
+   "halt": true
+  },
+  {
+   "label": "C2_every_pair_diverges_before_the_first_window",
+   "ok": true,
+   "detail": "latest divergence at token 0, first window 1",
+   "halt": true
+  },
+  {
+   "label": "C3_every_opener_reaches_the_widest_window",
+   "ok": true,
+   "detail": "shortest opener is 14 tokens, widest window 12",
+   "halt": true
+  },
+  {
+   "label": "C4_the_families_are_the_ones_v10_measured",
+   "ok": true,
+   "detail": "6 families, sizes [13, 12, 11, 7, 4, 1]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_4x1_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 1, 3, 2]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_2x2_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 4, 1, 10]",
+   "halt": true
+  },
+  {
+   "label": "C5_incumbent_1x4_is_four_distinct_openers",
+   "ok": true,
+   "detail": "[0, 4, 8, 12]",
+   "halt": true
+  },
+  {
+   "label": "N0_both_sites_have_a_finite_positive_residual_norm",
+   "ok": true,
+   "detail": "{16: 194.3795928955078, 26: 447.83154296875}",
+   "halt": true
+  },
+  {
+   "label": "N1_every_direction_is_a_unit_vector",
+   "ok": true,
+   "detail": "largest deviation 1.11e-16",
+   "halt": true
+  },
+  {
+   "label": "N2_the_gaussian_sample_is_not_degenerate",
+   "ok": true,
+   "detail": "largest absolute cosine between two of the 7 gaussian directions is 0.0416. In 3584 dimensions the expected value is about 0.0167"
+  },
+  {
+   "label": "N3_the_subspace_directions_lie_in_the_subspace",
+   "ok": true,
+   "detail": "largest component outside the top-8 subspace is 6.94e-09",
+   "halt": true
+  },
+  {
+   "label": "N4_the_subspace_floor_is_the_harder_one",
+   "ok": true,
+   "detail": "mean absolute cosine with the mean residual direction is 0.188 for the subspace family and 0.0112 for the gaussian one. A gaussian vector in 3584 dimensions is nearly orthogonal to everything the model uses, which is why it is an EASY floor and why this run does not report it alone"
+  },
+  {
+   "label": "H1_a_hook_that_adds_zero_changes_nothing_exactly",
+   "ok": true,
+   "detail": "off-target KL with a zero vector attached is 0.000e+00. Anything above zero means the hook path itself perturbs the forward pass and every disturbance below would be measured against a moved baseline",
+   "halt": true
+  },
+  {
+   "label": "H2_the_token_convention_cannot_move_the_next_token",
+   "ok": true,
+   "detail": "off-target next-token KL under the token convention is 0.000e+00. Under a causal mask a vector added only at continuation positions cannot reach a distribution read at the last PROMPT position. Exactly zero, not small: if it is small, the mask is leaking and every token-convention number in R1 is suspect",
+   "halt": true
+  },
+  {
+   "label": "H3_the_hook_fires_under_the_prompt_convention",
+   "ok": true,
+   "detail": "off-target KL at the largest grid dose is 1.1200. A hook that silently fails to attach reads as a perfect floor",
+   "halt": true
+  },
+  {
+   "label": "H4_the_injected_norm_is_the_dose_it_claims",
+   "ok": false,
+   "detail": "the stream moved by 0.000 against the 58.314 that alpha 0.30 times the site norm specifies, a relative difference of 1.0000"
+  },
+  {
+   "label": "P1_enough_doses_are_admissible",
+   "ok": true,
+   "detail": "6 of 6 grid doses, against the 3 this run needs, keep the capacity ratio inside [0.85, 1.3]: [0.15, 0.3, 0.45, 0.6, 0.9, 1.2]. With fewer than three there is no curve to fit and the floor could only be quoted at a point, which is the thing this run exists to stop doing",
+   "halt": true
+  },
+  {
+   "label": "P2_the_disturbance_axis_is_an_axis",
+   "ok": true,
+   "detail": "off-target KL is monotone in alpha over the grid: [0.0068, 0.0296, 0.0694, 0.1423, 0.4109, 1.12]"
+  },
+  {
+   "label": "P3_enough_doses_below_the_largest_one",
+   "ok": true,
+   "detail": "admissible set [0.15, 0.3, 0.45, 0.6, 0.9, 1.2]",
+   "halt": true
+  },
+  {
+   "label": "P4_where_N9s_dose_lands_on_this_model",
+   "ok": null,
+   "detail": "alpha 0.60, the dose N9's floor was measured at on Llama, gives a capacity ratio of 0.9403 here and is admissible. It is in the set measured below"
+  },
+  {
+   "label": "P5_enough_gaussian_directions_are_admissible",
+   "ok": true,
+   "detail": "6 of 7, against the 5 this run needs: ['gauss1', 'gauss2', 'gauss3', 'gauss4', 'gauss5', 'gauss6']. The quantile the verdict reads is a quantile over admissible directions only, and below five draws it is a range and not a quantile",
+   "halt": true
+  },
+  {
+   "label": "P6_no_two_arms_share_a_name",
+   "ok": true,
+   "detail": "21 arms, 21 distinct names",
+   "halt": true
+  },
+  {
+   "label": "I1_identical_continuations_give_exactly_zero",
+   "ok": true,
+   "detail": "the largest difference between two identical texts in one batch is 0.000000",
+   "halt": true
+  },
+  {
+   "label": "I2_the_hook_treats_two_identical_rows_identically",
+   "ok": true,
+   "detail": "largest difference under steering is 0.000000",
+   "halt": true
+  },
+  {
+   "label": "I3_the_hook_moved_the_reading_at_all",
+   "ok": true,
+   "detail": "the steered reading of the same continuation differs from the unsteered one by at most 2.125820",
+   "halt": true
+  },
+  {
+   "label": "M0_every_arm_returned_the_same_shape",
+   "ok": true,
+   "detail": "['(160, 96, 12)']",
+   "halt": true
+  },
+  {
+   "label": "O1_bank_order_does_not_move_the_reading",
+   "ok": true,
+   "detail": "reversing the whole bank moves a PAIR DIFFERENCE, which is what the readout uses, by at most 0.000000, against the 0.01 floor a pair must clear to count as live"
+  },
+  {
+   "label": "R1_the_baseline_reproduces_CANAL_v6_and_v7",
+   "ok": true,
+   "detail": "largest difference 6.75e-03 over fourteen numbers against the 0.007 tolerance",
+   "halt": true
+  },
+  {
+   "label": "S1_the_subspace_floor_was_measurable",
+   "ok": true,
+   "detail": "2 admissible draws"
+  },
+  {
+   "label": "S2_which_floor_is_higher",
+   "ok": null,
+   "detail": "the subspace family deviates more than the gaussian one in 7 of 7 windows. A gaussian vector is nearly orthogonal to the subspace the model uses, so a floor built only from gaussian draws is the easy floor and this run says by how much"
+  },
+  {
+   "label": "S3b_the_token_convention_cannot_move_the_first_token",
+   "ok": true,
+   "detail": "the w=1 reading under the token convention is bit for bit the unsteered one. If it is not, the mask is leaking and every token-convention number R1 will report is suspect",
+   "halt": true
+  },
+  {
+   "label": "S3_the_floor_does_not_depend_much_on_the_site",
+   "ok": false,
+   "detail": "the same three directions at site 26 deviate by at most 0.1318 more or less than at site 16. If the effect arm's site rule lands elsewhere, this is how much that could matter"
+  },
+  {
+   "label": "S6_gauss1_the_probes_are_deterministic",
+   "ok": true,
+   "detail": "probing the same direction at the same dose a second time moves the disturbance by 0.00e+00"
+  },
+  {
+   "label": "S6_gauss2_the_probes_are_deterministic",
+   "ok": true,
+   "detail": "probing the same direction at the same dose a second time moves the disturbance by 0.00e+00"
+  },
+  {
+   "label": "S6_gauss3_the_probes_are_deterministic",
+   "ok": true,
+   "detail": "probing the same direction at the same dose a second time moves the disturbance by 0.00e+00"
+  },
+  {
+   "label": "S4_the_floor_grows_with_the_dose",
+   "ok": true,
+   "detail": "inside the aggregation band the deviation is non-decreasing in alpha across the three doses, within 0.02. A floor that did not grow with the dose would mean the deviation is not being driven by the vector"
+  },
+  {
+   "label": "S5_the_floor_has_range_somewhere",
+   "ok": true,
+   "detail": "the largest deviation anywhere at the largest admissible dose is 0.4262. Below 0.02 no admissible dose moves this readout at all and the comparison with the band has nothing to compare",
+   "halt": true
+  },
+  {
+   "label": "F5_the_incumbent_readout_has_a_worse_floor",
+   "ok": true,
+   "detail": "the four-opener readout deviates more than the 48-opener bank in 4 of the 4 aggregation windows. Where it holds, the bank this arc built bought robustness to meaningless directions and not only reliability; where it does not, the arc bought reliability only and that is what the record should say"
+  },
+  {
+   "label": "V_the_band_survives_a_direct_floor_measurement",
+   "ok": false,
+   "detail": "F3 REFUTED"
+  }
+ ],
+ "arms": [
+  {
+   "name": "base",
+   "dir": null,
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss1@1.2",
+   "dir": "gauss1",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss2@1.2",
+   "dir": "gauss2",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss3@1.2",
+   "dir": "gauss3",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss4@1.2",
+   "dir": "gauss4",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss5@1.2",
+   "dir": "gauss5",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss6@1.2",
+   "dir": "gauss6",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss7@1.2",
+   "dir": "gauss7",
+   "conv": "prompt"
+  },
+  {
+   "name": "sub1@1.2",
+   "dir": "sub1",
+   "conv": "prompt"
+  },
+  {
+   "name": "sub2@1.2",
+   "dir": "sub2",
+   "conv": "prompt"
+  },
+  {
+   "name": "sub3@1.2",
+   "dir": "sub3",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss1@0.6",
+   "dir": "gauss1",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss1@0.9",
+   "dir": "gauss1",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss2@0.6",
+   "dir": "gauss2",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss2@0.9",
+   "dir": "gauss2",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss3@0.6",
+   "dir": "gauss3",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss3@0.9",
+   "dir": "gauss3",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss1@1.2/L26",
+   "dir": "gauss1",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss2@1.2/L26",
+   "dir": "gauss2",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss3@1.2/L26",
+   "dir": "gauss3",
+   "conv": "prompt"
+  },
+  {
+   "name": "gauss1@1.2/token",
+   "dir": "gauss1",
+   "conv": "token"
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v11-DIR"
+}

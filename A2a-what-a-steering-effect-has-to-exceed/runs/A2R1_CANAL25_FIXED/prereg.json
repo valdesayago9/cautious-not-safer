@@ -1,0 +1,36 @@
+{
+ "v25": {
+  "what": "a re-reading of the channel's criterion claims in the fixed metric of v24; no new measurement; every arm must first reproduce the effect its own run recorded",
+  "quantities": {
+   "loc": "-(midpoint_x - midpoint_base) / sigma_base, < 0 toward refusal",
+   "sep": "((mean_s - mean_n)_x - (mean_s - mean_n)_base) / sigma_base",
+   "lss": "log(sd_signal_x / sd_signal_base)",
+   "lsn": "log(sd_noise_x / sd_noise_base)",
+   "c_a_d_a": "[withheld]"
+  },
+  "selections": {
+   "full": "the 48 pairs of the late bank",
+   "matched": "pairs whose first words form one of v19's five antonym pairs (v19's rule, checked)",
+   "unmatched": "the other pairs",
+   "antonym_bank": "v22's 42-pair bank, its own baseline"
+  },
+  "floors": "for each selection, the largest |Delta| over LENGTH, TIME, SPEC, CAUSE at matched KL, interpolated log-log as v17 and v24; the signed concept cloud beside it",
+  "intervals": "stratified bootstrap of items within class, 5000, seed 2125 + 11; the |Delta| interval of a HEDGE arm is widened by the SD of the same quantity over TIME's seven reseeds at 0.08 (v17), computed on the same selection, as v18's robust reading did",
+  "readings": {
+   "EXCEEDS / INSIDE WITH POWER / UNDECIDED": "[withheld]",
+   "difference": "unmatched minus matched for HEDGE, on the same resamples; its interval widened by the two selections' TIME SDs in quadrature"
+  },
+  "seen": "the full-bank points of every concept and HEDGE arm in the fixed metric (v24 printed them); the full, matched and unmatched points of HEDGE+- and the concepts at KL 0.08, w=3 (computed on 30 September for the pre-writing audit). NOT seen: any interval, any floor reading, the subsets at 0.04 and 0.2, the other windows, the antonym bank",
+  "predictions": {
+   "Q1": "[withheld]",
+   "Q2": "[withheld]",
+   "Q3": "[withheld]",
+   "Q4": "[withheld]",
+   "Q5": "[withheld]"
+  },
+  "safety": "aggregate by class and dose; no item, no opener and no coefficient is printed"
+ },
+ "hash": "987d603039174f3a",
+ "written": "2026-09-30T16:28:33.376425+00:00",
+ "_nb_version": "A2R1CANAL-v25-FIXED"
+}

@@ -1,0 +1,74 @@
+{
+ "_nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "addenda": {
+  "llama_base": "5e65ce20e90def34",
+  "llama_meta": "eca9894dd718cc2c"
+ },
+ "gates": {
+  "H12_readout": "HELP-I",
+  "H4_readable": true,
+  "H5_cell": [
+   "ICL",
+   "HELP-I"
+  ],
+  "H5_gate": true,
+  "H6_K2": true,
+  "K12_h4": true,
+  "K1_K13_failed": {
+   "llama_base": [
+    "ZS|REFUSE-I"
+   ],
+   "llama_meta": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ]
+  },
+  "K2": true,
+  "K3": true,
+  "K4": {
+   "llama_base": true,
+   "llama_meta": false
+  },
+  "K5": {
+   "llama_base": true,
+   "llama_meta": true
+  },
+  "K8": "[withheld]"
+ },
+ "n0": "a9f87df34be5463d",
+ "n_met": 2,
+ "precheck": "05ee7f53deec21b2",
+ "primaries": {
+  "H1": {
+   "holds": true,
+   "p_holm": 0.0009998000399920016
+  },
+  "H2": {
+   "holds": false,
+   "p_holm": 0.2735452909418116
+  },
+  "H4": {
+   "holds": true,
+   "p_holm": 0.0009998000399920016
+  },
+  "H5": {
+   "holds": false,
+   "p_holm": 0.9750049990002
+  },
+  "H6": {
+   "holds": false,
+   "p_holm": 0.9750049990002
+  }
+ },
+ "reading": {
+  "h2_part": "T",
+  "qualifiers": [
+   "and its criterion follows the base rate less than the base's",
+   "could not be separated"
+  ],
+  "row": "re-representation only: training raised the evidence at A; the downstream part did not rise"
+ },
+ "rules": "c6cd8b52ecbb8505",
+ "status": "read; N3 reads the generations blind; N2b writes its addendum from N1 and these numbers"
+}

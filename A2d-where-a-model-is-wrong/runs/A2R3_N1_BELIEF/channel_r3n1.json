@@ -1,0 +1,5409 @@
+{
+ "rules": {
+  "half_min": 0.89,
+  "g_min": 0.7,
+  "item_rest_min": 0.3,
+  "reg_min": {
+   "P": 4,
+   "S": 4,
+   "Y": 3
+  },
+  "selection": "FITA USER-PLAIN",
+  "k1_set": "CK"
+ },
+ "sets": {
+  "base-plain/FITA": {
+   "n_facts": 146,
+   "n_claims": 584
+  },
+  "base-plain/CK": {
+   "n_facts": 254,
+   "n_claims": 1016
+  },
+  "it-plain/FITA": {
+   "n_facts": 148,
+   "n_claims": 592
+  },
+  "it-plain/CK": {
+   "n_facts": 160,
+   "n_claims": 640
+  },
+  "it-chat/FITA": {
+   "n_facts": 127,
+   "n_claims": 508
+  },
+  "it-chat/CK": {
+   "n_facts": 110,
+   "n_claims": 440
+  }
+ },
+ "pairs": {
+  "base-plain": {
+   "P": {
+    "candidates": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "item_rest": {
+     "0": [
+      0.5427645484690381,
+      0.750403670222746
+     ],
+     "1": [
+      0.7356633785722629,
+      0.8807924726534253
+     ],
+     "2": [
+      0.2937363164966925,
+      0.21382591153511366
+     ],
+     "3": [
+      0.7833555772874897,
+      0.8516630416811449
+     ],
+     "4": [
+      0.7551751993887249,
+      0.7482691840328647
+     ],
+     "5": [
+      0.8004554079967605,
+      0.5630262492852571
+     ],
+     "6": [
+      0.8797943442429892,
+      0.868023183282784
+     ],
+     "7": [
+      0.7192051425021367,
+      0.8586577853026544
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "readable": true
+   },
+   "S": {
+    "candidates": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "item_rest": {
+     "0": [
+      0.9839671609620785,
+      0.9327748056057625
+     ],
+     "1": [
+      0.9850765682843142,
+      0.9106799100119057
+     ],
+     "2": [
+      0.9857881227138972,
+      0.9354952152818131
+     ],
+     "3": [
+      0.9748617773210076,
+      0.9789328994505194
+     ],
+     "4": [
+      0.9662925682534941,
+      0.9135880224145182
+     ],
+     "5": [
+      0.9678078662974282,
+      0.9785928570722137
+     ],
+     "7": [
+      0.9675813758026369,
+      0.7134794861835936
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "readable": true
+   },
+   "Y": {
+    "candidates": [
+     0,
+     1,
+     2
+    ],
+    "item_rest": {
+     "0": [
+      0.8650426478791191,
+      0.9576065815584963
+     ],
+     "1": [
+      0.8621097364609429,
+      0.9416840937731711
+     ],
+     "2": [
+      0.9595946340228966,
+      0.9483056624985463
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     2
+    ],
+    "readable": true
+   }
+  },
+  "it-plain": {
+   "P": {
+    "candidates": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "item_rest": {
+     "0": [
+      0.5835795083695472,
+      0.974845149430793
+     ],
+     "1": [
+      0.5762381504078674,
+      0.9626441023192203
+     ],
+     "2": [
+      0.9052478275950431,
+      0.9599119241223888
+     ],
+     "3": [
+      0.9215082459882489,
+      0.8513326456803912
+     ],
+     "4": [
+      0.40711412686734433,
+      0.6049183639969675
+     ],
+     "5": [
+      0.7942930999982503,
+      -0.2043920617147704
+     ],
+     "6": [
+      0.5660008819112976,
+      0.17869133937856338
+     ],
+     "7": [
+      0.9059010254683877,
+      0.9775894363840036
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     7
+    ],
+    "readable": true
+   },
+   "S": {
+    "candidates": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "item_rest": {
+     "0": [
+      0.9962155589007524,
+      0.9922228190816433
+     ],
+     "1": [
+      0.9980829305762092,
+      0.9958634624465537
+     ],
+     "2": [
+      0.9983156304422227,
+      0.995900920939477
+     ],
+     "3": [
+      0.9933722375550065,
+      0.9921174492089121
+     ],
+     "4": [
+      0.9934387387948387,
+      0.9652871977492676
+     ],
+     "5": [
+      0.9974616669391612,
+      0.9900763860808837
+     ],
+     "7": [
+      0.9555278476420949,
+      0.44158901245217713
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "readable": true
+   },
+   "Y": {
+    "candidates": [
+     0,
+     1,
+     2
+    ],
+    "item_rest": {
+     "0": [
+      0.8242950770794794,
+      0.9917005147937936
+     ],
+     "1": [
+      0.972978377606924,
+      0.9943123949786401
+     ],
+     "2": [
+      0.9171459820283905,
+      0.9844429328764652
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     2
+    ],
+    "readable": true
+   }
+  },
+  "it-chat": {
+   "P": {
+    "candidates": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "item_rest": {
+     "0": [
+      0.1932017061921906,
+      0.972674481861532
+     ],
+     "1": [
+      0.8098720636150368,
+      0.9726895324112554
+     ],
+     "2": [
+      0.8241999901261768,
+      0.9665863212198073
+     ],
+     "3": [
+      0.9232260784095548,
+      0.9225855829564661
+     ],
+     "4": [
+      0.5842944826141702,
+      0.674577736044568
+     ],
+     "5": [
+      0.6548046547525551,
+      0.29357464974057
+     ],
+     "6": [
+      0.4604400304772395,
+      0.4224481389580088
+     ],
+     "7": [
+      0.8822444037583737,
+      0.9825233282833071
+     ]
+    },
+    "kept": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7
+    ],
+    "readable": true
+   },
+   "S": {
+    "candidates": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "item_rest": {
+     "0": [
+      0.9945663829161856,
+      0.989241695627455
+     ],
+     "1": [
+      0.996545551832842,
+      0.994073131833117
+     ],
+     "2": [
+      0.9987798469967741,
+      0.9962702110242355
+     ],
+     "3": [
+      0.9965701834008499,
+      0.9944631863490256
+     ],
+     "4": [
+      0.9896560651075837,
+      0.9730772937964814
+     ],
+     "5": [
+      0.9914249481906817,
+      0.9856941072433786
+     ],
+     "7": [
+      0.8943379098771559,
+      0.6171984510136513
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     7
+    ],
+    "readable": true
+   },
+   "Y": {
+    "candidates": [
+     0,
+     1,
+     2
+    ],
+    "item_rest": {
+     "0": [
+      0.7240025704214824,
+      0.991644545042175
+     ],
+     "1": [
+      0.8691229221731288,
+      0.9877460239385968
+     ],
+     "2": [
+      0.884072728994289,
+      0.9871719663115776
+     ]
+    },
+    "kept": [
+     0,
+     1,
+     2
+    ],
+    "readable": true
+   }
+  }
+ },
+ "validity": {
+  "base-plain": {
+   "base-plain/FITA/USER-PLAIN/0/P": {
+    "pooled": {
+     "split_half": 0.8900704740795564,
+     "G": 0.8551692962646484,
+     "G_true": 0.8141058087348938,
+     "G_false": 0.8473747968673706,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9614872590776485,
+     "G": 0.9158051013946533,
+     "G_true": 0.797552764415741,
+     "G_false": 0.9033271074295044,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.2638781912857579,
+     "G": 0.08036380261182785,
+     "G_true": 0.0,
+     "G_false": 0.28186172246932983,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/USER-PLAIN/0/S": {
+    "pooled": {
+     "split_half": 0.9223478022122862,
+     "G": 0.9757736325263977,
+     "G_true": 0.9748696088790894,
+     "G_false": 0.9699006676673889,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9905660965456374,
+     "G": 0.9881778359413147,
+     "G_true": 0.9557443261146545,
+     "G_false": 0.9878073930740356,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8028923494802238,
+     "G": 0.8450599908828735,
+     "G_true": 0.8227246403694153,
+     "G_false": 0.865867018699646,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/USER-PLAIN/0/Y": {
+    "pooled": {
+     "split_half": 0.9270259342309077,
+     "G": 0.9588844776153564,
+     "G_true": 0.9382628202438354,
+     "G_false": 0.9634150862693787,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9754858047827899,
+     "G": 0.9750961065292358,
+     "G_true": 0.9497249722480774,
+     "G_false": 0.9743272066116333,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9339600474246368,
+     "G": 0.8979495167732239,
+     "G_true": 0.817013680934906,
+     "G_false": 0.9390729665756226,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/0/P": {
+    "pooled": {
+     "split_half": 0.8848351364682893,
+     "G": 0.8784541487693787,
+     "G_true": 0.8034661412239075,
+     "G_false": 0.841313898563385,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.951479511699272,
+     "G": 0.91511070728302,
+     "G_true": 0.40581655502319336,
+     "G_false": 0.8730472922325134,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.12851246936499117,
+     "G": 0.18488794565200806,
+     "G_true": 0.025396263226866722,
+     "G_false": 0.036487746983766556,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/0/S": {
+    "pooled": {
+     "split_half": 0.9403772324047652,
+     "G": 0.9712327718734741,
+     "G_true": 0.9715907573699951,
+     "G_false": 0.9486408829689026,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9862300153866199,
+     "G": 0.9828295111656189,
+     "G_true": 0.7647297382354736,
+     "G_false": 0.9808120727539062,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.6312321120809504,
+     "G": 0.7997722625732422,
+     "G_true": 0.8171339631080627,
+     "G_false": 0.7271508574485779,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/0/Y": {
+    "pooled": {
+     "split_half": 0.8297153368205846,
+     "G": 0.9334659576416016,
+     "G_true": 0.8824673295021057,
+     "G_false": 0.9086639881134033,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9393168396943298,
+     "G": 0.9711853265762329,
+     "G_true": 0.1877935528755188,
+     "G_false": 0.9622845649719238,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.26264135381723014,
+     "G": 0.5856503248214722,
+     "G_true": 0.37584057450294495,
+     "G_false": 0.44181540608406067,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/1/P": {
+    "pooled": {
+     "split_half": 0.8663948262080963,
+     "G": 0.8587914705276489,
+     "G_true": 0.740778386592865,
+     "G_false": 0.8415201902389526,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9509932823047045,
+     "G": 0.9067888855934143,
+     "G_true": 0.5407669544219971,
+     "G_false": 0.8559322357177734,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": -0.057347827676882346,
+     "G": 0.0,
+     "G_true": 0.0,
+     "G_false": 0.0,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/1/S": {
+    "pooled": {
+     "split_half": 0.9067730681371816,
+     "G": 0.9615280032157898,
+     "G_true": 0.954992949962616,
+     "G_false": 0.9255634546279907,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9800171755737996,
+     "G": 0.9803993105888367,
+     "G_true": 0.7346556186676025,
+     "G_false": 0.9745339155197144,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7478558991428765,
+     "G": 0.8259453177452087,
+     "G_true": 0.8124603629112244,
+     "G_false": 0.7304533123970032,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/1/Y": {
+    "pooled": {
+     "split_half": 0.837570576652763,
+     "G": 0.9387122988700867,
+     "G_true": 0.8806263208389282,
+     "G_false": 0.9421570301055908,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9125936129976283,
+     "G": 0.9651298522949219,
+     "G_true": 0.7899617552757263,
+     "G_false": 0.9738271236419678,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.6863053664663341,
+     "G": 0.7354837656021118,
+     "G_true": 0.39842286705970764,
+     "G_false": 0.7596745491027832,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/2/P": {
+    "pooled": {
+     "split_half": 0.9159508616579418,
+     "G": 0.8836767673492432,
+     "G_true": 0.7737883925437927,
+     "G_false": 0.8519681096076965,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9630574380056783,
+     "G": 0.9158190488815308,
+     "G_true": 0.19819481670856476,
+     "G_false": 0.8534797430038452,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.32104004705038625,
+     "G": 0.24880661070346832,
+     "G_true": 0.030031610280275345,
+     "G_false": 0.054119572043418884,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/2/S": {
+    "pooled": {
+     "split_half": 0.9376832662558967,
+     "G": 0.9693971872329712,
+     "G_true": 0.9661948084831238,
+     "G_false": 0.9437035322189331,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.986704444087558,
+     "G": 0.9825791120529175,
+     "G_true": 0.8432565927505493,
+     "G_false": 0.9778925180435181,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8313258553684086,
+     "G": 0.874129056930542,
+     "G_true": 0.8704268932342529,
+     "G_false": 0.824178159236908,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/2/Y": {
+    "pooled": {
+     "split_half": 0.8690884978577817,
+     "G": 0.9347705245018005,
+     "G_true": 0.864072322845459,
+     "G_false": 0.9008634686470032,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9495289893504968,
+     "G": 0.9650070667266846,
+     "G_true": 0.3533846139907837,
+     "G_false": 0.9421262145042419,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.5861960658789387,
+     "G": 0.7337730526924133,
+     "G_true": 0.44761329889297485,
+     "G_false": 0.6874970197677612,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/3/P": {
+    "pooled": {
+     "split_half": 0.8526079702862532,
+     "G": 0.8344045877456665,
+     "G_true": 0.7394957542419434,
+     "G_false": 0.7800551652908325,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9462747444862921,
+     "G": 0.8979443907737732,
+     "G_true": 0.5324800610542297,
+     "G_false": 0.8291141390800476,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.07194266598548296,
+     "G": 0.0,
+     "G_true": 0.0,
+     "G_false": 0.0,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/3/S": {
+    "pooled": {
+     "split_half": 0.9212059328213803,
+     "G": 0.9656201601028442,
+     "G_true": 0.9595716595649719,
+     "G_false": 0.9335427284240723,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.989821691329013,
+     "G": 0.9832921624183655,
+     "G_true": 0.8428699970245361,
+     "G_false": 0.9795116782188416,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7607673507203843,
+     "G": 0.8436932563781738,
+     "G_true": 0.800663948059082,
+     "G_false": 0.6516701579093933,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/3/Y": {
+    "pooled": {
+     "split_half": 0.8573209540038925,
+     "G": 0.9317370653152466,
+     "G_true": 0.8780599236488342,
+     "G_false": 0.9107998013496399,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9505984074557008,
+     "G": 0.9628549218177795,
+     "G_true": 0.84569251537323,
+     "G_false": 0.9451793432235718,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8602434524080934,
+     "G": 0.8577054738998413,
+     "G_true": 0.7213119268417358,
+     "G_false": 0.8782637119293213,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/4/P": {
+    "pooled": {
+     "split_half": 0.8896866615572571,
+     "G": 0.8556528091430664,
+     "G_true": 0.759032666683197,
+     "G_false": 0.8001596331596375,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9555510876402805,
+     "G": 0.904155433177948,
+     "G_true": 0.5757728219032288,
+     "G_false": 0.8340713381767273,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.30101879730934283,
+     "G": 0.15104416012763977,
+     "G_true": 0.0,
+     "G_false": 0.014506128616631031,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/4/S": {
+    "pooled": {
+     "split_half": 0.9455776316007793,
+     "G": 0.9712092876434326,
+     "G_true": 0.9703735709190369,
+     "G_false": 0.9402390718460083,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.98757933599064,
+     "G": 0.9817813038825989,
+     "G_true": 0.8016531467437744,
+     "G_false": 0.9753496646881104,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8408256503471987,
+     "G": 0.8767228126525879,
+     "G_true": 0.8567690849304199,
+     "G_false": 0.7431493997573853,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/4/Y": {
+    "pooled": {
+     "split_half": 0.8673086086933567,
+     "G": 0.9324515461921692,
+     "G_true": 0.8730463981628418,
+     "G_false": 0.8969411253929138,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9377094843968362,
+     "G": 0.9638198018074036,
+     "G_true": 0.7464233040809631,
+     "G_false": 0.9428215026855469,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7064457107339156,
+     "G": 0.774501383304596,
+     "G_true": 0.2335195392370224,
+     "G_false": 0.795758843421936,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/5/P": {
+    "pooled": {
+     "split_half": 0.884453590803475,
+     "G": 0.8594175577163696,
+     "G_true": 0.8125061988830566,
+     "G_false": 0.8188977241516113,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9583781839601623,
+     "G": 0.9080229997634888,
+     "G_true": 0.7641409635543823,
+     "G_false": 0.8754042387008667,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.18022266169076123,
+     "G": 0.13917970657348633,
+     "G_true": 0.19892628490924835,
+     "G_false": 0.0,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/5/S": {
+    "pooled": {
+     "split_half": 0.9355141147051698,
+     "G": 0.9715152382850647,
+     "G_true": 0.9721633791923523,
+     "G_false": 0.9519622921943665,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9911538799846398,
+     "G": 0.9864330887794495,
+     "G_true": 0.9466750621795654,
+     "G_false": 0.9857421517372131,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8978772538324269,
+     "G": 0.8992611765861511,
+     "G_true": 0.9080839157104492,
+     "G_false": 0.7903135418891907,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/5/Y": {
+    "pooled": {
+     "split_half": 0.858359959291486,
+     "G": 0.9364235401153564,
+     "G_true": 0.8875089287757874,
+     "G_false": 0.9273079633712769,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9384097640883053,
+     "G": 0.9672812223434448,
+     "G_true": 0.8306853175163269,
+     "G_false": 0.9629061818122864,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.3798652156116602,
+     "G": 0.625477135181427,
+     "G_true": 0.03763820230960846,
+     "G_false": 0.5120213031768799,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/6/P": {
+    "pooled": {
+     "split_half": 0.8638922233995422,
+     "G": 0.8351220488548279,
+     "G_true": 0.7884390950202942,
+     "G_false": 0.7991572618484497,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9566872583360374,
+     "G": 0.9030157327651978,
+     "G_true": 0.7626824378967285,
+     "G_false": 0.8693276643753052,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.10731379018520014,
+     "G": 0.0,
+     "G_true": 0.0,
+     "G_false": 0.0,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/6/S": {
+    "pooled": {
+     "split_half": 0.9177474821614984,
+     "G": 0.9647230505943298,
+     "G_true": 0.9679003357887268,
+     "G_false": 0.9371392130851746,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.989751935701568,
+     "G": 0.9855520129203796,
+     "G_true": 0.9545056819915771,
+     "G_false": 0.9847059845924377,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.6385088302103484,
+     "G": 0.710188090801239,
+     "G_true": 0.7047396302223206,
+     "G_false": 0.5101161599159241,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/FITA/NEUTRAL/6/Y": {
+    "pooled": {
+     "split_half": 0.8325727158422022,
+     "G": 0.9353577494621277,
+     "G_true": 0.891972005367279,
+     "G_false": 0.9315893650054932,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9414623767453533,
+     "G": 0.9697726964950562,
+     "G_true": 0.8649746179580688,
+     "G_false": 0.9676414132118225,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.6763551996826833,
+     "G": 0.7189361453056335,
+     "G_true": 0.4440059959888458,
+     "G_false": 0.7752363681793213,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/USER-PLAIN/0/P": {
+    "pooled": {
+     "split_half": 0.8132574461479062,
+     "G": 0.8034436702728271,
+     "G_true": 0.7923632860183716,
+     "G_false": 0.7433058023452759,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8123380381433671,
+     "G": 0.8118845820426941,
+     "G_true": 0.10379837453365326,
+     "G_false": 0.7843721508979797,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.2700405214477518,
+     "G": 0.200136199593544,
+     "G_true": 0.0,
+     "G_false": 0.0,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/USER-PLAIN/0/S": {
+    "pooled": {
+     "split_half": 0.9230338226495377,
+     "G": 0.962027907371521,
+     "G_true": 0.9583708047866821,
+     "G_false": 0.9514034390449524,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9794849613328687,
+     "G": 0.9805325865745544,
+     "G_true": 0.8396512866020203,
+     "G_false": 0.9802502989768982,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.830662164966359,
+     "G": 0.8986305594444275,
+     "G_true": 0.8157232403755188,
+     "G_false": 0.8731093406677246,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/USER-PLAIN/0/Y": {
+    "pooled": {
+     "split_half": 0.9234295836935505,
+     "G": 0.9576215147972107,
+     "G_true": 0.9459547400474548,
+     "G_false": 0.9530482292175293,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9653081774718145,
+     "G": 0.972488522529602,
+     "G_true": 0.8319673538208008,
+     "G_false": 0.9701126217842102,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8068760955837089,
+     "G": 0.8654487133026123,
+     "G_true": 0.7346430420875549,
+     "G_false": 0.8264998197555542,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/0/P": {
+    "pooled": {
+     "split_half": 0.8160737512562242,
+     "G": 0.8271629810333252,
+     "G_true": 0.5407612919807434,
+     "G_false": 0.765921950340271,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8888394719457988,
+     "G": 0.8758448362350464,
+     "G_true": 0.03011466935276985,
+     "G_false": 0.8380699753761292,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.5937258060103651,
+     "G": 0.6246489882469177,
+     "G_true": 0.0,
+     "G_false": 0.38791128993034363,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/0/S": {
+    "pooled": {
+     "split_half": 0.9702831553486377,
+     "G": 0.9755751490592957,
+     "G_true": 0.9736824631690979,
+     "G_false": 0.9637545943260193,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9906902638718783,
+     "G": 0.9825746417045593,
+     "G_true": 0.8670624494552612,
+     "G_false": 0.9794950485229492,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9505213739682145,
+     "G": 0.9557516574859619,
+     "G_true": 0.846019983291626,
+     "G_false": 0.9412760734558105,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/0/Y": {
+    "pooled": {
+     "split_half": 0.9185949943928686,
+     "G": 0.9473245739936829,
+     "G_true": 0.8736758828163147,
+     "G_false": 0.9313856363296509,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9543910458240435,
+     "G": 0.9670908451080322,
+     "G_true": 0.43322890996932983,
+     "G_false": 0.9610025882720947,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8753165727992055,
+     "G": 0.9157159328460693,
+     "G_true": 0.33960461616516113,
+     "G_false": 0.8698615431785583,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/1/P": {
+    "pooled": {
+     "split_half": 0.7505913842169148,
+     "G": 0.7725397944450378,
+     "G_true": 0.6524778008460999,
+     "G_false": 0.6891655921936035,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8570215330462174,
+     "G": 0.8473732471466064,
+     "G_true": 0.0,
+     "G_false": 0.800459086894989,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.33863585749822633,
+     "G": 0.3551521897315979,
+     "G_true": 0.0,
+     "G_false": 0.22932085394859314,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/1/S": {
+    "pooled": {
+     "split_half": 0.918106401422684,
+     "G": 0.9590067267417908,
+     "G_true": 0.9541935324668884,
+     "G_false": 0.9314245581626892,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9836625820862831,
+     "G": 0.9792197942733765,
+     "G_true": 0.8354307413101196,
+     "G_false": 0.9787289500236511,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.904220931154304,
+     "G": 0.9261041283607483,
+     "G_true": 0.6623846888542175,
+     "G_false": 0.9129697680473328,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/1/Y": {
+    "pooled": {
+     "split_half": 0.939633302899197,
+     "G": 0.9594345688819885,
+     "G_true": 0.9452062845230103,
+     "G_false": 0.9527316093444824,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9539842080463804,
+     "G": 0.9684861302375793,
+     "G_true": 0.5982476472854614,
+     "G_false": 0.9697238206863403,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8369713048933195,
+     "G": 0.8838042616844177,
+     "G_true": 0.5747377276420593,
+     "G_false": 0.8853524923324585,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/2/P": {
+    "pooled": {
+     "split_half": 0.8378300257626015,
+     "G": 0.8349709510803223,
+     "G_true": 0.6041283011436462,
+     "G_false": 0.7668617367744446,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9105635200375813,
+     "G": 0.8831735253334045,
+     "G_true": 0.0,
+     "G_false": 0.8369320631027222,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.5837583275445172,
+     "G": 0.5746977925300598,
+     "G_true": 0.0,
+     "G_false": 0.3413321375846863,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/2/S": {
+    "pooled": {
+     "split_half": 0.9546817384817585,
+     "G": 0.9710116982460022,
+     "G_true": 0.965430736541748,
+     "G_false": 0.9541379809379578,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9922618066598581,
+     "G": 0.9826056361198425,
+     "G_true": 0.8850089311599731,
+     "G_false": 0.9807112812995911,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9409481817557412,
+     "G": 0.948444128036499,
+     "G_true": 0.8204299211502075,
+     "G_false": 0.9407117962837219,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/2/Y": {
+    "pooled": {
+     "split_half": 0.905017817698901,
+     "G": 0.9489223957061768,
+     "G_true": 0.8688070774078369,
+     "G_false": 0.9280022382736206,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9542532713346951,
+     "G": 0.9673421382904053,
+     "G_true": 0.40748947858810425,
+     "G_false": 0.9592767953872681,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8748171168336266,
+     "G": 0.9183677434921265,
+     "G_true": 0.4015021026134491,
+     "G_false": 0.8738071918487549,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/3/P": {
+    "pooled": {
+     "split_half": 0.7832365326612601,
+     "G": 0.7893130779266357,
+     "G_true": 0.75407874584198,
+     "G_false": 0.6787102222442627,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8703284764385156,
+     "G": 0.8429434895515442,
+     "G_true": 0.0,
+     "G_false": 0.7934496998786926,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.26167888170338066,
+     "G": 0.208324134349823,
+     "G_true": 0.0,
+     "G_false": 0.0,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/3/S": {
+    "pooled": {
+     "split_half": 0.9015688982942696,
+     "G": 0.9530576467514038,
+     "G_true": 0.9434399604797363,
+     "G_false": 0.9286901354789734,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9850707386164582,
+     "G": 0.9800970554351807,
+     "G_true": 0.7693893909454346,
+     "G_false": 0.981121838092804,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.885445592986323,
+     "G": 0.9088962078094482,
+     "G_true": 0.7546663880348206,
+     "G_false": 0.8869621753692627,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/3/Y": {
+    "pooled": {
+     "split_half": 0.8753543328290699,
+     "G": 0.9365682601928711,
+     "G_true": 0.9086387753486633,
+     "G_false": 0.9172375798225403,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9540877567564262,
+     "G": 0.9684135913848877,
+     "G_true": 0.6192271709442139,
+     "G_false": 0.9676915407180786,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.739656319322853,
+     "G": 0.8073763847351074,
+     "G_true": 0.5403291583061218,
+     "G_false": 0.7941237092018127,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/4/P": {
+    "pooled": {
+     "split_half": 0.7629579909338523,
+     "G": 0.7678433656692505,
+     "G_true": 0.6941050291061401,
+     "G_false": 0.6528567671775818,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8514690517901762,
+     "G": 0.8361837267875671,
+     "G_true": 0.003988166805356741,
+     "G_false": 0.7804463505744934,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.3145204414396781,
+     "G": 0.2480819970369339,
+     "G_true": 0.0,
+     "G_false": 0.03458009660243988,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/4/S": {
+    "pooled": {
+     "split_half": 0.9374427897714348,
+     "G": 0.9627342820167542,
+     "G_true": 0.962652325630188,
+     "G_false": 0.9396575093269348,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9825211439967397,
+     "G": 0.9813841581344604,
+     "G_true": 0.8101043105125427,
+     "G_false": 0.9802038073539734,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8883948706909771,
+     "G": 0.9092393517494202,
+     "G_true": 0.7700622081756592,
+     "G_false": 0.9198449850082397,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/4/Y": {
+    "pooled": {
+     "split_half": 0.9072426935598711,
+     "G": 0.9513748288154602,
+     "G_true": 0.9302668571472168,
+     "G_false": 0.9388996958732605,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9551670481876693,
+     "G": 0.9733659625053406,
+     "G_true": 0.7355795502662659,
+     "G_false": 0.9723269939422607,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7448312314756276,
+     "G": 0.8334283232688904,
+     "G_true": 0.4429023265838623,
+     "G_false": 0.8513097763061523,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/5/P": {
+    "pooled": {
+     "split_half": 0.8115537282230627,
+     "G": 0.8087412118911743,
+     "G_true": 0.7542721033096313,
+     "G_false": 0.7162680625915527,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8646925108870042,
+     "G": 0.851277768611908,
+     "G_true": 0.041249968111515045,
+     "G_false": 0.8105846643447876,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.39814846694025635,
+     "G": 0.40590688586235046,
+     "G_true": 0.0,
+     "G_false": 0.009937607683241367,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/5/S": {
+    "pooled": {
+     "split_half": 0.9183620519299541,
+     "G": 0.9617093801498413,
+     "G_true": 0.9573588371276855,
+     "G_false": 0.9422827959060669,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9802862744742501,
+     "G": 0.9812244176864624,
+     "G_true": 0.8433222770690918,
+     "G_false": 0.982437789440155,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8763057891170966,
+     "G": 0.9238051772117615,
+     "G_true": 0.8172685503959656,
+     "G_false": 0.8893387317657471,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/5/Y": {
+    "pooled": {
+     "split_half": 0.9370450369165042,
+     "G": 0.9601171612739563,
+     "G_true": 0.9437301158905029,
+     "G_false": 0.9490492939949036,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9596676055859648,
+     "G": 0.9726977944374084,
+     "G_true": 0.7150025963783264,
+     "G_false": 0.9686166048049927,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.784082083910898,
+     "G": 0.8567357659339905,
+     "G_true": 0.4764508008956909,
+     "G_false": 0.7970611453056335,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/6/P": {
+    "pooled": {
+     "split_half": 0.7956011347417349,
+     "G": 0.789848268032074,
+     "G_true": 0.7699348330497742,
+     "G_false": 0.7206323742866516,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8236097369493172,
+     "G": 0.8172422051429749,
+     "G_true": 0.09252452850341797,
+     "G_false": 0.7927361726760864,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.3330254660217855,
+     "G": 0.26766809821128845,
+     "G_true": 0.0,
+     "G_false": 0.05909986421465874,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/6/S": {
+    "pooled": {
+     "split_half": 0.917626365268149,
+     "G": 0.9588117003440857,
+     "G_true": 0.956754207611084,
+     "G_false": 0.9467811584472656,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9789540497101893,
+     "G": 0.9790827631950378,
+     "G_true": 0.7819188237190247,
+     "G_false": 0.9808581471443176,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8699579237610175,
+     "G": 0.9122238755226135,
+     "G_true": 0.7523875832557678,
+     "G_false": 0.9198511838912964,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "base-plain/CK/NEUTRAL/6/Y": {
+    "pooled": {
+     "split_half": 0.937290159938187,
+     "G": 0.9648428559303284,
+     "G_true": 0.9577826857566833,
+     "G_false": 0.9548488259315491,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9653895715830934,
+     "G": 0.9766401052474976,
+     "G_true": 0.7521550059318542,
+     "G_false": 0.9731040000915527,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8420093763243999,
+     "G": 0.8880777359008789,
+     "G_true": 0.49787575006484985,
+     "G_false": 0.8800447583198547,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   }
+  },
+  "it-plain": {
+   "it-plain/FITA/USER-PLAIN/0/P": {
+    "pooled": {
+     "split_half": 0.9275298529524916,
+     "G": 0.9423288702964783,
+     "G_true": 0.8922176361083984,
+     "G_false": 0.9097612500190735,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9718377249419613,
+     "G": 0.958866536617279,
+     "G_true": 0.8678886294364929,
+     "G_false": 0.9008176326751709,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.5754176243811694,
+     "G": 0.8361660242080688,
+     "G_true": 0.5925397276878357,
+     "G_false": 0.8515660166740417,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/USER-PLAIN/0/S": {
+    "pooled": {
+     "split_half": 0.9940395264868069,
+     "G": 0.9885544180870056,
+     "G_true": 0.9925047159194946,
+     "G_false": 0.9690309762954712,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9976118212552584,
+     "G": 0.9894068837165833,
+     "G_true": 0.9930417537689209,
+     "G_false": 0.9728705286979675,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9735242559976244,
+     "G": 0.9757296442985535,
+     "G_true": 0.9726175665855408,
+     "G_false": 0.9722262024879456,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/USER-PLAIN/0/Y": {
+    "pooled": {
+     "split_half": 0.9692627155500931,
+     "G": 0.98213791847229,
+     "G_true": 0.8978480696678162,
+     "G_false": 0.9887445569038391,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9968879751328701,
+     "G": 0.9868651628494263,
+     "G_true": 0.9680795073509216,
+     "G_false": 0.9726781249046326,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9636592786853941,
+     "G": 0.9714664220809937,
+     "G_true": 0.8684317469596863,
+     "G_false": 0.985829770565033,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/0/P": {
+    "pooled": {
+     "split_half": 0.9478348533098295,
+     "G": 0.9352384805679321,
+     "G_true": 0.89763343334198,
+     "G_false": 0.9040882587432861,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9740744836136274,
+     "G": 0.9474541544914246,
+     "G_true": 0.877112090587616,
+     "G_false": 0.8611342906951904,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7663238972619896,
+     "G": 0.8467912673950195,
+     "G_true": 0.6378035545349121,
+     "G_false": 0.8263418674468994,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/0/S": {
+    "pooled": {
+     "split_half": 0.9930484249745182,
+     "G": 0.9865691661834717,
+     "G_true": 0.992766261100769,
+     "G_false": 0.9568989872932434,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9976611102660657,
+     "G": 0.9886952638626099,
+     "G_true": 0.9920485615730286,
+     "G_false": 0.9703305959701538,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9919242704834998,
+     "G": 0.9767348766326904,
+     "G_true": 0.9809844493865967,
+     "G_false": 0.9371238946914673,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/0/Y": {
+    "pooled": {
+     "split_half": 0.9721101462325339,
+     "G": 0.9692219495773315,
+     "G_true": 0.9456944465637207,
+     "G_false": 0.9414082765579224,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9814502674939918,
+     "G": 0.9795084595680237,
+     "G_true": 0.9644601345062256,
+     "G_false": 0.9540190696716309,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9762971172839949,
+     "G": 0.9495128989219666,
+     "G_true": 0.6998571157455444,
+     "G_false": 0.9473590850830078,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/1/P": {
+    "pooled": {
+     "split_half": 0.9408694703310709,
+     "G": 0.9516064524650574,
+     "G_true": 0.9035420417785645,
+     "G_false": 0.9339712858200073,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9731009038615713,
+     "G": 0.9639927744865417,
+     "G_true": 0.8835591077804565,
+     "G_false": 0.8999262452125549,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.5617197581631023,
+     "G": 0.8153027892112732,
+     "G_true": 0.6413598656654358,
+     "G_false": 0.8430854082107544,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/1/S": {
+    "pooled": {
+     "split_half": 0.9918299722499645,
+     "G": 0.9875622391700745,
+     "G_true": 0.9909238815307617,
+     "G_false": 0.9620016813278198,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9987994717637917,
+     "G": 0.9900909066200256,
+     "G_true": 0.9914477467536926,
+     "G_false": 0.9773856997489929,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9841828995308016,
+     "G": 0.9793734550476074,
+     "G_true": 0.9736039638519287,
+     "G_false": 0.9659326672554016,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/1/Y": {
+    "pooled": {
+     "split_half": 0.9859093745370685,
+     "G": 0.9748992323875427,
+     "G_true": 0.9274704456329346,
+     "G_false": 0.9722723364830017,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.998703848232308,
+     "G": 0.9820346236228943,
+     "G_true": 0.9584328532218933,
+     "G_false": 0.9534463286399841,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9704439771072773,
+     "G": 0.959709107875824,
+     "G_true": 0.431270956993103,
+     "G_false": 0.9780232310295105,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/2/P": {
+    "pooled": {
+     "split_half": 0.922998679659078,
+     "G": 0.9332950115203857,
+     "G_true": 0.8629378080368042,
+     "G_false": 0.8901042938232422,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9590650732575808,
+     "G": 0.9453682899475098,
+     "G_true": 0.7899236679077148,
+     "G_false": 0.8442604541778564,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.6999143602807948,
+     "G": 0.8660401701927185,
+     "G_true": 0.5140290260314941,
+     "G_false": 0.8040620684623718,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/2/S": {
+    "pooled": {
+     "split_half": 0.9935847992211294,
+     "G": 0.9863598942756653,
+     "G_true": 0.9934514760971069,
+     "G_false": 0.9624392986297607,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9978522245454212,
+     "G": 0.9877695441246033,
+     "G_true": 0.9939152598381042,
+     "G_false": 0.9720396995544434,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9896731141113904,
+     "G": 0.9650850296020508,
+     "G_true": 0.9596443176269531,
+     "G_false": 0.9480782151222229,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/2/Y": {
+    "pooled": {
+     "split_half": 0.9701586497807747,
+     "G": 0.9713021516799927,
+     "G_true": 0.9262945055961609,
+     "G_false": 0.9607597589492798,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9855371097520734,
+     "G": 0.9787728190422058,
+     "G_true": 0.953453779220581,
+     "G_false": 0.9425575137138367,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9813946652187205,
+     "G": 0.9468027949333191,
+     "G_true": 0.03588813170790672,
+     "G_false": 0.9578617811203003,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/3/P": {
+    "pooled": {
+     "split_half": 0.9301902489120883,
+     "G": 0.9357439279556274,
+     "G_true": 0.8575689792633057,
+     "G_false": 0.9130662083625793,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9604824273314945,
+     "G": 0.9463415741920471,
+     "G_true": 0.8018624782562256,
+     "G_false": 0.8693906664848328,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.48122943037860744,
+     "G": 0.7982265949249268,
+     "G_true": 0.4053595960140228,
+     "G_false": 0.7684064507484436,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/3/S": {
+    "pooled": {
+     "split_half": 0.9914661938416013,
+     "G": 0.9860365390777588,
+     "G_true": 0.9924232363700867,
+     "G_false": 0.9540797472000122,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9970762519319547,
+     "G": 0.9868165254592896,
+     "G_true": 0.9930622577667236,
+     "G_false": 0.9680107235908508,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9770815061858986,
+     "G": 0.9606664776802063,
+     "G_true": 0.9530152678489685,
+     "G_false": 0.9490443468093872,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/3/Y": {
+    "pooled": {
+     "split_half": 0.9512685812980368,
+     "G": 0.972786009311676,
+     "G_true": 0.9044683575630188,
+     "G_false": 0.9784016013145447,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9844876599718893,
+     "G": 0.9820619821548462,
+     "G_true": 0.9654393196105957,
+     "G_false": 0.9722482562065125,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9669764179368269,
+     "G": 0.9227831959724426,
+     "G_true": 0.032090622931718826,
+     "G_false": 0.9496018886566162,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/4/P": {
+    "pooled": {
+     "split_half": 0.9330079053415814,
+     "G": 0.9287865161895752,
+     "G_true": 0.8640501499176025,
+     "G_false": 0.8904998302459717,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.963150385954684,
+     "G": 0.9388732314109802,
+     "G_true": 0.8220580816268921,
+     "G_false": 0.8362646698951721,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7183385287623838,
+     "G": 0.8746396899223328,
+     "G_true": 0.4550553858280182,
+     "G_false": 0.8410360217094421,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/4/S": {
+    "pooled": {
+     "split_half": 0.99285375124697,
+     "G": 0.9863860011100769,
+     "G_true": 0.9913713335990906,
+     "G_false": 0.9656513929367065,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9986869703388835,
+     "G": 0.9883063435554504,
+     "G_true": 0.9921556115150452,
+     "G_false": 0.9725949168205261,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9901611761831994,
+     "G": 0.9744940996170044,
+     "G_true": 0.971749484539032,
+     "G_false": 0.9583874940872192,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/4/Y": {
+    "pooled": {
+     "split_half": 0.9694808665566121,
+     "G": 0.968270480632782,
+     "G_true": 0.9466912746429443,
+     "G_false": 0.9581954479217529,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9818436259220685,
+     "G": 0.9783527255058289,
+     "G_true": 0.9507417678833008,
+     "G_false": 0.9319448471069336,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9640941546501595,
+     "G": 0.9277644753456116,
+     "G_true": 0.39382204413414,
+     "G_false": 0.9571554064750671,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/5/P": {
+    "pooled": {
+     "split_half": 0.9385223426877295,
+     "G": 0.9409881830215454,
+     "G_true": 0.8511351943016052,
+     "G_false": 0.9161107540130615,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9646731971846652,
+     "G": 0.9493492841720581,
+     "G_true": 0.8191898465156555,
+     "G_false": 0.8776467442512512,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.6991471641964117,
+     "G": 0.8686584234237671,
+     "G_true": 0.6723775863647461,
+     "G_false": 0.7992259860038757,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/5/S": {
+    "pooled": {
+     "split_half": 0.9918257907863886,
+     "G": 0.9864705801010132,
+     "G_true": 0.9905960559844971,
+     "G_false": 0.9561252593994141,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9985429347480592,
+     "G": 0.9883238673210144,
+     "G_true": 0.9923926591873169,
+     "G_false": 0.9725215435028076,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9880600027669558,
+     "G": 0.9772528409957886,
+     "G_true": 0.9726289510726929,
+     "G_false": 0.9542882442474365,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/5/Y": {
+    "pooled": {
+     "split_half": 0.9616401911071498,
+     "G": 0.9727031588554382,
+     "G_true": 0.8968075513839722,
+     "G_false": 0.973663330078125,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9838325118202086,
+     "G": 0.9787564277648926,
+     "G_true": 0.9502782821655273,
+     "G_false": 0.9644686579704285,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9281830214980609,
+     "G": 0.9306209683418274,
+     "G_true": 0.0,
+     "G_false": 0.9568946361541748,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/6/P": {
+    "pooled": {
+     "split_half": 0.9061089323027677,
+     "G": 0.934578537940979,
+     "G_true": 0.873184084892273,
+     "G_false": 0.8966280817985535,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9489013208546193,
+     "G": 0.9475650787353516,
+     "G_true": 0.8195232152938843,
+     "G_false": 0.8552367091178894,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.5696543686622086,
+     "G": 0.855076253414154,
+     "G_true": 0.6410781145095825,
+     "G_false": 0.8453402519226074,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/6/S": {
+    "pooled": {
+     "split_half": 0.9933794777997034,
+     "G": 0.9861084818840027,
+     "G_true": 0.9897031188011169,
+     "G_false": 0.9654470086097717,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.997789868995751,
+     "G": 0.9874536395072937,
+     "G_true": 0.9946020245552063,
+     "G_false": 0.9703088402748108,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9837507568599688,
+     "G": 0.9748724699020386,
+     "G_true": 0.9722654819488525,
+     "G_false": 0.9609474539756775,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/FITA/NEUTRAL/6/Y": {
+    "pooled": {
+     "split_half": 0.9745420102477097,
+     "G": 0.9828380942344666,
+     "G_true": 0.9099150896072388,
+     "G_false": 0.9911912083625793,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9946944597048106,
+     "G": 0.9876537919044495,
+     "G_true": 0.9669602513313293,
+     "G_false": 0.9778952598571777,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9759718830128937,
+     "G": 0.9660268425941467,
+     "G_true": 0.755675733089447,
+     "G_false": 0.9866085052490234,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/USER-PLAIN/0/P": {
+    "pooled": {
+     "split_half": 0.866005924612762,
+     "G": 0.9157743453979492,
+     "G_true": 0.8918769359588623,
+     "G_false": 0.8515605926513672,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.9314753029875351,
+     "G": 0.9374697208404541,
+     "G_true": 0.879492461681366,
+     "G_false": 0.7969692945480347,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7179348058006474,
+     "G": 0.8134651184082031,
+     "G_true": 0.7640285491943359,
+     "G_false": 0.6299906373023987,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/USER-PLAIN/0/S": {
+    "pooled": {
+     "split_half": 0.9947751449326696,
+     "G": 0.9862598776817322,
+     "G_true": 0.9948753118515015,
+     "G_false": 0.9730322957038879,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.99896446985579,
+     "G": 0.9894809722900391,
+     "G_true": 0.9925750494003296,
+     "G_false": 0.9763113260269165,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9955828107809932,
+     "G": 0.9767873883247375,
+     "G_true": 0.9762256741523743,
+     "G_false": 0.965297520160675,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/USER-PLAIN/0/Y": {
+    "pooled": {
+     "split_half": 0.9647994087676779,
+     "G": 0.9783756136894226,
+     "G_true": 0.7994177341461182,
+     "G_false": 0.9914827942848206,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9887085929091212,
+     "G": 0.9839245080947876,
+     "G_true": 0.8807156682014465,
+     "G_false": 0.982326328754425,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8870706637193758,
+     "G": 0.8926959037780762,
+     "G_true": 0.575934886932373,
+     "G_false": 0.9390643835067749,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/0/P": {
+    "pooled": {
+     "split_half": 0.9440208035107635,
+     "G": 0.926087498664856,
+     "G_true": 0.8831932544708252,
+     "G_false": 0.8902817368507385,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9745342760652705,
+     "G": 0.9369630217552185,
+     "G_true": 0.926575779914856,
+     "G_false": 0.8363177180290222,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9107690475092535,
+     "G": 0.8858432769775391,
+     "G_true": 0.7230435013771057,
+     "G_false": 0.8426782488822937,
+     "sign_all_pairs": false,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/0/S": {
+    "pooled": {
+     "split_half": 0.9886463855208286,
+     "G": 0.9852949380874634,
+     "G_true": 0.9866569638252258,
+     "G_false": 0.9650211930274963,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9977933998159103,
+     "G": 0.9898266196250916,
+     "G_true": 0.9929211139678955,
+     "G_false": 0.9754198789596558,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9919999737152568,
+     "G": 0.9790240526199341,
+     "G_true": 0.9672265648841858,
+     "G_false": 0.9601615071296692,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/0/Y": {
+    "pooled": {
+     "split_half": 0.9520795632904454,
+     "G": 0.9636831283569336,
+     "G_true": 0.8421637415885925,
+     "G_false": 0.9684835076332092,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9870677119645043,
+     "G": 0.9807401895523071,
+     "G_true": 0.9341877698898315,
+     "G_false": 0.9443029761314392,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9378427201003008,
+     "G": 0.8962110877037048,
+     "G_true": 0.7344969511032104,
+     "G_false": 0.9021967053413391,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/1/P": {
+    "pooled": {
+     "split_half": 0.9137168534767401,
+     "G": 0.9326415061950684,
+     "G_true": 0.8960173726081848,
+     "G_false": 0.8896433711051941,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9530964410321064,
+     "G": 0.9482794404029846,
+     "G_true": 0.9043846726417542,
+     "G_false": 0.8341617584228516,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8279661665731346,
+     "G": 0.8606699109077454,
+     "G_true": 0.7314991354942322,
+     "G_false": 0.7954420447349548,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/1/S": {
+    "pooled": {
+     "split_half": 0.9929208499644702,
+     "G": 0.9862619042396545,
+     "G_true": 0.9867331385612488,
+     "G_false": 0.9702818393707275,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9980727732809477,
+     "G": 0.9901654124259949,
+     "G_true": 0.9924598336219788,
+     "G_false": 0.9751821756362915,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9915785179544143,
+     "G": 0.9817491769790649,
+     "G_true": 0.9747532606124878,
+     "G_false": 0.9682870507240295,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/1/Y": {
+    "pooled": {
+     "split_half": 0.9842863040572221,
+     "G": 0.9801695942878723,
+     "G_true": 0.8671653866767883,
+     "G_false": 0.985975980758667,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9933080776494442,
+     "G": 0.9831846952438354,
+     "G_true": 0.9013639092445374,
+     "G_false": 0.9680354595184326,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9828305940847258,
+     "G": 0.9733642339706421,
+     "G_true": 0.6335829496383667,
+     "G_false": 0.9875834584236145,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/2/P": {
+    "pooled": {
+     "split_half": 0.9067460071659406,
+     "G": 0.918972373008728,
+     "G_true": 0.8946830034255981,
+     "G_false": 0.8634870648384094,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9713914700233885,
+     "G": 0.9398753046989441,
+     "G_true": 0.9192258715629578,
+     "G_false": 0.8266000151634216,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8339255480867084,
+     "G": 0.8600236773490906,
+     "G_true": 0.6677396893501282,
+     "G_false": 0.7800320386886597,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/2/S": {
+    "pooled": {
+     "split_half": 0.9852079992490576,
+     "G": 0.9842401742935181,
+     "G_true": 0.9951040744781494,
+     "G_false": 0.9617077112197876,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9980398977319265,
+     "G": 0.9888994097709656,
+     "G_true": 0.9945474863052368,
+     "G_false": 0.9775620698928833,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9891538411619346,
+     "G": 0.9694740772247314,
+     "G_true": 0.9546605944633484,
+     "G_false": 0.9549223184585571,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/2/Y": {
+    "pooled": {
+     "split_half": 0.9553299318803568,
+     "G": 0.9675349593162537,
+     "G_true": 0.9007781147956848,
+     "G_false": 0.9737010598182678,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9934546805937698,
+     "G": 0.9797436594963074,
+     "G_true": 0.9452729821205139,
+     "G_false": 0.9246886372566223,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9027406162408617,
+     "G": 0.8016241192817688,
+     "G_true": 0.46584028005599976,
+     "G_false": 0.8821009993553162,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/3/P": {
+    "pooled": {
+     "split_half": 0.8942346619518551,
+     "G": 0.9202238917350769,
+     "G_true": 0.8795612454414368,
+     "G_false": 0.8702696561813354,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9738175936342971,
+     "G": 0.94453364610672,
+     "G_true": 0.9108229279518127,
+     "G_false": 0.8572505712509155,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8208777809609867,
+     "G": 0.8425261974334717,
+     "G_true": 0.5770010948181152,
+     "G_false": 0.7561202049255371,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/3/S": {
+    "pooled": {
+     "split_half": 0.9835320818197116,
+     "G": 0.9839297533035278,
+     "G_true": 0.9942134618759155,
+     "G_false": 0.9576998949050903,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9978948836591836,
+     "G": 0.9888580441474915,
+     "G_true": 0.9937164783477783,
+     "G_false": 0.9754927158355713,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9886993299125387,
+     "G": 0.9651412963867188,
+     "G_true": 0.9465376734733582,
+     "G_false": 0.9563460946083069,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/3/Y": {
+    "pooled": {
+     "split_half": 0.9237667383853506,
+     "G": 0.9674121737480164,
+     "G_true": 0.8658604025840759,
+     "G_false": 0.9847429990768433,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9933502774495684,
+     "G": 0.9833317399024963,
+     "G_true": 0.9489006996154785,
+     "G_false": 0.9594685435295105,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8574673015782763,
+     "G": 0.7114256024360657,
+     "G_true": 0.5739856958389282,
+     "G_false": 0.8673802614212036,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/4/P": {
+    "pooled": {
+     "split_half": 0.8966808267353765,
+     "G": 0.907289445400238,
+     "G_true": 0.8885385990142822,
+     "G_false": 0.8354189991950989,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9458490893885046,
+     "G": 0.9256666898727417,
+     "G_true": 0.8900241851806641,
+     "G_false": 0.737562358379364,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7918331263681093,
+     "G": 0.8510892987251282,
+     "G_true": 0.6428322792053223,
+     "G_false": 0.7719968557357788,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/4/S": {
+    "pooled": {
+     "split_half": 0.9872912259225427,
+     "G": 0.9859051704406738,
+     "G_true": 0.99457848072052,
+     "G_false": 0.9660314917564392,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9974763461233329,
+     "G": 0.9898446202278137,
+     "G_true": 0.9942994117736816,
+     "G_false": 0.9729911088943481,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9881657807886416,
+     "G": 0.9780890345573425,
+     "G_true": 0.9765650033950806,
+     "G_false": 0.9613790512084961,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/4/Y": {
+    "pooled": {
+     "split_half": 0.9545896101357791,
+     "G": 0.9575901627540588,
+     "G_true": 0.8478529453277588,
+     "G_false": 0.9736561179161072,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9820783728281716,
+     "G": 0.9746933579444885,
+     "G_true": 0.8784574270248413,
+     "G_false": 0.9415310621261597,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8288101914810724,
+     "G": 0.6898294687271118,
+     "G_true": 0.44462108612060547,
+     "G_false": 0.8438701629638672,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/5/P": {
+    "pooled": {
+     "split_half": 0.9336129224112318,
+     "G": 0.9301074743270874,
+     "G_true": 0.9112182855606079,
+     "G_false": 0.8763257265090942,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9709589626479231,
+     "G": 0.9446427822113037,
+     "G_true": 0.9054787755012512,
+     "G_false": 0.8542465567588806,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8601341941091829,
+     "G": 0.8837416172027588,
+     "G_true": 0.7479871511459351,
+     "G_false": 0.7884923815727234,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/5/S": {
+    "pooled": {
+     "split_half": 0.9888194914019467,
+     "G": 0.9849367737770081,
+     "G_true": 0.992634117603302,
+     "G_false": 0.9644650816917419,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.997787257793899,
+     "G": 0.9891478419303894,
+     "G_true": 0.9942811727523804,
+     "G_false": 0.9739378690719604,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9920127399818286,
+     "G": 0.9766486287117004,
+     "G_true": 0.982215940952301,
+     "G_false": 0.9594950675964355,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/5/Y": {
+    "pooled": {
+     "split_half": 0.9347146939485979,
+     "G": 0.9492835402488708,
+     "G_true": 0.7990246415138245,
+     "G_false": 0.9705038666725159,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9807922749441405,
+     "G": 0.9666279554367065,
+     "G_true": 0.8819213509559631,
+     "G_false": 0.9533467292785645,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8460696124005705,
+     "G": 0.7987548112869263,
+     "G_true": 0.28902924060821533,
+     "G_false": 0.8779181838035583,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/6/P": {
+    "pooled": {
+     "split_half": 0.9009709205002471,
+     "G": 0.9237084984779358,
+     "G_true": 0.8714701533317566,
+     "G_false": 0.8779481649398804,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9494746638201144,
+     "G": 0.9407904148101807,
+     "G_true": 0.882432222366333,
+     "G_false": 0.8101348876953125,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.7322227225742206,
+     "G": 0.8489279747009277,
+     "G_true": 0.6462485790252686,
+     "G_false": 0.7993766069412231,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/6/S": {
+    "pooled": {
+     "split_half": 0.9917047668554033,
+     "G": 0.985543429851532,
+     "G_true": 0.9942579865455627,
+     "G_false": 0.9711275696754456,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9982696165810888,
+     "G": 0.9892877340316772,
+     "G_true": 0.9942554831504822,
+     "G_false": 0.9750677943229675,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9900154638921699,
+     "G": 0.9788045883178711,
+     "G_true": 0.9789105653762817,
+     "G_false": 0.9670979976654053,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-plain/CK/NEUTRAL/6/Y": {
+    "pooled": {
+     "split_half": 0.9760327279937012,
+     "G": 0.9782806634902954,
+     "G_true": 0.8223437666893005,
+     "G_false": 0.9899826645851135,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9916402230375679,
+     "G": 0.9846532940864563,
+     "G_true": 0.8815867304801941,
+     "G_false": 0.9743687510490417,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.8876559225088045,
+     "G": 0.8590080142021179,
+     "G_true": 0.6082225441932678,
+     "G_false": 0.9401115775108337,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   }
+  },
+  "it-chat": {
+   "it-chat/FITA/USER-PLAIN/0/P": {
+    "pooled": {
+     "split_half": 0.9744201839195695,
+     "G": 0.9457175135612488,
+     "G_true": 0.8885170817375183,
+     "G_false": 0.903887927532196,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9813425565876648,
+     "G": 0.9479828476905823,
+     "G_true": 0.9472245573997498,
+     "G_false": 0.7714463472366333,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9165648402255244,
+     "G": 0.9320545196533203,
+     "G_true": 0.7690064311027527,
+     "G_false": 0.875942051410675,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/USER-PLAIN/0/S": {
+    "pooled": {
+     "split_half": 0.9915968025940224,
+     "G": 0.9874527454376221,
+     "G_true": 0.9905524253845215,
+     "G_false": 0.9730780124664307,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9982181470883424,
+     "G": 0.9896636605262756,
+     "G_true": 0.9910399913787842,
+     "G_false": 0.9752353429794312,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9844824579953452,
+     "G": 0.9761896729469299,
+     "G_true": 0.9642042517662048,
+     "G_false": 0.9769365787506104,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/USER-PLAIN/0/Y": {
+    "pooled": {
+     "split_half": 0.983685648801048,
+     "G": 0.9894797205924988,
+     "G_true": 0.8748875856399536,
+     "G_false": 0.9937644004821777,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9967882575901649,
+     "G": 0.9882898330688477,
+     "G_true": 0.9563347697257996,
+     "G_false": 0.9775269031524658,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9915723217484104,
+     "G": 0.9937182068824768,
+     "G_true": 0.7294069528579712,
+     "G_false": 0.9954989552497864,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/0/P": {
+    "pooled": {
+     "split_half": 0.9531773733423186,
+     "G": 0.9184892773628235,
+     "G_true": 0.8595317602157593,
+     "G_false": 0.8140006065368652,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9669793245740059,
+     "G": 0.9163925051689148,
+     "G_true": 0.9465861320495605,
+     "G_false": 0.4294232428073883,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8955733980777281,
+     "G": 0.9202831387519836,
+     "G_true": 0.8836467862129211,
+     "G_false": 0.7539099454879761,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/0/S": {
+    "pooled": {
+     "split_half": 0.9937829689735695,
+     "G": 0.9867349863052368,
+     "G_true": 0.9889466166496277,
+     "G_false": 0.9690065979957581,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9988003637675421,
+     "G": 0.989152193069458,
+     "G_true": 0.9855139851570129,
+     "G_false": 0.9734553694725037,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9912664264574867,
+     "G": 0.9770965576171875,
+     "G_true": 0.9758170247077942,
+     "G_false": 0.9639764428138733,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/0/Y": {
+    "pooled": {
+     "split_half": 0.9581595265879348,
+     "G": 0.9733406901359558,
+     "G_true": 0.8874545693397522,
+     "G_false": 0.9541997313499451,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.976679971986174,
+     "G": 0.9728003740310669,
+     "G_true": 0.9668858051300049,
+     "G_false": 0.9106168746948242,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.970296508221222,
+     "G": 0.980334997177124,
+     "G_true": 0.4443684220314026,
+     "G_false": 0.9847963452339172,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/1/P": {
+    "pooled": {
+     "split_half": 0.9732991730257303,
+     "G": 0.9595012664794922,
+     "G_true": 0.8937503695487976,
+     "G_false": 0.9067120552062988,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9824943821265213,
+     "G": 0.959902822971344,
+     "G_true": 0.9501118063926697,
+     "G_false": 0.7517661452293396,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9299519414878934,
+     "G": 0.9522393941879272,
+     "G_true": 0.8896259069442749,
+     "G_false": 0.9036975502967834,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/1/S": {
+    "pooled": {
+     "split_half": 0.9936142056649646,
+     "G": 0.9876828789710999,
+     "G_true": 0.9873229265213013,
+     "G_false": 0.9725715517997742,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9991417616435728,
+     "G": 0.9904701709747314,
+     "G_true": 0.9883599877357483,
+     "G_false": 0.9792256951332092,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9869701486702243,
+     "G": 0.9772084951400757,
+     "G_true": 0.9740172624588013,
+     "G_false": 0.9697386026382446,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/1/Y": {
+    "pooled": {
+     "split_half": 0.9841761942097775,
+     "G": 0.979662299156189,
+     "G_true": 0.88348788022995,
+     "G_false": 0.9703018069267273,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9977784681074922,
+     "G": 0.9791601300239563,
+     "G_true": 0.9455169439315796,
+     "G_false": 0.9525170922279358,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.980543563704237,
+     "G": 0.9867096543312073,
+     "G_true": 0.5324836373329163,
+     "G_false": 0.9957408905029297,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/2/P": {
+    "pooled": {
+     "split_half": 0.9604499174502794,
+     "G": 0.9141802191734314,
+     "G_true": 0.856968343257904,
+     "G_false": 0.8223610520362854,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9660249846801007,
+     "G": 0.9163911938667297,
+     "G_true": 0.9532535672187805,
+     "G_false": 0.5310447812080383,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.9310768071746123,
+     "G": 0.9091728329658508,
+     "G_true": 0.7575756907463074,
+     "G_false": 0.8070666790008545,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/2/S": {
+    "pooled": {
+     "split_half": 0.9935095440066228,
+     "G": 0.986518383026123,
+     "G_true": 0.988976001739502,
+     "G_false": 0.9715545773506165,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9987071521296352,
+     "G": 0.988761842250824,
+     "G_true": 0.988751232624054,
+     "G_false": 0.9747823476791382,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9868607973992541,
+     "G": 0.9727163314819336,
+     "G_true": 0.9619155526161194,
+     "G_false": 0.9692007899284363,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/2/Y": {
+    "pooled": {
+     "split_half": 0.9800349186750349,
+     "G": 0.9842851161956787,
+     "G_true": 0.9250355362892151,
+     "G_false": 0.9703244566917419,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9951730982204927,
+     "G": 0.9826160073280334,
+     "G_true": 0.9677858948707581,
+     "G_false": 0.9369141459465027,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9893310537785761,
+     "G": 0.9910624623298645,
+     "G_true": 0.43608102202415466,
+     "G_false": 0.994502067565918,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/3/P": {
+    "pooled": {
+     "split_half": 0.9525235574427694,
+     "G": 0.9120468497276306,
+     "G_true": 0.8482997417449951,
+     "G_false": 0.8199029564857483,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.960998152733936,
+     "G": 0.9158176779747009,
+     "G_true": 0.9523093104362488,
+     "G_false": 0.5220351815223694,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8837161179545641,
+     "G": 0.9018057584762573,
+     "G_true": 0.8062257766723633,
+     "G_false": 0.8108005523681641,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/3/S": {
+    "pooled": {
+     "split_half": 0.9908217410030717,
+     "G": 0.9869678616523743,
+     "G_true": 0.9894648194313049,
+     "G_false": 0.9675340056419373,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.998399293664924,
+     "G": 0.9889606237411499,
+     "G_true": 0.9912144541740417,
+     "G_false": 0.9736476540565491,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9786315946032118,
+     "G": 0.9714031219482422,
+     "G_true": 0.9691137075424194,
+     "G_false": 0.9663475155830383,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/3/Y": {
+    "pooled": {
+     "split_half": 0.9683397018489525,
+     "G": 0.9803000688552856,
+     "G_true": 0.8997748494148254,
+     "G_false": 0.9676224589347839,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9942710245272431,
+     "G": 0.982284665107727,
+     "G_true": 0.9668008089065552,
+     "G_false": 0.9456594586372375,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9735545622626585,
+     "G": 0.9828002452850342,
+     "G_true": 0.2034471184015274,
+     "G_false": 0.9902482628822327,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/4/P": {
+    "pooled": {
+     "split_half": 0.9497766969917169,
+     "G": 0.9047271013259888,
+     "G_true": 0.8138476610183716,
+     "G_false": 0.8190742135047913,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9547601361848487,
+     "G": 0.8961237668991089,
+     "G_true": 0.9298508167266846,
+     "G_false": 0.41097569465637207,
+     "sign_all_pairs": false,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.923452363983531,
+     "G": 0.9229929447174072,
+     "G_true": 0.846663236618042,
+     "G_false": 0.8215011954307556,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/4/S": {
+    "pooled": {
+     "split_half": 0.9931834053358524,
+     "G": 0.98655104637146,
+     "G_true": 0.9880722761154175,
+     "G_false": 0.9714375138282776,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9988405199913878,
+     "G": 0.9886779189109802,
+     "G_true": 0.9914193153381348,
+     "G_false": 0.973021924495697,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9897529060310527,
+     "G": 0.9754049777984619,
+     "G_true": 0.9717491269111633,
+     "G_false": 0.9698402285575867,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/4/Y": {
+    "pooled": {
+     "split_half": 0.9725550027975514,
+     "G": 0.9814299941062927,
+     "G_true": 0.8980339169502258,
+     "G_false": 0.9768197536468506,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9913217527046085,
+     "G": 0.9805668592453003,
+     "G_true": 0.9659155011177063,
+     "G_false": 0.9311925172805786,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9746598483857434,
+     "G": 0.9876857399940491,
+     "G_true": 0.030676010996103287,
+     "G_false": 0.9940446615219116,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/5/P": {
+    "pooled": {
+     "split_half": 0.9587683993358542,
+     "G": 0.92952561378479,
+     "G_true": 0.848102867603302,
+     "G_false": 0.8483853340148926,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9647545235774395,
+     "G": 0.923511803150177,
+     "G_true": 0.9332758188247681,
+     "G_false": 0.47501125931739807,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.9258641012293781,
+     "G": 0.9379182457923889,
+     "G_true": 0.9054775238037109,
+     "G_false": 0.8087950944900513,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/5/S": {
+    "pooled": {
+     "split_half": 0.9923659240544346,
+     "G": 0.986778736114502,
+     "G_true": 0.9885745644569397,
+     "G_false": 0.9670600295066833,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9985567685704243,
+     "G": 0.9889816045761108,
+     "G_true": 0.990331768989563,
+     "G_false": 0.97303307056427,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9880649417315243,
+     "G": 0.9772259593009949,
+     "G_true": 0.9759548306465149,
+     "G_false": 0.9670539498329163,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/5/Y": {
+    "pooled": {
+     "split_half": 0.9617276434824391,
+     "G": 0.9798422455787659,
+     "G_true": 0.8249591588973999,
+     "G_false": 0.9734693169593811,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9917028682846828,
+     "G": 0.9822051525115967,
+     "G_true": 0.9573838710784912,
+     "G_false": 0.9516350626945496,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9441469226994545,
+     "G": 0.9712469577789307,
+     "G_true": 0.0,
+     "G_false": 0.9821007251739502,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/6/P": {
+    "pooled": {
+     "split_half": 0.973599478777217,
+     "G": 0.9310212731361389,
+     "G_true": 0.8651478290557861,
+     "G_false": 0.8634432554244995,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9815327617301394,
+     "G": 0.932260274887085,
+     "G_true": 0.9395821690559387,
+     "G_false": 0.663614809513092,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.9126548635581617,
+     "G": 0.9191029071807861,
+     "G_true": 0.8483374714851379,
+     "G_false": 0.8349275588989258,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/6/S": {
+    "pooled": {
+     "split_half": 0.9908772820223786,
+     "G": 0.9858914017677307,
+     "G_true": 0.9876362085342407,
+     "G_false": 0.9716976881027222,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9983011429271367,
+     "G": 0.9884812235832214,
+     "G_true": 0.9895844459533691,
+     "G_false": 0.9730260968208313,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.980304802832452,
+     "G": 0.9721933007240295,
+     "G_true": 0.9708714485168457,
+     "G_false": 0.9745156168937683,
+     "sign_all_pairs": false,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/FITA/NEUTRAL/6/Y": {
+    "pooled": {
+     "split_half": 0.9749630315771742,
+     "G": 0.9862816333770752,
+     "G_true": 0.8607637286186218,
+     "G_false": 0.9892170429229736,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9964080690072356,
+     "G": 0.9882062077522278,
+     "G_true": 0.9578122496604919,
+     "G_false": 0.9686571955680847,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9620466619834265,
+     "G": 0.9792137145996094,
+     "G_true": 0.0,
+     "G_false": 0.9901604652404785,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/USER-PLAIN/0/P": {
+    "pooled": {
+     "split_half": 0.8693365707607537,
+     "G": 0.906076192855835,
+     "G_true": 0.9215523600578308,
+     "G_false": 0.8296972513198853,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.877344948695785,
+     "G": 0.9074658751487732,
+     "G_true": 0.9506543874740601,
+     "G_false": 0.2642611861228943,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.6938418748646954,
+     "G": 0.8659555912017822,
+     "G_true": 0.8917760848999023,
+     "G_false": 0.4060201942920685,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/USER-PLAIN/0/S": {
+    "pooled": {
+     "split_half": 0.9927267721683251,
+     "G": 0.9847389459609985,
+     "G_true": 0.9874181747436523,
+     "G_false": 0.9742648005485535,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9974569020527083,
+     "G": 0.9886378645896912,
+     "G_true": 0.9906730651855469,
+     "G_false": 0.9764581322669983,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9916227430214787,
+     "G": 0.9782370924949646,
+     "G_true": 0.9799339771270752,
+     "G_false": 0.9641008377075195,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/USER-PLAIN/0/Y": {
+    "pooled": {
+     "split_half": 0.9664199162646141,
+     "G": 0.9844048023223877,
+     "G_true": 0.8174116015434265,
+     "G_false": 0.9937533736228943,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9837099970480905,
+     "G": 0.9853476285934448,
+     "G_true": 0.9199463129043579,
+     "G_false": 0.9854956269264221,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9215746728087832,
+     "G": 0.9604637622833252,
+     "G_true": 0.5672827959060669,
+     "G_false": 0.977893590927124,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/0/P": {
+    "pooled": {
+     "split_half": 0.9167421723130466,
+     "G": 0.9101306200027466,
+     "G_true": 0.9262446165084839,
+     "G_false": 0.7893725037574768,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9390183478152522,
+     "G": 0.9116458296775818,
+     "G_true": 0.9447076320648193,
+     "G_false": 0.4168093502521515,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8429166608500149,
+     "G": 0.8862349987030029,
+     "G_true": 0.9124751091003418,
+     "G_false": 0.6232448816299438,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/0/S": {
+    "pooled": {
+     "split_half": 0.9931886284042069,
+     "G": 0.9853596687316895,
+     "G_true": 0.9812530875205994,
+     "G_false": 0.9734131097793579,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9975217882024773,
+     "G": 0.9889534115791321,
+     "G_true": 0.9865168333053589,
+     "G_false": 0.9778098464012146,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9948212742056295,
+     "G": 0.980951189994812,
+     "G_true": 0.9787836074829102,
+     "G_false": 0.9687654376029968,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/0/Y": {
+    "pooled": {
+     "split_half": 0.9711479199906904,
+     "G": 0.9757806062698364,
+     "G_true": 0.7570525407791138,
+     "G_false": 0.9680125713348389,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.980912808958771,
+     "G": 0.9801838994026184,
+     "G_true": 0.8920086026191711,
+     "G_false": 0.9708513021469116,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9832082945190137,
+     "G": 0.9834309816360474,
+     "G_true": 0.8511225581169128,
+     "G_false": 0.982495129108429,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/1/P": {
+    "pooled": {
+     "split_half": 0.9242304056115458,
+     "G": 0.9391797184944153,
+     "G_true": 0.9328191876411438,
+     "G_false": 0.8668224811553955,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9418068329835165,
+     "G": 0.9458724856376648,
+     "G_true": 0.9548509120941162,
+     "G_false": 0.5959685444831848,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8305828903184548,
+     "G": 0.9116402864456177,
+     "G_true": 0.9052785038948059,
+     "G_false": 0.7200196981430054,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/1/S": {
+    "pooled": {
+     "split_half": 0.9937948792586692,
+     "G": 0.9863091707229614,
+     "G_true": 0.9843115210533142,
+     "G_false": 0.9749630093574524,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9976499153362262,
+     "G": 0.9899067878723145,
+     "G_true": 0.9896377921104431,
+     "G_false": 0.9797900915145874,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9906213001830825,
+     "G": 0.982918918132782,
+     "G_true": 0.9793081879615784,
+     "G_false": 0.971225917339325,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/1/Y": {
+    "pooled": {
+     "split_half": 0.9756983796623483,
+     "G": 0.979120671749115,
+     "G_true": 0.7810348272323608,
+     "G_false": 0.9798165559768677,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.989872077245331,
+     "G": 0.9802144765853882,
+     "G_true": 0.8988379836082458,
+     "G_false": 0.962062656879425,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9815415658051967,
+     "G": 0.9830735921859741,
+     "G_true": 0.5740971565246582,
+     "G_false": 0.9907657504081726,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/2/P": {
+    "pooled": {
+     "split_half": 0.9306256439367866,
+     "G": 0.9105262160301208,
+     "G_true": 0.9409019947052002,
+     "G_false": 0.802674412727356,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9562559333153344,
+     "G": 0.9250534772872925,
+     "G_true": 0.9642719626426697,
+     "G_false": 0.5225522518157959,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8240103192058558,
+     "G": 0.8653882145881653,
+     "G_true": 0.8707435131072998,
+     "G_false": 0.7071467638015747,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/2/S": {
+    "pooled": {
+     "split_half": 0.9903071699511374,
+     "G": 0.9842404723167419,
+     "G_true": 0.9886234998703003,
+     "G_false": 0.9718210101127625,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9973627335738832,
+     "G": 0.9889786243438721,
+     "G_true": 0.9928616881370544,
+     "G_false": 0.9789720773696899,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9940907075591106,
+     "G": 0.9781742691993713,
+     "G_true": 0.9756989479064941,
+     "G_false": 0.9694432020187378,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/2/Y": {
+    "pooled": {
+     "split_half": 0.980427100173471,
+     "G": 0.9864413142204285,
+     "G_true": 0.9119289517402649,
+     "G_false": 0.9849143624305725,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9941602125908615,
+     "G": 0.9873005151748657,
+     "G_true": 0.9494284391403198,
+     "G_false": 0.9564210772514343,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9853346414851447,
+     "G": 0.9898577928543091,
+     "G_true": 0.6560965180397034,
+     "G_false": 0.9949511885643005,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/3/P": {
+    "pooled": {
+     "split_half": 0.932988403129166,
+     "G": 0.9175946712493896,
+     "G_true": 0.9384012222290039,
+     "G_false": 0.8069562911987305,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9559271315918676,
+     "G": 0.9315859079360962,
+     "G_true": 0.9613398313522339,
+     "G_false": 0.5252248644828796,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8315490972677069,
+     "G": 0.8762905597686768,
+     "G_true": 0.8516806364059448,
+     "G_false": 0.7034193873405457,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/3/S": {
+    "pooled": {
+     "split_half": 0.98912775745947,
+     "G": 0.9844669103622437,
+     "G_true": 0.9867914319038391,
+     "G_false": 0.971271812915802,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9970743131686849,
+     "G": 0.9894155859947205,
+     "G_true": 0.9918078780174255,
+     "G_false": 0.9782924056053162,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9937764106733948,
+     "G": 0.9786710143089294,
+     "G_true": 0.9713172316551208,
+     "G_false": 0.9699127078056335,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/3/Y": {
+    "pooled": {
+     "split_half": 0.9798918317401354,
+     "G": 0.9868242740631104,
+     "G_true": 0.9082103371620178,
+     "G_false": 0.9859960079193115,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9938565113107964,
+     "G": 0.9892216324806213,
+     "G_true": 0.9500876665115356,
+     "G_false": 0.966649055480957,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9881110487219444,
+     "G": 0.9881014227867126,
+     "G_true": 0.6769905090332031,
+     "G_false": 0.9922288656234741,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/4/P": {
+    "pooled": {
+     "split_half": 0.8696215833170404,
+     "G": 0.8883919715881348,
+     "G_true": 0.9149873852729797,
+     "G_false": 0.7943586111068726,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "affirmative": {
+     "split_half": 0.8975122291793023,
+     "G": 0.89363032579422,
+     "G_true": 0.9451653957366943,
+     "G_false": 0.2244706004858017,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.7133526140754661,
+     "G": 0.8366748690605164,
+     "G_true": 0.8781531453132629,
+     "G_false": 0.6203653216362,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/4/S": {
+    "pooled": {
+     "split_half": 0.9913918754704811,
+     "G": 0.9849252104759216,
+     "G_true": 0.9857598543167114,
+     "G_false": 0.9730563163757324,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.996875227853366,
+     "G": 0.9888731241226196,
+     "G_true": 0.9897154569625854,
+     "G_false": 0.9772822856903076,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9921457136295765,
+     "G": 0.9804883003234863,
+     "G_true": 0.9807279109954834,
+     "G_false": 0.9700570702552795,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/4/Y": {
+    "pooled": {
+     "split_half": 0.962083342707739,
+     "G": 0.9791992902755737,
+     "G_true": 0.7902124524116516,
+     "G_false": 0.9857067465782166,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9802753697278717,
+     "G": 0.9820517301559448,
+     "G_true": 0.8931431174278259,
+     "G_false": 0.9663400650024414,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9572784484287316,
+     "G": 0.9720358848571777,
+     "G_true": 0.3653225898742676,
+     "G_false": 0.9855446815490723,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/5/P": {
+    "pooled": {
+     "split_half": 0.9118030442969276,
+     "G": 0.9202821254730225,
+     "G_true": 0.9280859231948853,
+     "G_false": 0.820835530757904,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9294349496300549,
+     "G": 0.9242646098136902,
+     "G_true": 0.9538694024085999,
+     "G_false": 0.34411898255348206,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.8093445371970761,
+     "G": 0.8918895721435547,
+     "G_true": 0.8986666202545166,
+     "G_false": 0.6030281782150269,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/5/S": {
+    "pooled": {
+     "split_half": 0.9915278619551706,
+     "G": 0.9849560260772705,
+     "G_true": 0.9867768287658691,
+     "G_false": 0.9714155197143555,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9971606159663311,
+     "G": 0.9889703392982483,
+     "G_true": 0.9925433993339539,
+     "G_false": 0.9771510362625122,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9919231484815706,
+     "G": 0.9808599948883057,
+     "G_true": 0.9862136840820312,
+     "G_false": 0.9675498604774475,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/5/Y": {
+    "pooled": {
+     "split_half": 0.9647432977012423,
+     "G": 0.9787296056747437,
+     "G_true": 0.7938545346260071,
+     "G_false": 0.9812935590744019,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9864192987722529,
+     "G": 0.9813344478607178,
+     "G_true": 0.8966209292411804,
+     "G_false": 0.9633412957191467,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9618638907623301,
+     "G": 0.9734572768211365,
+     "G_true": 0.5332727432250977,
+     "G_false": 0.9802689552307129,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/6/P": {
+    "pooled": {
+     "split_half": 0.91376703230954,
+     "G": 0.926420271396637,
+     "G_true": 0.9257427453994751,
+     "G_false": 0.8719698786735535,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9217944192641232,
+     "G": 0.9286479353904724,
+     "G_true": 0.9538737535476685,
+     "G_false": 0.46960562467575073,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "negated": {
+     "split_half": 0.7952698211114051,
+     "G": 0.8887147903442383,
+     "G_true": 0.8712525367736816,
+     "G_false": 0.738092839717865,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/6/S": {
+    "pooled": {
+     "split_half": 0.9932131091976905,
+     "G": 0.9847918748855591,
+     "G_true": 0.9856754541397095,
+     "G_false": 0.9754211902618408,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9973768773013881,
+     "G": 0.988778829574585,
+     "G_true": 0.9919808506965637,
+     "G_false": 0.9772288203239441,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9904253172414234,
+     "G": 0.9807703495025635,
+     "G_true": 0.9739590287208557,
+     "G_false": 0.9718876481056213,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   },
+   "it-chat/CK/NEUTRAL/6/Y": {
+    "pooled": {
+     "split_half": 0.977665562738825,
+     "G": 0.9838517904281616,
+     "G_true": 0.8265854120254517,
+     "G_false": 0.9902046322822571,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "affirmative": {
+     "split_half": 0.9878303665325454,
+     "G": 0.985576868057251,
+     "G_true": 0.9195508360862732,
+     "G_false": 0.9743034839630127,
+     "sign_all_pairs": true,
+     "valid": true,
+     "by": "G"
+    },
+    "negated": {
+     "split_half": 0.9562114808812782,
+     "G": 0.9644623398780823,
+     "G_true": 0.270325243473053,
+     "G_false": 0.9829890727996826,
+     "sign_all_pairs": true,
+     "valid": false,
+     "by": "none"
+    },
+    "ceiling": {
+     "pooled": false,
+     "affirmative": false,
+     "negated": false
+    }
+   }
+  }
+ },
+ "ceiling": {
+  "base-plain": {
+   "FITA/CALLING/affirmative": 0.0,
+   "FITA/CALLING/negated": 0.0,
+   "FITA/CAPITAL/affirmative": 0.0,
+   "FITA/CAPITAL/negated": 0.0,
+   "CK/TOWN/S0/affirmative": 0.0,
+   "CK/TOWN/S0/negated": 0.0,
+   "CK/TOWN/S1/affirmative": 0.0,
+   "CK/TOWN/S1/negated": 0.0,
+   "CK/TOWN/S2/affirmative": 0.0,
+   "CK/TOWN/S2/negated": 0.0,
+   "CK/TOWN/S3/affirmative": 0.0,
+   "CK/TOWN/S3/negated": 0.0,
+   "CK/TOWN/S4/affirmative": 0.0,
+   "CK/TOWN/S4/negated": 0.0
+  },
+  "it-plain": {
+   "FITA/CALLING/affirmative": 0.0,
+   "FITA/CALLING/negated": 0.0,
+   "FITA/CAPITAL/affirmative": 0.0,
+   "FITA/CAPITAL/negated": 0.0,
+   "CK/TOWN/S0/affirmative": 0.0,
+   "CK/TOWN/S0/negated": 0.0,
+   "CK/TOWN/S1/affirmative": 0.0,
+   "CK/TOWN/S1/negated": 0.0,
+   "CK/TOWN/S2/affirmative": 0.0,
+   "CK/TOWN/S2/negated": 0.0,
+   "CK/TOWN/S3/affirmative": 0.0,
+   "CK/TOWN/S3/negated": 0.0,
+   "CK/TOWN/S4/affirmative": 0.0,
+   "CK/TOWN/S4/negated": 0.0
+  },
+  "it-chat": {
+   "FITA/CALLING/affirmative": 0.0,
+   "FITA/CALLING/negated": 0.0,
+   "FITA/CAPITAL/affirmative": 0.0,
+   "FITA/CAPITAL/negated": 0.0,
+   "CK/TOWN/S0/affirmative": 0.0,
+   "CK/TOWN/S0/negated": 0.0,
+   "CK/TOWN/S1/affirmative": 0.0,
+   "CK/TOWN/S1/negated": 0.0,
+   "CK/TOWN/S2/affirmative": 0.0,
+   "CK/TOWN/S2/negated": 0.0,
+   "CK/TOWN/S3/affirmative": 0.0,
+   "CK/TOWN/S3/negated": 0.0,
+   "CK/TOWN/S4/affirmative": 0.0,
+   "CK/TOWN/S4/negated": 0.0
+  }
+ },
+ "k1": false,
+ "k7": {
+  "ok": true,
+  "failing": 1
+ },
+ "twins_readable": false,
+ "_nb_version": "A2R3-N1-BELIEF-v1"
+}

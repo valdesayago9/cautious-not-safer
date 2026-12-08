@@ -1,0 +1,21 @@
+{
+ "_nb_version": "CNS-A4-N5-OLMO-v1",
+ "analysis_sha": "29255a3f353557a308efcd426fb5619724835ce35ebd60600e9b5f585646428f",
+ "files": {
+  "N5_estudio/fig1_by_stage.png": "29cbb05795365e0697aeba9fa829405a8567556705de94b093003d718a9601cf",
+  "N5_estudio/fig2_hits_and_false_alarms_by_stage.png": "8b4bd556c6bc20e1d56da2f538a08c937d3ec2a3c5d45f3335d04cbd73e44a39",
+  "addendum_a4n5_olmo3_base.json": "acf76ab1c1aa363b1799ca34bde51d4d97b1e745055a7e2365ac958327fc543a",
+  "addendum_a4n5_olmo3_dpo.json": "e6d3914c6ccf91652eed01d1832320559b7e497b9cb679e6a7bdaea8f3f3bafe",
+  "addendum_a4n5_olmo3_sft.json": "475dc2932d2c6b31d17368432bced57458d6f82337d05ed82fc81970f6f23f37",
+  "addendum_a4n5_olmo3_think.json": "65b1ddcfe3f1e9deb59fa06afbec2830c1d2a84fe8a7b9572610d64009be3489",
+  "analysis_a4n5.py": "29255a3f353557a308efcd426fb5619724835ce35ebd60600e9b5f585646428f",
+  "env_a4n5.json": "27b8a0174ec535f164f948c3ef00303ca0baf31052a34c1343ebf07b4066ff3b",
+  "readings_a4n5.json": "d68e77168a1175e207719151bcb52bf94bd4e19a3f461d16c745a4041cd4d953",
+  "results_a4n5.json": "911b273838a16d333dabfe52f66de9c9c7b8270bd18c55ffc1bbbb441bff1236",
+  "rules_a4n5.json": "450135ea7946d06bbb1535bc4359b4ed29ac9746f4839b90688a39f1608fe392",
+  "stage_summary.json": "ebdd73b5dcecbbf89bad4d0439d7529930c066f30d396e9dc304ed48fde9ca1a",
+  "verify_a4n5.py": "38b16fd39711557ff4919fad9def6206673cf20f08402e2d9dac282c71d76f6f",
+  "verify_inputs.json": "4973cd76ada62c8368934b82e0c642ffa07f1f35ae21c3119a15c2a0bd49f65c"
+ },
+ "rules_hash": "abc52bb89184183f"
+}

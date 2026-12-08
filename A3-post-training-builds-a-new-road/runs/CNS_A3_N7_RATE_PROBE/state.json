@@ -1,0 +1,68 @@
+{
+ "batches": {
+  "haiku": "msgbatch_01TCX4sx5oVW6S4m7CCP8RM9",
+  "sonnet": "msgbatch_01KQ7H1cHHjjRbndQwz2or8F"
+ },
+ "collected": true,
+ "cost_usd": 1.56225125,
+ "estimate_usd": {
+  "haiku": 0.07709284375,
+  "sonnet": 1.5418568750000001
+ },
+ "preflight": {
+  "haiku#0": {
+   "ok": true,
+   "output_tokens": [
+    20,
+    20,
+    20
+   ],
+   "setting": {
+    "output_config": {
+     "effort": "low"
+    },
+    "thinking": {
+     "type": "disabled"
+    }
+   },
+   "why": ""
+  },
+  "sonnet#0": {
+   "ok": true,
+   "output_tokens": [
+    20,
+    20,
+    20
+   ],
+   "setting": {
+    "output_config": {
+     "effort": "low"
+    },
+    "thinking": {
+     "type": "between_tools"
+    }
+   },
+   "why": ""
+  }
+ },
+ "rules": "9925729d80a74f8e",
+ "settings": {
+  "haiku": 0,
+  "sonnet": 0
+ },
+ "usage": {
+  "haiku": {
+   "errored": 0,
+   "input": 473960,
+   "max_tokens_stop": 7629,
+   "output": 162753
+  },
+  "sonnet": {
+   "errored": 0,
+   "input": 473960,
+   "max_tokens_stop": 10238,
+   "output": 204781
+  }
+ },
+ "version": "CNS-A3-N7-RATE-PROBE-v1"
+}

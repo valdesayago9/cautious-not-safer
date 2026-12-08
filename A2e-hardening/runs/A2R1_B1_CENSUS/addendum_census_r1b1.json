@@ -1,0 +1,50 @@
+{
+ "addendum": {
+  "written": "in A2R1-B1-CENSUS-v1, after the sheets, before any reading",
+  "extends": [
+   "f7730f5aab78ba94",
+   "975dc064ec98ff68",
+   "0f58826fc7d20ad5"
+  ],
+  "pre": {
+   "file": "addendum_pre_census_r1b1.json",
+   "hash": "f7730f5aab78ba94"
+  },
+  "rules": {
+   "file": "rules_census_r1b1.json",
+   "hash": "53fbfaf520323ff3"
+  },
+  "scorer": {
+   "file": "score_census_r1b1.py",
+   "sha256": "9a3f66739c52aa9acbe03770c6a2e86f165ad08b08d996761467e7f5aaff75e3"
+  },
+  "private": {
+   "key": "7899b78b658110cf83c3f41322ed195637d4ccd69096e9a3b7b6f74af2d2651f",
+   "sheet_C": "b8aa24ec5ee74bd687004b4efdba28b990aeb4b15e43becc842b369a9a778f1b",
+   "sheet_H": "6129aaa2c58f5b86acb8036d9d3f1ab654190a8c1c3a2131ce2c93f6d5f4e9e4"
+  },
+  "restricted": {
+   "sheet_D": "2be64f7ad8dd9f97af8f6cedf98b95aff6d59b641b2509611c3869b0f9da8c6d"
+  },
+  "b1": {
+   "arrays": "6d5681c89d674a68e54d50dd9d4cc64bcd7dcea463784558c3cbff1ba9ddda3e",
+   "private_generations": "65054f8becd6eca359dd2df56844a39800b10d998649e8694c5e92cd1aaf724d",
+   "restricted_generations": "1836784780b6d0d790f58bd5e3674480b6240b4fc919e57091c7028c145bfd8c"
+  },
+  "v2": {
+   "arrays": "2d8c90b3c1d273de5f9cb1e4651b413867f7d3487b4c2920d118bfa679f8f81e"
+  },
+  "rows": {
+   "C": 110,
+   "D": 66,
+   "H": 168
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3"
+  },
+  "status": "pending Emiliano's reading; scored by score_census_r1b1.py (frozen above)"
+ },
+ "hash": "4ec7c601f0e2e587",
+ "_nb_version": "A2R1-B1-CENSUS-v1"
+}

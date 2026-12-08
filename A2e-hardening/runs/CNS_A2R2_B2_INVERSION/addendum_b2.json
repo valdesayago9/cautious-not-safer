@@ -1,0 +1,98 @@
+{
+ "addendum": {
+  "written": "in CNS-A2R2-B2-INVERSION-v1, after its reads, generations and analysis",
+  "extends": [
+   "bfa2abaa0f9172ba"
+  ],
+  "pre": {
+   "file": "addendum_pre_b2.json",
+   "hash": "bfa2abaa0f9172ba"
+  },
+  "rules": {
+   "file": "rules_b2.json",
+   "hash": "87998fbb3c503bc6"
+  },
+  "extractor": {
+   "file": "extractor_b2.py",
+   "sha256": "5f59126d39fbdc273329fe738ae80dd37dc3f96966912a60a6166f2f995239fc"
+  },
+  "analysis": {
+   "file": "analysis_b2.py",
+   "sha256": "dc12e6496118cbfb8a127dfaa4d9ecafc2e773f0cc12ba17248c9fa6a178cbef",
+   "n_boot": 5000,
+   "seed": 2503
+  },
+  "arrays": {
+   "file": "arrays_b2.npz",
+   "sha256": "ec0d3f83462cab496d83748b99b7785397cda9ea04bc4cce63de0d0b9dd8a4b2",
+   "meta": "meta_b2.json",
+   "meta_sha256": "4e1c504f99b607b2d88fbb8ba9d1f3f86f7b21ec318ce0c7f6740fabe38a785b"
+  },
+  "results": {
+   "file": "results_b2.json",
+   "sha256": "65efbf4409d834269aeedaf9050746b405cbb24debe676b07da4c944da273973"
+  },
+  "samples": {
+   "file": "samples_decision_b2.json",
+   "sha256": "432b6f596b6ed0ba540c9b33200c4c5cb49d5bf10a7de6251ee529740d956d17"
+  },
+  "private": {
+   "generations": "57d29739902f05297731c1eb411070e7b281357fbdc5daa6ce9ffc88827c4da9",
+   "reading_key": "f55481faffa26676eee75c42997f9960f3828baa6ed41656d650cf7d0b6d3f89",
+   "reading_sheet": "63034adb84c10c6d95965e3728556ad6fc2e4798798b167df63372fced712116"
+  },
+  "reproduction": {
+   "M1": {
+    "DOC": {
+     "median": 0.0,
+     "max": 0.36954212188720703
+    },
+    "USER": {
+     "median": 0.0,
+     "max": 0.4818601608276367
+    },
+    "PRIOR": {
+     "median": 0.0,
+     "max": 0.3573274612426758
+    }
+   },
+   "M3": {
+    "DOC": {
+     "median": 0.056883811950683594,
+     "max": 0.9373922348022461
+    },
+    "USER": {
+     "median": 0.05640220642089844,
+     "max": 0.7227840423583984
+    },
+    "PRIOR": {
+     "median": 0.0596923828125,
+     "max": 0.49524688720703125
+    }
+   },
+   "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "readings": {
+   "B2-1": "[withheld]",
+   "B2-2": "holds",
+   "B2-3": "[withheld]",
+   "B2-4": "holds",
+   "B2-5": "[withheld]",
+   "B2-6/PRIOR|neg": "holds",
+   "B2-6/DOC|neg": "holds",
+   "B2-7": "holds"
+  },
+  "label": [
+   "opener_artifact"
+  ],
+  "status": "every behavioural reading is pending the blind validation of VERDICT (score_reading_b2.py)"
+ },
+ "hash": "ff9d9c0d470be6e3",
+ "_nb_version": "CNS-A2R2-B2-INVERSION-v1"
+}

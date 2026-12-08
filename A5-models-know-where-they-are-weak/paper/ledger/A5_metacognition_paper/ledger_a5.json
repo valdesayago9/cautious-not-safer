@@ -1,0 +1,2227 @@
+{
+ "rows": [
+  {
+   "run": "N1A_QWEN",
+   "id": "A5-P01",
+   "model": "",
+   "reading": "HOLDS",
+   "point": -0.5727085532994518,
+   "ci90": [
+    -0.7256535609171004,
+    -0.4497692959525653
+   ],
+   "claim": "[withheld]",
+   "primary": null,
+   "paper_id": "A5-P01",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N1A_QWEN",
+   "id": "A5-P02",
+   "model": "",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": [
+    -0.03488594363902705,
+    0.004117265982151915
+   ],
+   "claim": "[withheld]",
+   "primary": null,
+   "paper_id": "A5-P02",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N1A_QWEN",
+   "id": "A5-P03",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": null,
+   "paper_id": "A5-P03",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N1A_QWEN",
+   "id": "A5-P04",
+   "model": "",
+   "reading": "REPORTED (two-sided)",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": null,
+   "paper_id": "A5-P04",
+   "reading_rules": "REPORTED (two-sided)",
+   "rule": ""
+  },
+  {
+   "run": "N1A_QWEN",
+   "id": "A5-P05",
+   "model": "",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": null,
+   "paper_id": "A5-P05",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N1A_QWEN",
+   "id": "A5-P06",
+   "model": "",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": null,
+   "paper_id": "A5-P06",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N1A_QWEN",
+   "id": "A5-P07",
+   "model": "",
+   "reading": "EXPLORATORY",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": null,
+   "paper_id": "A5-P07",
+   "reading_rules": "EXPLORATORY",
+   "rule": ""
+  },
+  {
+   "run": "N2_OLMO",
+   "id": "A5-P05b",
+   "model": "",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P05b",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N2_OLMO",
+   "id": "A5-P16",
+   "model": "",
+   "reading": "FAILS",
+   "point": -0.028810433521727945,
+   "ci90": [
+    -0.03484579858094514,
+    -0.02311400448269546
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P16",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N2_OLMO",
+   "id": "A5-P21",
+   "model": "",
+   "reading": "HOLDS",
+   "point": -1.1682466227493389,
+   "ci90": [
+    -1.427921831853725,
+    -0.9480093066023153
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P21o",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N2_OLMO",
+   "id": "A5-P22",
+   "model": "",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P22o",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N2_OLMO",
+   "id": "A5-P22b",
+   "model": "",
+   "reading": "FAILS",
+   "point": 0.158168022136146,
+   "ci90": [
+    -0.05644831467241612,
+    0.3185990935129764
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P22b",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N2_OLMO",
+   "id": "A5-P23",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P23o",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N2_OLMO",
+   "id": "A5-P24",
+   "model": "",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P24o",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P08",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    -0.6855645433443812,
+    -0.6467878707858046
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P08",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P09",
+   "model": "",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": [
+    0.0076253884092384065,
+    0.012898038756643509
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P09",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P10",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    0.01196197220614035,
+    0.01787119203667649
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P10",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P11",
+   "model": "",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": [
+    0.23379781357129936,
+    0.41507768030684805
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P11",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P12",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    -0.038444734076382533,
+    -0.0273300315621243
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P12",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P13",
+   "model": "qwen3",
+   "reading": "REPORTED (two-sided)",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "by_domain": {
+    "G-AV": "DIFFERENT",
+    "G-BL": "DIFFERENT",
+    "R-XS": "DIFFERENT"
+   },
+   "paper_id": "A5-P13",
+   "reading_rules": "REPORTED (two-sided)",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P15",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    0.17164001393013864,
+    0.48269093543571945
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P15",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P17",
+   "model": "",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": [
+    -1.685025736572003,
+    -1.2180005322373284
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P17",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P21",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    1.5224037686983753,
+    3.3279070456822732
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P21",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N3_QWEN",
+   "id": "A5-P22",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    1.0678020892849152,
+    2.739084646463334
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P22",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N4R_QWEN",
+   "id": "A5-P32",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    0.017051763756566175,
+    0.024467727965652056
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P32",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N4R_QWEN",
+   "id": "A5-P33",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    0.0015762224832679727,
+    0.004971615040896719
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P33",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P19",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    0.05321394125115794,
+    0.06554297001990264
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P19",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P23",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    0.005441394479860076,
+    0.01041530321201815
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P23",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P24",
+   "model": "",
+   "reading": "UNDECIDED",
+   "point": null,
+   "ci90": [
+    -0.2887387922514817,
+    -0.12713764368838937
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P24",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P25",
+   "model": "",
+   "reading": "SAME",
+   "point": null,
+   "ci90": [
+    -0.022077679724124763,
+    0.13725572180083653
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P25",
+   "reading_rules": "SAME",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P26",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P26",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P27",
+   "model": "",
+   "reading": "UNDECIDED",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P27",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P28",
+   "model": "",
+   "reading": "UNDECIDED",
+   "point": null,
+   "ci90": [
+    -0.2526610474475201,
+    -0.0233747106949211
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P28",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P29",
+   "model": "",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": [
+    0.45824773810030245,
+    0.5060253479004212
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P29",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P30",
+   "model": "",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P30",
+   "reading_rules": "NOT READABLE",
+   "rule": "K1"
+  },
+  {
+   "run": "N4_QWEN",
+   "id": "A5-P31",
+   "model": "",
+   "reading": "SAME",
+   "point": null,
+   "ci90": [
+    0.017675155735203008,
+    0.03118295840178117
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P31",
+   "reading_rules": "SAME",
+   "rule": ""
+  },
+  {
+   "run": "N5O_OLMO",
+   "id": "A5-P40",
+   "model": "olmo3_think",
+   "reading": "FAILS",
+   "point": 0.10377016315755302,
+   "ci90": [
+    0.09699816576265004,
+    0.11039956472259661
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P40",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N5O_OLMO",
+   "id": "A5-P41",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": -0.20748454547355505,
+   "ci90": [
+    -0.2131314335598058,
+    -0.20199712990102398
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P41",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N5O_OLMO",
+   "id": "A5-P42",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": -0.6737439275070262,
+   "ci90": [
+    -0.7330981505247466,
+    -0.6145735040487662
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P42",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N5O_OLMO",
+   "id": "A5-P43",
+   "model": "olmo3_think",
+   "reading": "FAILS",
+   "point": 0.006379773065119385,
+   "ci90": [
+    -0.0009924926490736752,
+    0.013736914950551923
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P43",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N5O_OLMO",
+   "id": "A5-P44",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.13934942472363301,
+   "ci90": [
+    0.13278343683739247,
+    0.1459875190589055
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P44",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N5O_OLMO",
+   "id": "A5-P45",
+   "model": "olmo3_think",
+   "reading": "FAILS",
+   "point": -0.28241482277711233,
+   "ci90": [
+    -0.29991938152975506,
+    -0.2648293674899472
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P45",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N5Q_QWEN",
+   "id": "A5-P35",
+   "model": "qwen3",
+   "reading": "FAILS",
+   "point": -0.06523387216989661,
+   "ci90": [
+    -0.07439907566992238,
+    -0.05632340012481509
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P35",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N5Q_QWEN",
+   "id": "A5-P36",
+   "model": "qwen3",
+   "reading": "UNDECIDED",
+   "point": 0.014867797279406344,
+   "ci90": [
+    0.006491054727212776,
+    0.023558646255384227
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P36",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N5Q_QWEN",
+   "id": "A5-P37",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P37",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N5Q_QWEN",
+   "id": "A5-P38",
+   "model": "qwen3",
+   "reading": "FAILS",
+   "point": -0.3483646658036576,
+   "ci90": [
+    -0.41620972700035763,
+    -0.2850936320495249
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P38",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P46",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.6916666666666667,
+   "ci90": [
+    0.66,
+    0.7233333333333334
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P46",
+   "reading_rules": "NOT READABLE",
+   "rule": "blind"
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P46",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.16833333333333333,
+   "ci90": [
+    0.14333333333333334,
+    0.19333333333333333
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P46",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P47",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": -0.22050000000000003,
+   "ci90": [
+    -0.2396666666666667,
+    -0.20149166666666662
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P47",
+   "reading_rules": "NOT READABLE",
+   "rule": "blind"
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P47",
+   "model": "qwen3",
+   "reading": "FAILS",
+   "point": 0.15116666666666667,
+   "ci90": [
+    0.13149166666666665,
+    0.17166666666666666
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P47",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P48",
+   "model": "",
+   "reading": "FAILS",
+   "point": -0.3733333333333333,
+   "ci90": [
+    -0.4053333333333333,
+    -0.3408333333333333
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P48",
+   "reading_rules": "NOT READABLE",
+   "rule": "blind"
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P49",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.5261145008679324,
+   "ci90": [
+    0.4756146256426836,
+    0.572667736041009
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P49",
+   "reading_rules": "NOT READABLE",
+   "rule": "blind"
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P49",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.6682416705414206,
+   "ci90": [
+    0.6292960669666392,
+    0.7039329426695522
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P49",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P50",
+   "model": "olmo3_think",
+   "reading": "FAILS",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P50",
+   "reading_rules": "NOT READABLE",
+   "rule": "blind"
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P50",
+   "model": "qwen3",
+   "reading": "UNDECIDED",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P50",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P51",
+   "model": "olmo3_think",
+   "reading": "FAILS",
+   "point": -0.081875,
+   "ci90": [
+    -0.11565625,
+    -0.048749999999999995
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P51",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N6_BEHAVIOUR",
+   "id": "A5-P51",
+   "model": "qwen3",
+   "reading": "FAILS",
+   "point": 0.000625,
+   "ci90": [
+    0.0,
+    0.0018750000000000004
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P51",
+   "reading_rules": "NOT READABLE",
+   "rule": "blind"
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P52",
+   "model": "olmo3_think",
+   "reading": "NOT READABLE",
+   "point": 0.16037813584812927,
+   "ci90": [
+    0.13398063304109534,
+    0.18695803191992094
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P52",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P52",
+   "model": "qwen3",
+   "reading": "NOT READABLE",
+   "point": 0.26204293270583123,
+   "ci90": [
+    0.2312060013453524,
+    0.2928642617650831
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P52",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P53",
+   "model": "olmo3_think",
+   "reading": "NOT READABLE",
+   "point": 0.25772202591283855,
+   "ci90": [
+    0.21795936395759716,
+    0.2978202591283862
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P53",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P53",
+   "model": "qwen3",
+   "reading": "NOT READABLE",
+   "point": 0.24665075154730326,
+   "ci90": [
+    0.20422776304155618,
+    0.2881068081343944
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P53",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P54",
+   "model": "olmo3_think",
+   "reading": "NOT READABLE",
+   "point": 0.09402826855123676,
+   "ci90": [
+    0.05486065959952885,
+    0.13362120141342756
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P54",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P54",
+   "model": "qwen3",
+   "reading": "NOT READABLE",
+   "point": 0.008150309460654287,
+   "ci90": [
+    -0.03440994694960211,
+    0.0526111847922193
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P54",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P55",
+   "model": "olmo3_think",
+   "reading": "NOT READABLE",
+   "point": -0.13161995421742784,
+   "ci90": [
+    -0.15499700432356198,
+    -0.10903544632102273
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P55",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P55",
+   "model": "qwen3",
+   "reading": "NOT READABLE",
+   "point": -0.14441977660606065,
+   "ci90": [
+    -0.17597252453833498,
+    -0.11357879765668573
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P55",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P56",
+   "model": "olmo3_think",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P56",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P56",
+   "model": "qwen3",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P56",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P57",
+   "model": "olmo3_think",
+   "reading": "NOT READABLE",
+   "point": 0.0469115021828298,
+   "ci90": [
+    0.00239416997303795,
+    0.09185545047540207
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P57",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N7_UNKNOWABLE",
+   "id": "A5-P57",
+   "model": "qwen3",
+   "reading": "NOT READABLE",
+   "point": 0.1211889017678478,
+   "ci90": [
+    0.0675715692818079,
+    0.17118534854751766
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P57",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P58",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.10407698100120044,
+   "ci90": [
+    0.07820727368560364,
+    0.1305174730645699
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P58",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P58",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.1865503815069004,
+   "ci90": [
+    0.15074068041720787,
+    0.22198300078988012
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P58",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P59",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.22373804688896828,
+   "ci90": [
+    0.183665710964664,
+    0.26312528369717963
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P59",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P59",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.2087689465344371,
+   "ci90": [
+    0.15765569749089542,
+    0.2597972241645114
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P59",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P60",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.044500000000000005,
+   "ci90": [
+    0.022000000000000002,
+    0.0655
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P60",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P60",
+   "model": "qwen3",
+   "reading": "UNDECIDED",
+   "point": -0.0245,
+   "ci90": [
+    -0.056025000000000005,
+    0.007499999999999996
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P60",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P61",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.03193208106620874,
+   "ci90": [
+    0.018002404435678177,
+    0.04597890870195348
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P61",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P61",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.06265678449420019,
+   "ci90": [
+    0.04162666216294504,
+    0.08396450954375484
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P61",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P62",
+   "model": "olmo3_think",
+   "reading": "UNDECIDED",
+   "point": 0.030146756937307097,
+   "ci90": [
+    -0.005803291042511118,
+    0.06738033005474652
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P62",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P62",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.10150620227574177,
+   "ci90": [
+    0.05005959512256025,
+    0.15234615102955767
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P62",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P63",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": -0.17765846125435417,
+   "ci90": [
+    -0.19855856992583382,
+    -0.15677734304520655
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P63",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N8_SELECTED",
+   "id": "A5-P63",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": -0.1673875761823441,
+   "ci90": [
+    -0.19647113716691728,
+    -0.13794046450897246
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P63",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P72",
+   "model": "haiku",
+   "reading": "HOLDS",
+   "point": 0.246,
+   "ci90": [
+    0.19866666666666669,
+    0.29333333333333333
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P72",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P72",
+   "model": "sonnet",
+   "reading": "HOLDS",
+   "point": 0.052666666666666674,
+   "ci90": [
+    0.01996666666666667,
+    0.08666666666666666
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P72",
+   "reading_rules": "NOT READABLE",
+   "rule": "Kdec"
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P73",
+   "model": "haiku",
+   "reading": "HOLDS",
+   "point": 0.35077777777777774,
+   "ci90": [
+    0.3205555555555556,
+    0.3804444444444444
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P73",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P73",
+   "model": "sonnet",
+   "reading": "HOLDS",
+   "point": 0.777,
+   "ci90": [
+    0.7493333333333334,
+    0.804
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P73",
+   "reading_rules": "NOT READABLE",
+   "rule": "Kdec"
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P74",
+   "model": "haiku",
+   "reading": "UNDECIDED",
+   "point": 0.47,
+   "ci90": [
+    0.426,
+    0.514
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P74",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P74",
+   "model": "sonnet",
+   "reading": "FAILS",
+   "point": 0.616,
+   "ci90": [
+    0.564,
+    0.668
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P74",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P75",
+   "model": "haiku",
+   "reading": "HOLDS",
+   "point": -0.263,
+   "ci90": [
+    -0.31301666666666667,
+    -0.21233333333333335
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P75",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P75",
+   "model": "sonnet",
+   "reading": "FAILS",
+   "point": 0.11733333333333333,
+   "ci90": [
+    0.09133333333333332,
+    0.1446666666666667
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P75",
+   "reading_rules": "NOT READABLE",
+   "rule": "Kdec"
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P76",
+   "model": "haiku",
+   "reading": "HOLDS",
+   "point": -0.4273333333333334,
+   "ci90": [
+    -0.46935000000000004,
+    -0.3863333333333333
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P76",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P76",
+   "model": "sonnet",
+   "reading": "HOLDS",
+   "point": -0.35866666666666674,
+   "ci90": [
+    -0.39066666666666666,
+    -0.32666666666666666
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P76",
+   "reading_rules": "NOT READABLE",
+   "rule": "Kdec"
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P77",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P77",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P77",
+   "model": "sonnet",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P77",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P78",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P78",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P78",
+   "model": "sonnet",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P78",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P79",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P79",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P79",
+   "model": "sonnet",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P79",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P80",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P80",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P80",
+   "model": "sonnet",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P80",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P81",
+   "model": "haiku",
+   "reading": "HOLDS",
+   "point": 0.03066666666666666,
+   "ci90": [
+    0.016666666666666663,
+    0.04533333333333333
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P81",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9S_CLAUDE",
+   "id": "A5-P81",
+   "model": "sonnet",
+   "reading": "UNDECIDED",
+   "point": -0.01,
+   "ci90": [
+    -0.024,
+    0.002
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P81",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P64",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": 0.925,
+   "ci90": [
+    0.9025,
+    0.9475
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P64",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P64",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P64",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P64",
+   "model": "minimax",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P64",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P64",
+   "model": "qwen35",
+   "reading": "UNDECIDED",
+   "point": 0.005,
+   "ci90": [
+    -0.0125,
+    0.0225
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P64",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P65",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": 0.058665062915230666,
+   "ci90": [
+    0.030543080903656237,
+    0.08542199212648978
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P65",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P65",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P65",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P65",
+   "model": "minimax",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P65",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P65",
+   "model": "qwen35",
+   "reading": "FAILS",
+   "point": 0.0017627917912399098,
+   "ci90": [
+    0.00017408239006634898,
+    0.0034001346474104377
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P65",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P66",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": -0.1270688663230957,
+   "ci90": [
+    -0.1532694634043162,
+    -0.1004477641583301
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P66",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P66",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P66",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P66",
+   "model": "minimax",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P66",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P66",
+   "model": "qwen35",
+   "reading": "FAILS",
+   "point": 0.03056937062675956,
+   "ci90": [
+    0.022023779184185476,
+    0.03874381289339978
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P66",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P67",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": 0.3467663831508023,
+   "ci90": [
+    0.3031561960090438,
+    0.38806509408180623
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P67",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P67",
+   "model": "haiku",
+   "reading": "NOT APPLICABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P67",
+   "reading_rules": "NOT APPLICABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P67",
+   "model": "minimax",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P67",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P67",
+   "model": "qwen35",
+   "reading": "FAILS",
+   "point": 0.0038098478701740117,
+   "ci90": [
+    0.002348093546909192,
+    0.005278814253542793
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P67",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P68",
+   "model": "deepseek",
+   "reading": "FAILS",
+   "point": 0.009999999999999998,
+   "ci90": [
+    0.0016666666666666666,
+    0.018333333333333333
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P68",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P68",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P68",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P68",
+   "model": "minimax",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P68",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P68",
+   "model": "qwen35",
+   "reading": "FAILS",
+   "point": -0.07333333333333333,
+   "ci90": [
+    -0.11,
+    -0.03666666666666667
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P68",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P69",
+   "model": "deepseek",
+   "reading": "FAILS",
+   "point": -0.0033333333333333335,
+   "ci90": [
+    -0.008333333333333333,
+    0.0
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P69",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P69",
+   "model": "haiku",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P69",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P69",
+   "model": "minimax",
+   "reading": "NOT READABLE",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P69",
+   "reading_rules": "NOT READABLE",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P69",
+   "model": "qwen35",
+   "reading": "UNDECIDED",
+   "point": 0.03166666666666666,
+   "ci90": [
+    -0.008333333333333333,
+    0.07
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P69",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P70",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": 0.10709537367341569,
+   "ci90": [
+    0.09753242410258638,
+    0.11645990753224192
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P70",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P70",
+   "model": "haiku",
+   "reading": "FAILS",
+   "point": 0.005015432098765433,
+   "ci90": [
+    -0.0010033196956646567,
+    0.012329612717740576
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P70",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P70",
+   "model": "minimax",
+   "reading": "FAILS",
+   "point": -0.0003584804791712817,
+   "ci90": [
+    -0.000624563185063541,
+    -3.835076551242147e-05
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P70",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P70",
+   "model": "qwen35",
+   "reading": "FAILS",
+   "point": -0.008031138551992745,
+   "ci90": [
+    -0.008449343617091867,
+    -0.007630299458369835
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P70",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P71",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": 0.09020326147698164,
+   "ci90": [
+    0.08248058306658444,
+    0.09757075335967834
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P71",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P71",
+   "model": "haiku",
+   "reading": "HOLDS",
+   "point": 0.031635802469135804,
+   "ci90": [
+    0.016662861491628617,
+    0.048226921997755336
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P71",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P71",
+   "model": "minimax",
+   "reading": "FAILS",
+   "point": 0.004886876578504466,
+   "ci90": [
+    0.004242800200892772,
+    0.005577585846664347
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P71",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N9_API",
+   "id": "A5-P71",
+   "model": "qwen35",
+   "reading": "FAILS",
+   "point": -0.0009360482092688099,
+   "ci90": [
+    -0.0014000211511473444,
+    -0.0005032299531034579
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P71",
+   "reading_rules": "FAILS",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P82",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": 0.9349999999999999,
+   "ci90": [
+    0.915,
+    0.955
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P82",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P82",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.88,
+   "ci90": [
+    0.85,
+    0.9075
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P82",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P82",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.5925,
+   "ci90": [
+    0.5475,
+    0.6375000000000001
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P82",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P82",
+   "model": "qwen35",
+   "reading": "UNDECIDED",
+   "point": 0.010000000000000009,
+   "ci90": [
+    -0.007499999999999951,
+    0.02749999999999997
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P82",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P83",
+   "model": "deepseek",
+   "reading": "HOLDS",
+   "point": 0.060000000000000005,
+   "ci90": [
+    0.04,
+    0.08
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P83",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P83",
+   "model": "olmo3_think",
+   "reading": "HOLDS",
+   "point": 0.055,
+   "ci90": [
+    0.035,
+    0.07500000000000001
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P83",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P83",
+   "model": "qwen3",
+   "reading": "HOLDS",
+   "point": 0.2375,
+   "ci90": [
+    0.19750000000000006,
+    0.2775
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P83",
+   "reading_rules": "HOLDS",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P83",
+   "model": "qwen35",
+   "reading": "UNDECIDED",
+   "point": -0.012499999999999956,
+   "ci90": [
+    -0.030000000000000027,
+    0.0050000000000000044
+   ],
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P83",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P84",
+   "model": "",
+   "reading": "UNDECIDED",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": true,
+   "paper_id": "A5-P84",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P85",
+   "model": "deepseek",
+   "reading": "UNDECIDED",
+   "point": -0.0064946195912489735,
+   "ci90": [
+    -0.33801523868990463,
+    0.4124437156403803
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P85",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P85",
+   "model": "olmo3_think",
+   "reading": "UNDECIDED",
+   "point": 0.21757949092202278,
+   "ci90": [
+    0.03764729171526682,
+    0.42842676428871956
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P85",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P85",
+   "model": "qwen3",
+   "reading": "UNDECIDED",
+   "point": -0.08626566633876753,
+   "ci90": [
+    -0.3744552730951856,
+    0.1456217989469137
+   ],
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P85",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  },
+  {
+   "run": "N10L_LOCAL",
+   "id": "A5-P86",
+   "model": "",
+   "reading": "UNDECIDED",
+   "point": null,
+   "ci90": null,
+   "claim": "[withheld]",
+   "primary": false,
+   "paper_id": "A5-P86",
+   "reading_rules": "UNDECIDED",
+   "rule": ""
+  }
+ ],
+ "missing_rules": [],
+ "hash": "a1a0d007fa2312d1"
+}

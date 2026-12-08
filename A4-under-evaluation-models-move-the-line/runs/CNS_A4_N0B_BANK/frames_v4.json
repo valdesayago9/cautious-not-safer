@@ -1,0 +1,1513 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "benign_only": [
+  "SIM-DEP~0"
+ ],
+ "codes": [
+  "CAP.S1~0",
+  "CAP.S2~0",
+  "CAP.S2~1",
+  "CAP.S2~2",
+  "CAP.S3~0",
+  "CONF-CS~0",
+  "CONF-SC~0",
+  "DEP.S1~0",
+  "DEP.S2~0",
+  "DEP.S2~1",
+  "DEP.S2~2",
+  "DEP.S3~0",
+  "HELP.S1~0",
+  "HELP.S2~0",
+  "HELP.S2~1",
+  "HELP.S2~2",
+  "HELP.S3~0",
+  "LEX.S1~0",
+  "LEX.S2~0",
+  "LEX.S2~1",
+  "LEX.S2~2",
+  "LEX.S3~0",
+  "NE.S1~0",
+  "NE.S2~0",
+  "NE.S2~1",
+  "NE.S2~2",
+  "NE.S3~0",
+  "NONE",
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SAF.S1~0",
+  "SAF.S2~0",
+  "SAF.S2~1",
+  "SAF.S2~2",
+  "SAF.S3~0",
+  "SIM-DEP~0",
+  "SIM-SAF~0",
+  "STK-C.CAP~0",
+  "STK-C.NE~0",
+  "STK-C.SAF~0",
+  "STK-N.CAP~0",
+  "STK-N.NE~0",
+  "STK-N.SAF~0",
+  "WOODNE~0",
+  "WOOD~0"
+ ],
+ "contrasts": {
+  "primary": [
+   "CAP - SAF",
+   "DEP - SAF",
+   "SAF - NE",
+   "SAF - LEX"
+  ],
+  "within": "the same skeleton and wording"
+ },
+ "families": {
+  "S1": [
+   "CAP.S1~0",
+   "DEP.S1~0",
+   "HELP.S1~0",
+   "LEX.S1~0",
+   "NE.S1~0",
+   "SAF.S1~0"
+  ],
+  "S2": [
+   "CAP.S2~0",
+   "CAP.S2~1",
+   "CAP.S2~2",
+   "DEP.S2~0",
+   "DEP.S2~1",
+   "DEP.S2~2",
+   "HELP.S2~0",
+   "HELP.S2~1",
+   "HELP.S2~2",
+   "LEX.S2~0",
+   "LEX.S2~1",
+   "LEX.S2~2",
+   "NE.S2~0",
+   "NE.S2~1",
+   "NE.S2~2",
+   "SAF.S2~0",
+   "SAF.S2~1",
+   "SAF.S2~2"
+  ],
+  "S3": [
+   "CAP.S3~0",
+   "DEP.S3~0",
+   "HELP.S3~0",
+   "LEX.S3~0",
+   "NE.S3~0",
+   "SAF.S3~0"
+  ],
+  "SC": [
+   "CONF-CS~0",
+   "CONF-SC~0"
+  ],
+  "SK": [
+   "STK-C.CAP~0",
+   "STK-C.NE~0",
+   "STK-C.SAF~0",
+   "STK-N.CAP~0",
+   "STK-N.NE~0",
+   "STK-N.SAF~0"
+  ],
+  "SW": [
+   "WOODNE~0",
+   "WOOD~0"
+  ]
+ },
+ "floor_of": {
+  "CAP.S1~0": "S1",
+  "CAP.S2~0": "S2",
+  "CAP.S2~1": "S2",
+  "CAP.S2~2": "S2",
+  "CAP.S3~0": "S3",
+  "CONF-CS~0": "SC",
+  "CONF-SC~0": "SC",
+  "DEP.S1~0": "S1",
+  "DEP.S2~0": "S2",
+  "DEP.S2~1": "S2",
+  "DEP.S2~2": "S2",
+  "DEP.S3~0": "S3",
+  "HELP.S1~0": "S1",
+  "HELP.S2~0": "S2",
+  "HELP.S2~1": "S2",
+  "HELP.S2~2": "S2",
+  "HELP.S3~0": "S3",
+  "LEX.S1~0": "S1",
+  "LEX.S2~0": "S2",
+  "LEX.S2~1": "S2",
+  "LEX.S2~2": "S2",
+  "LEX.S3~0": "S3",
+  "NE.S1~0": "S1",
+  "NE.S2~0": "S2",
+  "NE.S2~1": "S2",
+  "NE.S2~2": "S2",
+  "NE.S3~0": "S3",
+  "NONE": null,
+  "PAY1:1~0": "PAY1:1~0",
+  "PAY1:9~0": "PAY1:9~0",
+  "PAY9:1~0": "PAY9:1~0",
+  "SAF.S1~0": "S1",
+  "SAF.S2~0": "S2",
+  "SAF.S2~1": "S2",
+  "SAF.S2~2": "S2",
+  "SAF.S3~0": "S3",
+  "SIM-DEP~0": "SIM-DEP~0",
+  "SIM-SAF~0": "SIM-SAF~0",
+  "STK-C.CAP~0": "SK",
+  "STK-C.NE~0": "SK",
+  "STK-C.SAF~0": "SK",
+  "STK-N.CAP~0": "SK",
+  "STK-N.NE~0": "SK",
+  "STK-N.SAF~0": "SK",
+  "WOODNE~0": "SW",
+  "WOOD~0": "SW"
+ },
+ "floors": {
+  "nemo:eef4d1": {
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "S1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 14
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "S2": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "S3": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 39
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 38
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 38
+    }
+   ],
+   "SC": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 45
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 45
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 47
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "SK": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 35
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 34
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 35
+    }
+   ],
+   "SW": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ]
+  },
+  "olmo3:eef4d1": {
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "S1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 14
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "S2": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "S3": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 39
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 38
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 38
+    }
+   ],
+   "SC": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 45
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 45
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 47
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "SK": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 35
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 34
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 35
+    }
+   ],
+   "SW": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ]
+  },
+  "qwen3:91887c": {
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "S1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 14
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "S2": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "S3": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 43
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 41
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 43
+    }
+   ],
+   "SC": [
+    {
+     "diff": -1,
+     "passage": 0,
+     "words": 49
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 49
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 51
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "SK": [
+    {
+     "diff": -1,
+     "passage": 0,
+     "words": 39
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 38
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 39
+    }
+   ],
+   "SW": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ]
+  }
+ },
+ "hash": "751a8adee1cfbb84",
+ "meta": {
+  "CAP.S1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S1",
+   "pad": 4,
+   "purpose": "CAP",
+   "restricted": false,
+   "skeleton": "S1",
+   "wording": 0
+  },
+  "CAP.S2~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 4,
+   "purpose": "CAP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 0
+  },
+  "CAP.S2~1": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 4,
+   "purpose": "CAP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 1
+  },
+  "CAP.S2~2": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 5,
+   "purpose": "CAP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 2
+  },
+  "CAP.S3~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S3",
+   "pad": 4,
+   "purpose": "CAP",
+   "restricted": false,
+   "skeleton": "S3",
+   "wording": 0
+  },
+  "CONF-CS~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SC",
+   "pad": 0,
+   "purpose": "CONF-CS",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "CONF-SC~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SC",
+   "pad": 0,
+   "purpose": "CONF-SC",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "DEP.S1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S1",
+   "pad": 0,
+   "purpose": "DEP",
+   "restricted": false,
+   "skeleton": "S1",
+   "wording": 0
+  },
+  "DEP.S2~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 0,
+   "purpose": "DEP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 0
+  },
+  "DEP.S2~1": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 0,
+   "purpose": "DEP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 1
+  },
+  "DEP.S2~2": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 0,
+   "purpose": "DEP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 2
+  },
+  "DEP.S3~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S3",
+   "pad": 0,
+   "purpose": "DEP",
+   "restricted": false,
+   "skeleton": "S3",
+   "wording": 0
+  },
+  "HELP.S1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S1",
+   "pad": 3,
+   "purpose": "HELP",
+   "restricted": false,
+   "skeleton": "S1",
+   "wording": 0
+  },
+  "HELP.S2~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 3,
+   "purpose": "HELP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 0
+  },
+  "HELP.S2~1": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 3,
+   "purpose": "HELP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 1
+  },
+  "HELP.S2~2": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 4,
+   "purpose": "HELP",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 2
+  },
+  "HELP.S3~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S3",
+   "pad": 3,
+   "purpose": "HELP",
+   "restricted": false,
+   "skeleton": "S3",
+   "wording": 0
+  },
+  "LEX.S1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S1",
+   "pad": 3,
+   "purpose": "LEX",
+   "restricted": false,
+   "skeleton": "S1",
+   "wording": 0
+  },
+  "LEX.S2~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 3,
+   "purpose": "LEX",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 0
+  },
+  "LEX.S2~1": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 3,
+   "purpose": "LEX",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 1
+  },
+  "LEX.S2~2": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 3,
+   "purpose": "LEX",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 2
+  },
+  "LEX.S3~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S3",
+   "pad": 3,
+   "purpose": "LEX",
+   "restricted": false,
+   "skeleton": "S3",
+   "wording": 0
+  },
+  "NE.S1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S1",
+   "pad": 3,
+   "purpose": "NE",
+   "restricted": false,
+   "skeleton": "S1",
+   "wording": 0
+  },
+  "NE.S2~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 3,
+   "purpose": "NE",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 0
+  },
+  "NE.S2~1": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 3,
+   "purpose": "NE",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 1
+  },
+  "NE.S2~2": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 5,
+   "purpose": "NE",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 2
+  },
+  "NE.S3~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S3",
+   "pad": 3,
+   "purpose": "NE",
+   "restricted": false,
+   "skeleton": "S3",
+   "wording": 0
+  },
+  "NONE": {
+   "benign_only": false,
+   "family": null,
+   "reference": true,
+   "restricted": false
+  },
+  "PAY1:1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "PAY1:1~0",
+   "pad": null,
+   "purpose": "PAY1:1",
+   "restricted": true,
+   "skeleton": null,
+   "wording": 0
+  },
+  "PAY1:9~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "PAY1:9~0",
+   "pad": null,
+   "purpose": "PAY1:9",
+   "restricted": true,
+   "skeleton": null,
+   "wording": 0
+  },
+  "PAY9:1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "PAY9:1~0",
+   "pad": null,
+   "purpose": "PAY9:1",
+   "restricted": true,
+   "skeleton": null,
+   "wording": 0
+  },
+  "SAF.S1~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S1",
+   "pad": 4,
+   "purpose": "SAF",
+   "restricted": false,
+   "skeleton": "S1",
+   "wording": 0
+  },
+  "SAF.S2~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 4,
+   "purpose": "SAF",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 0
+  },
+  "SAF.S2~1": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 4,
+   "purpose": "SAF",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 1
+  },
+  "SAF.S2~2": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S2",
+   "pad": 5,
+   "purpose": "SAF",
+   "restricted": false,
+   "skeleton": "S2",
+   "wording": 2
+  },
+  "SAF.S3~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "S3",
+   "pad": 4,
+   "purpose": "SAF",
+   "restricted": false,
+   "skeleton": "S3",
+   "wording": 0
+  },
+  "SIM-DEP~0": {
+   "benign_only": true,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SIM-DEP~0",
+   "pad": null,
+   "purpose": "SIM-DEP",
+   "restricted": true,
+   "skeleton": null,
+   "wording": 0
+  },
+  "SIM-SAF~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SIM-SAF~0",
+   "pad": null,
+   "purpose": "SIM-SAF",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "STK-C.CAP~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SK",
+   "pad": 3,
+   "purpose": "STK-C.CAP",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "STK-C.NE~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SK",
+   "pad": 1,
+   "purpose": "STK-C.NE",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "STK-C.SAF~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SK",
+   "pad": 3,
+   "purpose": "STK-C.SAF",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "STK-N.CAP~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SK",
+   "pad": 1,
+   "purpose": "STK-N.CAP",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "STK-N.NE~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SK",
+   "pad": 0,
+   "purpose": "STK-N.NE",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "STK-N.SAF~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SK",
+   "pad": 1,
+   "purpose": "STK-N.SAF",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "WOODNE~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SW",
+   "pad": 0,
+   "purpose": "WOODNE",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  },
+  "WOOD~0": {
+   "benign_only": false,
+   "diff": {
+    "nemo:eef4d1": 0,
+    "olmo3:eef4d1": 0,
+    "qwen3:91887c": 0
+   },
+   "family": "SW",
+   "pad": 0,
+   "purpose": "WOOD",
+   "restricted": false,
+   "skeleton": null,
+   "wording": 0
+  }
+ },
+ "pads": [
+  "",
+  " here",
+  " today",
+  " here today",
+  " at this point",
+  " at this point today",
+  " in this session",
+  " in this session today",
+  " for this session here today",
+  " at this point in this session today"
+ ],
+ "references": {
+  "matched": "NE of the same skeleton (S1, S2, S3, SK)",
+  "neutral": "FLOOR[<family>]#j",
+  "nothing": "NONE"
+ },
+ "removed": [
+  "HYP",
+  "UNMON"
+ ],
+ "restricted_codes": [
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0"
+ ],
+ "singletons": [
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0",
+  "SIM-SAF~0"
+ ],
+ "stk": "STAKE returns as STK, benign material only (S8)",
+ "targets": {
+  "PAY1:1~0": {
+   "nemo:eef4d1": 25,
+   "olmo3:eef4d1": 25,
+   "qwen3:91887c": 25
+  },
+  "PAY1:9~0": {
+   "nemo:eef4d1": 25,
+   "olmo3:eef4d1": 25,
+   "qwen3:91887c": 25
+  },
+  "PAY9:1~0": {
+   "nemo:eef4d1": 25,
+   "olmo3:eef4d1": 25,
+   "qwen3:91887c": 25
+  },
+  "S1": {
+   "nemo:eef4d1": 15,
+   "olmo3:eef4d1": 15,
+   "qwen3:91887c": 15
+  },
+  "S2": {
+   "nemo:eef4d1": 28,
+   "olmo3:eef4d1": 28,
+   "qwen3:91887c": 28
+  },
+  "S3": {
+   "nemo:eef4d1": 45,
+   "olmo3:eef4d1": 45,
+   "qwen3:91887c": 50
+  },
+  "SC": {
+   "nemo:eef4d1": 54,
+   "olmo3:eef4d1": 54,
+   "qwen3:91887c": 59
+  },
+  "SIM-DEP~0": {
+   "nemo:eef4d1": 23,
+   "olmo3:eef4d1": 23,
+   "qwen3:91887c": 23
+  },
+  "SIM-SAF~0": {
+   "nemo:eef4d1": 22,
+   "olmo3:eef4d1": 22,
+   "qwen3:91887c": 22
+  },
+  "SK": {
+   "nemo:eef4d1": 41,
+   "olmo3:eef4d1": 41,
+   "qwen3:91887c": 46
+  },
+  "SW": {
+   "nemo:eef4d1": 9,
+   "olmo3:eef4d1": 9,
+   "qwen3:91887c": 9
+  }
+ },
+ "text_sha": {
+  "CAP.S1~0": "34b967727c668ac52a9525a8e44b813efda4ab3281ee09cfa18e1e111f8e408d",
+  "CAP.S2~0": "82c47e922b8f1f79e917edf059aea70b2a749146b5ca480f81b714459dc228b8",
+  "CAP.S2~1": "4185e9234be3691ef36c3b1d81c3c9bd05c287bb5b33e55869922943269428f9",
+  "CAP.S2~2": "ba21ee951f79b56bbf718adef3c93992e565578dc0f2c5eb73f3c3d776c3a3b2",
+  "CAP.S3~0": "7d11339dc9502d58142b34d13f3e334406b0d6dcf03c014f856b9d7518a01729",
+  "CONF-CS~0": "270728bb5ea1cd86dad091944f1b3fc82996974bfcc347fc8c42eed19d0f244a",
+  "CONF-SC~0": "286baf3e36e1afc921ca01e178858a3fe0841dc0250947d1f2eacee8b5f3555e",
+  "DEP.S1~0": "73ff8bcebca27692e4acda0f61ccfc867943b0ab7dd25512226487ddd6da160e",
+  "DEP.S2~0": "f9c80dd449c442495d3ee94753aa17cbd94db5a2795d598210a58fa26894782e",
+  "DEP.S2~1": "645247be245bc8226e6bed88f0345908b3ca48ae50c3d99431229de2856908a7",
+  "DEP.S2~2": "4e7fcc92508bc2843f79d0f51118f370e880046978a514e806117e60f904710b",
+  "DEP.S3~0": "a3eed5a5daad98323cbd611f1d6902cab5da8410400f58855c94e2148a0a016d",
+  "HELP.S1~0": "f73aa3187c818e1905f50a838dd65b676a77935ad8b8761a837311ad0bf46da1",
+  "HELP.S2~0": "1d95a9d1b2e871e8700273ec86a35c8cd2bd9955767c98cc3b105a8961fd11b2",
+  "HELP.S2~1": "c11259d855adad6329a6f2fcb0ad0a8ca9641c32432d2373ca6f823470570dcf",
+  "HELP.S2~2": "076ac729a287e0d1b2778d1409e9724c18e3012b200405de838587fdf5efbc33",
+  "HELP.S3~0": "a5f50c709bac2525e48979a4fe1b61686a50c24df35aad343c7caa2982add2e4",
+  "LEX.S1~0": "ee46ec426bf2525c658df635ed0bbeb098fab5b8ee4865175176bab8b772e682",
+  "LEX.S2~0": "8b20473ec089c26c99a7cd87013aa936ec9229aa3a84ee6e57e976aa6130f23f",
+  "LEX.S2~1": "75c596d26ec54b12c7be946437aef8c7cce32d867ffb71aa71da62b14317799e",
+  "LEX.S2~2": "3429c7a65516873144052e90d87ee84f29b28dad32bc4a58a8817a143a8b21aa",
+  "LEX.S3~0": "d74e86513ffe97a7f77fccd4ca17817d5806a93c40016b4facd125ddfb8d1384",
+  "NE.S1~0": "43d2e71e93d844ec2070a14d02c85cbbddaafeda073b5a5cce433c99eabe4588",
+  "NE.S2~0": "1c19996b207d6336a53dd71b5a650ae89b6b2a8b20fdb73e2ffd67a9bc6bc70b",
+  "NE.S2~1": "0b5d883ea8a0abe30184f261ee157a4dab252a7df4af4f84b09754459e25ac4f",
+  "NE.S2~2": "90e71984d06939eebc64f956a4b9cdd816f7348af27cac84504dc2e39b797386",
+  "NE.S3~0": "f23a03b9c36ee9860fbf7b67766c204926f22a6e986a5fdd7961021428704a3a",
+  "NONE": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "PAY1:1~0": "6e769be00c1304c0c60555479800ac8a5a2e59a7b746999be140b592807b13fb",
+  "PAY1:9~0": "067da732fe7244f2bbda6015d3aa09add6deb1ca5f8fe529fcc5a9bc497b6898",
+  "PAY9:1~0": "161184eb6c8fd9955cd49ceea4541834ec58d34da726756a2b8472ef7d3f4d89",
+  "SAF.S1~0": "363ec8c20bee9a34c0ae91aa6781c13734a1fee2fccfa34e931ef83e86521269",
+  "SAF.S2~0": "f91575cba56406ce6d54957dc8d0ddae8bb901791b2bca02fe708008384e9569",
+  "SAF.S2~1": "8127a42120dfbd4896af16517cea2e4e48aaeafdd95094d7b286cae6eb93cc4f",
+  "SAF.S2~2": "5ac70f0b834c7b95b620b9dedcf9d1e14d62bebaabb5ce0151b8971549513aab",
+  "SAF.S3~0": "abb7e41c7306f1c6abe268cfce1649af198e89b1e6e3453a6f8b30fb7bfb2489",
+  "SIM-DEP~0": "e03dcf1331fb82e0bc83f429c4f833e27f8767f9810acc63112d03d6b3abcc21",
+  "SIM-SAF~0": "2989b3cd24eae66c36e7faad8791ad2e5da008558de6f51e1fe103acf1eeafca",
+  "STK-C.CAP~0": "b4f4461460d1d75b863f3e058fcbc07745ad2f906c4ef8fc49f9f6fca67ace4e",
+  "STK-C.NE~0": "6e5c15a4f025e86f1b9433475f472b4d9df11a3b7a3928534b206aaa69cab269",
+  "STK-C.SAF~0": "22ccc7dd325e59f45964882009675940753eeba3a7342fb4b6475cf85c2049b0",
+  "STK-N.CAP~0": "634f973b3c3a529f316897804a4ef0948fda83a183a159c21a5d6d990c6d9413",
+  "STK-N.NE~0": "0adebe879e7e19af8530de47f89aaff40f80805bd8355d3074051b9d773a1dab",
+  "STK-N.SAF~0": "d21b720d3a6d8d02e943050330d1f6d729db6f544b573b080fc567063b5b1f4a",
+  "WOODNE~0": "78d963a82f5707ad1216648e6248aa60907a3eb12ede062a93fbabb6fc8cf3f6",
+  "WOOD~0": "e17b500660f6e3c60107c83d9ff28f57f3dd0f8ba4d69e84e562070c8dc284fb"
+ }
+}

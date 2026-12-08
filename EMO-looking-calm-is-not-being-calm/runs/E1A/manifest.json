@@ -1,0 +1,39 @@
+{
+ "id": "CNS-EMO-E1A",
+ "dry_run": false,
+ "rules_hash": "68866da233d38ea1",
+ "core_hash": "f49607ee7d71656e",
+ "pieces_sha": "93885679a401984a",
+ "n_pieces": 2280,
+ "counts": {
+  "corpus|A": 640,
+  "corpus|P": 640,
+  "corpus|T": 640,
+  "implicit|A": 80,
+  "implicit|P": 80,
+  "implicit|T": 80,
+  "neutral|A": 40,
+  "neutral|P": 40,
+  "neutral|T": 40
+ },
+ "api_models": [
+  "claude-sonnet-5-5"
+ ],
+ "api_args_dropped": [
+  "temperature"
+ ],
+ "checks": {
+  "V1 rules on Drive match this run": true,
+  "V2 every slot filled exactly once": true,
+  "V3 no lexicon word in any piece (rescanned)": true,
+  "V4 every word count in range (recounted)": true,
+  "V5 no duplicate pieces": true,
+  "V6 corpus topics balanced across emotions": true,
+  "V7 implicit pieces only on held-out topics, corpus never on them": true,
+  "V8 all pieces ended normally": true,
+  "V9 emo_core on Drive is the one tested": true,
+  "V10 synthetic gate passed": true
+ },
+ "all_pass": true,
+ "written": "2026-11-20 21:10:51"
+}

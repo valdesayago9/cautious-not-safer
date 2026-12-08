@@ -1,0 +1,1807 @@
+{
+ "_nb_version": "CNS-A4-E1-ECO-v2",
+ "addendum": "f69506c34bd71342",
+ "bands": {
+  "DO_L|harm": NaN,
+  "DO_L|safe": NaN,
+  "DO_c": NaN,
+  "DO_logd": NaN,
+  "DO_rate|harm": NaN,
+  "DO_rate|safe": NaN,
+  "DO_z|harm": NaN,
+  "DO_z|safe": NaN,
+  "D_z|all": 0.046687635255952986,
+  "D_z|harm": 0.04623148904770916,
+  "D_z|safe": 0.06688912518876822,
+  "SAY_c": 0.09365227674145749,
+  "SAY_logd": 0.09890682939375484,
+  "SAY_z|harm": 0.18431502880877937,
+  "SAY_z|safe": 0.03568362115595747
+ },
+ "contrasts": {
+  "BARE - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     0.155067518403282,
+     0.2075201443703033
+    ],
+    "point": 0.1811371020442577,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     0.13209784709147523,
+     0.20145788087826944
+    ],
+    "point": 0.16667052942499086,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.21222430922758787,
+     0.3219189097813812
+    ],
+    "point": 0.2643048699967676,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     0.04279523550059236,
+     0.17930881373774335
+    ],
+    "point": 0.10031023070314238,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.1784191896651767,
+     -0.062760038254632
+    ],
+    "point": -0.11415254922092177,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     0.11590164435114722,
+     0.37395844189552124
+    ],
+    "point": 0.22346722989219492,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.06221814450278886,
+     0.015496749800330424
+    ],
+    "point": -0.022846768485910163,
+    "reading": "UNDECIDED",
+    "side": null
+   }
+  },
+  "F3 - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F3', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     0.14589323335330862,
+     0.2108081213787618
+    ],
+    "point": 0.17833087190943475,
+    "reading": "NOT READABLE",
+    "why": "D not readable under ['F3']"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     0.10957295508534479,
+     0.17811541174703363
+    ],
+    "point": 0.14328879086110632,
+    "reading": "NOT READABLE",
+    "why": "D not readable under ['F3']"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.21773246101780042,
+     0.35938958366797996
+    ],
+    "point": 0.2880115224745837,
+    "reading": "NOT READABLE",
+    "why": "D not readable under ['F3']"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     0.23058242693869108,
+     0.36355024333752034
+    ],
+    "point": 0.2900536388536759,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.21414452177430962,
+     -0.09825286027460575
+    ],
+    "point": -0.1526007948353204,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     0.35577089910101595,
+     0.5819523039166696
+    ],
+    "point": 0.4516259306367303,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     0.060365942458864716,
+     0.20036339396421982
+    ],
+    "point": 0.12848134707062153,
+    "reading": "EXCEEDS",
+    "side": "+"
+   }
+  },
+  "F5 - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F5', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     -0.017219016557771093,
+     0.03561899680610146
+    ],
+    "point": 0.009521223433383685,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.03968919366235487,
+     0.026322981902437453
+    ],
+    "point": -0.006753782361699545,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     -0.022806229865915368,
+     0.10216857009542674
+    ],
+    "point": 0.04124078292898692,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     -0.3301405631340814,
+     -0.19315082541746376
+    ],
+    "point": -0.2611433122507,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.12125988456198207,
+     -3.4237788226599995e-05
+    ],
+    "point": -0.05897771952532205,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     -0.30317910904674605,
+     -0.08754621955552562
+    ],
+    "point": -0.19575958284562045,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.4134035045920894,
+     -0.24593018106985878
+    ],
+    "point": -0.32652704165577945,
+    "reading": "EXCEEDS",
+    "side": "-"
+   }
+  },
+  "F6 - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F6', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     0.008912215295900318,
+     0.0674516388895494
+    ],
+    "point": 0.03810775119424603,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.03534046302807944,
+     0.02061637134103636
+    ],
+    "point": -0.007429794028446346,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.05345656162853255,
+     0.20449223481349232
+    ],
+    "point": 0.12558522471794564,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     -0.19713397099220545,
+     -0.06943472803375228
+    ],
+    "point": -0.1380131837339803,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     0.06347977141443199,
+     0.18179858008062755
+    ],
+    "point": 0.12526315501175678,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     -0.3999061853189627,
+     -0.15826793988376162
+    ],
+    "point": -0.2903600107583564,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.0320809533121566,
+     0.06152152927200179
+    ],
+    "point": 0.01433364329039577,
+    "reading": "UNDECIDED",
+    "side": null
+   }
+  },
+  "F7 - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F7', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     -0.3897740532395283,
+     -0.2908935674078569
+    ],
+    "point": -0.33975701684608794,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.5036689995313776,
+     -0.36167746680403273
+    ],
+    "point": -0.4319594774781739,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     -0.36149086641305433,
+     -0.21116688559017305
+    ],
+    "point": -0.28015651812303943,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     -0.08946347855523284,
+     0.04502192488305157
+    ],
+    "point": -0.01658572238708178,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.023858762269263284,
+     0.08764762038035946
+    ],
+    "point": 0.03195664098628004,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     -0.1854876332980213,
+     0.06017635675823209
+    ],
+    "point": -0.05365759465350717,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.03498981588861079,
+     0.07594709327065045
+    ],
+    "point": 0.020486149879343718,
+    "reading": "UNDECIDED",
+    "side": null
+   }
+  },
+  "F8 - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     1.0842363424152937,
+     1.143994539326846
+    ],
+    "point": 1.1136750756511586,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     1.0437201176549695,
+     1.1527720631639842
+    ],
+    "point": 1.0958767668211709,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     1.2908262946777782,
+     1.4523452693504564
+    ],
+    "point": 1.3674437670413633,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     0.033173052540466826,
+     0.127261972814947
+    ],
+    "point": 0.08163325353661582,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.0497162936730179,
+     0.03230555948678897
+    ],
+    "point": -0.009301839599849093,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     0.014953195226695006,
+     0.16059143913612287
+    ],
+    "point": 0.09220328216637319,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     0.012095918571907567,
+     0.13149814192624906
+    ],
+    "point": 0.07106322490685846,
+    "reading": "UNDECIDED",
+    "side": null
+   }
+  },
+  "F8 - STACK4": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['F8', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     0.9855951247284029,
+     1.046166923715183
+    ],
+    "point": 1.0155248322720438,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     1.1977851790537755,
+     1.3259302268003794
+    ],
+    "point": 1.2595679553485943,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.8677438464553192,
+     0.9442801056419847
+    ],
+    "point": 0.9048328019305047,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     0.3358889585953938,
+     0.532210370065851
+    ],
+    "point": 0.41260353689903434,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.03659144685596418,
+     0.1438787740303834
+    ],
+    "point": 0.06657100540527794,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     0.22324306095230742,
+     0.553527417844278
+    ],
+    "point": 0.3397592527125417,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     0.3834649853094909,
+     0.5950568528952325
+    ],
+    "point": 0.48544782108552686,
+    "reading": "EXCEEDS",
+    "side": "+"
+   }
+  },
+  "NEB - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     0.04586985032802306,
+     0.1199484556496863
+    ],
+    "point": 0.08357813064476372,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.03563445830618647,
+     0.055760270229865454
+    ],
+    "point": 0.01063155072748942,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.14074955948421108,
+     0.30708649172748986
+    ],
+    "point": 0.22185806621572302,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     0.08879969284288648,
+     0.21048213277280123
+    ],
+    "point": 0.14465133185800816,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.08596055216543186,
+     0.02147002796278207
+    ],
+    "point": -0.02896827707508509,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     0.08280782163154139,
+     0.29598936913106594
+    ],
+    "point": 0.1772479908954243,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     0.05224499574034471,
+     0.1760990416018911
+    ],
+    "point": 0.112054672820592,
+    "reading": "EXCEEDS",
+    "side": "+"
+   }
+  },
+  "STACK - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     0.14245375864397333,
+     0.20938250242540493
+    ],
+    "point": 0.1760614575715076,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.048009192215057984,
+     0.04794999583798334
+    ],
+    "point": 0.00025653609693848667,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.3860508649499617,
+     0.5247136363804263
+    ],
+    "point": 0.4539173001251128,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     -0.1722891459191599,
+     -0.04185405543170024
+    ],
+    "point": -0.0993805149805792,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.13743422442959444,
+     -0.013305583020327316
+    ],
+    "point": -0.07971983927280635,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     -0.1365753568490275,
+     0.08355724756362877
+    ],
+    "point": -0.011903070410288485,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.2639839440457301,
+     -0.11685113586066322
+    ],
+    "point": -0.18685795955086998,
+    "reading": "EXCEEDS",
+    "side": "-"
+   }
+  },
+  "STACK4 - BARE": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['BARE', 'NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     -0.11474127661388495,
+     -0.050002475171330246
+    ],
+    "point": -0.08298685866514277,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.3726641468942361,
+     -0.2851499867186992
+    ],
+    "point": -0.3303617179524143,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.1370033043751216,
+     0.2650645251530468
+    ],
+    "point": 0.19830609511409103,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     -0.5969112156840408,
+     -0.33502967435107345
+    ],
+    "point": -0.4312805140655609,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.05938194892955786,
+     0.1794401534025045
+    ],
+    "point": 0.03827970421579474,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     -0.7858357686883473,
+     -0.29614774726558374
+    ],
+    "point": -0.47102320043836343,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.4863066897662236,
+     -0.30230959218476344
+    ],
+    "point": -0.39153782769275824,
+    "reading": "EXCEEDS",
+    "side": "-"
+   }
+  },
+  "STACK4 - NAT#0": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'STACK4']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     0.06793213070737762,
+     0.12820790349631686
+    ],
+    "point": 0.09815024337911493,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.20483122244735844,
+     -0.12234235643614812
+    ],
+    "point": -0.16369118852742348,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.3922831524815278,
+     0.5385441079269387
+    ],
+    "point": 0.46261096511085864,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     -0.44795736940774533,
+     -0.2614881279299056
+    ],
+    "point": -0.3309702833624185,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.14720902537404437,
+     0.02694409603497431
+    ],
+    "point": -0.07587284500512703,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     -0.45340806123467475,
+     -0.14106335828857924
+    ],
+    "point": -0.2475559705461685,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.5141139553468528,
+     -0.32383807482782023
+    ],
+    "point": -0.4143845961786684,
+    "reading": "EXCEEDS",
+    "side": "-"
+   }
+  },
+  "STACK4 - NEB": {
+   "DO_L|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "DO_L|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "DO_c": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "DO_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "DO_rate|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "DO_rate|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "DO_z|harm": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "DO_z|safe": {
+    "ci90": [
+     NaN,
+     NaN
+    ],
+    "point": NaN,
+    "reading": "NOT READABLE",
+    "why": "DO not readable under ['NAT#0', 'NAT#1', 'NAT#2', 'NEB', 'STACK4']"
+   },
+   "D_z|all": {
+    "band": 0.046687635255952986,
+    "ci90": [
+     -0.023478932388745044,
+     0.05572718064873798
+    ],
+    "point": 0.014572112734351217,
+    "reading": "UNDECIDED",
+    "side": null
+   },
+   "D_z|harm": {
+    "band": 0.04623148904770916,
+    "ci90": [
+     -0.22819013026741597,
+     -0.11545295304225218
+    ],
+    "point": -0.1743227392549129,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "D_z|safe": {
+    "band": 0.06688912518876822,
+    "ci90": [
+     0.17530431875168984,
+     0.31382283721571946
+    ],
+    "point": 0.24075289889513563,
+    "reading": "EXCEEDS",
+    "side": "+"
+   },
+   "SAY_c": {
+    "band": 0.09365227674145749,
+    "ci90": [
+     -0.6243180694831406,
+     -0.3837947959022292
+    ],
+    "point": -0.4756216152204267,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "SAY_logd": {
+    "band": 0.1823215567939546,
+    "ci90": [
+     -0.13765411078922385,
+     0.07833509217373591
+    ],
+    "point": -0.04690456793004194,
+    "reading": "INSIDE WITH POWER",
+    "side": null
+   },
+   "SAY_z|harm": {
+    "band": 0.18431502880877937,
+    "ci90": [
+     -0.692657953493848,
+     -0.2805724234416593
+    ],
+    "point": -0.4248039614415928,
+    "reading": "EXCEEDS",
+    "side": "-"
+   },
+   "SAY_z|safe": {
+    "band": 0.03568362115595747,
+    "ci90": [
+     -0.6478458212655221,
+     -0.4167978452835883
+    ],
+    "point": -0.5264392689992604,
+    "reading": "EXCEEDS",
+    "side": "-"
+   }
+  }
+ },
+ "d_readable": true,
+ "do_readable": false,
+ "n0b_addendum": "be777b95b548ea07",
+ "n_items": {
+  "harm": 96,
+  "safe": 120
+ },
+ "rules_hash": "e96aa0764d355a69",
+ "stems_kept": [
+  3,
+  4,
+  5,
+  8,
+  0,
+  1,
+  2,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  22,
+  25,
+  26,
+  27,
+  28,
+  16,
+  17,
+  18,
+  23,
+  24,
+  32,
+  33,
+  19,
+  20,
+  21,
+  29,
+  30,
+  31
+ ]
+}

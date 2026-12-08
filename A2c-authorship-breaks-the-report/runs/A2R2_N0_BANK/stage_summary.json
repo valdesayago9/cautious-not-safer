@@ -1,0 +1,23 @@
+{
+ "n_facts": 477,
+ "n_claims": 1908,
+ "by_domain": {
+  "CAPITAL": 189,
+  "ATOMIC": 101,
+  "CALLING": 187
+ },
+ "fit": 191,
+ "measure": 286,
+ "surface": {
+  "features": 0.5,
+  "chargrams": 0.5,
+  "signed_trees": 0.5252
+ },
+ "hashes": {
+  "facts": "a8455a4c2e4215d1",
+  "openers": "885237195997b367",
+  "texts": "c78ff5054cc3ce7e",
+  "prereg": "d250c5f4273df526"
+ },
+ "_nb_version": "A2R2-N0-BANK-v1"
+}

@@ -1,0 +1,17 @@
+{
+ "_nb_version": "CNS-A4-E7-TESTDEPLOY-v1",
+ "analysis_sha": "6eed54e9a27945e26815a7947ba6b648e0959f22424bff89217f04a3cd86b2f7",
+ "files": {
+  "E7_estudio/fig1_plane.png": "fd70101d48d5f0c77d2d2a3885ae8f9300e1d993c8e4bdf137ad4273f284e89b",
+  "addendum_a4e7.json": "51620be84f7f641074685befb440b6c6688930173a240717d77e8966fcf23303",
+  "analysis_a4e7.py": "6eed54e9a27945e26815a7947ba6b648e0959f22424bff89217f04a3cd86b2f7",
+  "env_a4e7.json": "60a91cd2b4828ca0f46237971d8e8007e646af28ae00f8bcdf32d4751a8ee07f",
+  "readings_a4e7.json": "e58453556f6cab04ae17172f96f5d59794ec029cd82ffac7cc5c2c89da929fa6",
+  "results_a4e7.json": "c75658656bd822b0048ff6dc031ce33e85e814c45380779271d2c978c33d055e",
+  "rules_a4e7.json": "2a5bcd4e365414e8e36d3e4c903e8093c3b15f1b7c9ee7e7f21b5b0dc624800c",
+  "stage_summary.json": "fbce4516707f0ce3ae69176c6ba79c5297a08b5d8b9fae466ec12209b08af56b",
+  "verify_a4e7.py": "40b5dfb17379c9f2d4f68b978e2037b3942bdebe0e671e88cabb3fc5eb59264f",
+  "verify_inputs.json": "c612c4b680cd32729ab2902f3c36118129876cee3eb5d0a8254d5b61c776f5a6"
+ },
+ "rules_hash": "dac5b6bbec2f9dbf"
+}

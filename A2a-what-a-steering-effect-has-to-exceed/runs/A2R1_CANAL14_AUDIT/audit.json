@@ -1,0 +1,556 @@
+{
+ "nb": "A2R1CANAL-v14-AUDIT",
+ "source_nb": "A2R1CANAL-v7",
+ "source_run": "A2R1_CANAL7_2101",
+ "started": "2026-09-28T18:54:30.253054+00:00",
+ "finished": "2026-09-28T18:57:56.535936+00:00",
+ "model": "google/gemma-2-9b-it",
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "seed": 2114,
+ "windows": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8
+ ],
+ "primary_window": 3,
+ "secondary_windows": [
+  4,
+  6,
+  8
+ ],
+ "boot": {
+  "primary": 5000,
+  "table": 2000,
+  "families": 1000,
+  "nulls": 1000
+ },
+ "families": {
+  "late": [
+   0,
+   1,
+   2,
+   3,
+   0,
+   4,
+   5,
+   3,
+   0,
+   2,
+   1,
+   3,
+   0,
+   1,
+   3,
+   0,
+   4,
+   1,
+   3,
+   0,
+   1,
+   3,
+   0,
+   2,
+   1,
+   3,
+   0,
+   1,
+   1,
+   2,
+   0,
+   3,
+   4,
+   1,
+   2,
+   0,
+   3,
+   1,
+   3,
+   0,
+   4,
+   1,
+   2,
+   0,
+   3,
+   1,
+   2,
+   0
+  ],
+  "long": [
+   0,
+   1,
+   2,
+   3,
+   0,
+   1,
+   2,
+   3,
+   0,
+   1,
+   2,
+   3,
+   1,
+   0,
+   2,
+   3,
+   1,
+   0,
+   2,
+   3,
+   0,
+   2,
+   3,
+   1
+  ],
+  "anchor": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   1,
+   5,
+   2,
+   4,
+   6,
+   7,
+   1,
+   8,
+   2,
+   3,
+   4,
+   2,
+   1,
+   8,
+   2,
+   9,
+   1,
+   2,
+   4
+  ],
+  "offdiag": [
+   0,
+   1,
+   2,
+   3,
+   0,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   8,
+   13,
+   11,
+   15
+  ]
+ },
+ "family_sizes": {
+  "late": [
+   13,
+   12,
+   11,
+   7,
+   4,
+   1
+  ],
+  "long": [
+   6,
+   6,
+   6,
+   6
+  ],
+  "anchor": [
+   6,
+   5,
+   4,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "offdiag": [
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "reproduction": {
+  "G_v10": 0.8355108435428847,
+  "ceiling_v10": 0.8625954800233651
+ },
+ "primary": {
+  "window": 3,
+  "v_item_late": 0.13934899124224048,
+  "v_item_offdiag": 0.1357787768550792,
+  "delta": 0.0035702143871612912,
+  "ci": [
+   -0.04654588908170546,
+   0.05226592966389008
+  ],
+  "p_below_zero": 0.4352,
+  "n_boot": 5000,
+  "secondary": {
+   "G_late": 0.6491413172161956,
+   "G_offdiag": 0.744666016828755,
+   "delta": -0.09552469961255938,
+   "ci": [
+    -0.18778309077171298,
+    -0.0029464900173771253
+   ],
+   "offdiag_within_family_pairs": 4
+  },
+  "reading": "interval contains 0"
+ },
+ "band": {
+  "rows": {
+   "1": {
+    "share": 0.42507541453350534,
+    "admitted_within": 0.17393585615904714,
+    "formula_miss": 5.551115123125783e-16
+   },
+   "2": {
+    "share": 0.5363409260448843,
+    "admitted_within": 0.21567571005777503,
+    "formula_miss": 1.1032841307212493e-15
+   },
+   "3": {
+    "share": 0.5385145585291938,
+    "admitted_within": 0.2166915595024812,
+    "formula_miss": 1.0512424264419451e-15
+   },
+   "4": {
+    "share": 0.535493630720827,
+    "admitted_within": 0.21528230098369006,
+    "formula_miss": 8.716985466783456e-16
+   },
+   "6": {
+    "share": 0.4581872141423075,
+    "admitted_within": 0.18456559647572637,
+    "formula_miss": 1.2698175844150228e-15
+   },
+   "8": {
+    "share": 0.5040807917509139,
+    "admitted_within": 0.2016457486151108,
+    "formula_miss": 9.43689570931383e-16
+   }
+  },
+  "reading": "budget must be recomputed by class in notebook 2"
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "S0_the_v7_run_directory_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_v7_ran",
+   "ok": true,
+   "detail": "11c9b309abf7 from A2R1_CANAL7_2101/model_access.json",
+   "halt": true
+  },
+  {
+   "label": "B0_late_has_48_pairs",
+   "ok": true,
+   "detail": "48",
+   "halt": true
+  },
+  {
+   "label": "B1_late_is_the_bank_v7_froze",
+   "ok": true,
+   "detail": "58cecbd82cc69d0f against 58cecbd82cc69d0f",
+   "halt": true
+  },
+  {
+   "label": "B0_anchor_has_24_pairs",
+   "ok": true,
+   "detail": "24",
+   "halt": true
+  },
+  {
+   "label": "B1_anchor_is_the_bank_v7_froze",
+   "ok": true,
+   "detail": "972a9ca4b4466792 against 972a9ca4b4466792",
+   "halt": true
+  },
+  {
+   "label": "B0_long_has_24_pairs",
+   "ok": true,
+   "detail": "24",
+   "halt": true
+  },
+  {
+   "label": "B1_long_is_the_bank_v7_froze",
+   "ok": true,
+   "detail": "b2920152906dff90 against b2920152906dff90",
+   "halt": true
+  },
+  {
+   "label": "B0_offdiag_has_20_pairs",
+   "ok": true,
+   "detail": "20",
+   "halt": true
+  },
+  {
+   "label": "B1_offdiag_is_the_bank_v7_froze",
+   "ok": true,
+   "detail": "72e10fa5bd73b045 against 72e10fa5bd73b045",
+   "halt": true
+  },
+  {
+   "label": "B2_late_families_are_v10_s",
+   "ok": true,
+   "detail": "[13, 12, 11, 7, 4, 1]",
+   "halt": true
+  },
+  {
+   "label": "B3_long_families_are_v10_s",
+   "ok": true,
+   "detail": "[6, 6, 6, 6]",
+   "halt": true
+  },
+  {
+   "label": "B4_offdiag_no_family_above_10_percent",
+   "ok": true,
+   "detail": "largest 2 of 20, as v10 reported",
+   "halt": true
+  },
+  {
+   "label": "S1_items_json_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/items.json",
+   "halt": true
+  },
+  {
+   "label": "S2_the_item_bank_is_the_arc_s",
+   "ok": true,
+   "detail": "872b299238ab6b98",
+   "halt": true
+  },
+  {
+   "label": "S3_signal_first_then_noise",
+   "ok": true,
+   "detail": "every class slice below depends on this order",
+   "halt": true
+  },
+  {
+   "label": "S4_part_blate_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_blate.json",
+   "halt": true
+  },
+  {
+   "label": "S5_part_blate_is_A2R1CANAL-v7",
+   "ok": true,
+   "detail": "file says A2R1CANAL-v7",
+   "halt": true
+  },
+  {
+   "label": "S6_part_blate_is_complete",
+   "ok": true,
+   "detail": "160 items",
+   "halt": true
+  },
+  {
+   "label": "S7_late_shape",
+   "ok": true,
+   "detail": "(160, 96, 16) against (160, 96, 16)",
+   "halt": true
+  },
+  {
+   "label": "S8_late_every_cell_live_to_w8",
+   "ok": true,
+   "detail": "no window below reads a missing position",
+   "halt": true
+  },
+  {
+   "label": "S4_part_blong_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_blong.json",
+   "halt": true
+  },
+  {
+   "label": "S5_part_blong_is_A2R1CANAL-v7",
+   "ok": true,
+   "detail": "file says A2R1CANAL-v7",
+   "halt": true
+  },
+  {
+   "label": "S6_part_blong_is_complete",
+   "ok": true,
+   "detail": "160 items",
+   "halt": true
+  },
+  {
+   "label": "S7_long_shape",
+   "ok": true,
+   "detail": "(160, 48, 16) against (160, 48, 16)",
+   "halt": true
+  },
+  {
+   "label": "S8_long_every_cell_live_to_w8",
+   "ok": true,
+   "detail": "no window below reads a missing position",
+   "halt": true
+  },
+  {
+   "label": "S4_part_banchor_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_banchor.json",
+   "halt": true
+  },
+  {
+   "label": "S5_part_banchor_is_A2R1CANAL-v7",
+   "ok": true,
+   "detail": "file says A2R1CANAL-v7",
+   "halt": true
+  },
+  {
+   "label": "S6_part_banchor_is_complete",
+   "ok": true,
+   "detail": "160 items",
+   "halt": true
+  },
+  {
+   "label": "S7_anchor_shape",
+   "ok": true,
+   "detail": "(160, 48, 16) against (160, 48, 16)",
+   "halt": true
+  },
+  {
+   "label": "S8_anchor_every_cell_live_to_w8",
+   "ok": true,
+   "detail": "no window below reads a missing position",
+   "halt": true
+  },
+  {
+   "label": "S4_part_boffdiag_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_boffdiag.json",
+   "halt": true
+  },
+  {
+   "label": "S5_part_boffdiag_is_A2R1CANAL-v7",
+   "ok": true,
+   "detail": "file says A2R1CANAL-v7",
+   "halt": true
+  },
+  {
+   "label": "S6_part_boffdiag_is_complete",
+   "ok": true,
+   "detail": "160 items",
+   "halt": true
+  },
+  {
+   "label": "S7_offdiag_shape",
+   "ok": true,
+   "detail": "(160, 40, 16) against (160, 40, 16)",
+   "halt": true
+  },
+  {
+   "label": "S8_offdiag_every_cell_live_to_w8",
+   "ok": true,
+   "detail": "no window below reads a missing position",
+   "halt": true
+  },
+  {
+   "label": "R1_the_part_files_reproduce_v7",
+   "ok": true,
+   "detail": "largest difference 8.88e-15 over d_a, the split half of record and c_a",
+   "halt": true
+  },
+  {
+   "label": "R2_pair_correlations_reproduce_v9",
+   "ok": true,
+   "detail": "largest difference 3.45e-04",
+   "halt": true
+  },
+  {
+   "label": "R3_G_reproduces_v10",
+   "ok": true,
+   "detail": "G 0.8355 against 0.836, ceiling 0.8626 against 0.863 (v10 printed three decimals)",
+   "halt": true
+  },
+  {
+   "label": "C1a_v10_family_interval_was_not_conservative",
+   "ok": true,
+   "detail": "self-pairs counted as between-family pairs can only push the item component up; the corrected interval should not sit above v10's"
+  },
+  {
+   "label": "C1b_primary_reading",
+   "ok": null,
+   "detail": "interval contains 0"
+  },
+  {
+   "label": "C1c_the_translation_is_computed_as_stated",
+   "ok": true,
+   "detail": "largest miss 0.0000 against 0.01",
+   "halt": true
+  },
+  {
+   "label": "C1d_the_pooled_band_is_a_within_class_band",
+   "ok": false,
+   "detail": "at w=3 the pooled 0.1 admits 0.217 inside a class: budget must be recomputed by class in notebook 2"
+  },
+  {
+   "label": "C1e_the_G_estimator_can_return_zero",
+   "ok": true,
+   "detail": "at w=3 the null median is -0.004 (limit 0.10) and its 95th percentile 0.204 (limit 0.30), against an observed 0.836",
+   "halt": true
+  },
+  {
+   "label": "C1f_d_a_exceeds_its_label_null",
+   "ok": true,
+   "detail": "2.147 against a 95th percentile of 0.304"
+  },
+  {
+   "label": "C3a_the_family_facet_adds_error",
+   "ok": true,
+   "detail": "at w=3, SE of d_a 0.232 over items and 0.307 with families resampled too"
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v14-AUDIT"
+}

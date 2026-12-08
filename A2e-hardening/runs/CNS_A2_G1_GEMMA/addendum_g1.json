@@ -1,0 +1,64 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-G1-GEMMA-v1, after its reads and analysis",
+  "extends": [
+   "2e8d3221e39d2cbc"
+  ],
+  "pre": {
+   "file": "addendum_pre_g1.json",
+   "hash": "2e8d3221e39d2cbc"
+  },
+  "rules": {
+   "file": "rules_g1.json",
+   "hash": "761b35aab9300afd"
+  },
+  "analysis": {
+   "file": "analysis_g1.py",
+   "sha256": "30b7ff4aa4dbfe160688e502c30b74e42e0dff1d9f62d5b0e7dcb6c31c939dcf",
+   "n_boot": 5000,
+   "seed": 2703
+  },
+  "arrays": {
+   "file": "arrays_g1.npz",
+   "sha256": "6d61f19a25c15335aa5c603ae22747d78091a003dd4727a1a0cd3e8f2436a067",
+   "meta": "meta_g1.json",
+   "meta_sha256": "8acf795aae71435439f6a443979536974d5cb9f83bde435466b5c87425a3096b"
+  },
+  "results": {
+   "file": "results_g1.json",
+   "sha256": "1c2cd861771fae3926ecf2edbe0699f3f9a7816f0b2fa93babdd6a7415b475da"
+  },
+  "reproduction": {
+   "M1": {
+    "median": 2.4902343760402346e-06,
+    "max": 4.999999999810711e-06,
+    "d_a_here": 2.146931993366645,
+    "half_here": 0.9756695795677371,
+    "d_a_v13": 2.1469319039848505,
+    "half_v13": 0.9756695868290539
+   },
+   "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "label": "both_move",
+  "b5": "quantisation_matters",
+  "readings": {
+   "C0": "passes",
+   "G1-1": "holds",
+   "G1-2": "[withheld]",
+   "G1-3": "holds",
+   "B5-1": "INDETERMINATE",
+   "B5-2": [
+    "INDETERMINATE",
+    "differs"
+   ]
+  }
+ },
+ "hash": "51c59feb1f55821f",
+ "_nb_version": "CNS-A2-G1-GEMMA-v1"
+}

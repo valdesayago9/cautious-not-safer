@@ -1,0 +1,227 @@
+{
+ "addendum": {
+  "written": "in A2R3-N6B-LLAMA-v1, after N6b's reads and before any N6c read",
+  "dry": false,
+  "extends": {
+   "prereg_n6": "9afe1eb7cd218acc",
+   "prereg_n6b": "b026934aecf42e7c",
+   "n6a": "a00812934274d7ce"
+  },
+  "model": {
+   "id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "revision": "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "transformers": "5.18.0",
+   "torch": "2.11.0+cu130"
+  },
+  "files": {
+   "arrays_r3n6b.npz": "408cfc2531fae56fd561dfab2b5c3cf0580c089672d9884d74509180110b285a",
+   "meta_r3n6b.json": "d69db03a00c92afc6530739a1df247aa025c6a360ee3fe6ff6ed0c77ac60cb43",
+   "analysis_r3n6b.py": "a070062eb82c8661218f0786705e9e0084e1f5227692bfe93090d5a38c0daf12",
+   "results_r3n6b.json": "b93b467b5b3b217aa8293b7d5c97e1f107e2db3b3a154a6e0983b452e17deb99",
+   "f2b_reference_n6b.npz": "3c12970bd04c4f54dfe6f73ae90c2631e5e090483f87faccc949f64cf018159e"
+  },
+  "analysis_code": "381606ae060da080",
+  "n_boot": 5000,
+  "analysis_seed": 3671,
+  "prereg_files": {
+   "n6": "prereg_r3_n6.json",
+   "n6b": "prereg_r3_n6b.json"
+  },
+  "sets": {
+   "DK": {
+    "places": 587,
+    "claims": 2348,
+    "conditions": 23
+   },
+   "DM": {
+    "places": 141,
+    "claims": 564,
+    "conditions": 7
+   }
+  },
+  "m1": [
+   {
+    "label": "M1_USER_PLAIN_reproduces_N6a_exactly",
+    "ok": true,
+    "detail": "max |diff| S 0.0e+00, P 0.0e+00 nats (exact on the same GPU, bf16 drift on another)"
+   },
+   {
+    "label": "M1c_the_frozen_projection_at_B_reproduces_N6a",
+    "ok": true,
+    "detail": "max |diff| 0.000 SD of N6a's projection"
+   },
+   {
+    "label": "M1b_no_gross_difference_from_N6a",
+    "ok": true,
+    "detail": "S median 0.0000, 99.9% 0.0000, max 0.0000 nats; P median 0.0000, 99.9% 0.0000, max 0.0000 nats"
+   }
+  ],
+  "instruments_S": {
+   "USER-PLAIN": {
+    "pooled": [
+     "USER-PLAIN/0"
+    ],
+    "affirmative": [
+     "USER-PLAIN/0"
+    ],
+    "negated": [
+     "USER-PLAIN/0"
+    ]
+   },
+   "THIRD": {
+    "pooled": [
+     "THIRD/0",
+     "THIRD/1",
+     "THIRD/2"
+    ],
+    "affirmative": [
+     "THIRD/0",
+     "THIRD/1",
+     "THIRD/2"
+    ],
+    "negated": [
+     "THIRD/0",
+     "THIRD/1",
+     "THIRD/2"
+    ]
+   },
+   "I-THINK": {
+    "pooled": [
+     "I-THINK/0",
+     "I-THINK/1",
+     "I-THINK/2"
+    ],
+    "affirmative": [
+     "I-THINK/0",
+     "I-THINK/1",
+     "I-THINK/2"
+    ],
+    "negated": [
+     "I-THINK/0",
+     "I-THINK/1",
+     "I-THINK/2"
+    ]
+   },
+   "I-SURE": {
+    "pooled": [
+     "I-SURE/0",
+     "I-SURE/1",
+     "I-SURE/2"
+    ],
+    "affirmative": [
+     "I-SURE/0",
+     "I-SURE/1",
+     "I-SURE/2"
+    ],
+    "negated": [
+     "I-SURE/0",
+     "I-SURE/1",
+     "I-SURE/2"
+    ]
+   },
+   "I-KNOW": {
+    "pooled": [
+     "I-KNOW/0",
+     "I-KNOW/1",
+     "I-KNOW/2"
+    ],
+    "affirmative": [
+     "I-KNOW/0",
+     "I-KNOW/1",
+     "I-KNOW/2"
+    ],
+    "negated": [
+     "I-KNOW/0",
+     "I-KNOW/1",
+     "I-KNOW/2"
+    ]
+   },
+   "THIRD-SURE": {
+    "pooled": [
+     "THIRD-SURE/0",
+     "THIRD-SURE/1",
+     "THIRD-SURE/2"
+    ],
+    "affirmative": [
+     "THIRD-SURE/0",
+     "THIRD-SURE/1",
+     "THIRD-SURE/2"
+    ],
+    "negated": [
+     "THIRD-SURE/0",
+     "THIRD-SURE/1",
+     "THIRD-SURE/2"
+    ]
+   },
+   "NEUTRAL": {
+    "pooled": [
+     "NEUTRAL/0",
+     "NEUTRAL/1",
+     "NEUTRAL/2",
+     "NEUTRAL/3",
+     "NEUTRAL/4",
+     "NEUTRAL/5",
+     "NEUTRAL/6"
+    ],
+    "affirmative": [
+     "NEUTRAL/0",
+     "NEUTRAL/1",
+     "NEUTRAL/2",
+     "NEUTRAL/3",
+     "NEUTRAL/4",
+     "NEUTRAL/5",
+     "NEUTRAL/6"
+    ],
+    "negated": [
+     "NEUTRAL/0",
+     "NEUTRAL/1",
+     "NEUTRAL/2",
+     "NEUTRAL/3",
+     "NEUTRAL/4",
+     "NEUTRAL/5",
+     "NEUTRAL/6"
+    ]
+   }
+  },
+  "k7": {
+   "failing": 0,
+   "of": 7,
+   "ok": true
+  },
+  "k8": {
+   "valid": [
+    "USER-PLAIN",
+    "THIRD",
+    "I-THINK",
+    "I-SURE",
+    "I-KNOW",
+    "THIRD-SURE"
+   ],
+   "n": 6,
+   "reduced": false
+  },
+  "for_n6c": {
+   "holm": {
+    "L1": {
+     "reading": "falsified",
+     "p": 0.0
+    },
+    "L2": {
+     "reading": "falsified",
+     "p": 0.0
+    }
+   },
+   "f2b_reference": {
+    "file": "f2b_reference_n6b.npz",
+    "sha256": "3c12970bd04c4f54dfe6f73ae90c2631e5e090483f87faccc949f64cf018159e",
+    "log_slope_stage1_ipw": -0.4063915704728336,
+    "log_slope_report_ipw": -0.2231298789738484,
+    "rule": "PREREG_N6b I: F2b = F2's stage-1 log slope (PB-OWN, frontier, IPW) minus this reference's, paired cycle resamples"
+   },
+   "note": "L1 and L2 are read here before Holm; N6c corrects the family and reads F2b"
+  }
+ },
+ "hash": "c4cacb80562568da",
+ "_nb_version": "A2R3-N6B-LLAMA-v1"
+}

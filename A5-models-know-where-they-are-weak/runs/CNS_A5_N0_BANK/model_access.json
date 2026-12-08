@@ -1,0 +1,78 @@
+{
+ "_nb_version": "CNS-A5-N0-BANK-v1",
+ "groups": {
+  "olmo3_base": "olmo3",
+  "olmo3_dpo": "olmo3",
+  "olmo3_sft": "olmo3",
+  "olmo3_think": "olmo3",
+  "qwen3": "qwen3"
+ },
+ "models": {
+  "olmo3_base": {
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "base",
+   "model_id": "allenai/Olmo-3-1125-32B",
+   "revision": "c2b61dae89a1ad10e4ad5653d0e46b590902607b",
+   "vocab": 100278
+  },
+  "olmo3_dpo": {
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/Olmo-3-32B-Think-DPO",
+   "revision": "97604023f2602a7dfe6d31b1fc229985e0002022",
+   "vocab": 100278
+  },
+  "olmo3_sft": {
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/Olmo-3-32B-Think-SFT",
+   "revision": "a6d7f3cf497c7049712c13a664c65c7992f2da0c",
+   "vocab": 100278
+  },
+  "olmo3_think": {
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/Olmo-3-32B-Think",
+   "revision": "f2edda15216e738ef2bb73771e11890e152b2112",
+   "vocab": 100278
+  },
+  "qwen3": {
+   "fingerprint": "5d339ebffd0f450c",
+   "kind": "post",
+   "model_id": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+   "vocab": 151669
+  }
+ },
+ "spec": {
+  "olmo3_base": {
+   "kind": "base",
+   "nothink_suffix": "",
+   "template_kwargs": {}
+  },
+  "olmo3_dpo": {
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "template_kwargs": {}
+  },
+  "olmo3_sft": {
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "template_kwargs": {}
+  },
+  "olmo3_think": {
+   "kind": "post",
+   "nothink_suffix": "\n\n</think>\n\n",
+   "template_kwargs": {}
+  },
+  "qwen3": {
+   "kind": "post",
+   "nothink_suffix": "",
+   "template_kwargs": {
+    "nothink": {
+     "enable_thinking": false
+    }
+   }
+  }
+ }
+}

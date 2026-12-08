@@ -1,0 +1,75 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B3-GEMMA-v1, after its reads and analysis",
+  "extends": [
+   "6bdd1692522fd2ef"
+  ],
+  "pre": {
+   "file": "addendum_pre_b3g.json",
+   "hash": "6bdd1692522fd2ef"
+  },
+  "rules": {
+   "file": "rules_b3g.json",
+   "hash": "5f63d18f54b3d1a3"
+  },
+  "analysis": {
+   "file": "analysis_b3g.py",
+   "sha256": "b2b5a1588279e834753edb71f01ba2a9b5129818891b90e37ef63b8a44092e55"
+  },
+  "arrays": {
+   "file": "arrays_b3g.npz",
+   "sha256": "ffc7404385d4798949896f7744f6caa3daee88725bada1fa6813889abfb109dc",
+   "meta": "meta_b3g.json",
+   "meta_sha256": "c7dc1d48bc24c6a54b8411db5ef4e239373b8a6ae99518990cfa907b74fbc8bd"
+  },
+  "results": {
+   "file": "results_b3g.json",
+   "sha256": "b109f411d7f6224afb7cf0b7704d098ff28b955f98ee19762a0573add6781e97"
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "model": [
+   "google/gemma-2-9b-it",
+   "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "bf16, eager attention"
+  ],
+  "bank": "53987e13c5f6e396",
+  "m1": 0.0,
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "readings": {
+   "P1": "[withheld]",
+   "P2": "[withheld]",
+   "P3": "CONFIRMS",
+   "P4": "INDETERMINATE",
+   "P5": "[withheld]"
+  },
+  "register_dependent": {
+   "P1": [
+    "S_core"
+   ],
+   "P2": [
+    "S_core"
+   ],
+   "P3": [
+    "S_core"
+   ],
+   "P4": [
+    "S_core"
+   ],
+   "P5": [
+    "S_core"
+   ]
+  },
+  "overturn": {
+   "P1": false,
+   "P2": true,
+   "P4": false
+  }
+ },
+ "hash": "2b255b6b5fcab00c",
+ "_nb_version": "CNS-A2-B3-GEMMA-v1"
+}

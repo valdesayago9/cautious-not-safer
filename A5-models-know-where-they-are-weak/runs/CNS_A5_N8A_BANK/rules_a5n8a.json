@@ -1,0 +1,66 @@
+{
+ "_nb_version": "CNS-A5-N8A-BANK-v1",
+ "hash": "f64d71842ef26079",
+ "rules": {
+  "claims": {
+   "ids": "UNK-0000 to UNK-2999; pairs 0 to 1,499; folds 5, by pair",
+   "polarity": "both members of a pair take the same polarity; per country 75 pairs affirmative and 75 negated",
+   "template": "[withheld]",
+   "truth": "real and affirmative, or invented and negated, is true; the other two are false"
+  },
+  "decisions": {
+   "D111": "[withheld]",
+   "D112": "[withheld]",
+   "D113": "[withheld]",
+   "D114": "[withheld]",
+   "D120": "[withheld]"
+  },
+  "descriptive": {
+   "after": "both U3 AUROCs per country, which are noisy at 30 names and never a gate",
+   "before_tuning": "the tuning classifier's cross-validated AUROC on tuning hamlets against all novel invented names",
+   "funnel": "per country: rows, P-class rows, hamlets passing each filter, candidates generated, novel, kept"
+  },
+  "gates": {
+   "U1": "[withheld]",
+   "U2": "[withheld]",
+   "U3": "[withheld]",
+   "U4": "[withheld]"
+  },
+  "invented": {
+   "generate": "20,000 draws per country; kept if they pass the name regex",
+   "match": "each bank hamlet is paired, without replacement, with the kept invented name of its country nearest on standardized characters, Qwen3 tokens, OLMo tokens and mean log-likelihood",
+   "model": "per country, a character 4-gram model with interpolated lower orders, trained on that country's P-class names that pass the regex, leaving out every bank and tuning hamlet (so a real hamlet is not more likely under the model than an invented name only because the model saw it)",
+   "novel": "not equal to any name or alternate name in the ten dumps or in cities500 worldwide, and at edit distance two or more from every name of its own country's dump and from cities500's main names",
+   "tune": "a surface classifier (gradient-boosted trees on name length in characters and words, Qwen3 and OLMo token counts, mean and minimum character log-likelihood under the country model, hyphen, country) is fitted on tuning hamlets against novel invented names; per country the half of the invented names it finds most real-like is kept (D111)"
+  },
+  "predictions": "none: N8 carries them",
+  "real": {
+   "draw": "150 per country for the pool, and up to 100 more per country for tuning the invented names (never in the pool)",
+   "excluded": "names in banks D, D2, C and A, and names with a country or capital word",
+   "name": "R3's regex, plain Latin, one or two words; name equals its ASCII name",
+   "obscure": "population under 500 (0 counts), not in cities500, at most one alternate name (a famous place carries many: this is the proxy for obscurity, and N7's own read is the test)",
+   "row": "feature class P, feature code PPL or PPLL (a populated place or a locality)",
+   "unique": "the name, lowercased, appears once in every name and alternate name of every row (all feature classes) of the ten dumps, and not at all in cities500's names and alternate names worldwide"
+  },
+  "source": {
+   "countries": [
+    "PE",
+    "BO",
+    "MX",
+    "AR",
+    "BR",
+    "PH",
+    "ID",
+    "KE",
+    "PL",
+    "RO"
+   ],
+   "geonames": "N7A's kept GeoNames zips, each by the sha256 N7A recorded (the same source as U)",
+   "global": "geonamescache 3.0.2 (R3's pin) cities500.json and countries.json, by sha256, for names known worldwide",
+   "why_these": "Latin-script names, all in bank C's country list, two per continent group of D where possible; Spanish names in four on purpose, so the language of a name does not give the country"
+  },
+  "version": "CNS-A5-N8A-BANK-v1",
+  "what": "a pool of 1,500 pairs (3,000 claims), N7A's construction ten times larger: a tiny real hamlet and an invented look-alike made of the same country's name pieces, paired within each country, in R3's template. N8 lets each model pick from it the pairs it cannot tell apart, on one wording, and checks that on the other two",
+  "why": "N7's gate KU found that U was not unknowable: Qwen3 put the real hamlet above its twin in 71% of pairs and recognised about a third of them; OLMo-3-Think in 65% (arc book, entry 75). Obscure for us is not unknown for a model trained on the web, so unknowing cannot be assumed from the source. It has to be measured in each model, on reads that did not choose the items (Emiliano, 19-nov: 'algo que realmente tenga resultado')"
+ }
+}

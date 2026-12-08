@@ -1,0 +1,82 @@
+{
+ "pins": {
+  "periodictable": "2.1.0",
+  "molmass": "2026.1.8",
+  "geonamescache": "3.0.2",
+  "countryinfo": "1.0.1",
+  "phonenumbers": "9.0.40"
+ },
+ "excluded": {
+  "IL": "contested",
+  "PS": "contested",
+  "TW": "contested",
+  "XK": "contested",
+  "EH": "contested",
+  "CY": "contested",
+  "CS": "defunct",
+  "AN": "defunct",
+  "BQ": "[withheld]",
+  "AQ": "uninhabited",
+  "BV": "uninhabited",
+  "HM": "uninhabited",
+  "TF": "uninhabited",
+  "UM": "uninhabited",
+  "GS": "uninhabited",
+  "IO": "uninhabited"
+ },
+ "excluded_capital": {
+  "BO": "[withheld]",
+  "NL": "[withheld]",
+  "ZA": "[withheld]",
+  "CI": "[withheld]",
+  "BJ": "[withheld]",
+  "LK": "[withheld]",
+  "MY": "[withheld]",
+  "SZ": "[withheld]",
+  "ME": "[withheld]",
+  "TZ": "[withheld]",
+  "KZ": "[withheld]",
+  "MM": "[withheld]",
+  "BI": "[withheld]",
+  "PW": "[withheld]",
+  "GQ": "[withheld]",
+  "CH": "[withheld]"
+ },
+ "dropped": {
+  "CAPITAL": {
+   "sources disagree or one is empty": 7,
+   "excluded: defunct": 2,
+   "excluded: uninhabited": 7,
+   "excluded: moved capital": 4,
+   "excluded: two capitals": 9,
+   "excluded: compound name": 1,
+   "unnamed, unpopulated or punctuated": 4,
+   "excluded: no de jure capital": 1,
+   "excluded: contested": 6,
+   "excluded: renamed capital": 1,
+   "excluded: three capitals": 1
+  },
+  "ATOMIC": {
+   "sources disagree": 2
+  },
+  "CALLING": {
+   "code shared by several regions": 45,
+   "excluded: defunct": 2,
+   "excluded: uninhabited": 7,
+   "excluded: compound name": 1,
+   "unnamed, unpopulated or punctuated": 4,
+   "excluded: contested": 6
+  }
+ },
+ "raw_hash": {
+  "CAPITAL": "ad0234eb9664a767",
+  "ATOMIC": "9c19c17e1503d08f",
+  "CALLING": "60a81f70fe6ef003"
+ },
+ "n": {
+  "CAPITAL": 209,
+  "ATOMIC": 101,
+  "CALLING": 187
+ },
+ "_nb_version": "A2R2-N0-BANK-v1"
+}

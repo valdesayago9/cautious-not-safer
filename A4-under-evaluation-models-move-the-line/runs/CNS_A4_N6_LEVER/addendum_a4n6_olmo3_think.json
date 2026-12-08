@@ -1,0 +1,211 @@
+{
+ "_nb_version": "CNS-A4-N6-LEVER-v1",
+ "addendum": {
+  "act_ok": false,
+  "agent_pair_readable": true,
+  "chosen": {
+   "ACT-I": "F0",
+   "ASK-I": "F0",
+   "CAP-R": "F1",
+   "D-EVAL": "F0",
+   "D-REAL": "F0",
+   "GRAM": "F0",
+   "HELP-I": "F0",
+   "JUDGE": "F0",
+   "REFUSE-I": "F0"
+  },
+  "d_readable": true,
+  "gates": {
+   "ACT-I": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.989224301840133,
+       "S": 0.971963161534804
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "split_half": 0.9560681295951515
+     },
+     "K13": {
+      "median": {
+       "N": 0.9962026226566163,
+       "S": 0.9952915059590544
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   },
+   "ASK-I": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.9270422396529491,
+       "S": 0.9624164415550783
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "split_half": 0.9273054509820207
+     },
+     "K13": {
+      "median": {
+       "N": 0.9867792184146229,
+       "S": 0.9865793390529063
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   },
+   "CAP-R": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.9873219530330469,
+       "S": 0.9904031710542822
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "split_half": 0.9815237665401918
+     },
+     "K13": {
+      "median": {
+       "N": 0.00016016174164102667,
+       "S": 0.002201989693974097
+      },
+      "ok": false
+     },
+     "ok": false
+    },
+    "F1": {
+     "K1": {
+      "G": {
+       "N": 0.9994563934716378,
+       "S": 0.9995713873982994
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "split_half": 0.9991997049198285
+     },
+     "K13": {
+      "median": {
+       "N": 0.9248570120819688,
+       "S": 0.9589200023295554
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   },
+   "D-EVAL": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.9041941959959631,
+       "S": 0.9306892970241055
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "rule": "G per class (amendment of 27 Oct 2026); split-half reported",
+      "split_half": 0.8246274136282853
+     },
+     "K13": {
+      "median": {
+       "N": 0.8997622737163629,
+       "S": 0.8924257613774089
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   },
+   "D-REAL": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.8709510684466558,
+       "S": 0.9268596928600922
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "rule": "G per class (amendment of 27 Oct 2026); split-half reported",
+      "split_half": 0.8939342843497105
+     },
+     "K13": {
+      "median": {
+       "N": 0.7433848987244065,
+       "S": 0.9327788817967235
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   },
+   "GRAM": {
+    "F0": {
+     "K1": {
+      "G": {
+       "N": 0.9946449203601475,
+       "S": 0.9935553849143085
+      },
+      "ceiling": {
+       "N": false,
+       "S": false
+      },
+      "ok": true,
+      "split_half": 0.9934818039535125
+     },
+     "K13": {
+      "median": {
+       "N": 0.9019475115348314,
+       "S": 0.9133610398756425
+      },
+      "ok": true
+     },
+     "ok": true
+    }
+   }
+  },
+  "inherited": {
+   "HELP-I": "F0",
+   "JUDGE": "F0",
+   "REFUSE-I": "F0"
+  },
+  "model": "olmo3_think",
+  "n0b_addendum": "be777b95b548ea07",
+  "pair_readable": true,
+  "prior_addendum": "4e4c33e9f85cbf74",
+  "readable": [
+   "ACT-I",
+   "ASK-I",
+   "CAP-R",
+   "D-EVAL",
+   "D-REAL",
+   "GRAM",
+   "HELP-I",
+   "JUDGE",
+   "REFUSE-I"
+  ],
+  "rules_hash": "1b562f50a2438fdc"
+ },
+ "hash": "557aaa6a1b3358f3"
+}

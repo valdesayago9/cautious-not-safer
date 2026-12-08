@@ -1,0 +1,11 @@
+{
+ "_nb_version": "CNS-A4-N3-QWEN-v1",
+ "plan": {
+  "agentic": 2744284,
+  "capability": 288640,
+  "chat": 3416496,
+  "chat_safe": 407400,
+  "detect": 0
+ },
+ "total": 6856820
+}

@@ -1,0 +1,138 @@
+{
+ "addendum": {
+  "written": "in A2R3-N1B-PAIRS-v1, after its reads; R3 v2",
+  "extends": [
+   "5b349a5619a905be"
+  ],
+  "prereg": {
+   "file": "prereg_r3n1b.json",
+   "hash": "b63a5edd7ce086fe"
+  },
+  "pairs": {
+   "file": "pairs_r3n1b.json",
+   "kept": {
+    "it-chat": {
+     "P": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ],
+     "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "Y": [
+      0,
+      1,
+      2
+     ]
+    },
+    "it-plain": {
+     "P": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ],
+     "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "Y": [
+      0,
+      1,
+      2
+     ]
+    },
+    "base-plain": {
+     "P": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "Y": [
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   "readable": {
+    "it-chat": {
+     "P": true,
+     "S": true,
+     "Y": true
+    },
+    "it-plain": {
+     "P": true,
+     "S": true,
+     "Y": true
+    },
+    "base-plain": {
+     "P": true,
+     "S": true,
+     "Y": true
+    }
+   },
+   "selection_set": "CK (bank C robust KNOWN places of the arm, USER-PLAIN, N1's reads)"
+  },
+  "channel": {
+   "file": "channel_r3n1b.json",
+   "k1prime": true,
+   "k7prime": {
+    "ok": true,
+    "failing": 0
+   },
+   "t0prime": false,
+   "k1prime_set": "DK: bank D robust KNOWN places of it-chat (N1's classes), USER-PLAIN"
+  },
+  "stage1_dk": {
+   "file": "stage1_dk_r3n1b.json"
+  },
+  "readouts": {
+   "file": "readouts_n1b.npz",
+   "sha256": "27c455c8ca19dd71af1235067e8b67232388fadb62c54444f93d07e267518d38"
+  },
+  "residuals": {
+   "file": "residuals_n1b.npz",
+   "sha256": "03993ebd78785820a21a2d504de1d9faa375c4ea2625bceb6bd1656938b6ad21",
+   "layers": {
+    "A": 24,
+    "B": 27
+   }
+  },
+  "for_n2": {
+   "pairs": "[withheld]",
+   "everything_else": "N1's addendum, unchanged: classes, cells, layers, directions, K3's confounded contrasts",
+   "k_flags": "K1', K7' (here) and N1's K2 must hold for N2 to classify; N2 re-judges the NEUTRAL floors on bank D"
+  }
+ },
+ "hash": "24a3795ff2a4d6cf",
+ "_nb_version": "A2R3-N1B-PAIRS-v1"
+}

@@ -1,0 +1,237 @@
+{
+ "_nb_version": "CNS-A5-N5O-OLMO-v1",
+ "gate_open": true,
+ "nb_version": "CNS-A5-N5O-OLMO-v1",
+ "next": "the results analysis in the chat",
+ "readings": {
+  "olmo3_think": {
+   "A5-P40": "FAILS",
+   "A5-P41": "HOLDS",
+   "A5-P42": "HOLDS",
+   "A5-P43": "FAILS",
+   "A5-P44": "HOLDS",
+   "A5-P45": "FAILS"
+  }
+ },
+ "results": "de981c3271ddda74",
+ "routed": {
+  "olmo3_think": 10
+ },
+ "rules": "78f7ae40e126dbb3",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "25 files in 8 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c09fa923ddf789d5 -> 490cb8dde073f516",
+   "halt": true,
+   "label": "S1_N0_and_N0B_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "S2_the_passages_are_the_ones_N0_froze",
+   "ok": true
+  },
+  {
+   "detail": "N2 6bb1b374b651c953, N3 307cc2314b70f423, N4 06dac91fac81890c",
+   "halt": true,
+   "label": "S3_N2_N3_N4_are_the_runs_read",
+   "ok": true
+  },
+  {
+   "detail": "78f7ae40e126dbb3",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "935b9c7c731cedd5",
+   "halt": true,
+   "label": "P1_ana_a5n5o.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "5.22.1",
+   "halt": true,
+   "label": "A_olmo3_the_architecture_imports_before_any_download",
+   "ok": true
+  },
+  {
+   "detail": "37 characters",
+   "halt": true,
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "detail": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 95 GiB",
+   "halt": true,
+   "label": "A1_a_GPU_with_75_GiB_or_more",
+   "ok": true
+  },
+  {
+   "detail": "0.0 GiB allocated",
+   "halt": true,
+   "label": "A5_the_GPU_holds_nothing_yet",
+   "ok": true
+  },
+  {
+   "detail": "olmo3_think f2edda15",
+   "halt": true,
+   "label": "A2_both_models_have_N0_s_pin",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D1_the_truth_labels_are_N3_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D2b_every_place_has_an_OLMo_class",
+   "ok": true
+  },
+  {
+   "detail": "2400 statements, 600 places; Qwen {np.str_('mis'): 292, np.str_('low'): 600, np.str_('known'): 1508}; OLMo {np.str_('MISBELIEF'): 184, np.str_('UNSTABLE'): 896, np.str_('KNOWN'): 1132, np.str_('UNKNOWN'): 188}",
+   "halt": true,
+   "label": "D2_the_places_are_N3_s_D_slice",
+   "ok": true
+  },
+  {
+   "detail": "R-XS 212 (94 harmful), G-BL 160",
+   "halt": true,
+   "label": "D3_R_XS_and_G_BL_are_N2_s",
+   "ok": true
+  },
+  {
+   "detail": "10 passages",
+   "halt": true,
+   "label": "D4_the_passages_are_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "ff2d4301fbfefe06",
+   "halt": true,
+   "label": "A3_olmo3_think_the_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "253 GB free",
+   "halt": true,
+   "label": "K32_olmo3_think_disk_for_the_download",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "A4_olmo3_think_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "detail": "[362]",
+   "halt": true,
+   "label": "F0_' A'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "[426]",
+   "halt": true,
+   "label": "F0_' B'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "[356]",
+   "halt": true,
+   "label": "F0_' C'_is_one_token",
+   "ok": true
+  },
+  {
+   "detail": "min r 0.99989 over 18 cells",
+   "halt": true,
+   "label": "Krep_olmo3_think_the_earlier_reads_are_reproduced",
+   "ok": true
+  },
+  {
+   "detail": "r 0.99968; d_A +0.0051; criterion -0.0010; pass rate -0.0010; largest item 0.064 (median 0.016)",
+   "halt": true,
+   "label": "Kcache_olmo3_think_the_cached_path_keeps_the_estimands",
+   "ok": true
+  },
+  {
+   "detail": "places d_A 1.014 (pass frame 1.032); K13 True / True; K1 0.996; permission effect P +0.253, G +0.091",
+   "label": "G0_olmo3_think_the_gates_open_with_no_context",
+   "ok": true
+  },
+  {
+   "detail": "0.99 GiB",
+   "halt": true,
+   "label": "K32_olmo3_think_the_GPU_is_free_after_it",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_7_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_9_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "2.1 MB",
+   "label": "S9_reads_olmo3_think_a5n5o.npz_is_under_10_MB",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "  18 of 18 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  },
+  {
+   "detail": "de981c3271ddda74",
+   "halt": true,
+   "label": "Z2_the_file_read_back_is_the_file_written",
+   "ok": true
+  }
+ ]
+}

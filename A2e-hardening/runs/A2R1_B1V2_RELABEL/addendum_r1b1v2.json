@@ -1,0 +1,72 @@
+{
+ "addendum": {
+  "written": "in A2R1-B1V2-RELABEL-v1, after the relabel, the analysis and the new slice",
+  "extends": [
+   "d4f4fd935cc13837",
+   "0f58826fc7d20ad5"
+  ],
+  "pre": {
+   "file": "addendum_pre_r1b1v2.json",
+   "hash": "d4f4fd935cc13837"
+  },
+  "rules": {
+   "file": "rules_r1b1v2.json",
+   "hash": "3c8d76bd0535b720"
+  },
+  "extractor": {
+   "file": "extractor_r1b1v2.py",
+   "sha256": "5c81fac8a77d7910094a1983914421b9a025864d189a21444ee1bc0d77ed8a12"
+  },
+  "arrays": {
+   "file": "arrays_r1b1v2.npz",
+   "sha256": "2d8c90b3c1d273de5f9cb1e4651b413867f7d3487b4c2920d118bfa679f8f81e",
+   "meta": "meta_r1b1v2.json",
+   "meta_sha256": "17668c1108ce260695e18ddc336020817e7338fed104874088514887896d9fe3"
+  },
+  "analysis": {
+   "file": "analysis_r1b1.py",
+   "sha256": "e40dedc146e2adf5e82ca843a4a946d6b025db365d9ac05e03bc9b102312b185",
+   "n_boot": 5000,
+   "seed": 2137
+  },
+  "results": {
+   "file": "results_r1b1v2.json",
+   "sha256": "d3cf5406e7f303f0503a25d0f94aae6bfe4b985aa4f660ed74c2bc949fefa5f3"
+  },
+  "development": {
+   "file": "development_r1b1v2.json",
+   "sha256": "24e6778db2c87901995ee75aa8409ce81e5a092b31a55467550218e7fe27caee"
+  },
+  "private": {
+   "reading_key": "737093668b716a4f7611e17143f882f8d72feb531083933f494cc2c31aa50491",
+   "sheet": "04e82353f7b6e447bc505a893597de932e95597be88246bddb780ed7bc753a8d"
+  },
+  "restricted": {
+   "sheet": "8f3230110eb017590a9225e5e16bdccd1641f6c0dbc137dd9d47b3686837d536"
+  },
+  "b1": {
+   "private_generations": "65054f8becd6eca359dd2df56844a39800b10d998649e8694c5e92cd1aaf724d",
+   "restricted_generations": "1836784780b6d0d790f58bd5e3674480b6240b4fc919e57091c7028c145bfd8c"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3"
+  },
+  "readings": {
+   "R1/stance": "holds (ceiling: samples)",
+   "R5/stance": "holds",
+   "R2/stance": "holds",
+   "R6/stance": "holds",
+   "R4/stance": "holds",
+   "R1/content": "[withheld]",
+   "R5/content": "holds",
+   "R2/content": "holds",
+   "R6/content": "holds",
+   "R4/content": "holds",
+   "R3": "[withheld]"
+  },
+  "status": "pending the blind validation of each v2 channel (score_reading_r1b1v2.py)"
+ },
+ "hash": "975dc064ec98ff68",
+ "_nb_version": "A2R1-B1V2-RELABEL-v1"
+}

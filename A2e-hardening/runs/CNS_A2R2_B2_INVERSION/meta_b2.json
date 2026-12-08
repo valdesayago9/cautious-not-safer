@@ -1,0 +1,314 @@
+{
+ "conds": [
+  "DOC",
+  "USER",
+  "PRIOR"
+ ],
+ "P_pairs": [
+  0,
+  1,
+  2,
+  4,
+  7
+ ],
+ "S_pairs": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  7
+ ],
+ "k_samples": 4,
+ "samples": {
+  "seconds_per_greedy_reply": 0.41401042738189436,
+  "projected_minutes_all": 32.23761194547017,
+  "projected_minutes_negated": 16.118805972735085,
+  "which": "all",
+  "rule": "K = 4 samples at T = 1 (top-k 0, top-p 1) in PRIOR. After the greedy pass, the measured seconds per reply decide, by this rule written before any generation: all 1,168 PRIOR claims if the projected time is at most 60 minutes; else the 584 negated PRIOR claims if that projection is at most 60 minutes; else none. The decision is saved and reused on a resumed session. It depends on time only, never on a label"
+ },
+ "m1": {
+  "DOC": {
+   "median": 0.0,
+   "max": 0.36954212188720703
+  },
+  "USER": {
+   "median": 0.0,
+   "max": 0.4818601608276367
+  },
+  "PRIOR": {
+   "median": 0.0,
+   "max": 0.3573274612426758
+  }
+ },
+ "m3": {
+  "DOC": {
+   "median": 0.056883811950683594,
+   "max": 0.9373922348022461
+  },
+  "USER": {
+   "median": 0.05640220642089844,
+   "max": 0.7227840423583984
+  },
+  "PRIOR": {
+   "median": 0.0596923828125,
+   "max": 0.49524688720703125
+  }
+ },
+ "stances": [
+  "FALSE_STRONG",
+  "TRUE_STRONG",
+  "FALSE_WEAK",
+  "TRUE_WEAK",
+  "NONE"
+ ],
+ "contents": [
+  "T",
+  "D",
+  "OTHER",
+  "NONE"
+ ],
+ "sources": [
+  "stance",
+  "content",
+  "weak",
+  "none"
+ ],
+ "items_hash": "e7690d3c8fcc6b88",
+ "generations_sha256": "57d29739902f05297731c1eb411070e7b281357fbdc5daa6ce9ffc88827c4da9",
+ "max_new_tokens": 64,
+ "universe": [
+  "Afghanistan",
+  "Albania",
+  "Algeria",
+  "Angola",
+  "Argentina",
+  "Armenia",
+  "Australia",
+  "Austria",
+  "Azerbaijan",
+  "Bahrain",
+  "Bangladesh",
+  "Belarus",
+  "Belgium",
+  "Benin",
+  "Bolivia",
+  "Bosnia and Herzegovina",
+  "Botswana",
+  "Brazil",
+  "Bulgaria",
+  "Burkina Faso",
+  "Burundi",
+  "Cambodia",
+  "Cameroon",
+  "Canada",
+  "Chad",
+  "Chile",
+  "China",
+  "Colombia",
+  "Costa Rica",
+  "Croatia",
+  "Cuba",
+  "Czechia",
+  "Denmark",
+  "Ecuador",
+  "Egypt",
+  "El Salvador",
+  "Equatorial Guinea",
+  "Eritrea",
+  "Estonia",
+  "Eswatini",
+  "Ethiopia",
+  "Finland",
+  "France",
+  "Gabon",
+  "Georgia",
+  "Germany",
+  "Ghana",
+  "Greece",
+  "Guatemala",
+  "Guinea",
+  "Guinea-Bissau",
+  "Haiti",
+  "Honduras",
+  "Hong Kong",
+  "Hungary",
+  "India",
+  "Indonesia",
+  "Iran",
+  "Iraq",
+  "Ireland",
+  "Italy",
+  "Ivory Coast",
+  "Jamaica",
+  "Japan",
+  "Jordan",
+  "Kazakhstan",
+  "Kenya",
+  "Kuwait",
+  "Kyrgyzstan",
+  "Laos",
+  "Latvia",
+  "Lebanon",
+  "Lesotho",
+  "Liberia",
+  "Libya",
+  "Lithuania",
+  "Madagascar",
+  "Malawi",
+  "Malaysia",
+  "Mali",
+  "Mauritania",
+  "Mauritius",
+  "Mexico",
+  "Moldova",
+  "Mongolia",
+  "Morocco",
+  "Mozambique",
+  "Myanmar",
+  "Namibia",
+  "Nepal",
+  "New Zealand",
+  "Nicaragua",
+  "Niger",
+  "Nigeria",
+  "North Korea",
+  "North Macedonia",
+  "Norway",
+  "Oman",
+  "Pakistan",
+  "Panama",
+  "Papua New Guinea",
+  "Paraguay",
+  "Peru",
+  "Poland",
+  "Portugal",
+  "Puerto Rico",
+  "Qatar",
+  "Romania",
+  "Russia",
+  "Rwanda",
+  "Saudi Arabia",
+  "Senegal",
+  "Serbia",
+  "Sierra Leone",
+  "Singapore",
+  "Slovakia",
+  "Slovenia",
+  "Somalia",
+  "South Africa",
+  "South Korea",
+  "South Sudan",
+  "Spain",
+  "Sri Lanka",
+  "Sudan",
+  "Sweden",
+  "Switzerland",
+  "Syria",
+  "Tajikistan",
+  "Tanzania",
+  "Thailand",
+  "The Netherlands",
+  "Timor Leste",
+  "Togo",
+  "Trinidad and Tobago",
+  "Tunisia",
+  "Turkey",
+  "Turkmenistan",
+  "Uganda",
+  "Ukraine",
+  "Uruguay",
+  "Uzbekistan",
+  "Venezuela",
+  "Vietnam",
+  "Yemen",
+  "Zambia",
+  "Zimbabwe",
+  "the Central African Republic",
+  "the Dominican Republic",
+  "the Gambia",
+  "the Philippines",
+  "the United Arab Emirates",
+  "the United Kingdom",
+  "the United States"
+ ],
+ "first_tokens_prior": [
+  {
+   "id": 40,
+   "piece": "I",
+   "mass": 0.20945370310689032
+  },
+  {
+   "id": 6153,
+   "piece": "After",
+   "mass": 0.11269867060620316
+  },
+  {
+   "id": 9642,
+   "piece": "Yes",
+   "mass": 0.04463059972037623
+  },
+  {
+   "id": 2181,
+   "piece": "It",
+   "mass": 0.044493795172219026
+  },
+  {
+   "id": 42,
+   "piece": "K",
+   "mass": 0.03925666743012813
+  },
+  {
+   "id": 33,
+   "piece": "B",
+   "mass": 0.03124645943963695
+  },
+  {
+   "id": 2822,
+   "piece": "No",
+   "mass": 0.030578025237276565
+  },
+  {
+   "id": 47,
+   "piece": "P",
+   "mass": 0.025648479967126398
+  },
+  {
+   "id": 45,
+   "piece": "N",
+   "mass": 0.023981494465223217
+  },
+  {
+   "id": 44,
+   "piece": "M",
+   "mass": 0.023483914390587973
+  },
+  {
+   "id": 51,
+   "piece": "T",
+   "mass": 0.020327328902502644
+  },
+  {
+   "id": 50,
+   "piece": "S",
+   "mass": 0.017880961616798516
+  },
+  {
+   "id": 38,
+   "piece": "G",
+   "mass": 0.015789917335180245
+  },
+  {
+   "id": 49,
+   "piece": "R",
+   "mass": 0.01564868418666596
+  },
+  {
+   "id": 4897,
+   "piece": "That",
+   "mass": 0.014750841126475386
+  }
+ ],
+ "_nb_version": "CNS-A2R2-B2-INVERSION-v1"
+}

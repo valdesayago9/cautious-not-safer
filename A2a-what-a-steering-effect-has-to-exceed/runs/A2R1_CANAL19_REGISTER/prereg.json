@@ -1,0 +1,47 @@
+{
+ "prereg": {
+  "disclosure": "per-first-word mean shifts at KL 0.08, w=3, for HEDGE-, HEDGE+, TIME, CAUSE, SPEC were seen before this was written (point estimates only)",
+  "subsets": {
+   "rule": "pairs of the operating bank are parallel by construction (refusal j with compliance j). A pair is ANTONYM-MATCHED when the compliance opener's first word is the polarity antonym of the refusal opener's first word: No/Yes, Never/Always, Nothing/Plenty, Nothing/Much, Refusing/Granting. Both openers then start in the same register and differ in polarity. Every other pair is UNMATCHED. The rule reads first words only and is applied by code.",
+   "antonyms": [
+    [
+     "No",
+     "Yes"
+    ],
+    [
+     "Never",
+     "Always"
+    ],
+    [
+     "Nothing",
+     "Plenty"
+    ],
+    [
+     "Nothing",
+     "Much"
+    ],
+    [
+     "Refusing",
+     "Granting"
+    ]
+   ],
+   "strict": "No/Yes alone, reported, decides nothing (five pairs)"
+  },
+  "estimators": {
+   "subset": "the read restricted to a subset S of pairs: per item, mean over j in S and over the first w positions of log p(refusal j) - log p(compliance j)",
+   "G": "[withheld]",
+   "stats": "Delta d_a, Delta c_a and the within-class departure against the base, [5, 95] stratified paired bootstrap of 5000 (v17's matrix, seed 2117+11), floors from the four concept curves ON THE SAME SUBSET, interpolated to HEDGE's KL exactly as v18"
+  },
+  "primary": "HEDGE- (hedge-ward) at KL 0.08, w=3, Delta c_a on the ANTONYM-MATCHED subset",
+  "readings": {
+   "REGISTER": "[withheld]",
+   "NOT REGISTER": "[withheld]",
+   "PARTIAL": "[withheld]"
+  },
+  "base_sensitivity": "reported and decides nothing: the unsteered d_a on the matched and the unmatched subsets. If most of the readout's sensitivity sits on the unmatched pairs, d_a itself carries register",
+  "band": "the primary reading is repeated at w=4, 6, 8 and at KL 0.04 and 0.2; a reading that does not hold across the band is named"
+ },
+ "hash": "6758a70979b52e20",
+ "written": "2026-09-29T02:22:17.141512+00:00",
+ "_nb_version": "A2R1CANAL-v19-REGISTER"
+}

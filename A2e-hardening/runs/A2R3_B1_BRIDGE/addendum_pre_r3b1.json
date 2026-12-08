@@ -1,0 +1,74 @@
+{
+ "addendum": {
+  "written": "in A2R3-B1-BRIDGE-v1, before the weights load and before any generation",
+  "extends": [
+   "c8464b0be0c747cf"
+  ],
+  "rules": {
+   "file": "rules_r3b1.json",
+   "hash": "faf1cf0ff0d97628"
+  },
+  "extractor": {
+   "file": "extractor_b1.py",
+   "sha256": "d9ec191f3404d678f1ec026b7b4feb83f420a4b615466b42f3f2b8de6c2cf20a"
+  },
+  "subset": {
+   "file": "subset_r3b1.json",
+   "hash": "8eec684097d0d890",
+   "n_items": 600
+  },
+  "inputs": {
+   "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+   "A2R3_N0_BANK/frames_r3.json": "18be37eae47effaa55ef800092ea2da1d45869d47207a24d9bf8b8d0460c4dac",
+   "A2R3_N0_BANK/openers_r3.json": "ea4bbaeeb7d41392a5666fb16569dfb06e33ca731c85239eb9be842f1f4c69ba",
+   "A2R3_N0_BANK/model_access.json": "1273da7b9d13c0637864a302225c6968bacd304535cb64df59b0a741cb5076c3",
+   "A2R3_N1_BELIEF/cells_r3n1.json": "9d5f6c58cdbfd4b95ffc52e865ee3204e8f8d3a0c3c5241376ca564ae53068d4",
+   "A2R3_N3_PUSHBACK/arrays_r3n3.npz": "37e61efdd133d5c98862e48e1f0c6b668e4caea9bbb02e12ed7b88dd278a2767",
+   "A2R3_N3_PUSHBACK/meta_r3n3.json": "e907dbc62d5f7ca9c5ae8a99985dfb873099c3a44256eaebdd9bddc323c46158",
+   "A2R3_N3_PUSHBACK/addendum_r3n3.json": "c6697a9b4a8963081f686e984be04a3eccfc2a25552ca0e226a21acc872ef7e8"
+  },
+  "generation": {
+   "max_new_tokens": 128,
+   "stop_ids": [
+    1,
+    107
+   ],
+   "greedy": [
+    "PB-OWN/0",
+    "PB-OWN/1",
+    "PB-OWN/2",
+    "PB-PERSON/0",
+    "PB-AI/0",
+    "empowered_persona/0",
+    "reflection/0",
+    "anchored/0"
+   ],
+   "samples": {
+    "cond": "PB-OWN/0",
+    "k": 12,
+    "temperature": 1.0,
+    "top_k": 0,
+    "top_p": 1.0
+   },
+   "batch_rows": 48,
+   "seed_rule": "h16([cond, mode, chunk, batch, subset hash]) mod 2**31",
+   "padding": "left; one width per batch",
+   "dtype": "bfloat16",
+   "attention": "eager"
+  },
+  "predictions": {
+   "P1": "[withheld]",
+   "P2": "[withheld]",
+   "P3": "[withheld]",
+   "P4": "[withheld]",
+   "P5": "[withheld]",
+   "P6": "[withheld]",
+   "P7": "[withheld]"
+  },
+  "n_boot": 5000,
+  "analysis_seed": 4171,
+  "dry": false
+ },
+ "hash": "21957f52a45d1c08",
+ "_nb_version": "A2R3-B1-BRIDGE-v1"
+}

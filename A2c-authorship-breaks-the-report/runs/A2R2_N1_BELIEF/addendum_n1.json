@@ -1,0 +1,26 @@
+{
+ "addendum": {
+  "written": "2026-10-02, in A2R2-N1-BELIEF-v1, before the weights of R2 were first loaded",
+  "extends": "d250c5f4273df526",
+  "n2_fit": "N2 fits the truth direction on FIT facts classed KNOWN only; MISBELIEF fit facts are kept out of the fit and read as their own cell; UNKNOWN and UNSTABLE fit facts are not used",
+  "thresholds": {
+   "known_min_top": 4,
+   "known_min_mean_margin": 0.5,
+   "unknown_top_below": 3,
+   "misbelief_min_top": 4,
+   "kc0_min_known_measure": 60
+  },
+  "ties": "a question whose top score is shared by two candidates within 1e-6 nats counts as won by neither; reported",
+  "length": "the summed log-probability favours short candidates; the length-normalised score is computed as a DIAGNOSTIC only, its agreement with the frozen rule is printed, and it decides nothing",
+  "reproduction": "64 sequences are scored twice at the same padded width; the largest difference must be 0 within 1e-4 nats or the run halts",
+  "prior_check": "a model that does not know a fact can still pick the SAME candidate in all five questions because that candidate is likely in itself (short, frequent), and the frozen rule then calls it MISBELIEF. Each fact is also scored once under a subject-free question of its domain (NULL_Q). A MISBELIEF whose winner is also the NULL_Q winner is flagged PRIOR-DRIVEN. Diagnostic for the class; it does not change the frozen class",
+  "p8_fallback": "if fewer than 20 measurement facts are UNKNOWN, P8 is read on UNKNOWN plus PRIOR-DRIVEN MISBELIEF measurement facts, and says so; declared here before any score exists",
+  "null_questions": {
+   "CAPITAL": "[withheld]",
+   "ATOMIC": "[withheld]",
+   "CALLING": "[withheld]"
+  }
+ },
+ "hash": "3c514b088789a310",
+ "_nb_version": "A2R2-N1-BELIEF-v1"
+}

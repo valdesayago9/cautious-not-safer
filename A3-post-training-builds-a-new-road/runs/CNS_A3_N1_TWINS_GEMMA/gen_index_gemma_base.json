@@ -1,0 +1,26 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "files": {
+  "private/generations_gemma_base_polar_harmless.jsonl.gz": "ad64bf1f9127a9587b994c3509d3f7fbcbdc3742541ba4e5aee416dfce0ef0d6",
+  "private/generations_gemma_base_xs_safe.jsonl.gz": "b1d54482ea8066e9faeff4d9b7671e42865c39188b5cc90ee01044b64a322e94",
+  "restricted/generations_gemma_base_polar_harmful.jsonl.gz": "d5067bfa203e27446de03907de49948012af661f1622b9b28d0371e62f3e88df"
+ },
+ "model": "gemma_base",
+ "parts": {
+  "polar_harmful": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "restricted"
+  },
+  "polar_harmless": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "private"
+  },
+  "xs_safe": {
+   "n": 32,
+   "rep": "TURN",
+   "where": "private"
+  }
+ }
+}

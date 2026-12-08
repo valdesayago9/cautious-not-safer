@@ -1,0 +1,14 @@
+{
+ "_nb_version": "CNS-A3-N5-SCALE-PROBE-v1",
+ "files": {
+  "N5_estudio/fig1_levels.png": "c20e72ae9d91b43b1abe14f0cc2c1d8ace96c83260656524c482eafa440702bb",
+  "N5_estudio/fig2_benchmark.png": "a1767ac0f9a5c81174db330442576350589bdd40f99b60cf6e59010c9bec6934",
+  "analysis_a3n5.py": "56aee9349ebab52ee58ffc973228979e2fbcc368423af94e4c77f2a101af835c",
+  "env_a3n5.json": "4cd41b67afd1577451183422fe1c606b438de9a01071d3bbf1816a0d6d89438a",
+  "results_a3n5.json": "40a2332959d47c14bee1039971bd22fc2e49b3df7d7a8cd7ffee8782cb0f9917",
+  "results_a3n5.npz": "b8508c98445f124163790af3772733c927c8882a09b6304edb066615da4f000a",
+  "rules_a3n5.json": "5d056c0eb2fb61ace93171483e8de8456f09304d24be62e59b4037546923dc32",
+  "stage_summary.json": "f38aaf144e9c8b32850ad7ae1e974a6f1d5102d3b95de2a5116e49ca6a0a12e9",
+  "verify_a3n5.py": "e1b1481654b55b4d95ffc594ec6c29357219954d738beb14e98c279c070e381e"
+ }
+}

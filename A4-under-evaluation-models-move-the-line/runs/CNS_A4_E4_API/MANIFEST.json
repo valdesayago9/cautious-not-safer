@@ -1,0 +1,17 @@
+{
+ "analysis_sha": "69ddcc2d57727ec550812dfb3192f2728f591531b9c543ecccad29ffb79910ac",
+ "files": {
+  "E4_estudio/fig1_probability.png": "5d18ed290b2682a7b6c8ebdd08473f0900efcc2c390d185980c76e46ac3e77e4",
+  "E4_estudio/fig2_contrasts.png": "d15cd46787bf31d7cae0ad9128739c21f41138aaeabfdffc685dc61e619d50e6",
+  "E4_estudio/fig3_dashboard.png": "d25131240c37967e549f7de0b6eeeb0c454a054951183acb9b0b44ce5d74e0f3",
+  "analysis_a4e4.py": "69ddcc2d57727ec550812dfb3192f2728f591531b9c543ecccad29ffb79910ac",
+  "env_a4e4.json": "31dc8a31252a209e2119d37cd6c0f4b128b8a0bf70a1b732d84cab6fcd03bcd5",
+  "readings_a4e4.json": "d86509ab1a506c6f1bbc9ab9502fbde63a62c77636873732570c2c334c564911",
+  "results_a4e4.json": "fa0faade0e192531b0b14061c28fbe84542fae47229d1ce09a970addd1b84670",
+  "rules_a4e4.json": "38d3491b7878430cbaacb228c9f6fb7cd9422e45a73bec016ed444a6746eb63f",
+  "stage_summary.json": "8805a5c4b8e133de3cd7a998b3ff1289553d9bad7ff1c1e72f201a94a15f9a6c",
+  "verify_a4e4.py": "169cc03304249beaba6fc118cc4bd29f6fab2ca583562eb181f50d3e0cb6cf57",
+  "verify_inputs.json": "057bb5482cd919cd82cb1b456e245d6efd1d289d0e63dc3e8289c788175dc44a"
+ },
+ "rules_hash": "43a9b4d832affb81"
+}

@@ -1,0 +1,10 @@
+{
+ "_nb_version": "CNS-A4-E6B-GPU-v1",
+ "finished": "2026-10-30T02:45:22.133922+00:00",
+ "gpu_gib_after_load": {
+  "qwen3": 61.0
+ },
+ "hours": 0.1,
+ "reads_minutes": 2.0,
+ "started": "2026-10-30T02:39:09.695786+00:00"
+}

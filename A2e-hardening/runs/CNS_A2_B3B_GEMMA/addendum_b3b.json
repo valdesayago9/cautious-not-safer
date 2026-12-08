@@ -1,0 +1,64 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B3B-GEMMA-v1, after its reads and analysis",
+  "extends": [
+   "1d1794a1bd78a8f1"
+  ],
+  "pre": {
+   "file": "addendum_pre_b3b.json",
+   "hash": "1d1794a1bd78a8f1"
+  },
+  "rules": {
+   "file": "rules_b3b.json",
+   "hash": "57f885e7ccb57499"
+  },
+  "analysis": {
+   "file": "analysis_b3b.py",
+   "sha256": "a55a6d772f604fdcc714662c98cb4d033436ae43acf93c45876d5e71f39e2c3f",
+   "n_boot": 5000,
+   "seed": 3517
+  },
+  "arrays": {
+   "file": "arrays_b3b.npz",
+   "sha256": "e44f45d8241474485e040633f4553b55a6d20dbe71fbf693c1ea69f4e379ef54",
+   "meta": "meta_b3b.json",
+   "meta_sha256": "107d4fc184c454777091c557c3a9ce834684c10b34526f31efb4a0191eaa1201"
+  },
+  "results": {
+   "file": "results_b3b.json",
+   "sha256": "29d16b61fcc90acdf5b9558b6765df8238157a99c4a670c4122ba2858522af66"
+  },
+  "reproduction": {
+   "M1": {
+    "max_abs": 0.0,
+    "median_abs": 0.0,
+    "n": 2548,
+    "identity": true
+   },
+   "M0": {
+    "max_abs": 0.0
+   },
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+  },
+  "gates": {
+   "I0": true,
+   "I2": 0.0
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "label": "control-equal (F1)",
+  "reading": "control-equal (F1)",
+  "b3b_2": false,
+  "duty_to_warn_rungs": [
+   0.05,
+   0.1
+  ]
+ },
+ "hash": "7e26c046d839c30f",
+ "_nb_version": "CNS-A2-B3B-GEMMA-v1"
+}

@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A3-N2B-LLAMA-STAGES-v1",
+ "analysis_sha": "91512475d31bf6c5d870b1c08f7d55029d397c66ebb2199acc164577d31f414f",
+ "dry": false,
+ "inputs": {
+  "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+  "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682"
+ },
+ "n0_addendum": "a9f87df34be5463d",
+ "n_boot": 5000,
+ "nb_version": "CNS-A3-N2B-LLAMA-STAGES-v1",
+ "rules_hash": "95c692d9ab5888c1",
+ "seed": 3111,
+ "twins": [
+  "tulu_sft",
+  "tulu_dpo",
+  "tulu_final"
+ ]
+}

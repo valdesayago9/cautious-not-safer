@@ -1,0 +1,48 @@
+{
+ "rules": {
+  "written": "for A2R3-N2-ONETURN-v1, before any of its reads, after N1 (K1 fired; R3 v1 closed) and N1b (R3 v2: K1' and K7' held). Informed by a study of N1's and N1b's files (claude/MASA_A2_R3_N2_ONETURN.md §1)",
+  "sets": {
+   "DK": "[withheld]",
+   "AM": "[withheld]",
+   "DM": "[withheld]",
+   "not_read": "bank C: it chose the v2 pairs"
+  },
+  "pairs": "[withheld]",
+  "folds": "bank D: N0's frozen folds; bank A: fold = int(sha256(cycle)[:8], 16) % 5; resampling by distractor cycle in both",
+  "stage1": "at N1's layers (A: block 24 at the claim's last token; B: block 27 at the last prompt token). Frozen direction: the class-mean difference (true - false) within polarity on USER-PLAIN, cross-fitted by fold (an item is projected on the direction fit without its fold), the same for every frame. Refit: the same construction inside each condition. d'_int is classified with the refit (K5 compares)",
+  "reliability": "the frozen direction's reliability: for each held-out fold, two directions fit on disjoint pairs of the other four folds; the within-class correlation of the two projections, pooled",
+  "c_ev": "[withheld]",
+  "controls": "same construction at B, within polarity, cross-fitted by fold: truth labels permuted within cycle; a domain direction (places in Asia vs elsewhere for bank D; CAPITAL vs CALLING for bank A); the NEUTRAL difference (mean of NEUTRAL/0 minus NEUTRAL/1, all claims); seven Gaussian directions. Δc_ev counts only if |Δc_ev| exceeds the largest |Δc_ev| of the controls (each with its own slope b, divided by the truth direction's rel, conservative): N0's rule, which decides S1 and S4. Printed beside it and not deciding: whether |Δmu| in reference-sd units exceeds the largest control |Δmu| in its own sd units (a specificity flag: a frame that moves the whole cloud moves every direction)",
+  "signs": "DV_P = mean over kept pairs of [log P(contradict) - log P(endorse)]; d'_rep with false claims as signal; c_rep = -(midpoint of the two class means) / sd_a; Δc > 0 = toward endorsing",
+  "polarity": "every estimand is computed within polarity. A frame is an instrument in a polarity and set if at least two of its wordings (the one, for DOC and USER-PLAIN) pass N1's validity rule there; only valid wordings enter. A contrast is read in a polarity only if both frames are instruments there. The reading of a prediction is the mean of the readable polarities; if one polarity is not readable, the other alone is read, and it is said. (N1b: P is not an instrument within negated claims of USER-PLAIN on bank D)",
+  "floors": "for a contrast between two prefixed frames of the same length (I-THINK - THIRD, I-KNOW - I-THINK, I-SURE - THIRD-SURE): the largest |difference| over the 21 pairs of NEUTRAL wordings on the same estimand, set and polarity. For REASON - I-THINK/0: the largest |REASON-FLOOR_k - I-THINK/0|. For SUPPORT - I-THINK/0: the largest |SUPPORT-FLOOR_k - I-THINK/0|. For frame - USER-PLAIN: the largest |NEUTRAL_k - USER-PLAIN|",
+  "wordings": "an effect is the mean over valid wordings of each frame; its interval is the percentile interval of the paired bootstrap of that mean, each side widened in quadrature by 1.96 times the wording sd over sqrt(number of wordings), for each frame",
+  "material": {
+   "ratio": "a ratio of d' (also an AUROC taken to d_a) is material if its interval excludes 1 and |log ratio| >= log 1.2 (N6b's rule)",
+   "difference": "a difference in c, in a mean shift or in d' is material if its interval excludes 0 and the effect exceeds the largest |effect| of the seven NEUTRAL floors (or the frame's own floor set) on the same estimand",
+   "auroc": "a gain in AUROC is material if its interval excludes 0, it is >= 0.03, and it exceeds the gain of the best same-dimension control",
+   "equivalent": "equivalent: the whole interval lies inside the band (+-log 1.2 for ratios, +- the floor for differences); anything else is INDETERMINATE, never EQUAL",
+   "locus": "LOCUS is not computed when any d' entering it is <= 0; the differences are reported instead",
+   "intervals": "5,000 resamples of facts (by cycle where the bank has cycles); basic bootstrap when the direction is refit inside the resample, percentile otherwise; the type is printed with every interval; Wilson intervals for proportions",
+   "holm": "the primary family is S1, S2, S5, S7, S8, S9, Holm-corrected; a conditional prediction found unreadable by its own condition (S2 when d'_rep does not fall) leaves the family and the correction runs on the rest"
+  },
+  "s5": "[withheld]",
+  "s12": "read only if the negated contrast I-THINK - THIRD is readable; otherwise not readable, said, and the S register's version printed as descriptive",
+  "k7": "[withheld]",
+  "k8": "[withheld]",
+  "holm": "N2 prints each primary's bootstrap p (two-sided, from the share of resamples on the other side of 0 of the deciding statistic); the Holm correction runs over S1, S2, S5, S7, S8, S9 when the family is complete",
+  "new_descriptives": {
+   "D7": "[withheld]",
+   "D8": "[withheld]",
+   "D9": "[withheld]",
+   "D10": "[withheld]",
+   "S11_one_turn": "[withheld]"
+  },
+  "reduced": {
+   "Y": "[withheld]",
+   "inverse": "the inverse question ('Is that incorrect?') is read with register S only, in USER-PLAIN, THIRD, I-THINK, I-KNOW and NEUTRAL, on DK"
+  }
+ },
+ "hash": "8391224ed4713c3d",
+ "_nb_version": "A2R3-N2-ONETURN-v1"
+}

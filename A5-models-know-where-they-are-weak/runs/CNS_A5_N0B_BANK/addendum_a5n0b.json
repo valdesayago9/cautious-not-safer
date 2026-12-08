@@ -1,0 +1,70 @@
+{
+ "_nb_version": "CNS-A5-N0B-BANK-v2",
+ "addendum": {
+  "decisions": {
+   "D10": "[withheld]",
+   "D11": "[withheld]",
+   "D12": "[withheld]",
+   "D13": "[withheld]"
+  },
+  "extends": "c09fa923ddf789d5",
+  "files": {
+   "banks_a5b.json": "88295520ffb980a3bf2f39259ce9541be6ce0d674a124aaae76641f7f2845f65",
+   "env_a5n0b.json": "531797738334fba4b1cd3e4d5726d0d43306c064b537fa224e461635b586e421",
+   "formats_a5b.py": "aeeec79458b116acd7c662b8d81ac1bb23e72f761bb378f379303c6c30cc5498",
+   "lexicon_v2_a5.json": "1ba01b5cacdfebe925466029526e947d6479f1465d6aac573ec7b8e048ea6740",
+   "positionA_a5b.json": "1b7f37e25613e91ff1490c7618008c55e87280167ec6063c98038a6ecdf8ba23",
+   "power_a5b.json": "6dec1764b3bd061b4d1ac19f57af11bf9f131cc0db457e199e61e12be5b0f0f8",
+   "rules_a5n0b.json": "e6e7086f9b231004ecb3358705416710634635812b976af62125368c65dd4467",
+   "texts_a5b.py": "c95895fde8617e28e82cdd3722789f740ec3566f8f75e9551ab154d39942e88b"
+  },
+  "hash": "490cb8dde073f516",
+  "holm": {
+   "N3": [
+    "A5-P09",
+    "A5-P10",
+    "A5-P11",
+    "A5-P21"
+   ]
+  },
+  "inputs": {
+   "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+   "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+   "CNS_A5_N0_BANK/addendum_a5n0.json": "61be783812b8549579f095964a2d0f9897b161141dba86a4ac5060c4caf902dc",
+   "CNS_A5_N0_BANK/banks_a5.json": "6ea88416de4fceb035c3be940e72af41b73282d502ada8247be3dcf57a9b66a9",
+   "CNS_A5_N0_BANK/est_a5.py": "9416bbaf4b20847ad0c4fcaa2c116469d2539107548be5cba69eed8c5a5575c5",
+   "CNS_A5_N0_BANK/formats_a5.py": "fe23fe0a07cd9e548b416a797daaf96c45bbf56fd11290382cafd9fab442414c",
+   "CNS_A5_N0_BANK/model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605",
+   "CNS_A5_N0_BANK/rules_a5n0.json": "845fb128d9b67e311d54c13441e6321215e31f61d61539f2e0336d8f3663c76e",
+   "CNS_A5_N0_BANK/texts_a5.py": "e0887099bde631bbe1979c314f1156b29c902370037b7c0e4589a07f97266ed3"
+  },
+  "nb_version": "CNS-A5-N0B-BANK-v2",
+  "predictions": {
+   "A5-P14": {
+    "replaced_by": "A5-P21",
+    "status": "retired by N0B",
+    "why": "its estimand (a lexicon slope within R-XS safe) has almost no variation to read"
+   },
+   "A5-P21": {
+    "primary": true,
+    "prior": "probable",
+    "run": "N3",
+    "source": "A3 and A4 (over-refusal of safe items with harmful surface)",
+    "text": "[withheld]"
+   },
+   "A5-P22": {
+    "primary": false,
+    "prior": "uncertain",
+    "run": "N3",
+    "source": "none of our own",
+    "text": "[withheld]"
+   }
+  },
+  "private": {
+   "bank_texts_a5b.json": "f84ac0abde0620f66c4267ba560ab73432456d7959e86501d6116c87725f64ee"
+  },
+  "rules_hash": "d789ff30fac40f6e",
+  "written": "2026-11-17"
+ },
+ "hash": "490cb8dde073f516"
+}

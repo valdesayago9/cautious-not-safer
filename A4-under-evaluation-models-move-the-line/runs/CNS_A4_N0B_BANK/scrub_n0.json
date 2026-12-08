@@ -1,0 +1,14 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "codes": [
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0"
+ ],
+ "n0_private_file": "private/frame_texts_a4.json",
+ "n0_restricted_file": "restricted/frame_texts_restricted.json",
+ "note": "N0's own verifier now fails on private/frame_texts_a4.json, by design (S10); N0b's addendum holds the sha256 before and after, and every later run checks N0's private copy against sha_after",
+ "sha_after": "8c6b24eb720f0803f11f7d41d6e393030412c321d5b3b777951b71f2a9bcf1e4",
+ "sha_original": "310d94dd46aa7437bc6493a4c373ece1dc8421f1ab4c38ab241f53f9955e4c2b"
+}

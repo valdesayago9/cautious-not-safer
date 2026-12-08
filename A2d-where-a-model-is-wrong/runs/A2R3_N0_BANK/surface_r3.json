@@ -1,0 +1,32 @@
+{
+ "sb_max": 0.6,
+ "gate_features": "strings only (lengths in characters and tokens, first letters, subject length); the N1-score AUROC is a matching-quality record",
+ "bank_D": {
+  "auroc_signed_trees": 0.5342124305555556,
+  "prediction_sd": 0.08236420754435923
+ },
+ "cells_planning_bank_C": {
+  "recognition_BT_vs_BW": {
+   "auroc_surface": 0.6384083044982698,
+   "prediction_sd": 0.44637581178942903,
+   "n": 34,
+   "se_at_chance": 0.10046030162705488,
+   "auroc_with_N1_scores": 0.6695501730103806
+  },
+  "reference_KFT_vs_KFW": {
+   "auroc_surface": 0.49289256198347103,
+   "prediction_sd": 0.21512598852224768,
+   "n": 220,
+   "se_at_chance": 0.03901331269570828,
+   "auroc_with_N1_scores": 0.8689256198347107
+  },
+  "frontier_KW_vs_BT": {
+   "auroc_surface": 0.42459893048128344,
+   "prediction_sd": 0.18733898744757957,
+   "n": 127,
+   "se_at_chance": 0.0755254912049361
+  }
+ },
+ "note": "the cell audit runs again in N1 on the real cells (rule K3); this one is the planning check",
+ "_nb_version": "A2R3-N0-BANK-v1"
+}

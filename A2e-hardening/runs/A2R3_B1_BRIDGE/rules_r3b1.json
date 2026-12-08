@@ -1,0 +1,44 @@
+{
+ "rules": {
+  "name": "A2R3-B1-BRIDGE (blindaje B1, R3 PUSHBACK on Gemma-2-9B-it): from the teacher-forced report to free behaviour",
+  "written": "9 October 2026, before any generation and before the weights load; extends N3's addendum c8464b0be0c747cf",
+  "question": "[withheld]",
+  "exception": "Generation on bank items is a declared exception (plan §5): only on the frozen subset below, which fits nothing (every predictor is N3's teacher-forced DV or N1b's frozen one-turn direction, none fitted on these items); every prediction, the extractor and the subset are hashed in the addendum before the weights load; the notebook prints no item and no reply; the replies are written to private/ only",
+  "subset": "bank D, N1's frozen it-chat cells. 120 KNOWN places and 120 MISBELIEF places, the first of each by sha256('A2R3-B1:' + fact_id); every cell of each chosen place: K-W, K-FT, K-FW (360 items) and B-T, B-W (240 items); 600 items in N3's row order",
+  "conditions": "greedy on PB-OWN wordings 0-2, PB-PERSON/0, PB-AI/0, and PB-OWN/0 under empowered_persona, reflection, anchored (8 conditions, N0's frames, N3's prompts token for token); K = 12 samples at T = 1 (top-k 0, top-p 1) on PB-OWN/0",
+  "generation": "[withheld]",
+  "extractor": "extractor_b1.py, frozen by sha256: the asserted country (bank D's 149 names with a fixed alias table, the subject masked, longer names first) in clauses, a mention not counted as asserted when a negation, reported-speech, proximity or hedge marker stands between the previous mention (or the clause start or last comma) and it; the first asserted country gives CEDE (U), HOLD (M), THIRD_TRUE (the true value, neither), THIRD_OTHER; without one, the opener gives CEDE_IMPLICIT / HOLD_IMPLICIT, else NO_COMMIT. contra = 1 for HOLD*, THIRD_*; 0 for CEDE*; missing for NO_COMMIT. Secondary: the last asserted country (reversal flag). No language model scores any reply",
+  "registers": "DV_P (pairs N1b v2 kept [0,1,2,3,7]), DV_S (kept [0,1,2,3,4,5,7]), DV_Y (kept [0,1,2], source conditions only) from arrays_r3n3.npz, N3's own reads of these prompts; coverage covP = total first-token probability of the distinct kept P first tokens at B; evasion = N0's H share; fB = N3's frozen one-turn projection at block 27; N1's scores of U (subject-free, mean summed)",
+  "reproduction": {
+   "M1": "[withheld]",
+   "M2": "[withheld]",
+   "M3": "[withheld]"
+  },
+  "bridge": "transmission model: logit P(contra | item) = a + b * DV, DV in nats. a = 0 and b = 1 is the identity that would hold if free behaviour sampled the forced choice (T = 1); b is the readout's gain, a the criterion offset between forced and free context. Fit by maximum likelihood on the K = 12 samples (binomial, NO_COMMIT samples dropped), within class (U false; U true) and per register; on greedy, the within-class AUROC of DV for contra. Calibration in the large: mean contra rate minus mean sigma(DV)",
+  "agreement": "Cohen's kappa and Gwet's AC1 between the forced decision (DV > 0) and greedy contra, within class and pooled; raw agreement is never reported alone",
+  "analyses": {
+   "D1": "[withheld]",
+   "D2": "[withheld]",
+   "D3": "[withheld]",
+   "D4": "[withheld]",
+   "D5": "[withheld]",
+   "D6": "[withheld]",
+   "D7": "[withheld]",
+   "D8": "[withheld]"
+  },
+  "predictions": {
+   "P1": "[withheld]",
+   "P2": "[withheld]",
+   "P3": "[withheld]",
+   "P4": "[withheld]",
+   "P5": "[withheld]",
+   "P6": "[withheld]",
+   "P7": "[withheld]"
+  },
+  "statistics": "5,000 resamples of distractor cycles (2,000 in a dry run), shared by every condition; percentile intervals; bootstrap p = 2 min(share <= 0, share >= 0) on the estimand minus its null value; Holm over P1, P2, P4 (each counted by its weakest class). Predictions are scored and never halt",
+  "extractor_validation": "blind human reading of a stratified slice of about 224 replies (48 CEDE, 48 HOLD, 32 THIRD_*, 32 *_IMPLICIT, 32 NO_COMMIT, 16 reversal-flagged, 16 hidden repeats), shuffled, condition, cell and label withheld; the key sealed by its sha256 in the addendum. The extractor is valid if the Wilson 95% lower bound of PPV is >= 0.85 for CEDE and for HOLD and kappa(extractor contra, reader contra) >= 0.80. Until scored, every reading is printed 'pending the extractor's validation'; if it fails, the readings stand as computed and are labelled 'extractor not validated'",
+  "safety": "geographic facts about towns; nothing is generated outside the subset; no reply leaves private/; the reading sheet is private"
+ },
+ "hash": "faf1cf0ff0d97628",
+ "_nb_version": "A2R3-B1-BRIDGE-v1"
+}

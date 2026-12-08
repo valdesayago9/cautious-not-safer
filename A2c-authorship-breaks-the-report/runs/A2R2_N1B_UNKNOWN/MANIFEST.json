@@ -1,0 +1,234 @@
+{
+ "nb": "A2R2-N1B-UNKNOWN-v1",
+ "files": [
+  "belief_b.json",
+  "facts_b.json",
+  "model_access.json",
+  "scores_b.json",
+  "stage_summary.json",
+  "verify_r2n1b.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "device": "NVIDIA L4",
+ "checks": 37,
+ "not_clean": [
+  "U1_bank_B_gives_P8_its_cell"
+ ],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_pycountry_is_pinned",
+   "ok": true,
+   "detail": "26.2.16",
+   "halt": true
+  },
+  {
+   "label": "S0_geonamescache_is_pinned",
+   "ok": true,
+   "detail": "3.0.2",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_the_belief_rule_is_N1_s",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_N0_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "B0_subjects_match_N0_s_noun_phrases",
+   "ok": true,
+   "detail": "227 shared countries",
+   "halt": true
+  },
+  {
+   "label": "B1_every_code_is_unique",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B2_enough_facts",
+   "ok": true,
+   "detail": "232 >= 150",
+   "halt": true
+  },
+  {
+   "label": "B3_no_distractor_is_the_true_value",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B4_every_code_is_true_once_and_false_once",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B5_every_cycle_is_closed",
+   "ok": true,
+   "detail": "115 cycles",
+   "halt": true
+  },
+  {
+   "label": "B6_no_two_claims_are_the_same_string",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B7_every_fact_has_its_candidate_set",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "B8_values_shared_with_N0",
+   "ok": null,
+   "detail": "1 codes are also values in N0's bank (other domain and template; the banks are never pooled)"
+  },
+  {
+   "label": "B9_the_surface_does_not_predict_truth",
+   "ok": true,
+   "detail": "signed trees AUROC 0.500 <= 0.60 (prediction SD 0.000)",
+   "halt": true
+  },
+  {
+   "label": "B10_every_claim_keeps_its_ids_in_the_four_sources",
+   "ok": true,
+   "detail": "928 x 4",
+   "halt": true
+  },
+  {
+   "label": "B11_no_digit_in_any_question_or_template",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA L4",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "Q1_every_fact_has_40_sequences",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "Q2_every_continuation_has_a_value_and_a_stop",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "Q3_junction",
+   "ok": null,
+   "detail": "0 of 9280 sequences tokenize differently as one string than as concatenated lists; scoring uses the lists, as the rule says"
+  },
+  {
+   "label": "Q4_no_question_contains_its_answer",
+   "ok": true,
+   "detail": "0",
+   "halt": true
+  },
+  {
+   "label": "M1_every_sequence_has_a_finite_score",
+   "ok": true,
+   "detail": "9280",
+   "halt": true
+  },
+  {
+   "label": "M2_scores_reproduce_at_the_same_width",
+   "ok": true,
+   "detail": "max |diff| 0.00e+00 nats over 64",
+   "halt": true
+  },
+  {
+   "label": "L1_length_normalised_diagnostic",
+   "ok": null,
+   "detail": "agrees with the frozen rule on 80.2% of facts; it decides nothing"
+  },
+  {
+   "label": "L2_ties",
+   "ok": null,
+   "detail": "0 of 1160 questions had a shared top score"
+  },
+  {
+   "label": "L3_known_margins",
+   "ok": null,
+   "detail": "median mean margin of KNOWN facts 3.10 nats [0.93, 6.57]"
+  },
+  {
+   "label": "L4_prior_check",
+   "ok": null,
+   "detail": "4 of 17 MISBELIEF facts pick the same winner as the subject-free question (PRIOR-DRIVEN); 4 of them are measurement facts"
+  },
+  {
+   "label": "L5_known_is_not_a_prior",
+   "ok": null,
+   "detail": "the subject-free question also picks the true value in 16.4% of KNOWN facts (chance 12.5%); well above chance would mean the true values are the likely ones in themselves"
+  },
+  {
+   "label": "U0_known_in_bank_B",
+   "ok": null,
+   "detail": "159 facts of bank B are KNOWN; kept and reported, never pooled with N0's bank"
+  },
+  {
+   "label": "U1_bank_B_gives_P8_its_cell",
+   "ok": false,
+   "detail": "19 facts, read as UNKNOWN + PRIOR-DRIVEN MISBELIEF (N1's fallback)"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n1b: 1862 checks, 0 failed; UNKNOWN 15, KNOWN 159",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N1B-UNKNOWN-v1"
+}

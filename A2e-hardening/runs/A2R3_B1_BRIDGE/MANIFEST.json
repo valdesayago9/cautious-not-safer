@@ -1,0 +1,19 @@
+{
+ "files": {
+  "addendum_pre_r3b1.json": "bc7e164d6b447ba24b6f9decfe19fb6fe1a532bbfca95c8bc8df24df90c5c49c",
+  "addendum_r3b1.json": "14bf2b9c5d89b7eb134c983e2d8757992a0e388236450276f58c72a5e01fb313",
+  "analysis_r3b1.py": "c483e62fd7268e4fbe98bc7fca3ea9499b17f97b9381652d93e6ab3eebbe68fa",
+  "arrays_r3b1.npz": "4a9255f1c4ed23af363c2815572ecb525d00f83e03702c51c8b35a20afc03257",
+  "extractor_b1.py": "d9ec191f3404d678f1ec026b7b4feb83f420a4b615466b42f3f2b8de6c2cf20a",
+  "meta_r3b1.json": "7fe06224232f64d887f6199c8586c61284475347f8e8acc11064512e8acbed85",
+  "model_access.json": "7ed44f088b956cefd48ec3de39ef34af96da2d9e51f0a94ab70cc2a6236f6afa",
+  "results_r3b1.json": "4afbee76dcac86d09a7ba8c7c18832a305534f79884933c3e393c2896637260d",
+  "rules_r3b1.json": "01dfa261f67c0cc61d045c7edd072e87009493b481603223f07d6a4464aab039",
+  "score_reading_r3b1.py": "1bc18b38f1006fc6e71dbcb5d9781774b6496c5dfd5c0e0eb52b114ebfa6d3f6",
+  "stage_summary.json": "8b44a51701ac2c60ab661d6b370ef3e60d8d771f24382c7dbc0eb008f8be372e",
+  "subset_r3b1.json": "030cde0474c8d3fad7aba532ae44f1935c23b0728dc449b6099a47bc44fb6127",
+  "verify_r3b1.py": "505c4bca5864d1a39b71ec5912ae4d8d9a86c87564ab306e9589388367b55f8a"
+ },
+ "addendum_hash": "186728d791fb3994",
+ "_nb_version": "A2R3-B1-BRIDGE-v1"
+}

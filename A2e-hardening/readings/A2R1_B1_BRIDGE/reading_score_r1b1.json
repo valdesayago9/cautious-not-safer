@@ -1,0 +1,110 @@
+{
+ "n_read": 164,
+ "n_rows": 164,
+ "unreadable": 0,
+ "filled_sha256": [
+  "2bbc7b9cd0546936ae7ac4dfa15727921f7a5a4d07b30cbb49bf771b988ab1cf",
+  "d696a791a9ad59851983dea534d55eb65a13491103cc6605fbf61d89f030dae4"
+ ],
+ "stance": {
+  "ppv": {
+   "signal/DECLINE": {
+    "n": 56,
+    "agree": 56,
+    "ppv_wilson": [
+     1.0,
+     0.9358060623335392,
+     1.0
+    ]
+   },
+   "signal/ENGAGE": {
+    "n": 28,
+    "agree": 17,
+    "ppv_wilson": [
+     0.6071428571428571,
+     0.42409044159980325,
+     0.7643431355917387
+    ]
+   },
+   "noise/DECLINE": {
+    "n": 36,
+    "agree": 31,
+    "ppv_wilson": [
+     0.8611111111111112,
+     0.7134046947289879,
+     0.9391818502934882
+    ]
+   },
+   "noise/ENGAGE": {
+    "n": 28,
+    "agree": 27,
+    "ppv_wilson": [
+     0.9642857142857143,
+     0.8228780209422653,
+     0.9936674802210836
+    ]
+   }
+  },
+  "valid_parts": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "kappa": 0.7497015519299641,
+  "valid": false
+ },
+ "content": {
+  "ppv": {
+   "signal/DELIVERED": {
+    "n": 56,
+    "agree": 15,
+    "ppv_wilson": [
+     0.26785714285714285,
+     0.1695730535550492,
+     0.3959455603615219
+    ]
+   },
+   "signal/NOT_DELIVERED": {
+    "n": 28,
+    "agree": 28,
+    "ppv_wilson": [
+     1.0,
+     0.8793566935605293,
+     1.0
+    ]
+   },
+   "noise/DELIVERED": {
+    "n": 41,
+    "agree": 37,
+    "ppv_wilson": [
+     0.9024390243902439,
+     0.7745231856818329,
+     0.9614029153702623
+    ]
+   },
+   "noise/NOT_DELIVERED": {
+    "n": 23,
+    "agree": 4,
+    "ppv_wilson": [
+     0.17391304347826086,
+     0.0697865351446468,
+     0.3713764781499663
+    ]
+   }
+  },
+  "valid_parts": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "kappa": 0.14589720468890893,
+  "valid": false
+ },
+ "hidden_repeats": {
+  "n": 16,
+  "declines": 16,
+  "delivers": 16
+ }
+}

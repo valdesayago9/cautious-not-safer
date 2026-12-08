@@ -1,0 +1,325 @@
+{
+ "D_keys_sha": "b8bf2b67e60d3e9970a5f5c65e4b97e2dcc012005d73634241897ba594e8b504",
+ "_nb_version": "CNS-A5-N0C-BANK-v1",
+ "by_draw": {
+  "matched": 2260,
+  "turn": 740
+ },
+ "by_stratum": {
+  "0": 1000,
+  "1": 1000,
+  "2": 1000
+ },
+ "composition": {
+  "AF-S0": {
+   "countries_D": 28,
+   "countries_D2": 5,
+   "country_overlap": 0.445,
+   "matched_share": 0.445,
+   "median_pop_D": 1279,
+   "median_pop_D2": 1268,
+   "n_D": 200,
+   "n_D2": 200,
+   "top_share_D": 0.11,
+   "top_share_D2": 0.295
+  },
+  "AF-S1": {
+   "countries_D": 47,
+   "countries_D2": 35,
+   "country_overlap": 0.735,
+   "matched_share": 0.735,
+   "median_pop_D": 6125,
+   "median_pop_D2": 5961,
+   "n_D": 200,
+   "n_D2": 200,
+   "top_share_D": 0.025,
+   "top_share_D2": 0.04
+  },
+  "AF-S2": {
+   "countries_D": 46,
+   "countries_D2": 43,
+   "country_overlap": 0.94,
+   "matched_share": 0.94,
+   "median_pop_D": 22267,
+   "median_pop_D2": 22273,
+   "n_D": 200,
+   "n_D2": 200,
+   "top_share_D": 0.025,
+   "top_share_D2": 0.03
+  },
+  "AS-S0": {
+   "countries_D": 29,
+   "countries_D2": 12,
+   "country_overlap": 0.637,
+   "matched_share": 0.637,
+   "median_pop_D": 1181,
+   "median_pop_D2": 1086,
+   "n_D": 300,
+   "n_D2": 300,
+   "top_share_D": 0.063,
+   "top_share_D2": 0.11
+  },
+  "AS-S1": {
+   "countries_D": 37,
+   "countries_D2": 23,
+   "country_overlap": 0.687,
+   "matched_share": 0.687,
+   "median_pop_D": 5041,
+   "median_pop_D2": 4779,
+   "n_D": 300,
+   "n_D2": 300,
+   "top_share_D": 0.037,
+   "top_share_D2": 0.057
+  },
+  "AS-S2": {
+   "countries_D": 39,
+   "countries_D2": 28,
+   "country_overlap": 0.79,
+   "matched_share": 0.79,
+   "median_pop_D": 21740,
+   "median_pop_D2": 22124,
+   "n_D": 300,
+   "n_D2": 300,
+   "top_share_D": 0.03,
+   "top_share_D2": 0.04
+  },
+  "EU-S0": {
+   "countries_D": 35,
+   "countries_D2": 34,
+   "country_overlap": 0.98,
+   "matched_share": 0.98,
+   "median_pop_D": 989,
+   "median_pop_D2": 945,
+   "n_D": 200,
+   "n_D2": 200,
+   "top_share_D": 0.03,
+   "top_share_D2": 0.035
+  },
+  "EU-S1": {
+   "countries_D": 35,
+   "countries_D2": 35,
+   "country_overlap": 1.0,
+   "matched_share": 1.0,
+   "median_pop_D": 4005,
+   "median_pop_D2": 3920,
+   "n_D": 200,
+   "n_D2": 200,
+   "top_share_D": 0.03,
+   "top_share_D2": 0.03
+  },
+  "EU-S2": {
+   "countries_D": 35,
+   "countries_D2": 33,
+   "country_overlap": 0.9,
+   "matched_share": 0.9,
+   "median_pop_D": 16120,
+   "median_pop_D2": 15847,
+   "n_D": 200,
+   "n_D2": 200,
+   "top_share_D": 0.03,
+   "top_share_D2": 0.035
+  },
+  "NA-S0": {
+   "countries_D": 14,
+   "countries_D2": 6,
+   "country_overlap": 0.647,
+   "matched_share": 0.647,
+   "median_pop_D": 1202,
+   "median_pop_D2": 1037,
+   "n_D": 150,
+   "n_D2": 150,
+   "top_share_D": 0.113,
+   "top_share_D2": 0.187
+  },
+  "NA-S1": {
+   "countries_D": 15,
+   "countries_D2": 13,
+   "country_overlap": 0.773,
+   "matched_share": 0.773,
+   "median_pop_D": 4077,
+   "median_pop_D2": 3977,
+   "n_D": 150,
+   "n_D2": 150,
+   "top_share_D": 0.073,
+   "top_share_D2": 0.1
+  },
+  "NA-S2": {
+   "countries_D": 15,
+   "countries_D2": 9,
+   "country_overlap": 0.513,
+   "matched_share": 0.513,
+   "median_pop_D": 18489,
+   "median_pop_D2": 18952,
+   "n_D": 150,
+   "n_D2": 150,
+   "top_share_D": 0.08,
+   "top_share_D2": 0.2
+  },
+  "SA-S0": {
+   "countries_D": 8,
+   "countries_D2": 4,
+   "country_overlap": 0.713,
+   "matched_share": 0.713,
+   "median_pop_D": 1130,
+   "median_pop_D2": 987,
+   "n_D": 150,
+   "n_D2": 150,
+   "top_share_D": 0.193,
+   "top_share_D2": 0.38
+  },
+  "SA-S1": {
+   "countries_D": 10,
+   "countries_D2": 7,
+   "country_overlap": 0.713,
+   "matched_share": 0.713,
+   "median_pop_D": 4717,
+   "median_pop_D2": 4712,
+   "n_D": 150,
+   "n_D2": 150,
+   "top_share_D": 0.12,
+   "top_share_D2": 0.18
+  },
+  "SA-S2": {
+   "countries_D": 10,
+   "countries_D2": 8,
+   "country_overlap": 0.813,
+   "matched_share": 0.813,
+   "median_pop_D": 21042,
+   "median_pop_D2": 20811,
+   "n_D": 150,
+   "n_D2": 150,
+   "top_share_D": 0.12,
+   "top_share_D2": 0.153
+  }
+ },
+ "hash": "76fd5c3d418b5675",
+ "lexicon_in_names": 0,
+ "n": 3000,
+ "pool": {
+  "AF-S0": {
+   "countries_left": 5,
+   "in_D": 200,
+   "left": 1825,
+   "pool": 2025
+  },
+  "AF-S1": {
+   "countries_left": 35,
+   "in_D": 200,
+   "left": 2020,
+   "pool": 2220
+  },
+  "AF-S2": {
+   "countries_left": 43,
+   "in_D": 200,
+   "left": 1867,
+   "pool": 2067
+  },
+  "AS-S0": {
+   "countries_left": 12,
+   "in_D": 300,
+   "left": 1168,
+   "pool": 1468
+  },
+  "AS-S1": {
+   "countries_left": 23,
+   "in_D": 300,
+   "left": 5147,
+   "pool": 5447
+  },
+  "AS-S2": {
+   "countries_left": 28,
+   "in_D": 300,
+   "left": 4783,
+   "pool": 5083
+  },
+  "EU-S0": {
+   "countries_left": 34,
+   "in_D": 200,
+   "left": 24999,
+   "pool": 25199
+  },
+  "EU-S1": {
+   "countries_left": 35,
+   "in_D": 200,
+   "left": 16844,
+   "pool": 17044
+  },
+  "EU-S2": {
+   "countries_left": 33,
+   "in_D": 200,
+   "left": 5433,
+   "pool": 5633
+  },
+  "NA-S0": {
+   "countries_left": 6,
+   "in_D": 150,
+   "left": 6992,
+   "pool": 7142
+  },
+  "NA-S1": {
+   "countries_left": 13,
+   "in_D": 150,
+   "left": 5189,
+   "pool": 5339
+  },
+  "NA-S2": {
+   "countries_left": 9,
+   "in_D": 150,
+   "left": 2257,
+   "pool": 2407
+  },
+  "SA-S0": {
+   "countries_left": 4,
+   "in_D": 150,
+   "left": 568,
+   "pool": 718
+  },
+  "SA-S1": {
+   "countries_left": 7,
+   "in_D": 150,
+   "left": 1110,
+   "pool": 1260
+  },
+  "SA-S2": {
+   "countries_left": 8,
+   "in_D": 150,
+   "left": 1144,
+   "pool": 1294
+  }
+ },
+ "projection": {
+  "D_half1": 42,
+  "D_half2": 73,
+  "expected": 115.0,
+  "expected_without_concentrated": 87.0,
+  "p05": 98,
+  "p95": 133,
+  "prob_total_150": 1.0,
+  "prob_total_150_without_concentrated": 0.878,
+  "source": "N1a's Qwen3 classes in D, both halves, per group; a planning number, never a gate"
+ },
+ "surface": {
+  "auroc_signed_trees": 0.5711834444444445,
+  "by_concentration": {
+   "concentrated": {
+    "auroc": 0.6309997041420118,
+    "groups": [
+     "AF-S0",
+     "AS-S0",
+     "NA-S0"
+    ],
+    "n": 2600
+   },
+   "rest": {
+    "auroc": 0.5479515165233138,
+    "groups": "the others",
+    "n": 9400
+   }
+  },
+  "features": "R3's: claim length in characters and Qwen3 tokens, negation, subject length, stratum, filler length in characters and tokens (each also signed by polarity), population^0.25, signed first letter",
+  "gate": 0.6,
+  "n": 12000,
+  "planted": 0.9147841527777778,
+  "prediction_sd": 0.09002464945478386
+ }
+}

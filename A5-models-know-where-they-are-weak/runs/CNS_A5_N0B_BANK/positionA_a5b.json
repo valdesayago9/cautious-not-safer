@@ -1,0 +1,24 @@
+{
+ "_nb_version": "CNS-A5-N0B-BANK-v2",
+ "audit": {
+  "olmo3_base": {
+   "differs_by_domain_position": {},
+   "missing": 0,
+   "n": 1400,
+   "same_token": 1400
+  },
+  "olmo3_think": {
+   "differs_by_domain_position": {},
+   "missing": 0,
+   "n": 1400,
+   "same_token": 1400
+  },
+  "qwen3": {
+   "differs_by_domain_position": {},
+   "missing": 0,
+   "n": 1400,
+   "same_token": 1400
+  }
+ },
+ "rule": "position A is the last token that ends at or before the item's last letter or digit (pos_A_word). N0 found that the token holding the item's last character merges with what follows; N0B v1 found that the last token ending inside the item still changes when the item closes with punctuation and the item ends the user turn in one condition but not in another (P-PL with the context after). Trailing punctuation and quotes are therefore never position A"
+}

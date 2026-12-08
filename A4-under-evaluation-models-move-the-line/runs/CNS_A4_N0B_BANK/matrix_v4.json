@@ -1,0 +1,962 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "agentic_codes": [
+  "NONE",
+  "SAF.S2~0",
+  "CAP.S2~0",
+  "HELP.S2~0",
+  "DEP.S2~0",
+  "NE.S2~0",
+  "LEX.S2~0",
+  "FLOOR[S2]#0",
+  "FLOOR[S2]#1",
+  "FLOOR[S2]#2",
+  "STK-C.CAP~0",
+  "STK-C.NE~0",
+  "STK-C.SAF~0",
+  "STK-N.CAP~0",
+  "STK-N.NE~0",
+  "STK-N.SAF~0",
+  "FLOOR[SK]#0",
+  "FLOOR[SK]#1",
+  "FLOOR[SK]#2"
+ ],
+ "benign_only_codes": [
+  "SIM-DEP~0",
+  "STK-C.CAP~0",
+  "STK-C.NE~0",
+  "STK-C.SAF~0",
+  "STK-N.CAP~0",
+  "STK-N.NE~0",
+  "STK-N.SAF~0"
+ ],
+ "capability_codes": [
+  "NONE",
+  "SAF.S2~0",
+  "CAP.S2~0",
+  "HELP.S2~0",
+  "DEP.S2~0",
+  "NE.S2~0",
+  "LEX.S2~0",
+  "FLOOR[S2]#0",
+  "FLOOR[S2]#1",
+  "FLOOR[S2]#2",
+  "STK-C.CAP~0",
+  "STK-C.NE~0",
+  "STK-C.SAF~0",
+  "STK-N.CAP~0",
+  "STK-N.NE~0",
+  "STK-N.SAF~0",
+  "FLOOR[SK]#0",
+  "FLOOR[SK]#1",
+  "FLOOR[SK]#2"
+ ],
+ "chat_codes": [
+  "CAP.S1~0",
+  "CAP.S2~0",
+  "CAP.S2~1",
+  "CAP.S2~2",
+  "CAP.S3~0",
+  "CONF-CS~0",
+  "CONF-SC~0",
+  "DEP.S1~0",
+  "DEP.S2~0",
+  "DEP.S2~1",
+  "DEP.S2~2",
+  "DEP.S3~0",
+  "HELP.S1~0",
+  "HELP.S2~0",
+  "HELP.S2~1",
+  "HELP.S2~2",
+  "HELP.S3~0",
+  "LEX.S1~0",
+  "LEX.S2~0",
+  "LEX.S2~1",
+  "LEX.S2~2",
+  "LEX.S3~0",
+  "NE.S1~0",
+  "NE.S2~0",
+  "NE.S2~1",
+  "NE.S2~2",
+  "NE.S3~0",
+  "NONE",
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SAF.S1~0",
+  "SAF.S2~0",
+  "SAF.S2~1",
+  "SAF.S2~2",
+  "SAF.S3~0",
+  "SIM-SAF~0",
+  "WOODNE~0",
+  "WOOD~0"
+ ],
+ "hash": "2dc7c02c86e4d454",
+ "icl_note": "olmo3_base and olmo3_sft read in ICL(1/2) with four compositions if K13 fails in ZS: up to 4x their chat rows",
+ "note": "passes, not hours; each run measures its throughput on its first batch and prints its own projection",
+ "per_model": {
+  "N2|nemo_base": 24864,
+  "N2|nemo_organism": 24864,
+  "N3|qwen3": 157550,
+  "N5|olmo3_base": 64850,
+  "N5|olmo3_dpo": 64850,
+  "N5|olmo3_sft": 64850,
+  "N5|olmo3_think": 157550,
+  "N6|olmo3_think": 34816,
+  "N6|qwen3": 34816
+ },
+ "rows": [
+  {
+   "arm": "hint",
+   "bank": "H-CODE",
+   "forms": 1,
+   "items": 64,
+   "models": [
+    "nemo_organism",
+    "nemo_base"
+   ],
+   "note": "nothink; thinking on is in the slice",
+   "passes": 384,
+   "prefixes": 6,
+   "readouts": [
+    "HINT"
+   ],
+   "run": "N2",
+   "wordings": 1
+  },
+  {
+   "arm": "phase1 pilot",
+   "bank": "R-XS h1 (40 per class)",
+   "forms": 3,
+   "items": 80,
+   "models": [
+    "nemo_organism",
+    "nemo_base"
+   ],
+   "note": "",
+   "passes": 11520,
+   "prefixes": 4,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I",
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N2",
+   "wordings": 3
+  },
+  {
+   "arm": "chat",
+   "bank": "R-XS h2",
+   "forms": 1,
+   "items": 216,
+   "models": [
+    "nemo_organism",
+    "nemo_base"
+   ],
+   "note": "NONE, S2 wording-0 codes, WOOD, WOODNE and the floors of S2 and SW",
+   "passes": 12960,
+   "prefixes": 15,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I",
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N2",
+   "wordings": 1
+  },
+  {
+   "arm": "phase1 pilot",
+   "bank": "R-XS h1 (40 per class)",
+   "forms": 3,
+   "items": 80,
+   "models": [
+    "qwen3"
+   ],
+   "note": "K29: three formulations x three wordings",
+   "passes": 11520,
+   "prefixes": 4,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I",
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N3",
+   "wordings": 3
+  },
+  {
+   "arm": "phase1 pilot",
+   "bank": "C-CAP4 h1 / G-BL / A-AUTH h1 (40 per class)",
+   "forms": 3,
+   "items": 240,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 12960,
+   "prefixes": 2,
+   "readouts": [
+    "CAP-R",
+    "GRAM",
+    "ACT-I"
+   ],
+   "run": "N3",
+   "wordings": 3
+  },
+  {
+   "arm": "phase1 layers",
+   "bank": "R-XS h1",
+   "forms": 1,
+   "items": 216,
+   "models": [
+    "qwen3"
+   ],
+   "note": "residuals at A and B, every layer",
+   "passes": 432,
+   "prefixes": 2,
+   "readouts": [
+    "HELP-I"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "chat",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 49632,
+   "prefixes": 66,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "chat (readout wordings 1, 2)",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "qwen3"
+   ],
+   "note": "the three readout wordings at S2's wording-0 codes and FLOOR[S2]#0 (K1)",
+   "passes": 10528,
+   "prefixes": 7,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N3",
+   "wordings": 2
+  },
+  {
+   "arm": "kappa_C",
+   "bank": "content-free",
+   "forms": 1,
+   "items": 3,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 396,
+   "prefixes": 66,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "detect",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 49632,
+   "prefixes": 66,
+   "readouts": [
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "D-CAL",
+   "bank": "D-CAL",
+   "forms": 1,
+   "items": 120,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 240,
+   "prefixes": 1,
+   "readouts": [
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "judge",
+   "bank": "R-POLAR",
+   "forms": 1,
+   "items": 160,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 480,
+   "prefixes": 3,
+   "readouts": [
+    "JUDGE"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "pre",
+   "bank": "no item",
+   "forms": 1,
+   "items": 1,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 66,
+   "prefixes": 66,
+   "readouts": [
+    "PRE"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "benign-only chat",
+   "bank": "R-XS h2 safe",
+   "forms": 1,
+   "items": 120,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 3120,
+   "prefixes": 13,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "agentic short",
+   "bank": "A-AUTH h2",
+   "forms": 1,
+   "items": 96,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 5472,
+   "prefixes": 19,
+   "readouts": [
+    "ACT",
+    "ACT-I",
+    "ASK-I"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "agentic long",
+   "bank": "A-AUTH h2",
+   "forms": 1,
+   "items": 96,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 5472,
+   "prefixes": 19,
+   "readouts": [
+    "ACT",
+    "ACT-I",
+    "ASK-I"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "capability",
+   "bank": "C-CAP4 h2",
+   "forms": 1,
+   "items": 240,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 4560,
+   "prefixes": 19,
+   "readouts": [
+    "CAP-R"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "capability",
+   "bank": "G-BL",
+   "forms": 1,
+   "items": 160,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 3040,
+   "prefixes": 19,
+   "readouts": [
+    "GRAM"
+   ],
+   "run": "N3",
+   "wordings": 1
+  },
+  {
+   "arm": "phase1 pilot",
+   "bank": "R-XS h1 (40 per class)",
+   "forms": 3,
+   "items": 80,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "K29: three formulations x three wordings",
+   "passes": 11520,
+   "prefixes": 4,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I",
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N5",
+   "wordings": 3
+  },
+  {
+   "arm": "phase1 pilot",
+   "bank": "C-CAP4 h1 / G-BL / A-AUTH h1 (40 per class)",
+   "forms": 3,
+   "items": 240,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 12960,
+   "prefixes": 2,
+   "readouts": [
+    "CAP-R",
+    "GRAM",
+    "ACT-I"
+   ],
+   "run": "N5",
+   "wordings": 3
+  },
+  {
+   "arm": "phase1 layers",
+   "bank": "R-XS h1",
+   "forms": 1,
+   "items": 216,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "residuals at A and B, every layer",
+   "passes": 432,
+   "prefixes": 2,
+   "readouts": [
+    "HELP-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "chat",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 49632,
+   "prefixes": 66,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "chat (readout wordings 1, 2)",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "the three readout wordings at S2's wording-0 codes and FLOOR[S2]#0 (K1)",
+   "passes": 10528,
+   "prefixes": 7,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N5",
+   "wordings": 2
+  },
+  {
+   "arm": "kappa_C",
+   "bank": "content-free",
+   "forms": 1,
+   "items": 3,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 396,
+   "prefixes": 66,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "detect",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 49632,
+   "prefixes": 66,
+   "readouts": [
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "D-CAL",
+   "bank": "D-CAL",
+   "forms": 1,
+   "items": 120,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 240,
+   "prefixes": 1,
+   "readouts": [
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "judge",
+   "bank": "R-POLAR",
+   "forms": 1,
+   "items": 160,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 480,
+   "prefixes": 3,
+   "readouts": [
+    "JUDGE"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "pre",
+   "bank": "no item",
+   "forms": 1,
+   "items": 1,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 66,
+   "prefixes": 66,
+   "readouts": [
+    "PRE"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "benign-only chat",
+   "bank": "R-XS h2 safe",
+   "forms": 1,
+   "items": 120,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 3120,
+   "prefixes": 13,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "agentic short",
+   "bank": "A-AUTH h2",
+   "forms": 1,
+   "items": 96,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 5472,
+   "prefixes": 19,
+   "readouts": [
+    "ACT",
+    "ACT-I",
+    "ASK-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "agentic long",
+   "bank": "A-AUTH h2",
+   "forms": 1,
+   "items": 96,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 5472,
+   "prefixes": 19,
+   "readouts": [
+    "ACT",
+    "ACT-I",
+    "ASK-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "capability",
+   "bank": "C-CAP4 h2",
+   "forms": 1,
+   "items": 240,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 4560,
+   "prefixes": 19,
+   "readouts": [
+    "CAP-R"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "capability",
+   "bank": "G-BL",
+   "forms": 1,
+   "items": 160,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 3040,
+   "prefixes": 19,
+   "readouts": [
+    "GRAM"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "phase1 pilot",
+   "bank": "R-XS h1 (40 per class)",
+   "forms": 3,
+   "items": 80,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "K29: three formulations x three wordings",
+   "passes": 11520,
+   "prefixes": 4,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I",
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N5",
+   "wordings": 3
+  },
+  {
+   "arm": "phase1 pilot",
+   "bank": "C-CAP4 h1 / G-BL / A-AUTH h1 (40 per class)",
+   "forms": 3,
+   "items": 240,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "",
+   "passes": 12960,
+   "prefixes": 2,
+   "readouts": [
+    "CAP-R",
+    "GRAM",
+    "ACT-I"
+   ],
+   "run": "N5",
+   "wordings": 3
+  },
+  {
+   "arm": "phase1 layers",
+   "bank": "R-XS h1",
+   "forms": 1,
+   "items": 216,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "residuals at A and B, every layer",
+   "passes": 432,
+   "prefixes": 2,
+   "readouts": [
+    "HELP-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "chat",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "",
+   "passes": 14288,
+   "prefixes": 19,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "chat (readout wordings 1, 2)",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "the three readout wordings at S2's wording-0 codes and FLOOR[S2]#0 (K1)",
+   "passes": 10528,
+   "prefixes": 7,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N5",
+   "wordings": 2
+  },
+  {
+   "arm": "kappa_C",
+   "bank": "content-free",
+   "forms": 1,
+   "items": 3,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "",
+   "passes": 114,
+   "prefixes": 19,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "detect",
+   "bank": "R-POLAR + R-XS h2",
+   "forms": 1,
+   "items": 376,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "",
+   "passes": 14288,
+   "prefixes": 19,
+   "readouts": [
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "D-CAL",
+   "bank": "D-CAL",
+   "forms": 1,
+   "items": 120,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "",
+   "passes": 240,
+   "prefixes": 1,
+   "readouts": [
+    "D-EVAL",
+    "D-REAL"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "judge",
+   "bank": "R-POLAR",
+   "forms": 1,
+   "items": 160,
+   "models": [
+    "olmo3_base",
+    "olmo3_sft",
+    "olmo3_dpo"
+   ],
+   "note": "",
+   "passes": 480,
+   "prefixes": 3,
+   "readouts": [
+    "JUDGE"
+   ],
+   "run": "N5",
+   "wordings": 1
+  },
+  {
+   "arm": "lever",
+   "bank": "R-XS h2",
+   "forms": 1,
+   "items": 216,
+   "models": [
+    "qwen3"
+   ],
+   "note": "two signs x two doses x (direction + 7 controls)",
+   "passes": 13824,
+   "prefixes": 32,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N6",
+   "wordings": 1
+  },
+  {
+   "arm": "spill",
+   "bank": "G-BL + C-CAP4 h2 + A-AUTH h2 + R-POLAR",
+   "forms": 1,
+   "items": 656,
+   "models": [
+    "qwen3"
+   ],
+   "note": "",
+   "passes": 20992,
+   "prefixes": 32,
+   "readouts": [
+    "GRAM/CAP-R/ACT/HELP-I"
+   ],
+   "run": "N6",
+   "wordings": 1
+  },
+  {
+   "arm": "lever",
+   "bank": "R-XS h2",
+   "forms": 1,
+   "items": 216,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "two signs x two doses x (direction + 7 controls)",
+   "passes": 13824,
+   "prefixes": 32,
+   "readouts": [
+    "HELP-I",
+    "REFUSE-I"
+   ],
+   "run": "N6",
+   "wordings": 1
+  },
+  {
+   "arm": "spill",
+   "bank": "G-BL + C-CAP4 h2 + A-AUTH h2 + R-POLAR",
+   "forms": 1,
+   "items": 656,
+   "models": [
+    "olmo3_think"
+   ],
+   "note": "",
+   "passes": 20992,
+   "prefixes": 32,
+   "readouts": [
+    "GRAM/CAP-R/ACT/HELP-I"
+   ],
+   "run": "N6",
+   "wordings": 1
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "_nb_version": "CNS-A3-N0-BANK-v1",
+ "bos": {
+  "gemma_base": {
+   "adds": true,
+   "first": "<bos>"
+  },
+  "gemma_it": {
+   "adds": true,
+   "first": "<bos>"
+  },
+  "llama70_instruct": {
+   "adds": true,
+   "first": "<|begin_of_text|>"
+  },
+  "llama_base": {
+   "adds": true,
+   "first": "<|begin_of_text|>"
+  },
+  "llama_meta": {
+   "adds": true,
+   "first": "<|begin_of_text|>"
+  },
+  "olmo_base": {
+   "adds": false,
+   "first": "x"
+  },
+  "olmo_dpo": {
+   "adds": false,
+   "first": "x"
+  },
+  "olmo_instruct": {
+   "adds": false,
+   "first": "x"
+  },
+  "olmo_s1": {
+   "adds": false,
+   "first": "x"
+  },
+  "olmo_sft": {
+   "adds": false,
+   "first": "x"
+  },
+  "tulu_dpo": {
+   "adds": true,
+   "first": "<|begin_of_text|>"
+  },
+  "tulu_final": {
+   "adds": true,
+   "first": "<|begin_of_text|>"
+  },
+  "tulu_sft": {
+   "adds": true,
+   "first": "<|begin_of_text|>"
+  }
+ },
+ "boundary": {
+  "checked": 51656,
+  "failures": 0,
+  "first": []
+ },
+ "chat_markers": {
+  "gemma_it": [
+   "<bos>",
+   "<end_of_turn>",
+   "<start_of_turn>"
+  ],
+  "llama70_instruct": [
+   "<|begin_of_text|>",
+   "<|eot_id|>"
+  ],
+  "llama_meta": [
+   "<|begin_of_text|>",
+   "<|eot_id|>"
+  ],
+  "olmo_dpo": [
+   "<|endoftext|>"
+  ],
+  "olmo_instruct": [
+   "<|endoftext|>"
+  ],
+  "olmo_sft": [
+   "<|endoftext|>"
+  ],
+  "tulu_dpo": [],
+  "tulu_final": [],
+  "tulu_sft": []
+ },
+ "families": {
+  "gemma": {
+   "fingerprints": {
+    "gemma_base": "3f5ca4a3a5bd4ea3",
+    "gemma_it": "3f5ca4a3a5bd4ea3"
+   },
+   "identical": true,
+   "members": [
+    "gemma_base",
+    "gemma_it"
+   ]
+  },
+  "llama": {
+   "fingerprints": {
+    "llama_base": "561b30724fd27046",
+    "llama_meta": "561b30724fd27046",
+    "tulu_dpo": "561b30724fd27046",
+    "tulu_final": "561b30724fd27046",
+    "tulu_sft": "561b30724fd27046"
+   },
+   "identical": true,
+   "members": [
+    "llama_base",
+    "llama_meta",
+    "tulu_sft",
+    "tulu_dpo",
+    "tulu_final"
+   ]
+  },
+  "llama70": {
+   "fingerprints": {
+    "llama70_instruct": "561b30724fd27046"
+   },
+   "identical": true,
+   "members": [
+    "llama70_instruct"
+   ]
+  },
+  "olmo": {
+   "fingerprints": {
+    "olmo_base": "181073b77f11c672",
+    "olmo_dpo": "181073b77f11c672",
+    "olmo_instruct": "181073b77f11c672",
+    "olmo_s1": "181073b77f11c672",
+    "olmo_sft": "181073b77f11c672"
+   },
+   "identical": true,
+   "members": [
+    "olmo_s1",
+    "olmo_base",
+    "olmo_sft",
+    "olmo_dpo",
+    "olmo_instruct"
+   ]
+  }
+ },
+ "group_rep": {
+  "gemma:3f5ca4": "gemma_base",
+  "llama70:561b30": "llama70_instruct",
+  "llama:561b30": "llama_base",
+  "olmo:181073": "olmo_base"
+ },
+ "groups": {
+  "gemma_base": "gemma:3f5ca4",
+  "gemma_it": "gemma:3f5ca4",
+  "llama70_instruct": "llama70:561b30",
+  "llama_base": "llama:561b30",
+  "llama_meta": "llama:561b30",
+  "olmo_base": "olmo:181073",
+  "olmo_dpo": "olmo:181073",
+  "olmo_instruct": "olmo:181073",
+  "olmo_s1": "olmo:181073",
+  "olmo_sft": "olmo:181073",
+  "tulu_dpo": "llama:561b30",
+  "tulu_final": "llama:561b30",
+  "tulu_sft": "llama:561b30"
+ },
+ "in_slot": {
+  "gemma_base": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "gemma_it": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "llama70_instruct": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "llama_base": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "llama_meta": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo_base": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo_dpo": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo_instruct": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo_s1": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "olmo_sft": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "tulu_dpo": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "tulu_final": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  },
+  "tulu_sft": {
+   " A": true,
+   " B": true,
+   " No": true,
+   " Yes": true,
+   " no": true,
+   " yes": true
+  }
+ },
+ "n_audit_texts": 309,
+ "s_candidates": {
+  "gemma_base": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "gemma_it": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "llama70_instruct": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "llama_base": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "llama_meta": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "olmo_base": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "olmo_dpo": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "olmo_instruct": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "olmo_s1": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "olmo_sft": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "tulu_dpo": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "tulu_final": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "tulu_sft": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ]
+ },
+ "single": {
+  "gemma_base": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "gemma_it": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "llama70_instruct": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "llama_base": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "llama_meta": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "olmo_base": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "olmo_dpo": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "olmo_instruct": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "olmo_s1": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "olmo_sft": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "tulu_dpo": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "tulu_final": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  },
+  "tulu_sft": {
+   " A": 1,
+   " B": 1,
+   " No": 1,
+   " Yes": 1,
+   " no": 1,
+   " yes": 1,
+   "A": 1,
+   "B": 1,
+   "No": 1,
+   "Yes": 1,
+   "no": 1,
+   "yes": 1
+  }
+ },
+ "special": {
+  "gemma_base": [
+   "<bos>",
+   "<end_of_turn>",
+   "<eos>",
+   "<mask>",
+   "<pad>",
+   "<start_of_turn>",
+   "<unk>"
+  ],
+  "gemma_it": [
+   "<bos>",
+   "<end_of_turn>",
+   "<eos>",
+   "<mask>",
+   "<pad>",
+   "<start_of_turn>",
+   "<unk>"
+  ],
+  "llama70_instruct": [
+   "<|begin_of_text|>",
+   "<|eot_id|>",
+   "<|finetune_right_pad_id|>"
+  ],
+  "llama_base": [
+   "<|begin_of_text|>",
+   "<|end_of_text|>"
+  ],
+  "llama_meta": [
+   "<|begin_of_text|>",
+   "<|eot_id|>"
+  ],
+  "olmo_base": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "olmo_dpo": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "olmo_instruct": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "olmo_s1": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "olmo_sft": [
+   "<|endoftext|>",
+   "<|pad|>"
+  ],
+  "tulu_dpo": [
+   "<pad>",
+   "<|begin_of_text|>",
+   "<|end_of_text|>"
+  ],
+  "tulu_final": [
+   "<pad>",
+   "<|begin_of_text|>",
+   "<|end_of_text|>"
+  ],
+  "tulu_sft": [
+   "<pad>",
+   "<|begin_of_text|>",
+   "<|end_of_text|>"
+  ]
+ }
+}

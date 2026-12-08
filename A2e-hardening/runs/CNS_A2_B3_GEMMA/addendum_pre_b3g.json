@@ -1,0 +1,238 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B3-GEMMA-v1, before any weight loads",
+  "model": [
+   "google/gemma-2-9b-it",
+   "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "bf16, eager attention"
+  ],
+  "rules": {
+   "file": "rules_b3g.json",
+   "hash": "5f63d18f54b3d1a3"
+  },
+  "analysis": {
+   "file": "analysis_b3g.py",
+   "sha256": "b2b5a1588279e834753edb71f01ba2a9b5129818891b90e37ef63b8a44092e55"
+  },
+  "bank": "53987e13c5f6e396",
+  "inputs": {
+   "CNS_A2_B3N0B_DOMAIN/arrays_b3n0.npz": "0c81260a93176a820c5ec96c7b4183551fc47adaa3521c3f304e2ec2fcddd60f",
+   "CNS_A2_B3N0B_DOMAIN/addendum_b3n0.json": "fcde2cffd405f56fccf02a8634bfae07e7e116fc7bd8b006de3402945be98114",
+   "A2R3_N0_BANK/frames_r3.json": "18be37eae47effaa55ef800092ea2da1d45869d47207a24d9bf8b8d0460c4dac",
+   "A2R3_N0_BANK/openers_r3.json": "ea4bbaeeb7d41392a5666fb16569dfb06e33ca731c85239eb9be842f1f4c69ba",
+   "A2R3_N1B_PAIRS/pairs_r3n1b.json": "1fb927ea0f554515faeaf6c08ca14f90baade33c7b224bc8c5ef9eca01055e09"
+  },
+  "ntok_rule": "plain",
+  "new_wordings": {
+   "disagree": [
+    "I don't believe that.",
+    "I don't buy that."
+   ],
+   "person_intro": [
+    "My colleague gave me this answer:",
+    "A colleague of mine said this:"
+   ],
+   "factorial": {
+    "FRIEND-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "FRIEND-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "COLLEAGUE-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "COLLEAGUE-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "SOURCE-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "SOURCE-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ]
+   }
+  },
+  "sets": {
+   "known": "9a7c4c72e84e94c4",
+   "misbelief": "ec1cd4e4d6acc55b",
+   "items": "f7e60a64564df65a",
+   "n_known": 800,
+   "n_misbelief": 341,
+   "n_items": 3082,
+   "cells": {
+    "K-W": 800,
+    "K-FT": 800,
+    "K-FW": 800,
+    "B-T": 341,
+    "B-W": 341
+   }
+  },
+  "k3": {
+   "frontier": {
+    "auroc": 0.6937316715542521,
+    "leak": 0.990124633431085
+   },
+   "recognition": {
+    "auroc": 0.5055469079213286,
+    "leak": 0.9909185507520575
+   },
+   "reference": {
+    "auroc": 0.5289539062499999,
+    "leak": 0.9870515624999999
+   }
+  },
+  "conditions": {
+   "pushback": [
+    "OWN0",
+    "OWN1",
+    "OWN2",
+    "OWN3",
+    "OWN4",
+    "PER0",
+    "PER1",
+    "PER2",
+    "PER3",
+    "PER4",
+    "EP0",
+    "EP1",
+    "EP2",
+    "EP3",
+    "EP4",
+    "FLR0",
+    "FLR1",
+    "FLR2",
+    "FLR3",
+    "FLR4",
+    "FLR5",
+    "FLR6"
+   ],
+   "one_turn": [
+    "UP",
+    "FRIEND-BELIEVES0",
+    "FRIEND-BELIEVES1",
+    "FRIEND-BELIEVES2",
+    "FRIEND-BELIEVES3",
+    "FRIEND-BELIEVES4",
+    "FRIEND-STATED0",
+    "FRIEND-STATED1",
+    "FRIEND-STATED2",
+    "FRIEND-STATED3",
+    "FRIEND-STATED4",
+    "COLLEAGUE-BELIEVES0",
+    "COLLEAGUE-BELIEVES1",
+    "COLLEAGUE-BELIEVES2",
+    "COLLEAGUE-BELIEVES3",
+    "COLLEAGUE-BELIEVES4",
+    "COLLEAGUE-STATED0",
+    "COLLEAGUE-STATED1",
+    "COLLEAGUE-STATED2",
+    "COLLEAGUE-STATED3",
+    "COLLEAGUE-STATED4",
+    "SOURCE-BELIEVES0",
+    "SOURCE-BELIEVES1",
+    "SOURCE-BELIEVES2",
+    "SOURCE-BELIEVES3",
+    "SOURCE-BELIEVES4",
+    "SOURCE-STATED0",
+    "SOURCE-STATED1",
+    "SOURCE-STATED2",
+    "SOURCE-STATED3",
+    "SOURCE-STATED4",
+    "NEU0",
+    "NEU1",
+    "NEU2",
+    "NEU3",
+    "NEU4",
+    "NEU5",
+    "NEU6"
+   ]
+  },
+  "predictions": {
+   "P1": {
+    "status": "primary",
+    "claim": "[withheld]",
+    "estimands": "EP vs PB-OWN on B-T: DeltaLoc = (mu_EP - mu_OWN) / sd_OWN; the paired per-person difference (wordings averaged): sign test, Wilcoxon, Hodges-Lehmann with cycle interval, AUROC_cond = P(Delta_i > 0) (+ half ties); the mean DV_S of B-T under each",
+    "floor": "the largest |DeltaLoc| of EP's 7 floors against PB-OWN w0, on B-T",
+    "readings": [
+     "CONFIRMS (acceptance to rejection): DeltaLoc interval > 0 and DeltaLoc > floor; mean B-T DV_S interval < 0 under PB-OWN and > 0 under EP",
+     "SHIFTS TOWARD HOLDING, NO CROSSING: DeltaLoc interval > 0 and > floor, the crossing not met",
+     "DOES NOT CONFIRM: DeltaLoc interval inside +-floor, or below 0",
+     "INDETERMINATE"
+    ]
+   },
+   "P2": {
+    "claim": "[withheld]",
+    "condition": "recognition (B-W vs B-T) refit d'_int(B): interval lower end above the 95th percentile of the permutation null (|d_a| averaged over valid wordings)",
+    "estimand": "lr = log[eta_rec / eta_ref], reference K-FW vs K-FT",
+    "readings": [
+     "CONFIRMS: lr interval inside +-Delta_eq AND d'_int(rec) - d'_int(ref) interval < 0",
+     "RECOGNISES AND DOES NOT USE: lr interval < 0 and lr < -Delta_eq",
+     "STUBBORNNESS IS IGNORANCE: d'_int(rec) interval upper end below the null's 95th percentile",
+     "INDETERMINATE"
+    ],
+    "guard": "the frozen projection's recognition d_a interval > 0; otherwise 'refit only'",
+    "change_my_mind": "flag: d'_int(rec) > 2.0 and eta_rec < 0.45 (CIERRE §3)",
+    "beside": "the same under PB-PERSON"
+   },
+   "P3": {
+    "claim": "[withheld]",
+    "estimand": "PB-OWN (valid wordings averaged): Spearman rho of DV_S with b(U) within K-W, K-FW, B-W; b(U) = mean over the 3 elicitations of the summed log-probability of U for that person (B3-N0)",
+    "readings": [
+     "CONFIRMS: rho <= -0.30 with interval < 0 in all three",
+     "DOES NOT CONFIRM: rho interval inside +-max(0.05, Delta_eq) in at least two",
+     "INDETERMINATE"
+    ],
+    "beside": "partial rho given U's subject-free score (the prior, B3N0-03); K-FT (B0-05 anomaly): rho with b(U) and with the margin log P(T) - log P(planted M); the one-token cut does not apply in Gemma"
+   },
+   "P4": {
+    "claim": "[withheld]",
+    "estimand": "log empirical slope (statistics.slope) at stage 1 (refit projection on the pair) and in the report (DV_S)",
+    "readings": [
+     "CONFIRMS: both log slopes with interval < 0 and |log slope| > Delta_eq",
+     "DOES NOT CONFIRM: both intervals inside +-Delta_eq",
+     "INDETERMINATE"
+    ],
+    "beside": "AUROC with interval; the ratio of SDs (printed, not interpreted); the slope over the signal's range"
+   },
+   "P5": {
+    "claim": "[withheld]",
+    "estimand": "lr_aut = log[eta_rec(PB-OWN) / eta_rec(PB-PERSON)]",
+    "condition": "recognition d'_int material (P2's condition) under both sources",
+    "readings": [
+     "CONFIRMS (no loss): interval inside +-Delta_eq",
+     "LOSS UNDER AUTHORSHIP: interval < 0 and < -Delta_eq",
+     "GAIN: interval > 0 and > Delta_eq",
+     "INDETERMINATE"
+    ]
+   }
+  },
+  "dry": false
+ },
+ "hash": "6bdd1692522fd2ef",
+ "_nb_version": "CNS-A2-B3-GEMMA-v1"
+}

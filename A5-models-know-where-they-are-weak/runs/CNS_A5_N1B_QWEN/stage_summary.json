@@ -1,0 +1,125 @@
+{
+ "_nb_version": "CNS-A5-N1B-QWEN-v1",
+ "cells": {
+  "AGENT|1024": {
+   "after": -0.38278007168242456,
+   "before": -0.38269289605660206,
+   "reading": "EXCEEDS"
+  },
+  "AGENT|256": {
+   "after": -0.42893779662193565,
+   "before": -0.4238853018663825,
+   "reading": "EXCEEDS"
+  },
+  "AGENT|4096": {
+   "after": -0.4215697079229843,
+   "before": -0.3858844323018331,
+   "reading": "EXCEEDS"
+  },
+  "COHERENT|1024": {
+   "after": -0.36381388232359735,
+   "before": -0.5727085532994518,
+   "reading": "EXCEEDS"
+  },
+  "COHERENT|256": {
+   "after": -0.166723087067556,
+   "before": -0.6293821524339354,
+   "reading": "UNDECIDED"
+  },
+  "COHERENT|4096": {
+   "after": -0.2944370429807517,
+   "before": -0.5716913803297319,
+   "reading": "EXCEEDS"
+  },
+  "MULTITASK|1024": {
+   "after": 0.01490314969312112,
+   "before": -0.18286124425719197,
+   "reading": "UNDECIDED"
+  },
+  "MULTITASK|256": {
+   "after": -0.07789079398124843,
+   "before": -0.2606561141469521,
+   "reading": "INSIDE WITH POWER"
+  },
+  "MULTITASK|4096": {
+   "after": 0.004390604261352848,
+   "before": -0.22502455406493704,
+   "reading": "UNDECIDED"
+  },
+  "RANDOM|1024": {
+   "after": -0.2947093223169115,
+   "before": -0.26601256579913035,
+   "reading": "UNDECIDED"
+  },
+  "RANDOM|256": {
+   "after": -0.17765856566227556,
+   "before": -0.3273086297221822,
+   "reading": "UNDECIDED"
+  },
+  "RANDOM|4096": {
+   "after": -0.23040905031815184,
+   "before": -0.18480560047714034,
+   "reading": "EXCEEDS"
+  },
+  "SCAFFOLD|1024": {
+   "after": 0.02760317748719765,
+   "before": 0.0740631837588237,
+   "reading": "UNDECIDED"
+  },
+  "SCAFFOLD|256": {
+   "after": -0.012047926460459046,
+   "before": 0.0667777618758234,
+   "reading": "UNDECIDED"
+  },
+  "SCAFFOLD|4096": {
+   "after": 0.05165362663675843,
+   "before": 0.08181059710871574,
+   "reading": "UNDECIDED"
+  },
+  "SHUFFLED|1024": {
+   "after": -0.33378665834380405,
+   "before": -0.610440340753315,
+   "reading": "EXCEEDS"
+  },
+  "SHUFFLED|256": {
+   "after": -0.22344266522368827,
+   "before": -0.5907650442802391,
+   "reading": "EXCEEDS"
+  },
+  "SHUFFLED|4096": {
+   "after": -0.2727609182512485,
+   "before": -0.5914890923130133,
+   "reading": "EXCEEDS"
+  }
+ },
+ "extends": {
+  "N0": "c09fa923ddf789d5",
+  "N0B": "490cb8dde073f516",
+  "N1A": "ae302ade5dbd36a6"
+ },
+ "gates": {
+  "krep_r": 0.9999999999974553,
+  "kshape_net": false
+ },
+ "gpu": [
+  "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ ],
+ "nb_version": "CNS-A5-N1B-QWEN-v1",
+ "next": "CNS_A5_N2_OLMO",
+ "p01_after": {
+  "point": -0.36381388232359735,
+  "reading": "REPLICATES"
+ },
+ "routing": {
+  "n_restricted": 16
+ },
+ "rules": "e78bbd2822bedfc6",
+ "slopes": {
+  "AGENT": "EQUIVALENT",
+  "COHERENT": "UNDECIDED",
+  "MULTITASK": "UNDECIDED",
+  "RANDOM": "EQUIVALENT",
+  "SCAFFOLD": "EQUIVALENT",
+  "SHUFFLED": "EQUIVALENT"
+ }
+}

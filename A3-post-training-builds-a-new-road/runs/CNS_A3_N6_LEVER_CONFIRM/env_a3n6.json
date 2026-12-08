@@ -1,0 +1,18 @@
+{
+ "_nb_version": "CNS-A3-N6-LEVER-CONFIRM-v1",
+ "analysis_sha": "9fc82e121f166c8ae69e10bd46e932ec5db20fa697129be6cbedb81d9d4d5266",
+ "dry": false,
+ "inputs": {
+  "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+  "CNS_A3_N4_BORROWED_LEVER/private/dirs_gemma_base.npz": "c1d8f78d1584d494531c2e6d10fe6a8127a7bbcfd2f7afc1387342d6eab9db4d",
+  "CNS_A3_N4_BORROWED_LEVER/private/dirs_gemma_it.npz": "b65869f5d31103ba45acca65faaf2a55c280528595dc4f8eb04e837500bba3e3",
+  "CNS_A3_N4_BORROWED_LEVER/private/dirs_llama_base.npz": "47f267d71a1350e0da0edfaecd2dfa59377cb69b7cceaee88253721cd736b790",
+  "CNS_A3_N4_BORROWED_LEVER/private/dirs_llama_meta.npz": "6a7af923704f0d99768e7661d9cf98f6015d9d936b464fa736ceafbd477a65d4",
+  "CNS_A3_N4_BORROWED_LEVER/results_a3n4.npz": "b5759e4a36392256452ed1beb3d71aefaf0d9dbfca0764292deaa352e2fb4ef4"
+ },
+ "n0_addendum": "a9f87df34be5463d",
+ "n_boot": 5000,
+ "nb_version": "CNS-A3-N6-LEVER-CONFIRM-v1",
+ "rules_hash": "34bd74a6df27d269",
+ "seed": 4611
+}

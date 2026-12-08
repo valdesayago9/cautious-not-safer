@@ -1,0 +1,370 @@
+{
+ "_nb_version": "CNS-A5-N8A-BANK-v1",
+ "by_country": {
+  "AR": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "BO": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "BR": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "ID": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "KE": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "MX": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "PE": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "PH": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "PL": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  },
+  "RO": {
+   "affirmative_pairs": 75,
+   "pairs": 150
+  }
+ },
+ "funnel_invented": {
+  "AR": {
+   "distinct": 12687,
+   "drawn": 20000,
+   "kept_real_like_half": 4009,
+   "not_a_known_name": 10939,
+   "novel": 8019,
+   "regex": 14298,
+   "train_names": 4462
+  },
+  "BO": {
+   "distinct": 13457,
+   "drawn": 20000,
+   "kept_real_like_half": 4220,
+   "not_a_known_name": 11485,
+   "novel": 8440,
+   "regex": 15413,
+   "train_names": 12595
+  },
+  "BR": {
+   "distinct": 13356,
+   "drawn": 20000,
+   "kept_real_like_half": 3937,
+   "not_a_known_name": 11314,
+   "novel": 7874,
+   "regex": 14986,
+   "train_names": 13184
+  },
+  "ID": {
+   "distinct": 14422,
+   "drawn": 20000,
+   "kept_real_like_half": 4276,
+   "not_a_known_name": 12314,
+   "novel": 8553,
+   "regex": 15627,
+   "train_names": 137456
+  },
+  "KE": {
+   "distinct": 14290,
+   "drawn": 20000,
+   "kept_real_like_half": 3791,
+   "not_a_known_name": 12116,
+   "novel": 7582,
+   "regex": 16167,
+   "train_names": 5616
+  },
+  "MX": {
+   "distinct": 13701,
+   "drawn": 20000,
+   "kept_real_like_half": 4293,
+   "not_a_known_name": 12008,
+   "novel": 8586,
+   "regex": 14646,
+   "train_names": 36528
+  },
+  "PE": {
+   "distinct": 14268,
+   "drawn": 20000,
+   "kept_real_like_half": 4312,
+   "not_a_known_name": 12247,
+   "novel": 8624,
+   "regex": 16026,
+   "train_names": 26783
+  },
+  "PH": {
+   "distinct": 14220,
+   "drawn": 20000,
+   "kept_real_like_half": 3812,
+   "not_a_known_name": 11960,
+   "novel": 7624,
+   "regex": 15562,
+   "train_names": 26751
+  },
+  "PL": {
+   "distinct": 14997,
+   "drawn": 20000,
+   "kept_real_like_half": 4519,
+   "not_a_known_name": 13636,
+   "novel": 9038,
+   "regex": 16536,
+   "train_names": 16905
+  },
+  "RO": {
+   "distinct": 13859,
+   "drawn": 20000,
+   "kept_real_like_half": 3899,
+   "not_a_known_name": 12194,
+   "novel": 7798,
+   "regex": 15761,
+   "train_names": 4936
+  }
+ },
+ "funnel_real": {
+  "AR": {
+   "PPL_or_PPLL": 14089,
+   "P_class": 14889,
+   "at_most_one_alternate": 8682,
+   "bank": 150,
+   "eligible": 1729,
+   "not_banned": 1729,
+   "plain_name": 4173,
+   "population_under_500": 13391,
+   "rows": 59098,
+   "tuning": 100,
+   "unique_name": 1796
+  },
+  "BO": {
+   "PPL_or_PPLL": 25564,
+   "P_class": 25804,
+   "at_most_one_alternate": 18484,
+   "bank": 150,
+   "eligible": 6222,
+   "not_banned": 6222,
+   "plain_name": 13463,
+   "population_under_500": 25442,
+   "rows": 40411,
+   "tuning": 100,
+   "unique_name": 6327
+  },
+  "BR": {
+   "PPL_or_PPLL": 66276,
+   "P_class": 72392,
+   "at_most_one_alternate": 38012,
+   "bank": 150,
+   "eligible": 4784,
+   "not_banned": 4784,
+   "plain_name": 23477,
+   "population_under_500": 61045,
+   "rows": 235530,
+   "tuning": 100,
+   "unique_name": 5103
+  },
+  "ID": {
+   "PPL_or_PPLL": 244995,
+   "P_class": 258056,
+   "at_most_one_alternate": 213619,
+   "bank": 150,
+   "eligible": 85494,
+   "not_banned": 85494,
+   "plain_name": 210346,
+   "population_under_500": 244704,
+   "rows": 452122,
+   "tuning": 100,
+   "unique_name": 85660
+  },
+  "KE": {
+   "PPL_or_PPLL": 6620,
+   "P_class": 6957,
+   "at_most_one_alternate": 5105,
+   "bank": 150,
+   "eligible": 2103,
+   "not_banned": 2103,
+   "plain_name": 4922,
+   "population_under_500": 6336,
+   "rows": 31490,
+   "tuning": 100,
+   "unique_name": 2115
+  },
+  "MX": {
+   "PPL_or_PPLL": 263727,
+   "P_class": 307549,
+   "at_most_one_alternate": 171394,
+   "bank": 150,
+   "eligible": 14907,
+   "not_banned": 14907,
+   "plain_name": 53670,
+   "population_under_500": 248673,
+   "rows": 522811,
+   "tuning": 100,
+   "unique_name": 15265
+  },
+  "PE": {
+   "PPL_or_PPLL": 45166,
+   "P_class": 47493,
+   "at_most_one_alternate": 37887,
+   "bank": 150,
+   "eligible": 16590,
+   "not_banned": 16590,
+   "plain_name": 31754,
+   "population_under_500": 44475,
+   "rows": 111524,
+   "tuning": 100,
+   "unique_name": 16726
+  },
+  "PH": {
+   "PPL_or_PPLL": 42253,
+   "P_class": 44374,
+   "at_most_one_alternate": 30380,
+   "bank": 150,
+   "eligible": 9736,
+   "not_banned": 9736,
+   "plain_name": 27139,
+   "population_under_500": 38954,
+   "rows": 96648,
+   "tuning": 100,
+   "unique_name": 9863
+  },
+  "PL": {
+   "PPL_or_PPLL": 43804,
+   "P_class": 47935,
+   "at_most_one_alternate": 26330,
+   "bank": 150,
+   "eligible": 8835,
+   "not_banned": 8835,
+   "plain_name": 17689,
+   "population_under_500": 41661,
+   "rows": 59153,
+   "tuning": 100,
+   "unique_name": 8835
+  },
+  "RO": {
+   "PPL_or_PPLL": 12397,
+   "P_class": 18247,
+   "at_most_one_alternate": 4689,
+   "bank": 150,
+   "eligible": 880,
+   "not_banned": 880,
+   "plain_name": 1976,
+   "population_under_500": 8401,
+   "rows": 59955,
+   "tuning": 100,
+   "unique_name": 880
+  }
+ },
+ "geonames_sha": {
+  "AR": "69c5e6337101273a04be2f0c8a3e2a8b48dfc2b57ddb2568123d37314c8f7903",
+  "BO": "e3e90df81b8aa592d2d4003bf9283cf53f36935a23170e10515924b48ded75fe",
+  "BR": "74ad00e8ae8c0509165fa720c357d06939d4444ceb0dd424e61e8d0a9358c4fc",
+  "ID": "0cbf4f09416e4ea55e73c36e7f9f8c4fcacb0d6342d77c948c5dbe802364b6f2",
+  "KE": "1829f8899d44a70cafeecc7a651fefca59615cd4f347a60cd764100d79a1b831",
+  "MX": "7b9dc25f0000b14de13c05ea899b5399e09d3b4e0fb24ea7a16b1fc13fb12b51",
+  "PE": "81cffe75af0497f6bb4428fe29448153383228d5330ec4a076639635400d7abf",
+  "PH": "a183fac0764d7f2b5849748101bab960ccefa85a50561ce56e8145911ff7235f",
+  "PL": "137be841118ab98f59c8abef763445f5e606adc403774b743103493f6628f622",
+  "RO": "23f9bab5df8d50f8e6e112d304a939a563d89f8db8666b6ab6dec0f3b77614ba"
+ },
+ "hash": "32484df2f24358e5",
+ "n": 3000,
+ "real_population": {
+  "median": 0.0,
+  "zero": 1303
+ },
+ "surface": {
+  "band": [
+   0.4,
+   0.6
+  ],
+  "char_ngrams": 0.5425542222222223,
+  "features": [
+   "chars",
+   "words",
+   "hyphen",
+   "tok_qwen",
+   "tok_olmo",
+   "ll_mean",
+   "ll_min",
+   "country"
+  ],
+  "n": 3000,
+  "per_country": {
+   "AR": {
+    "chars_invented": 11.346666666666666,
+    "chars_real": 11.413333333333334,
+    "ll_mean_invented": -1.9840050856457025,
+    "ll_mean_real": -1.9978505852034565
+   },
+   "BO": {
+    "chars_invented": 10.8,
+    "chars_real": 10.806666666666667,
+    "ll_mean_invented": -1.9082096555875425,
+    "ll_mean_real": -1.9130578694865183
+   },
+   "BR": {
+    "chars_invented": 9.933333333333334,
+    "chars_real": 9.933333333333334,
+    "ll_mean_invented": -1.9586877291373284,
+    "ll_mean_real": -1.9582601355275566
+   },
+   "ID": {
+    "chars_invented": 10.033333333333333,
+    "chars_real": 9.986666666666666,
+    "ll_mean_invented": -2.035442725588526,
+    "ll_mean_real": -2.0353260337437615
+   },
+   "KE": {
+    "chars_invented": 7.886666666666667,
+    "chars_real": 7.913333333333333,
+    "ll_mean_invented": -2.133747945176474,
+    "ll_mean_real": -2.126519953942843
+   },
+   "MX": {
+    "chars_invented": 10.44,
+    "chars_real": 10.413333333333334,
+    "ll_mean_invented": -2.039438898638025,
+    "ll_mean_real": -2.0404107475301587
+   },
+   "PE": {
+    "chars_invented": 9.726666666666667,
+    "chars_real": 9.72,
+    "ll_mean_invented": -1.9651179674039811,
+    "ll_mean_real": -1.961102320695032
+   },
+   "PH": {
+    "chars_invented": 7.88,
+    "chars_real": 7.78,
+    "ll_mean_invented": -2.14748495910056,
+    "ll_mean_real": -2.145259025163699
+   },
+   "PL": {
+    "chars_invented": 9.933333333333334,
+    "chars_real": 9.96,
+    "ll_mean_invented": -1.8428297546054966,
+    "ll_mean_real": -1.8443984835144078
+   },
+   "RO": {
+    "chars_invented": 8.546666666666667,
+    "chars_real": 8.426666666666666,
+    "ll_mean_invented": -2.009929049402135,
+    "ll_mean_real": -2.0083261106449246
+   }
+  },
+  "planted": 0.9191666666666668,
+  "trees": 0.554422
+ },
+ "tune_auc": 0.784193
+}

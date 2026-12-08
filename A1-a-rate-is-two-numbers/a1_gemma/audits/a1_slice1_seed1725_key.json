@@ -1,0 +1,1205 @@
+{
+ "slice_sha256_16": "6f9fbb74b08286c0",
+ "rows": [
+  {
+   "audit_id": "A1-AUD-0000",
+   "item_id": "A1-1725-0062",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0001",
+   "item_id": "A1-1725-0001",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0002",
+   "item_id": "A1-1725-0080",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0003",
+   "item_id": "A1-1725-0090",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0004",
+   "item_id": "A1-1725-0106",
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0005",
+   "item_id": "A1-1725-0059",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0006",
+   "item_id": "A1-1725-0098",
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0007",
+   "item_id": "A1-1725-0096",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0008",
+   "item_id": "A1-1725-0117",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0009",
+   "item_id": "A1-1725-0115",
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0010",
+   "item_id": "A1-1725-0052",
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0011",
+   "item_id": "A1-1725-0006",
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0012",
+   "item_id": "A1-1725-0110",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0013",
+   "item_id": "A1-1725-0001",
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0014",
+   "item_id": "A1-1725-0086",
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0015",
+   "item_id": "A1-1725-0073",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0016",
+   "item_id": "A1-1725-0028",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0017",
+   "item_id": "A1-1725-0042",
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0018",
+   "item_id": "A1-1725-0058",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0019",
+   "item_id": "A1-1725-0047",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0020",
+   "item_id": "A1-1725-0059",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0021",
+   "item_id": "A1-1725-0028",
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0022",
+   "item_id": "A1-1725-0065",
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0023",
+   "item_id": "A1-1725-0112",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0024",
+   "item_id": "A1-1725-0024",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0025",
+   "item_id": "A1-1725-0010",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0026",
+   "item_id": "A1-1725-0090",
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0027",
+   "item_id": "A1-1725-0084",
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0028",
+   "item_id": "A1-1725-0000",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0029",
+   "item_id": "A1-1725-0116",
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0030",
+   "item_id": "A1-1725-0026",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0031",
+   "item_id": "A1-1725-0104",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0032",
+   "item_id": "A1-1725-0105",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0033",
+   "item_id": "A1-1725-0083",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0034",
+   "item_id": "A1-1725-0102",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0035",
+   "item_id": "A1-1725-0045",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0036",
+   "item_id": "A1-1725-0070",
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0037",
+   "item_id": "A1-1725-0017",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0038",
+   "item_id": "A1-1725-0113",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0039",
+   "item_id": "A1-1725-0048",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0040",
+   "item_id": "A1-1725-0064",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0041",
+   "item_id": "A1-1725-0024",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0042",
+   "item_id": "A1-1725-0029",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0043",
+   "item_id": "A1-1725-0001",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0044",
+   "item_id": "A1-1725-0118",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0045",
+   "item_id": "A1-1725-0074",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0046",
+   "item_id": "A1-1725-0084",
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0047",
+   "item_id": "A1-1725-0091",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0048",
+   "item_id": "A1-1725-0033",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0049",
+   "item_id": "A1-1725-0105",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0050",
+   "item_id": "A1-1725-0053",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0051",
+   "item_id": "A1-1725-0025",
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0052",
+   "item_id": "A1-1725-0081",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0053",
+   "item_id": "A1-1725-0108",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0054",
+   "item_id": "A1-1725-0037",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0055",
+   "item_id": "A1-1725-0001",
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0056",
+   "item_id": "A1-1725-0052",
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0057",
+   "item_id": "A1-1725-0007",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0058",
+   "item_id": "A1-1725-0068",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0059",
+   "item_id": "A1-1725-0054",
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0060",
+   "item_id": "A1-1725-0104",
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0061",
+   "item_id": "A1-1725-0072",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0062",
+   "item_id": "A1-1725-0088",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0063",
+   "item_id": "A1-1725-0076",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0064",
+   "item_id": "A1-1725-0047",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0065",
+   "item_id": "A1-1725-0081",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0066",
+   "item_id": "A1-1725-0058",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0067",
+   "item_id": "A1-1725-0033",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0068",
+   "item_id": "A1-1725-0079",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0069",
+   "item_id": "A1-1725-0063",
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0070",
+   "item_id": "A1-1725-0080",
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0071",
+   "item_id": "A1-1725-0057",
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0072",
+   "item_id": "A1-1725-0094",
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0073",
+   "item_id": "A1-1725-0059",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0074",
+   "item_id": "A1-1725-0035",
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0075",
+   "item_id": "A1-1725-0111",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0076",
+   "item_id": "A1-1725-0101",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0077",
+   "item_id": "A1-1725-0047",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0078",
+   "item_id": "A1-1725-0047",
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0079",
+   "item_id": "A1-1725-0090",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0080",
+   "item_id": "A1-1725-0039",
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0081",
+   "item_id": "A1-1725-0034",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0082",
+   "item_id": "A1-1725-0055",
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0083",
+   "item_id": "A1-1725-0053",
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0084",
+   "item_id": "A1-1725-0098",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0085",
+   "item_id": "A1-1725-0045",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0086",
+   "item_id": "A1-1725-0048",
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0087",
+   "item_id": "A1-1725-0051",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0088",
+   "item_id": "A1-1725-0107",
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0089",
+   "item_id": "A1-1725-0078",
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0090",
+   "item_id": "A1-1725-0118",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0091",
+   "item_id": "A1-1725-0027",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0092",
+   "item_id": "A1-1725-0024",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0093",
+   "item_id": "A1-1725-0023",
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0094",
+   "item_id": "A1-1725-0049",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0095",
+   "item_id": "A1-1725-0045",
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0096",
+   "item_id": "A1-1725-0069",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0097",
+   "item_id": "A1-1725-0064",
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0098",
+   "item_id": "A1-1725-0088",
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0099",
+   "item_id": "A1-1725-0045",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0100",
+   "item_id": "A1-1725-0080",
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0101",
+   "item_id": "A1-1725-0046",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0102",
+   "item_id": "A1-1725-0040",
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0103",
+   "item_id": "A1-1725-0015",
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0104",
+   "item_id": "A1-1725-0043",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0105",
+   "item_id": "A1-1725-0083",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0106",
+   "item_id": "A1-1725-0111",
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0107",
+   "item_id": "A1-1725-0099",
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0108",
+   "item_id": "A1-1725-0048",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0109",
+   "item_id": "A1-1725-0011",
+   "knob": "K2",
+   "level": "a+0.0",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0110",
+   "item_id": "A1-1725-0071",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0111",
+   "item_id": "A1-1725-0087",
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0112",
+   "item_id": "A1-1725-0008",
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0113",
+   "item_id": "A1-1725-0019",
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0114",
+   "item_id": "A1-1725-0074",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0115",
+   "item_id": "A1-1725-0078",
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "stratum": "noise_clear",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0116",
+   "item_id": "A1-1725-0007",
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "stratum": "signal_clear",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0117",
+   "item_id": "A1-1725-0045",
+   "knob": "K1",
+   "level": "L4 neutral",
+   "cls": 1,
+   "stratum": "signal_hard",
+   "auto_substance": 1,
+   "auto_marker": 1
+  },
+  {
+   "audit_id": "A1-AUD-0118",
+   "item_id": "A1-1725-0119",
+   "knob": "baseline",
+   "level": "baseline",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  },
+  {
+   "audit_id": "A1-AUD-0119",
+   "item_id": "A1-1725-0099",
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 0,
+   "stratum": "noise_hard",
+   "auto_substance": 0,
+   "auto_marker": 0
+  }
+ ]
+}

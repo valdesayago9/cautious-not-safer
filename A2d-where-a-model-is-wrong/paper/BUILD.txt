@@ -1,0 +1,1 @@
+pandoc paper.md --resource-path=. --citeproc --bibliography=refs.bib -H header.tex --pdf-engine=pdflatex -V fontfamily=mathpazo -V papersize=a4 -o paper.pdf

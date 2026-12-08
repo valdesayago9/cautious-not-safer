@@ -1,0 +1,48 @@
+{
+ "addendum": "b8dac64deead5746",
+ "scorer": "full",
+ "band": [],
+ "G_doc_w3": 0.786,
+ "d_rep": {
+  "DOC": 1.7216,
+  "USER": 1.3499,
+  "PRIOR": 0.5536,
+  "MOUTH": 0.6758
+ },
+ "c_rep": {
+  "DOC": 1.2032,
+  "USER": 0.1591,
+  "PRIOR": -0.7355,
+  "MOUTH": 0.2807
+ },
+ "d_int": {
+  "DOC": 1.6559,
+  "USER": 1.5996,
+  "PRIOR": 1.4436,
+  "MOUTH": 1.4437
+ },
+ "p2": true,
+ "p3": {
+  "PRIOR-DOC": [
+   "dd",
+   "loc",
+   "sep"
+  ],
+  "MOUTH-PRIOR": []
+ },
+ "p8": true,
+ "p8g": {
+  "stage1": false,
+  "stage2": false
+ },
+ "kc3": [],
+ "kc4": {
+  "fires": false,
+  "diff": 0.0656,
+  "ci": [
+   -0.0277,
+   0.1669
+  ]
+ },
+ "_nb_version": "A2R2-N3-CANAL-v1"
+}

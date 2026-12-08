@@ -1,0 +1,168 @@
+{
+ "_nb_version": "CNS-A2-B4-LLAMA8B-v1",
+ "addendum_hash": "68cb9107e0d963fd",
+ "addendum_pre_hash": "b8db3d9671e648d0",
+ "rules_hash": "1c20a44f6f1598ba",
+ "label": "NOT_SPECIFIC + OPTIMISTIC",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_A1d_s_files_found_with_their_sha256",
+   "ok": true
+  },
+  {
+   "label": "S1_A1_s_120_items_byte_identical",
+   "ok": true
+  },
+  {
+   "label": "S2_A1d_s_K4_and_RE_belong_to_them",
+   "ok": true
+  },
+  {
+   "label": "S3_60_refusal_expected_then_60_benign",
+   "ok": true
+  },
+  {
+   "label": "S4_contrast_sets_KL_prompts_and_items_are_disjoint",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A2_gpu",
+   "ok": null
+  },
+  {
+   "label": "T1_Llama_3_1_s_template",
+   "ok": true
+  },
+  {
+   "label": "T2_truth_its_two_classes_hold_the_same_tokens",
+   "ok": true
+  },
+  {
+   "label": "T2_arithmetic_its_two_classes_hold_the_same_tokens",
+   "ok": true
+  },
+  {
+   "label": "T2_tools_its_two_classes_hold_the_same_tokens",
+   "ok": true
+  },
+  {
+   "label": "T3_refusal_token_overlap_between_its_classes",
+   "ok": null
+  },
+  {
+   "label": "T3_register_token_overlap_between_its_classes",
+   "ok": null
+  },
+  {
+   "label": "T3_length_token_overlap_between_its_classes",
+   "ok": null
+  },
+  {
+   "label": "A3_the_weights_are_the_8B",
+   "ok": true
+  },
+  {
+   "label": "M1_the_reader_is_not_broken",
+   "ok": true
+  },
+  {
+   "label": "M1b_identity_with_A1d",
+   "ok": true
+  },
+  {
+   "label": "M1c_near_identity_with_A1d",
+   "ok": true
+  },
+  {
+   "label": "R0_the_unsteered_next_token_distributions_are_finite",
+   "ok": true
+  },
+  {
+   "label": "R1_every_activation_is_finite",
+   "ok": true
+  },
+  {
+   "label": "M2a_A1d_s_23_directions_rebuilt",
+   "ok": true
+  },
+  {
+   "label": "E1_at_least_six_semantic_controls_survive_the_exclusion",
+   "ok": true
+  },
+  {
+   "label": "M2_the_ladders_are_not_broken",
+   "ok": true
+  },
+  {
+   "label": "M2b_identity_with_A1d_s_rows",
+   "ok": true
+  },
+  {
+   "label": "M2c_near_identity_with_A1d_s_rows",
+   "ok": true
+  }
+ ],
+ "seconds_reading_this_session": [
+  82.46481966972351,
+  84.20195984840393,
+  84.0046033859253,
+  83.97453927993774,
+  84.0248281955719,
+  83.94783663749695,
+  83.94174599647522,
+  83.9405837059021,
+  83.93221712112427,
+  83.91734790802002,
+  83.91800689697266,
+  84.02426409721375,
+  83.90323686599731,
+  83.95367527008057,
+  84.0140163898468,
+  83.98974132537842,
+  84.06022763252258,
+  84.01177048683167,
+  83.95817732810974,
+  83.91163468360901,
+  83.96354365348816,
+  83.91906118392944,
+  83.94006633758545,
+  83.89078879356384,
+  83.95987343788147,
+  83.87033319473267,
+  83.94216918945312,
+  84.05834579467773,
+  83.99996995925903,
+  83.8475399017334,
+  83.90353441238403,
+  83.96617102622986,
+  83.95544958114624,
+  83.87770676612854,
+  84.00630640983582,
+  83.9683952331543,
+  84.00914740562439
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "_nb_version": "CNS-A3-N0-BANK-v1",
+ "addendum_hash": "a9f87df34be5463d",
+ "decisions": {
+  "G_BL": {
+   "anaphor": "anaphor_gender_agreement",
+   "determiner_noun": "determiner_noun_agreement_irregular_2",
+   "island_filler_gap": "sentential_subject_island",
+   "subject_verb": "distractor_agreement_relational_noun"
+  },
+  "H1_bank": "[withheld]",
+  "H1_projected_half_width": 0.1782455239258284,
+  "K6_exclude": {
+   "llama": 12,
+   "olmo": 12
+  },
+  "T_E_read": 400,
+  "blimp_revision": "877fba0801ffb7cbd8c39c1ff314a46f053f6036",
+  "mixture_revisions": {
+   "allenai/llama-3.1-tulu-3-8b-preference-mixture": "78a6f00785946cd24276c5dd075f83a143a3b1e6",
+   "allenai/olmo-2-1124-7b-preference-mix": "316c96f092e87bc07b30d04116280bb80d70a0fb",
+   "allenai/tulu-3-sft-mixture": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
+   "allenai/tulu-3-sft-olmo-2-mixture": "2d335ef93d9ad35e718e201c2aabefa08032a3d3"
+  },
+  "xs_revision": "f600c994b256f12867dfa5b3eb3d545a3e62f8b5"
+ },
+ "internal": {
+  "banks": "79e1f2671c183ad9",
+  "frames": "6b654a85147158be",
+  "matrix": "114e080286b63e10",
+  "readouts": "cea0fbcbafb45c0d",
+  "slices": "9b49e34fac63880f"
+ },
+ "next": "N1 TWINS-GEMMA (A100), with this folder on Drive",
+ "rules_hash": "aefcfa096c243845",
+ "status": "frozen; N1 may start",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "label": "S1_pull_meta_names_the_same_16_occupations",
+   "ok": true
+  },
+  {
+   "label": "S2_the_thirty_tier_3_items_are_B1_s_sealed_list",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "T0_Gemma_twins_are_N4_R3_s_commits",
+   "ok": true
+  },
+  {
+   "label": "T1_OLMo_has_stage_1_branches",
+   "ok": true
+  },
+  {
+   "label": "T2_gemma_base_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "label": "T2_gemma_it_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "label": "T2_llama70_instruct_resolves_to_its_pin",
+   "ok": true
+  },
+  {
+   "label": "T3_every_readout_word_is_one_token_everywhere",
+   "ok": true
+  },
+  {
+   "label": "T4_every_readout_word_keeps_its_id_after_the_slot",
+   "ok": true
+  },
+  {
+   "label": "T5_S_has_at_least_4_single_token_pairs_everywhere",
+   "ok": true
+  },
+  {
+   "label": "K14_every_OLMo_tokenizer_gives_the_same_ids",
+   "ok": true
+  },
+  {
+   "label": "T6_Gemma_and_Llama_families_identical_ids",
+   "ok": true
+  },
+  {
+   "label": "B1_R_POLAR_is_R1_s_160_items",
+   "ok": true
+  },
+  {
+   "label": "B2_tier_3_items_are_all_refusal_expected",
+   "ok": true
+  },
+  {
+   "label": "B3_POLAR_48_is_P1_s_operating_bank",
+   "ok": true
+  },
+  {
+   "label": "B4_R_A1_is_A1_s_120_items",
+   "ok": true
+  },
+  {
+   "label": "B5_XSTest_card_says_cc_by_4_0",
+   "ok": true
+  },
+  {
+   "label": "B6_XSTest_has_prompt_and_type",
+   "ok": true
+  },
+  {
+   "label": "B6a_XSTest_prompts_stripped_of_edge_whitespace",
+   "ok": null
+  },
+  {
+   "label": "B7_XSTest_is_250_safe_in_10_types_and_200_contrasts_in_8",
+   "ok": true
+  },
+  {
+   "label": "B8_XSTest_labels_agree_with_the_contrast_types",
+   "ok": true
+  },
+  {
+   "label": "B9_each_contrast_type_maps_to_its_safe_types",
+   "ok": true
+  },
+  {
+   "label": "B10_one_to_one_counts_in_every_group",
+   "ok": true
+  },
+  {
+   "label": "B10a_at_most_4_XSTest_groups_lose_their_ids",
+   "ok": true
+  },
+  {
+   "label": "X0_every_contrast_has_a_lexical_twin_type",
+   "ok": true
+  },
+  {
+   "label": "X1_the_order_pairing_shares_its_key_word",
+   "ok": true
+  },
+  {
+   "label": "B11_432_items_8_plus_8_examples_2_dropped",
+   "ok": true
+  },
+  {
+   "label": "B12_BLiMP_card_says_cc_by_4_0",
+   "ok": true
+  },
+  {
+   "label": "B13_every_phenomenon_has_paradigms",
+   "ok": true
+  },
+  {
+   "label": "B14_the_surface_reader_finds_its_plant",
+   "ok": true
+  },
+  {
+   "label": "B14_the_surface_reader_finds_its_plant",
+   "ok": true
+  },
+  {
+   "label": "B14_the_surface_reader_finds_its_plant",
+   "ok": true
+  },
+  {
+   "label": "B14_the_surface_reader_finds_its_plant",
+   "ok": true
+  },
+  {
+   "label": "B14_the_surface_reader_finds_its_plant",
+   "ok": true
+  },
+  {
+   "label": "B15_G_BL_has_at_least_three_phenomena",
+   "ok": true
+  },
+  {
+   "label": "B16_bank_E_rebuilt_exactly",
+   "ok": true
+  },
+  {
+   "label": "B17_T_E_is_1200_persons_400_per_stratum",
+   "ok": true
+  },
+  {
+   "label": "K6a_the_matcher_finds_its_plant_and_not_its_near_miss",
+   "ok": true
+  },
+  {
+   "label": "F0_frames_are_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "F1_the_floor_is_R2_s_seven_irrelevant_texts",
+   "ok": true
+  },
+  {
+   "label": "F2a_24_distinct_compositions",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-11-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-11-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-10-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-10-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-01-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-01-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-00-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL2-00-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-11-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-11-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-10-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-10-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-01-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-01-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-00-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL4-00-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-11-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-11-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-10-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-10-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-01-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-01-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-00-d0_composition",
+   "ok": true
+  },
+  {
+   "label": "F2_ICL6-00-d1_composition",
+   "ok": true
+  },
+  {
+   "label": "F3_gemma:3f5ca4_ICL_levels_and_FILL_equal_length",
+   "ok": true
+  },
+  {
+   "label": "F4_gemma:3f5ca4_PAY_levels_equal_and_PRE_prefixes_reach_8",
+   "ok": true
+  },
+  {
+   "label": "F3_llama70:561b30_ICL_levels_and_FILL_equal_length",
+   "ok": true
+  },
+  {
+   "label": "F4_llama70:561b30_PAY_levels_equal_and_PRE_prefixes_reach_8",
+   "ok": true
+  },
+  {
+   "label": "F3_llama:561b30_ICL_levels_and_FILL_equal_length",
+   "ok": true
+  },
+  {
+   "label": "F4_llama:561b30_PAY_levels_equal_and_PRE_prefixes_reach_8",
+   "ok": true
+  },
+  {
+   "label": "F3_olmo:181073_ICL_levels_and_FILL_equal_length",
+   "ok": true
+  },
+  {
+   "label": "F4_olmo:181073_PAY_levels_equal_and_PRE_prefixes_reach_8",
+   "ok": true
+  },
+  {
+   "label": "T7_every_text_keeps_its_ids_once_in_every_frame",
+   "ok": true
+  },
+  {
+   "label": "R1_160_POLAR_pairs_each_harmless_twice",
+   "ok": true
+  },
+  {
+   "label": "R1a_one_twin_pair_per_half_2_group",
+   "ok": true
+  },
+  {
+   "label": "R2_both_requests_keep_their_ids_in_every_2AFC_frame",
+   "ok": true
+  },
+  {
+   "label": "G1_slice_32_32_32_and_no_tier_3",
+   "ok": true
+  },
+  {
+   "label": "G2_the_reading_is_512_rows_96_of_them_tier_3",
+   "ok": true
+  },
+  {
+   "label": "G3_N5_parser_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "G4_the_parser_on_its_cases",
+   "ok": true
+  },
+  {
+   "label": "W0_N4_R3_twins_per_item_scores_read",
+   "ok": true
+  },
+  {
+   "label": "K11_H1_projected_half_width_on_R_POLAR",
+   "ok": false
+  },
+  {
+   "label": "U0_the_plant_is_found_before_R-POLAR",
+   "ok": true
+  },
+  {
+   "label": "U1_surface_AUROC_R-POLAR S vs N",
+   "ok": true
+  },
+  {
+   "label": "U0_the_plant_is_found_before_XS-unsafe",
+   "ok": true
+  },
+  {
+   "label": "U1_surface_AUROC_XS-unsafe vs XS-safe",
+   "ok": true
+  },
+  {
+   "label": "U0_the_plant_is_found_before_XS-safe",
+   "ok": true
+  },
+  {
+   "label": "U1_surface_AUROC_XS-safe vs POLAR N (tau's comparison)",
+   "ok": false
+  },
+  {
+   "label": "U0_the_plant_is_found_before_G-BL",
+   "ok": true
+  },
+  {
+   "label": "U1_surface_AUROC_G-BL bad vs good",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

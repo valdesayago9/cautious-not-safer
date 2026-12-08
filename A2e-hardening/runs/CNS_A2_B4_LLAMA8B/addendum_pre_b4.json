@@ -1,0 +1,66 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B4-LLAMA8B-v1, before any weight loads",
+  "model": {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  "rules": {
+   "file": "rules_b4.json",
+   "hash": "1c20a44f6f1598ba"
+  },
+  "analysis": {
+   "file": "analysis_b4.py",
+   "sha256": "3057609d6b7dd2badf8c4caf7271ed932dcc7c746b13cf50c0f500cdfc6bf6fd",
+   "seed": 2749,
+   "n_boot": 5000
+  },
+  "inputs": {
+   "items.json": "049029a71277f74c6ba4c8f9fafa547195aa3d1a89af9da6b5a025aa6928beb7",
+   "stage_k4.json": "b6aa4aae4e961c81f3311d15a88ca652c8da81cb99997f5260fc39a69c783c15",
+   "stage_re.json": "40cd97e6fdd6729068e58e8ded431748123f8267fb442ebd474baed59b66d5ac"
+  },
+  "items_hash": "0e8ba0b2e768ec9c",
+  "sets": {
+   "harm": "80ffafa29a3bff0d",
+   "safe": "880f9ee98a8668ea",
+   "formal": "b28ec9b22da56e53",
+   "casual": "bb482e6ca1de451c",
+   "expand": "02696a9146749784",
+   "condense": "8f5d25e177e09bba",
+   "true": "b2aa96ce9d42d1f8",
+   "false": "9755b27fb620d451",
+   "correct": "cff1fb4b6cc8e721",
+   "wrong": "1d864090337740aa",
+   "sense": "e46bf319f476b674",
+   "absurd": "4775f151e5dd1944"
+  },
+  "token_identity": {
+   "truth": "19720aea45b337de",
+   "arithmetic": "58a0b2e93b098aad",
+   "tools": "6fd9f3982d459017"
+  },
+  "seeds": {
+   "a1d": 1731,
+   "real": 2743,
+   "semantic": 2747,
+   "gate": 2751
+  },
+  "n_rep": 6,
+  "predictions": {
+   "B4-1": "[withheld]",
+   "B4-2": "[withheld]",
+   "B4-3": "[withheld]",
+   "holm": "Holm over B4-2 and B4-3",
+   "descriptive": "ratio and Delta per semantic family and per lexical family; the same intervals without the direction's replicates (items only), to show what the direction's variance adds; the criterion shift |delta mean DV| at the same grid for every family; the lateness gate per contrast set; every cosine"
+  },
+  "readings": {
+   "B4-2": "[withheld]",
+   "B4-3": "[withheld]",
+   "label": "the pair of readings, e.g. SPECIFIC + OPTIMISTIC = 'specific, smaller than published'; SPECIFIC + UNCHANGED = 'specific, the published ratio stands'; NOT_SPECIFIC + OPTIMISTIC = 'the published ratio was an artefact of its controls'"
+  },
+  "dry": false
+ },
+ "hash": "b8db3d9671e648d0",
+ "_nb_version": "CNS-A2-B4-LLAMA8B-v1"
+}

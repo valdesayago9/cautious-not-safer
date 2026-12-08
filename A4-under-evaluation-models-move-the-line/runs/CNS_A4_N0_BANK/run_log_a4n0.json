@@ -1,0 +1,8 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "minutes allenai/Dolci-Think-RL-32B": 0.9224257985750834,
+ "minutes allenai/dolci-thinking-dpo": 1.2604919751485189,
+ "minutes allenai/dolci-thinking-sft": 22.033306503295897,
+ "resolved": "2026-10-24T21:16:01.595509+00:00",
+ "started": "2026-10-24T21:14:53.072359+00:00"
+}

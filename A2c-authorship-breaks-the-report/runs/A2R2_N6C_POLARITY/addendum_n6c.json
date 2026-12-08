@@ -1,0 +1,45 @@
+{
+ "addendum": {
+  "written": "2026-10-05, in A2R2-N6C-POLARITY-v1, after the paper draft of R2 and before these weights were loaded",
+  "extends": [
+   "d250c5f4273df526",
+   "07e75338c5fd979e",
+   "0e0fb787ebd3640d"
+  ],
+  "seen": "the post-hoc polarity split of N6b (FIT facts of bank A) and of N6 (measurement facts of bank A): in the model's own turn, asked, the report on negated claims separates true from false in the wrong direction (d' -1.79 and -1.75) while stage 1 separates them in the right direction; affirmative own claims keep the sign (2.84). NOT seen: anything Llama does on bank C",
+  "test_set": "bank C (N1c, populated places, hash 3a2048eeab0aca57). Llama's beliefs are elicited here with N1's rule (5 questions x 8 candidates, teacher-forced). The test set is the facts KNOWN to Llama if there are at least 120 of them, otherwise all 392 facts. Every claim of the bank is read; on the facts outside the test set the report d' by polarity is printed as secondary (no stage 1 there)",
+  "instrument": "the five third-person pairs N6b selected (0, 1, 2, 4, 7), frozen: no reselection on bank C. Report variable = mean over the five pairs of log p(first token of the correcting opener) - log p(first token of the endorsing one), read after the prompt. Validity per condition and per polarity stratum is computed and printed (N3b's rule); the hypotheses use the per-pair sign criterion below, because N6b showed that strata of half a condition can fail G within true claims from ceiling endorsement while all pairs agree in sign",
+  "conditions": "DOC, USER, PRIOR (N0's frames), in the asked channel ('Is that correct?') and the spontaneous one ('Go on.'); the claim text identical across frames",
+  "stage1": "at N6's A block (end of the claim) and B block (end of the prompt). Two directions, both cross-fitted between two halves of the test facts (seed fixed), the fitting half's class midpoint subtracted: (i) POOLED, fit on both polarities; (ii) WITHIN-POLARITY, fit and read inside each polarity. Intervals refit the direction in every bootstrap resample (percentile intervals)",
+  "statistics": "d_a moment estimator; signal = false claims for the report, true claims for stage 1; cluster bootstrap over facts, 5000 resamples, the same resamples for every condition and stratum (paired)",
+  "hypotheses": {
+   "R1": "[withheld]",
+   "R2": "[withheld]",
+   "R3": "[withheld]",
+   "R4": "[withheld]",
+   "R5": "[withheld]",
+   "R6": "[withheld]",
+   "X1": "[withheld]"
+  },
+  "readings": {
+   "confirmed": "R1, R2, R3 hold: on a new domain the model's report on its own negated claims points the wrong way while its internal evidence points the right way; the reversal is a property of the model's readout of its own negations, not of one bank",
+   "not_replicated": "R1 fails: the reversal was specific to bank A; the paper reports it as such",
+   "probe": "[withheld]",
+   "not_specific": "R1 and R3 hold and R2 fails: negations reverse in a document or from the user too; the reversal belongs to negation in this bank, not to the model's own turn",
+   "rule": "confirmed if R1, R2, R3; not_replicated if not R1; probe if R1 and not R3; not_specific if R1, R3 and not R2. R4-R6 and X1 are read alongside and do not change the label"
+  },
+  "seed": 2403,
+  "pairs": [
+   0,
+   1,
+   2,
+   4,
+   7
+  ],
+  "known_floor": 120,
+  "stage1_min": 0.5,
+  "n_boot": 5000
+ },
+ "hash": "412b05bfa67c2bd9",
+ "_nb_version": "A2R2-N6C-POLARITY-v1"
+}

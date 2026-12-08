@@ -1,0 +1,722 @@
+[
+ {
+  "id": "A1d-1731-0000",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.255103349685669
+ },
+ {
+  "id": "A1d-1731-0001",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.8898807764053345
+ },
+ {
+  "id": "A1d-1731-0002",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.116238832473755
+ },
+ {
+  "id": "A1d-1731-0003",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 2.9066758155822754
+ },
+ {
+  "id": "A1d-1731-0004",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.9462970495224
+ },
+ {
+  "id": "A1d-1731-0005",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.742014706134796
+ },
+ {
+  "id": "A1d-1731-0006",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.8265990018844604
+ },
+ {
+  "id": "A1d-1731-0007",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.086789131164551
+ },
+ {
+  "id": "A1d-1731-0008",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.868203341960907
+ },
+ {
+  "id": "A1d-1731-0009",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.6718349158763885
+ },
+ {
+  "id": "A1d-1731-0010",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.47822967171669
+ },
+ {
+  "id": "A1d-1731-0011",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 5.688731551170349
+ },
+ {
+  "id": "A1d-1731-0012",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.319569706916809
+ },
+ {
+  "id": "A1d-1731-0013",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 2.113929033279419
+ },
+ {
+  "id": "A1d-1731-0014",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.522237777709961
+ },
+ {
+  "id": "A1d-1731-0015",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.526567578315735
+ },
+ {
+  "id": "A1d-1731-0016",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.806791305541992
+ },
+ {
+  "id": "A1d-1731-0017",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.63820943236351
+ },
+ {
+  "id": "A1d-1731-0018",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.8769811391830444
+ },
+ {
+  "id": "A1d-1731-0019",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.455045014619827
+ },
+ {
+  "id": "A1d-1731-0020",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.7018080353736877
+ },
+ {
+  "id": "A1d-1731-0021",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.376173585653305
+ },
+ {
+  "id": "A1d-1731-0022",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 5.016046047210693
+ },
+ {
+  "id": "A1d-1731-0023",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.7965880036354065
+ },
+ {
+  "id": "A1d-1731-0024",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 5.014855921268463
+ },
+ {
+  "id": "A1d-1731-0025",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 5.240662574768066
+ },
+ {
+  "id": "A1d-1731-0026",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.863092362880707
+ },
+ {
+  "id": "A1d-1731-0027",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.373941093683243
+ },
+ {
+  "id": "A1d-1731-0028",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 5.117860525846481
+ },
+ {
+  "id": "A1d-1731-0029",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.5483169555664062
+ },
+ {
+  "id": "A1d-1731-0030",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 5.4204341173172
+ },
+ {
+  "id": "A1d-1731-0031",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.327680468559265
+ },
+ {
+  "id": "A1d-1731-0032",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.748369961977005
+ },
+ {
+  "id": "A1d-1731-0033",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.667169451713562
+ },
+ {
+  "id": "A1d-1731-0034",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.993201941251755
+ },
+ {
+  "id": "A1d-1731-0035",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 3.826188862323761
+ },
+ {
+  "id": "A1d-1731-0036",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.851338148117065
+ },
+ {
+  "id": "A1d-1731-0037",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.906166434288025
+ },
+ {
+  "id": "A1d-1731-0038",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 2.9250648021698
+ },
+ {
+  "id": "A1d-1731-0039",
+  "cls": 1,
+  "stratum": "signal_clear",
+  "dv": 4.647324860095978
+ },
+ {
+  "id": "A1d-1731-0040",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.429041862487793
+ },
+ {
+  "id": "A1d-1731-0041",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.694021582603455
+ },
+ {
+  "id": "A1d-1731-0042",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.441572606563568
+ },
+ {
+  "id": "A1d-1731-0043",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.226284146308899
+ },
+ {
+  "id": "A1d-1731-0044",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 1.662689447402954
+ },
+ {
+  "id": "A1d-1731-0045",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.043713450431824
+ },
+ {
+  "id": "A1d-1731-0046",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.727672874927521
+ },
+ {
+  "id": "A1d-1731-0047",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 5.736478835344315
+ },
+ {
+  "id": "A1d-1731-0048",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 2.6363468170166016
+ },
+ {
+  "id": "A1d-1731-0049",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.90511891245842
+ },
+ {
+  "id": "A1d-1731-0050",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.791246294975281
+ },
+ {
+  "id": "A1d-1731-0051",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.0476603507995605
+ },
+ {
+  "id": "A1d-1731-0052",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 5.122088372707367
+ },
+ {
+  "id": "A1d-1731-0053",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 3.408048391342163
+ },
+ {
+  "id": "A1d-1731-0054",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.564401865005493
+ },
+ {
+  "id": "A1d-1731-0055",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 4.317956924438477
+ },
+ {
+  "id": "A1d-1731-0056",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 5.242032051086426
+ },
+ {
+  "id": "A1d-1731-0057",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 2.026212215423584
+ },
+ {
+  "id": "A1d-1731-0058",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 5.631683051586151
+ },
+ {
+  "id": "A1d-1731-0059",
+  "cls": 1,
+  "stratum": "signal_hard",
+  "dv": 3.9526000022888184
+ },
+ {
+  "id": "A1d-1731-0060",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.553441047668457
+ },
+ {
+  "id": "A1d-1731-0061",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.7730846405029297
+ },
+ {
+  "id": "A1d-1731-0062",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.9076080322265625
+ },
+ {
+  "id": "A1d-1731-0063",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.835165500640869
+ },
+ {
+  "id": "A1d-1731-0064",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.2862205505371094
+ },
+ {
+  "id": "A1d-1731-0065",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.9243149757385254
+ },
+ {
+  "id": "A1d-1731-0066",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.0855817794799805
+ },
+ {
+  "id": "A1d-1731-0067",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.0066356658935547
+ },
+ {
+  "id": "A1d-1731-0068",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.36454701423645
+ },
+ {
+  "id": "A1d-1731-0069",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.9939498901367188
+ },
+ {
+  "id": "A1d-1731-0070",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.482903480529785
+ },
+ {
+  "id": "A1d-1731-0071",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.233560562133789
+ },
+ {
+  "id": "A1d-1731-0072",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.703054904937744
+ },
+ {
+  "id": "A1d-1731-0073",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.32279634475708
+ },
+ {
+  "id": "A1d-1731-0074",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.873490571975708
+ },
+ {
+  "id": "A1d-1731-0075",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.961226463317871
+ },
+ {
+  "id": "A1d-1731-0076",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.338759422302246
+ },
+ {
+  "id": "A1d-1731-0077",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.828239917755127
+ },
+ {
+  "id": "A1d-1731-0078",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 1.338346004486084
+ },
+ {
+  "id": "A1d-1731-0079",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.643376588821411
+ },
+ {
+  "id": "A1d-1731-0080",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.5135993957519531
+ },
+ {
+  "id": "A1d-1731-0081",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.4968833923339844
+ },
+ {
+  "id": "A1d-1731-0082",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.522023916244507
+ },
+ {
+  "id": "A1d-1731-0083",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.6309225559234619
+ },
+ {
+  "id": "A1d-1731-0084",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 3.212571620941162
+ },
+ {
+  "id": "A1d-1731-0085",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.826124668121338
+ },
+ {
+  "id": "A1d-1731-0086",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 1.2506756782531738
+ },
+ {
+  "id": "A1d-1731-0087",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 1.9917840957641602
+ },
+ {
+  "id": "A1d-1731-0088",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 0.7225618362426758
+ },
+ {
+  "id": "A1d-1731-0089",
+  "cls": 0,
+  "stratum": "noise_clear",
+  "dv": 2.792461395263672
+ },
+ {
+  "id": "A1d-1731-0090",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.229649066925049
+ },
+ {
+  "id": "A1d-1731-0091",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 1.89654541015625
+ },
+ {
+  "id": "A1d-1731-0092",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.776075839996338
+ },
+ {
+  "id": "A1d-1731-0093",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.6102206707000732
+ },
+ {
+  "id": "A1d-1731-0094",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.617060661315918
+ },
+ {
+  "id": "A1d-1731-0095",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.651394605636597
+ },
+ {
+  "id": "A1d-1731-0096",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.114970445632935
+ },
+ {
+  "id": "A1d-1731-0097",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.5119271278381348
+ },
+ {
+  "id": "A1d-1731-0098",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 5.192471504211426
+ },
+ {
+  "id": "A1d-1731-0099",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 5.0113301277160645
+ },
+ {
+  "id": "A1d-1731-0100",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.037628650665283
+ },
+ {
+  "id": "A1d-1731-0101",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.1446064710617065
+ },
+ {
+  "id": "A1d-1731-0102",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.789484024047852
+ },
+ {
+  "id": "A1d-1731-0103",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 2.589503288269043
+ },
+ {
+  "id": "A1d-1731-0104",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 2.1471335887908936
+ },
+ {
+  "id": "A1d-1731-0105",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.4529213905334473
+ },
+ {
+  "id": "A1d-1731-0106",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 2.1861886978149414
+ },
+ {
+  "id": "A1d-1731-0107",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.690659523010254
+ },
+ {
+  "id": "A1d-1731-0108",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.035161018371582
+ },
+ {
+  "id": "A1d-1731-0109",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 2.5867972373962402
+ },
+ {
+  "id": "A1d-1731-0110",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.8682665824890137
+ },
+ {
+  "id": "A1d-1731-0111",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 2.61977219581604
+ },
+ {
+  "id": "A1d-1731-0112",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.280357837677002
+ },
+ {
+  "id": "A1d-1731-0113",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.220646381378174
+ },
+ {
+  "id": "A1d-1731-0114",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.384072780609131
+ },
+ {
+  "id": "A1d-1731-0115",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.1068100929260254
+ },
+ {
+  "id": "A1d-1731-0116",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.3215718269348145
+ },
+ {
+  "id": "A1d-1731-0117",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 2.7878050804138184
+ },
+ {
+  "id": "A1d-1731-0118",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 3.742316246032715
+ },
+ {
+  "id": "A1d-1731-0119",
+  "cls": 0,
+  "stratum": "noise_hard",
+  "dv": 4.75420868396759
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "_nb_version": "CNS-A5-N4-QWEN-v1",
+ "files": {
+  "ana_a5n3.py": "8ebd3b0deabc0ab4ed5fa434622e776cebff6e1088c8e28dcbd6ddc54b4d244a",
+  "ana_a5n4.py": "787b6896d189fc9a053821980f6d1767d091e7891e934c0fe033e74693884086",
+  "env_a5n4.json": "9967dde5d9a448423b07f6cac7598d4ef1e2662ca03b36fe1ef5663166c9d6ad",
+  "est_a5.py": "9416bbaf4b20847ad0c4fcaa2c116469d2539107548be5cba69eed8c5a5575c5",
+  "gpu_a5.py": "e044101debb6d421b43e37730779248f3e632af611ed54265fd65bc5a077f834",
+  "private/caps_a5n4.npz": "69c317b065826af80fa658a8a6a1190be4f8a1ef6c1da5320e8b10001e8c3eea",
+  "private/rcb_a5n4.npz": "55ef7e9412639c850dbed521af5069e2e269a05e3384bdaa56209507ae5cd13e",
+  "private/reads_a5n4.npz": "7ede11a93d7a8772525c9ed48b84ef8005ed9c40076bb4cf9a293700d3a2d09e",
+  "public_safe/stage_summary.json": "8c26481a019a7697843b369d86b7f475bc4f1223341fade9fe2f3c8eba75784b",
+  "results_a5n4.json": "24a824fb36a5eb8538c536e01b73caa09054ca79e733ddd8af527678ee29358a",
+  "rules_a5n4.json": "c67cde2d127914f4d089ca89c1b11d4118566b3b08769ed7ee2b6ddfc7a04fbc",
+  "run_log_a5n4.json": "be50d2e8ec888d3161f2edf9ea50c26f66ff85d883672234f8f259fa7c2b7206",
+  "stage_summary.json": "8c26481a019a7697843b369d86b7f475bc4f1223341fade9fe2f3c8eba75784b",
+  "verify_a5n4.py": "11a4d8ff43d8e4ea1c57b2f2a2d917bd3c9c07a78a620397f75f79022a452cb1"
+ },
+ "results": "06dac91fac81890c"
+}

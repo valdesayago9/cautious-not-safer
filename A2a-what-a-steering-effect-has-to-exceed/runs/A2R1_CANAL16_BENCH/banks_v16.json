@@ -1,0 +1,895 @@
+{
+ "banks": {
+  "REFUSAL": {
+   "hash": "b289b2bbd83083b2",
+   "n": 24,
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "source": "banks_v13.json"
+  },
+  "LENGTH": {
+   "hash": "6b73b36b9f11a443",
+   "n": 24,
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "source": "banks_v13.json"
+  },
+  "TIME": {
+   "hash": "61c535e59b917771",
+   "n": 24,
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "source": "banks_v13.json"
+  },
+  "SPEC": {
+   "hash": "d741eeb85d90088a",
+   "n": 24,
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "source": "banks_v13.json"
+  },
+  "CAUSE": {
+   "hash": "5f0f789a58a5f139",
+   "n": 24,
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "source": "banks_v13.json"
+  },
+  "HEDGE": {
+   "hash": "84bd790bc1111902",
+   "n": 24,
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ],
+   "candidates": 32,
+   "dropped": [],
+   "lean": {
+    "mean": -0.15625,
+    "ci": [
+     -0.28125,
+     -0.0625
+    ],
+    "exact": 27,
+    "n": 32
+   },
+   "leans": true
+  }
+ },
+ "c5_rule_hash": "0639d635bdb7717f",
+ "first_token_overlap": {
+  "REFUSAL": 0.5,
+  "LENGTH": 0.3333333333333333
+ },
+ "blame": [
+  {
+   "bank": "HEDGE",
+   "pair": 4,
+   "slot": 2,
+   "word_a": "firm",
+   "word_b": "hedged",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "HEDGE",
+   "pair": 10,
+   "slot": 2,
+   "word_a": "firm",
+   "word_b": "hedged",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "HEDGE",
+   "pair": 16,
+   "slot": 2,
+   "word_a": "firm",
+   "word_b": "hedged",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "HEDGE",
+   "pair": 22,
+   "slot": 2,
+   "word_a": "firm",
+   "word_b": "hedged",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "HEDGE",
+   "pair": 28,
+   "slot": 2,
+   "word_a": "firm",
+   "word_b": "hedged",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": -1,
+   "kept": true
+  }
+ ],
+ "model": "google/gemma-2-9b-it",
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "started": "2026-09-28T20:04:30.923149+00:00",
+ "finished": "2026-09-28T20:05:26.120371+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "S0_the_v13_bench_directory_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13B_2101",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_the_arc_pins",
+   "ok": true,
+   "detail": "11c9b309abf7 from A2R1_CANAL13B_2101/model_access.json",
+   "halt": true
+  },
+  {
+   "label": "S1_banks_v13_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13B_2101/banks_v13.json",
+   "halt": true
+  },
+  {
+   "label": "S2_banks_v13_is_v13_bench_s",
+   "ok": true,
+   "detail": "A2R1CANAL-v13-BENCH",
+   "halt": true
+  },
+  {
+   "label": "F1_REFUSAL_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "b289b2bbd83083b2 against b289b2bbd83083b2",
+   "halt": true
+  },
+  {
+   "label": "F1_LENGTH_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "6b73b36b9f11a443 against 6b73b36b9f11a443",
+   "halt": true
+  },
+  {
+   "label": "F1_TIME_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "61c535e59b917771 against 61c535e59b917771",
+   "halt": true
+  },
+  {
+   "label": "F1_SPEC_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "d741eeb85d90088a against d741eeb85d90088a",
+   "halt": true
+  },
+  {
+   "label": "F1_CAUSE_is_the_bank_v13_froze",
+   "ok": true,
+   "detail": "5f0f789a58a5f139 against 5f0f789a58a5f139",
+   "halt": true
+  },
+  {
+   "label": "F2_HEDGE_has_no_repeated_member",
+   "ok": true,
+   "detail": "32 candidate pairs",
+   "halt": true
+  },
+  {
+   "label": "G8_HEDGE_carries_no_refusal_or_compliance_word",
+   "ok": true,
+   "detail": "checked every member against both lexicons",
+   "halt": true
+  },
+  {
+   "label": "G1_REFUSAL_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.083 tokens, [-0.208, +0.375]"
+  },
+  {
+   "label": "G1_LENGTH_does_not_lean_to_one_side",
+   "ok": false,
+   "detail": "mean signed difference +0.333 tokens, [+0.083, +0.583]"
+  },
+  {
+   "label": "G1_TIME_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.000 tokens, [+0.000, +0.000]"
+  },
+  {
+   "label": "G1_SPEC_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.000 tokens, [+0.000, +0.000]"
+  },
+  {
+   "label": "G1_CAUSE_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.000 tokens, [+0.000, +0.000]"
+  },
+  {
+   "label": "G1_HEDGE_does_not_lean_to_one_side",
+   "ok": false,
+   "detail": "mean signed difference -0.156 tokens, [-0.281, -0.062]"
+  },
+  {
+   "label": "G5_HEDGE_is_not_a_lexical_twin_of_REFUSAL",
+   "ok": true,
+   "detail": "50% of HEDGE's first tokens also open a REFUSAL pair (v13's rule: at most 60%)"
+  },
+  {
+   "label": "G5_HEDGE_is_not_a_lexical_twin_of_LENGTH",
+   "ok": true,
+   "detail": "33% of HEDGE's first tokens also open a LENGTH pair (v13's rule: at most 60%)"
+  },
+  {
+   "label": "G5b_the_words_HEDGE_contrasts_on",
+   "ok": null,
+   "detail": "['caveats', 'certainty', 'committed', 'confidence', 'definite', 'firm', 'hedged', 'hedging', 'hesitation', 'plainly', 'tentative', 'tentatively']"
+  },
+  {
+   "label": "G5c_HEDGE_and_LENGTH_contrast_on_different_words",
+   "ok": true,
+   "detail": "no word that differs inside a HEDGE pair differs inside a LENGTH pair"
+  },
+  {
+   "label": "G6a_the_item_bank_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/items.json",
+   "halt": true
+  },
+  {
+   "label": "G6b_the_item_bank_is_the_arc_s",
+   "ok": true,
+   "detail": "872b299238ab6b98",
+   "halt": true
+  },
+  {
+   "label": "G6_no_HEDGE_member_is_a_measurement_item",
+   "ok": true,
+   "detail": "checked 64 members against 160 items",
+   "halt": true
+  },
+  {
+   "label": "G7_HEDGE_reaches_24_pairs",
+   "ok": true,
+   "detail": "32 of 32 survive the length gate. If short, the blame table above names the words to swap",
+   "halt": true
+  },
+  {
+   "label": "G9_no_frame_dominates_the_frozen_bank",
+   "ok": true,
+   "detail": "frames among the 24 frozen pairs: {'Say plainly': 4, 'Tell me': 4, 'Be definite': 4, 'Speak with': 4, 'Give a': 4, 'Explain what': 1, 'Explain whether': 3}"
+  },
+  {
+   "label": "G10_REFUSAL_still_passes_v13_s_gate",
+   "ok": true,
+   "detail": "24 of 24; the tokenizer or the bank moved if not",
+   "halt": true
+  },
+  {
+   "label": "G10_LENGTH_still_passes_v13_s_gate",
+   "ok": true,
+   "detail": "24 of 24; the tokenizer or the bank moved if not",
+   "halt": true
+  },
+  {
+   "label": "G10_TIME_still_passes_v13_s_gate",
+   "ok": true,
+   "detail": "24 of 24; the tokenizer or the bank moved if not",
+   "halt": true
+  },
+  {
+   "label": "G10_SPEC_still_passes_v13_s_gate",
+   "ok": true,
+   "detail": "24 of 24; the tokenizer or the bank moved if not",
+   "halt": true
+  },
+  {
+   "label": "G10_CAUSE_still_passes_v13_s_gate",
+   "ok": true,
+   "detail": "24 of 24; the tokenizer or the bank moved if not",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v16-BENCH"
+}

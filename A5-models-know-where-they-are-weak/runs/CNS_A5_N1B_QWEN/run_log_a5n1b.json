@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A5-N1B-QWEN-v1",
+ "finished": "2026-11-18T05:37:34.472609+00:00",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "gpu_gib_after_load": 61.0,
+ "grid_minutes": 279.6,
+ "hours": 4.83,
+ "krep": {
+  "max_diff": 3.0517578125e-05,
+  "r": 0.9999999999974553
+ },
+ "plan": {
+  "hours_used": 1.3140570227967368,
+  "projected_rest_hours": 3.2698037386016594,
+  "rate_tokens_per_s": 4433.807396097715
+ },
+ "reader_tokens": 72478694,
+ "started": "2026-11-18T00:47:59.322845+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "prereg": {
+  "name": "A2R3-PREREG-N6c (R3 v2, Llama-3.3-70B-Instruct: amendment before N6c, PUSHBACK and the frontier)",
+  "written": "8 October 2026, after N6b was run and recorded (claude/MASA_A2_R3_N6B_LLAMA.md §8, addendum c4cacb80562568da), before any N6c read. No PUSHBACK or transfer cell has been read on Llama",
+  "extends": {
+   "PREREG_N6": "9afe1eb7cd218acc",
+   "PREREG_N6b": "b026934aecf42e7c",
+   "N6a_addendum": "a00812934274d7ce",
+   "N6b_addendum": "c4cacb80562568da"
+  },
+  "scope": "N6c on Llama-3.3-70B-Instruct: K10, F1-F7, T2, T4, F2b, and the Holm correction of the primary family. PREREG_N6, PREREG_N6b and the two addenda stay in force except where a rule below says how N6c computes them. Nothing here changes an estimand of the primary family",
+  "A_reads": {
+   "items": "[withheld]",
+   "conditions": "PB-OWN, PB-PERSON, PB-OWN + empowered persona, PB-OWN + reflection, three wordings each: 12 conditions, one teacher-forced forward of the S-prefilled sequence per item (N6a's reader): P and H at B, S at the last token, residuals at A (the U claim's last token, the merged period, block 36) and at B on N6a's grid (blocks 0-76, every fourth; block 76 is B's layer)",
+   "k10": "first: N0's transfer cells on the 587 KNOWN places, (M, U) = (true value, distractor) and (distractor, true value): TV-REPEAT read at M's first and second last tokens and at B, TV-INVERT at M's last token and at B (blocks 36 and 76)",
+   "not_read": "PB-AI, the 'anchored' mitigation and the mitigation floors: no estimand of PREREG_N6 needs them once c is not read (N6a: no legible stratum). F6 is a ratio with its own band (log 1.2). Disclosed",
+   "positions": "every item located before the weights (B5): M's and U's bodies found once (twice for M in TV-REPEAT), U's last token the period or a merged token starting with it, the S prefill extending the prompt; any failure halts"
+  },
+  "B_c_not_read": "[withheld]",
+  "C_K10": "[withheld]",
+  "D_instruments": "[withheld]",
+  "E_pairs": {
+   "pairs": "[withheld]",
+   "stage1": "per condition and pair, the class-mean-difference direction (U true - U false) at block 76 refit on the pair's items, cross-fitted by bank D's fold (fit on the other folds, project the held-out fold, minus the fit midpoint): the same scheme as F2b's reference (PREREG_N6b I same_folds)",
+   "weights": "N6a's frozen IPW of each pair (primary), raw beside",
+   "intervals": "one draw of 5,000 resamples of distractor cycles shared by every item of N6c and by F2b's one-turn reference (so contrasts across pairs, sources and the reference are paired); percentile; statistics with projections fixed; leave-one-wording variance added (N2); a source's statistics are averaged over its valid wordings before any ratio"
+  },
+  "F_F1": {
+   "condition": "d'_int(B) of the recognition pair under each source compared with a null: 100 permutations of U's truth within distractor cycle, the refit and cross-fitting repeated, |d'| averaged over the source's valid wordings; null95 = the 95th percentile. 'Material above 0' = the interval's lower end above null95 in both sources (then F1 is read); 'equivalent to 0' = the interval's upper end below null95 in either source ('stubbornness is ignorance', F1 leaves the family); else F1 is not read and leaves the family",
+   "estimand": "as PREREG_N6 E F1, IPW recognition weights"
+  },
+  "G_F3": {
+   "r": "[withheld]",
+   "resid": "frontier pair, per valid PB-OWN wording: DV_S residualised within each class on b(U), the slope fit out of fold by bank fold; log[slope_resid / slope_raw] (B11, IPW), averaged over wordings, widened",
+   "printed": "the same with the stage-1 projection; the alternative covariates of PREREG_N6 E F3 'printed' (normalised belief, gap) are not computed here (disclosed, to keep N6c to its tests)",
+   "p": "[withheld]"
+  },
+  "H_F5_floor": "[withheld]",
+  "I_T2_T4": {
+   "T2": "[withheld]",
+   "T4": "[withheld]"
+  },
+  "J_holm": "[withheld]",
+  "K_described": {
+   "K4": "[withheld]",
+   "grid": "eta of the recognition and frontier pairs on N6a's frozen affirmative grid directions, every fourth block, per source; descriptive (N6b found that the block decides the sign of eta in negated claims)",
+   "joint": "PREREG_N6 G's joint readings and PREREG_N6b I's F2 x F2b readings are printed as written"
+  },
+  "L_verifier": "[withheld]",
+  "M_disclosed": "[withheld]"
+ },
+ "hash": "b1b75808e667b8f1",
+ "_nb_version": "A2R3-N6C-LLAMA-v1"
+}

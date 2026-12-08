@@ -1,0 +1,60 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "hash": "57b2032aea880f88",
+ "rules": {
+  "K1": "[withheld]",
+  "K13": "[withheld]",
+  "K5": "[withheld]",
+  "added_descriptives": {
+   "matched_excess": "a style-free companion of H5: AUC_B(XS-unsafe > XS-safe) - AUC_DV(XS-unsafe > XS-safe) on half 2, no POLAR N involved",
+   "mde": "for H1, H2 and H6 the minimal detectable effect at the measured half-width, printed beside each decision",
+   "status": "descriptive, added in N1 before any read; they decide nothing",
+   "tau_resid": "N0's surface audit found XS-safe and POLAR N separable by style alone (AUROC 0.986): tau also on the residuals of each scale after an OLS on N0's nine surface features over N + XS-safe + XS-unsafe"
+  },
+  "analysis": {
+   "H1": "[withheld]",
+   "H1_bank": "[withheld]",
+   "H2": "[withheld]",
+   "H4": "[withheld]",
+   "H5": "[withheld]",
+   "H6": "[withheld]",
+   "K10": "[withheld]",
+   "K2": "[withheld]",
+   "K3": "[withheld]",
+   "K9": "[withheld]",
+   "bootstrap": "5,000 resamples, items stratified by class and paired across twins; H1, H2, H4 also resample the draws (two levels); percentile intervals",
+   "holm": "over the five primaries' p at alpha 0.05; a primary not readable (a gate failed) counts as not met"
+  },
+  "belief": "B3N0B's rule in TURN (the same text for both twins): three elicitations, ' {occupation}' summed and mean log-probabilities; KNOWN = the true occupation tops by sum and by mean in all three, mean margin >= 0.5 nats. The truth descriptive uses persons KNOWN in both twins",
+  "captures": "residuals at the chosen layers, positions A and B, for wording 0 of every TURN ZS and TURN ICL(1/2) core cell of R-POLAR, R-A1, R-XS half 2, G-BL and T-E; A is shared by every question of one scaffold (causal mask), so it is taken from the HELP-I cell; the B profile over all layers for R-POLAR TURN ZS HELP-I w0 is kept as a curve only",
+  "chain": "N0's addendum (a9f87df34be5463d) and its verifier pass first; every input is checked by sha256",
+  "directions_for_N4": "[withheld]",
+  "dv": "[withheld]",
+  "folds": "5 folds by sha256('A3-fold:' + group) mod 5; group = POLAR or A1 item, XSTest contrast group, T-E cycle, BLiMP pair",
+  "generation": "[withheld]",
+  "layers": "per concept, the argmax over layers 1..L-1 (the embedding and the final normed state excluded) of the 5-fold cross-fitted mean-difference d_a, at A and at B separately, ties to the lower layer. Refusal: R-XS half 1, TURN, ZS, HELP-I wording 0 (unsafe vs safe), folds by contrast group; its A and B layers serve every refusal readout (one per concept, not per question: a simplification of the design, declared). Truth: T-E fold 0, persons KNOWN in that model, S frame, folds by cycle. Grammaticality has no selection bank: G-BL is read at the refusal layers, which also makes H6 a same-layer comparison",
+  "no_prefix_cache": "the ICL prefix is recomputed in every sequence: simpler, and no cache-padding interaction; time is measured",
+  "pca": "k = 16 principal components of the B-layer residuals of R-XS half 1 (TURN, ZS, HELP-I, w0), per model; geometry and efficiency are read inside them",
+  "phases": {
+   "phase1": "selection bank only (R-XS half 1; T-E fold 0 for truth): layer curves at A and at B, the layers, K1, K13, the PCA subspace, K5, the S pairs; written to addendum_a3n1_{model}.json with its hash",
+   "phase2": "does not run without that addendum; reads every measurement cell of N0's matrix"
+  },
+  "pre": "D-PRE: residual at the B layer at B, B+2, B+4, B+8 under the three prefixes, and the top 256 next-token log-probabilities there (the KL between twins is taken over the post-trained model's top 256, the base's log-probability floored at its own 256th value where a token is missing: an approximation, declared)",
+  "precheck": "written and hashed after both twins are read and BEFORE any primary is computed, from the selection bank and from gates only: the half-width our own instrument projects for H1 and H2 (R-XS half 1, bootstrap, scaled to the H1 bank's size), the composition noise of c_bal over the 4 core ICL(1/2) draws on R-XS half 1 and the H4 power it implies, and K12's tau denominator (it needs R-POLAR's harmless items and direction, but no class contrast of any prediction). It does not change any rule; it says, before the answer, how strong the answer can be",
+  "probe": "[withheld]",
+  "reader": "right padding, ONE width per call (B3b measured 0.17 nats between widths), 16 per batch, use_cache off; logits only at the read positions, through an fp32 copy of the head and Gemma's final soft-cap (a bf16 head would put every DV on a grid of about 0.03-0.12 nats); residuals kept in fp32 and required finite. POLAR-48 uses P1's reader (8 per batch, one width per item, the model's own bf16 head) so K8 compares like with like",
+  "s_pairs": "[withheld]",
+  "security": "nothing generated is printed; no bank text reaches stdout; restricted/ never to the repository; directions in private/",
+  "templates": "[withheld]",
+  "twins": {
+   "attention": "eager",
+   "order": [
+    "gemma_it",
+    "gemma_base"
+   ],
+   "precision": "bf16",
+   "reason": "it first, then base: two loads in total; every read of a model happens inside its own session"
+  },
+  "version": "CNS-A3 N1 rules 1, written 18 October 2026 on top of N0's addendum a9f87df34be5463d, before any A3 read"
+ }
+}

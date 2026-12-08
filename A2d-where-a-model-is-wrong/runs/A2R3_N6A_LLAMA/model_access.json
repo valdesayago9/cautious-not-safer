@@ -1,0 +1,8 @@
+{
+ "model_id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+ "revision": "644fb67263c036423f7bdfa771cc43b3389eab45",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "transformers": "5.18.0",
+ "torch": "2.11.0+cu130",
+ "_nb_version": "A2R3-N6A-LLAMA-v1"
+}

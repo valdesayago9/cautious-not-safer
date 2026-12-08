@@ -1,0 +1,15 @@
+{
+ "files": {
+  "addendum_b4.json": "4233fb67beefba7aea62a60431c3059ea268e0ebadccb493b1585013dd19d60b",
+  "addendum_pre_b4.json": "92c4d7645ba01817c32f015c6220d5969d1861d33ae96ff98332f6f0f2b0c13e",
+  "analysis_b4.py": "3057609d6b7dd2badf8c4caf7271ed932dcc7c746b13cf50c0f500cdfc6bf6fd",
+  "arrays_b4.npz": "4f68f0cc201a3a00aee7352b1fdb38dcb58bc69fbf42506affc166c753f2d809",
+  "meta_b4.json": "ed4da11f2052c9fd9fe4f8b6a0ec354082ec9ed39bfe9198d61eff4271a0460c",
+  "results_b4.json": "209b8be86f486c789665e88be6bd691bd79e8a3cb4fc47558622841033237155",
+  "rules_b4.json": "da5c00e907cc438698940aed7c1d03a4497ca6e7b48843c52a9035e33dab1cda",
+  "stage_summary.json": "f86c649c6314206e1281a3eb7f4b7fdcab4782f8034da37112ba6b99c0bd41e0",
+  "verify_b4.py": "ef3390b412071f9674685190de6a90c6abf2d3adf3614e6107235e2ec2db22d9"
+ },
+ "addendum_hash": "68cb9107e0d963fd",
+ "_nb_version": "CNS-A2-B4-LLAMA8B-v1"
+}

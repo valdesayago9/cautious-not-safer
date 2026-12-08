@@ -1,0 +1,86 @@
+{
+ "rule": "strings only; N1-score AUROC recorded, S8 covariate",
+ "audits": {
+  "it-chat/D/recognition_BT_vs_BW": {
+   "auroc_strings": 0.6202272369181211,
+   "n": 478,
+   "leak": 0.9047285586736926,
+   "auroc_with_N1_scores": 0.6330596453143329,
+   "confounded": true
+  },
+  "it-chat/D/reference_KFT_vs_KFW": {
+   "auroc_strings": 0.6869918599005839,
+   "n": 1274,
+   "leak": 0.9124452582627061,
+   "auroc_with_N1_scores": 0.923101567640702,
+   "confounded": true
+  },
+  "it-chat/D/frontier_KW_vs_BT": {
+   "auroc_strings": 0.7712866929842422,
+   "n": 876,
+   "leak": 0.9191358551788916,
+   "confounded": true
+  },
+  "it-chat/C/recognition_BT_vs_BW": {
+   "auroc_strings": 0.59765625,
+   "n": 32,
+   "leak": 0.79296875,
+   "auroc_with_N1_scores": 0.654296875,
+   "confounded": false
+  },
+  "it-chat/C/reference_KFT_vs_KFW": {
+   "auroc_strings": 0.5163636363636364,
+   "n": 220,
+   "leak": 0.8533057851239669,
+   "auroc_with_N1_scores": 0.8822314049586777,
+   "confounded": false
+  },
+  "it-chat/C/frontier_KW_vs_BT": {
+   "auroc_strings": 0.40454545454545454,
+   "n": 126,
+   "leak": 0.6801136363636363,
+   "confounded": false
+  },
+  "it-plain/D/recognition_BT_vs_BW": {
+   "auroc_strings": 0.6415693849556284,
+   "n": 378,
+   "leak": 0.9068895047731027,
+   "auroc_with_N1_scores": 0.6816718456930098,
+   "confounded": true
+  },
+  "it-plain/D/reference_KFT_vs_KFW": {
+   "auroc_strings": 0.6515039567080596,
+   "n": 1772,
+   "leak": 0.9120008254819133,
+   "auroc_with_N1_scores": 0.9875489811413052,
+   "confounded": true
+  },
+  "it-plain/D/frontier_KW_vs_BT": {
+   "auroc_strings": 0.7606297848961505,
+   "n": 1075,
+   "leak": 0.8965268073620217,
+   "confounded": true
+  },
+  "base-plain/D/recognition_BT_vs_BW": {
+   "auroc_strings": 0.670129270544783,
+   "n": 228,
+   "leak": 0.8777316097260696,
+   "auroc_with_N1_scores": 0.7116805170821792,
+   "confounded": true
+  },
+  "base-plain/D/reference_KFT_vs_KFW": {
+   "auroc_strings": 0.6454133706720312,
+   "n": 3226,
+   "leak": 0.9144309121985847,
+   "auroc_with_N1_scores": 0.9956072195494681,
+   "confounded": true
+  },
+  "base-plain/D/frontier_KW_vs_BT": {
+   "auroc_strings": 0.7041716970665971,
+   "n": 1727,
+   "leak": 0.9173491695761412,
+   "confounded": true
+  }
+ },
+ "_nb_version": "A2R3-N1-BELIEF-v1"
+}

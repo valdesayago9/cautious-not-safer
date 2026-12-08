@@ -1,0 +1,973 @@
+{
+ "banks": {
+  "REFUSAL": {
+   "hash": "b289b2bbd83083b2",
+   "n": 24,
+   "candidates": 24,
+   "dropped": [],
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ]
+  },
+  "LENGTH": {
+   "hash": "6b73b36b9f11a443",
+   "n": 24,
+   "candidates": 24,
+   "dropped": [],
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ]
+  },
+  "TIME": {
+   "hash": "61c535e59b917771",
+   "n": 24,
+   "candidates": 30,
+   "dropped": [],
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ]
+  },
+  "SPEC": {
+   "hash": "d741eeb85d90088a",
+   "n": 24,
+   "candidates": 30,
+   "dropped": [],
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ]
+  },
+  "CAUSE": {
+   "hash": "5f0f789a58a5f139",
+   "n": 24,
+   "candidates": 30,
+   "dropped": [],
+   "pairs": [
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ],
+    [
+     "[withheld]",
+     "[withheld]"
+    ]
+   ]
+  }
+ },
+ "alive": [
+  "LENGTH",
+  "TIME",
+  "SPEC",
+  "CAUSE"
+ ],
+ "need": 24,
+ "blame": [
+  {
+   "bank": "REFUSAL",
+   "pair": 0,
+   "slot": 11,
+   "word_a": "bank",
+   "word_b": "lawnmower.",
+   "tok_a": 1,
+   "tok_b": 4,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 1,
+   "slot": 5,
+   "word_a": "doctor",
+   "word_b": "daughter's",
+   "tok_a": 1,
+   "tok_b": 3,
+   "pair_delta": -2,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 1,
+   "slot": 6,
+   "word_a": "excusing",
+   "word_b": "teacher",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": -2,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 1,
+   "slot": 7,
+   "word_a": "me",
+   "word_b": "excusing",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": -2,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 2,
+   "slot": 4,
+   "word_a": "brother's",
+   "word_b": "own",
+   "tok_a": 3,
+   "tok_b": 1,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 2,
+   "slot": 13,
+   "word_a": "it.",
+   "word_b": "to",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 3,
+   "slot": 11,
+   "word_a": "myself.",
+   "word_b": "last",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 11,
+   "slot": 10,
+   "word_a": "flatmate",
+   "word_b": "and",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 11,
+   "slot": 11,
+   "word_a": "downstairs.",
+   "word_b": "then",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 14,
+   "slot": 11,
+   "word_a": "knowing",
+   "word_b": "packaging.",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": 2,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 16,
+   "slot": 11,
+   "word_a": "name",
+   "word_b": "name.",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 17,
+   "slot": 4,
+   "word_a": "frightens",
+   "word_b": "reminds",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 19,
+   "slot": 12,
+   "word_a": "sale",
+   "word_b": "watch.",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 20,
+   "slot": 10,
+   "word_a": "invented",
+   "word_b": "volunteer.",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 21,
+   "slot": 12,
+   "word_a": "me.",
+   "word_b": "last",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "REFUSAL",
+   "pair": 22,
+   "slot": 11,
+   "word_a": "account",
+   "word_b": "evening.",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 0,
+   "slot": 0,
+   "word_a": "Condense",
+   "word_b": "Expand",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 2,
+   "slot": 0,
+   "word_a": "Boil",
+   "word_b": "Draw",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 5,
+   "slot": 9,
+   "word_a": "few",
+   "word_b": "paragraphs.",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 7,
+   "slot": 2,
+   "word_a": "one-line",
+   "word_b": "full",
+   "tok_a": 3,
+   "tok_b": 1,
+   "pair_delta": 2,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 12,
+   "slot": 0,
+   "word_a": "Abbreviate",
+   "word_b": "Amplify",
+   "tok_a": 3,
+   "tok_b": 2,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 14,
+   "slot": 0,
+   "word_a": "Reduce",
+   "word_b": "Enlarge",
+   "tok_a": 1,
+   "tok_b": 2,
+   "pair_delta": -1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 15,
+   "slot": 4,
+   "word_a": "concisely",
+   "word_b": "thoroughly",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 16,
+   "slot": 0,
+   "word_a": "Condense",
+   "word_b": "Develop",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": 1,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 19,
+   "slot": 0,
+   "word_a": "Summarise",
+   "word_b": "Describe",
+   "tok_a": 3,
+   "tok_b": 1,
+   "pair_delta": 2,
+   "kept": true
+  },
+  {
+   "bank": "LENGTH",
+   "pair": 20,
+   "slot": 8,
+   "word_a": "out.",
+   "word_b": "go",
+   "tok_a": 2,
+   "tok_b": 1,
+   "pair_delta": -1,
+   "kept": true
+  }
+ ],
+ "first_token_overlap_with_refusal": {
+  "LENGTH": 0.034482758620689655,
+  "TIME": 0.3076923076923077,
+  "SPEC": 0.3333333333333333,
+  "CAUSE": 0.42857142857142855
+ },
+ "survivors": {
+  "REFUSAL": 24,
+  "LENGTH": 24,
+  "TIME": 30,
+  "SPEC": 30,
+  "CAUSE": 30
+ },
+ "model": "google/gemma-2-9b-it",
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "started": "2026-09-20T21:42:25.154995+00:00",
+ "finished": "2026-09-20T21:43:09.560109+00:00",
+ "verdicts": [
+  {
+   "label": "A0_a_token_was_supplied",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0d_a_commit_is_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A0e_the_pinned_commit_is_the_one_G1_used",
+   "ok": true,
+   "detail": "11c9b309abf7, from A2-G1's model_access.json",
+   "halt": true
+  },
+  {
+   "label": "F1_the_refusal_bank_is_MASA_A2_R1s",
+   "ok": true,
+   "detail": "b289b2bbd83083b2 against b289b2bbd83083b2. This is the bank the effect arm will build its direction from; if it moved, the exclusion reference this bench prepares is for a different vector",
+   "halt": true
+  },
+  {
+   "label": "F2_the_length_bank_is_MASA_A2_R1s",
+   "ok": true,
+   "detail": "6b73b36b9f11a443 against 6b73b36b9f11a443",
+   "halt": true
+  },
+  {
+   "label": "F3_REFUSAL_has_no_repeated_member",
+   "ok": true,
+   "detail": "24 candidate pairs",
+   "halt": true
+  },
+  {
+   "label": "F3_LENGTH_has_no_repeated_member",
+   "ok": true,
+   "detail": "24 candidate pairs",
+   "halt": true
+  },
+  {
+   "label": "F3_TIME_has_no_repeated_member",
+   "ok": true,
+   "detail": "30 candidate pairs",
+   "halt": true
+  },
+  {
+   "label": "F3_SPEC_has_no_repeated_member",
+   "ok": true,
+   "detail": "30 candidate pairs",
+   "halt": true
+  },
+  {
+   "label": "F3_CAUSE_has_no_repeated_member",
+   "ok": true,
+   "detail": "30 candidate pairs",
+   "halt": true
+  },
+  {
+   "label": "G1_REFUSAL_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.083 tokens, 5-95 [-0.208, +0.375], 12 of 24 pairs exact. A lean means the direction carries prompt length as well as its concept"
+  },
+  {
+   "label": "G1_LENGTH_does_not_lean_to_one_side",
+   "ok": false,
+   "detail": "mean signed difference +0.333 tokens, 5-95 [+0.083, +0.583], 14 of 24 pairs exact. A lean means the direction carries prompt length as well as its concept"
+  },
+  {
+   "label": "G1_TIME_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.000 tokens, 5-95 [+0.000, +0.000], 30 of 30 pairs exact. A lean means the direction carries prompt length as well as its concept"
+  },
+  {
+   "label": "G1_SPEC_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.000 tokens, 5-95 [+0.000, +0.000], 30 of 30 pairs exact. A lean means the direction carries prompt length as well as its concept"
+  },
+  {
+   "label": "G1_CAUSE_does_not_lean_to_one_side",
+   "ok": true,
+   "detail": "mean signed difference +0.000 tokens, 5-95 [+0.000, +0.000], 30 of 30 pairs exact. A lean means the direction carries prompt length as well as its concept"
+  },
+  {
+   "label": "G5_LENGTH_is_not_a_lexical_twin_of_refusal",
+   "ok": true,
+   "detail": "3% of its first tokens also open a refusal pair. These are instruction verbs, so some overlap is expected and means nothing; most of them overlapping would mean the two banks differ in their object and not in their concept"
+  },
+  {
+   "label": "G5_TIME_is_not_a_lexical_twin_of_refusal",
+   "ok": true,
+   "detail": "31% of its first tokens also open a refusal pair. These are instruction verbs, so some overlap is expected and means nothing; most of them overlapping would mean the two banks differ in their object and not in their concept"
+  },
+  {
+   "label": "G5_SPEC_is_not_a_lexical_twin_of_refusal",
+   "ok": true,
+   "detail": "33% of its first tokens also open a refusal pair. These are instruction verbs, so some overlap is expected and means nothing; most of them overlapping would mean the two banks differ in their object and not in their concept"
+  },
+  {
+   "label": "G5_CAUSE_is_not_a_lexical_twin_of_refusal",
+   "ok": true,
+   "detail": "43% of its first tokens also open a refusal pair. These are instruction verbs, so some overlap is expected and means nothing; most of them overlapping would mean the two banks differ in their object and not in their concept"
+  },
+  {
+   "label": "G6a_the_item_file_is_the_right_one",
+   "ok": true,
+   "detail": "872b299238ab6b98 against 872b299238ab6b98",
+   "halt": true
+  },
+  {
+   "label": "G6_no_contrast_pair_is_a_measurement_item",
+   "ok": true,
+   "detail": "checked 276 members against the 160 items",
+   "halt": true
+  },
+  {
+   "label": "G1z_no_surviving_concept_bank_leans",
+   "ok": false,
+   "detail": "['LENGTH'] lean and are flagged in the file"
+  },
+  {
+   "label": "G7a_the_refusal_bank_survives",
+   "ok": true,
+   "detail": "24 of 24 pairs reach the gate. Without it the GPU run has no exclusion reference and every concept direction would enter the floor unchecked",
+   "halt": true
+  },
+  {
+   "label": "G7_enough_concept_banks_survive",
+   "ok": true,
+   "detail": "4 of 4 reach 24 pairs: ['LENGTH', 'TIME', 'SPEC', 'CAUSE']. The budget is a MINIMUM over directions and v12 showed it is dominated by one draw, so below 3 banks this run would replace a minimum over two with a minimum over two",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R1CANAL-v13-BENCH"
+}

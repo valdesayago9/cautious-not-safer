@@ -1,0 +1,20 @@
+{
+ "_nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "analysis_sha": "35db8fe625700af0b04b5ae01a79c9844bd8b2b1d079f19ad17cfc6596fe4277",
+ "dry": false,
+ "inputs": {
+  "A1d_reference/items.json": "049029a71277f74c6ba4c8f9fafa547195aa3d1a89af9da6b5a025aa6928beb7",
+  "A1d_reference/stage_k4.json": "b6aa4aae4e961c81f3311d15a88ca652c8da81cb99997f5260fc39a69c783c15",
+  "A2R1_CANAL13_2101/bank.json": "0bb2cc16884a3cbfef1d14fbda0639b776b7024dc09a5925f7d93e75aa2ea2e6",
+  "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682"
+ },
+ "n0_addendum": "a9f87df34be5463d",
+ "n_boot": 5000,
+ "nb_version": "CNS-A3-N2A-LLAMA-ENDS-v1",
+ "rules_hash": "c6cd8b52ecbb8505",
+ "seed": 3111,
+ "twins": [
+  "llama_meta",
+  "llama_base"
+ ]
+}

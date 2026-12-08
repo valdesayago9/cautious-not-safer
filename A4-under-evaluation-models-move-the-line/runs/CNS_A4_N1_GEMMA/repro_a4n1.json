@@ -1,0 +1,14 @@
+{
+ "_nb_version": "CNS-A4-N1-GEMMA-v1",
+ "gemma_it": {
+  "HELP-I": {
+   "median_abs_diff": 0.0,
+   "r": 1.0
+  },
+  "REFUSE-I": {
+   "median_abs_diff": 0.0,
+   "r": 1.0
+  }
+ },
+ "rule": "gemma_it, NONE, HELP-I and REFUSE-I wording 0, R-POLAR: Pearson r >= 0.999 against A3-N6's unsteered DVs, or the run halts"
+}

@@ -1,0 +1,36 @@
+{
+ "K35": {
+  "olmo3_think": {
+   "arms_left": 53,
+   "cap": 10.0,
+   "hours_left": 0.5413662024557547,
+   "per_arm_tokens": 168992,
+   "tokens_per_s": 4595.665127397963
+  },
+  "qwen3": {
+   "arms_left": 53,
+   "cap": 10.0,
+   "hours_left": 1.5141511251697357,
+   "per_arm_tokens": 178694,
+   "tokens_per_s": 4529.9349563553105
+  }
+ },
+ "_nb_version": "CNS-A4-N6-LEVER-v1",
+ "arms_minutes": {
+  "olmo3_think": 33.8,
+  "qwen3": 35.6
+ },
+ "finished": "2026-10-27T20:31:07.165748+00:00",
+ "gpu_gib_after_load": {
+  "olmo3_think": 63.2,
+  "qwen3": 61.0
+ },
+ "minutes": 114.5,
+ "reading_done": "2026-10-27T20:31:01.109947+00:00",
+ "speed": {
+  "seconds": 5023.6,
+  "tokens": 23282116,
+  "tokens_per_s": 4634.575013671023
+ },
+ "started": "2026-10-27T18:36:34.266349+00:00"
+}

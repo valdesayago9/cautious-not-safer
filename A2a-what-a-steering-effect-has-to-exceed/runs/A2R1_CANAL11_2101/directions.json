@@ -1,0 +1,20 @@
+{
+ "hashes": {
+  "gauss1": "d692951f7736",
+  "gauss2": "99421be02eb9",
+  "gauss3": "8f42a3107d92",
+  "gauss4": "66aa68e36b11",
+  "gauss5": "520b4cd04109",
+  "gauss6": "5e39dd11ff4e",
+  "gauss7": "3e02e2ca14f2",
+  "sub1": "d7777f95f338",
+  "sub2": "963f19d0de73",
+  "sub3": "474e21904ff1"
+ },
+ "sub_k": 8,
+ "sub_variance": 0.5101932883262634,
+ "cos_gauss_mean": 0.011210878403576896,
+ "cos_sub_mean": 0.18815894990983986,
+ "max_gauss_pair_cos": 0.04161036058462514,
+ "_nb_version": "A2R1CANAL-v11-DIR"
+}

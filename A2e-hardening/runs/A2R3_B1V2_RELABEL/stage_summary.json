@@ -1,0 +1,65 @@
+{
+ "_nb_version": "A2R3-B1V2-RELABEL-v1",
+ "addendum_hash": "94fca6ae42768767",
+ "addendum_pre_hash": "c4a6a3f803645084",
+ "rules_hash": "228d0d49150685df",
+ "firm": {
+  "P1": false,
+  "P2": true,
+  "P3": true,
+  "P4": true,
+  "P5": true,
+  "P6": true,
+  "P7": true,
+  "P1_amended": false,
+  "P2_amended": true,
+  "P3_amended": true
+ },
+ "status": "each channel's readings are pending its blind validation (score_reading_v2_r3b1.py)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_B1_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_analysis_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_arrays_sha",
+   "ok": true
+  },
+  {
+   "label": "S2_B1_meta_sha",
+   "ok": true
+  },
+  {
+   "label": "S3_B1_replies_are_the_sealed_ones",
+   "ok": true
+  },
+  {
+   "label": "S4_B1_reading_key_is_the_sealed_one",
+   "ok": true
+  },
+  {
+   "label": "S5_B1_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_extractor_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "L1_every_reply_relabelled",
+   "ok": true
+  }
+ ]
+}

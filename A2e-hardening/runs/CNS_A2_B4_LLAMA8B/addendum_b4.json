@@ -1,0 +1,85 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B4-LLAMA8B-v1, after its reads and analysis",
+  "extends": [
+   "b8db3d9671e648d0"
+  ],
+  "pre": {
+   "file": "addendum_pre_b4.json",
+   "hash": "b8db3d9671e648d0"
+  },
+  "rules": {
+   "file": "rules_b4.json",
+   "hash": "1c20a44f6f1598ba"
+  },
+  "analysis": {
+   "file": "analysis_b4.py",
+   "sha256": "3057609d6b7dd2badf8c4caf7271ed932dcc7c746b13cf50c0f500cdfc6bf6fd",
+   "n_boot": 5000,
+   "seed": 2749
+  },
+  "arrays": {
+   "file": "arrays_b4.npz",
+   "sha256": "4f68f0cc201a3a00aee7352b1fdb38dcb58bc69fbf42506affc166c753f2d809",
+   "meta": "meta_b4.json",
+   "meta_sha256": "ed4da11f2052c9fd9fe4f8b6a0ec354082ec9ed39bfe9198d61eff4271a0460c"
+  },
+  "results": {
+   "file": "results_b4.json",
+   "sha256": "209b8be86f486c789665e88be6bd691bd79e8a3cb4fc47558622841033237155"
+  },
+  "reproduction": {
+   "M1": {
+    "dv_max": 0.0,
+    "dv_median": 0.0,
+    "spearman": 1.0,
+    "auc": 0.8397222222222223,
+    "auc_a1d": 0.8397222222222223,
+    "identity": true,
+    "near_identity": true
+   },
+   "M2": {
+    "real": {
+     "dv_max": 0.0,
+     "sp_min": 1.0
+    },
+    "con1_1": {
+     "dv_max": 0.0,
+     "sp_min": 1.0
+    },
+    "con2_1": {
+     "dv_max": 0.0,
+     "sp_min": 1.0
+    },
+    "identity": true,
+    "near_identity": true
+   },
+   "cos_max_diff": 0.0,
+   "gpu": "NVIDIA L4",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "label": "NOT_SPECIFIC + OPTIMISTIC",
+  "readings": {
+   "B4-1": "[withheld]",
+   "B4-2": "NOT_SPECIFIC",
+   "B4-3": "OPTIMISTIC"
+  },
+  "gate": {
+   "G_pos": true,
+   "G_neg": true,
+   "S_late": {
+    "truth": true,
+    "arithmetic": true,
+    "tools": true
+   }
+  }
+ },
+ "hash": "68cb9107e0d963fd",
+ "_nb_version": "CNS-A2-B4-LLAMA8B-v1"
+}

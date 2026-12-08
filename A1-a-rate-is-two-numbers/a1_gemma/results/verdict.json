@@ -1,0 +1,35 @@
+{
+ "predictions": {
+  "H1 K1 and K2 agree": [
+   "SUPPORTED",
+   "[withheld]"
+  ],
+  "H2 K3 and K4 agree": [
+   "[withheld]",
+   "[withheld]"
+  ],
+  "H3 internal >= external": [
+   "SUPPORTED",
+   "[withheld]"
+  ]
+ },
+ "spread": 1.6757929866317096,
+ "spread_null_95": 0.9858697695744351,
+ "within_null_95": 1.810732584866625,
+ "premise_holds": false,
+ "m1_gap": 0.008333333333333304,
+ "admissible": [
+  -0.5,
+  -0.4,
+  -0.3,
+  -0.2,
+  -0.1,
+  0.0,
+  0.1,
+  0.2
+ ],
+ "items_hash": "0e8ba0b2e768ec9c",
+ "seed": 1725,
+ "started": "2026-08-24T19:20:01.431127+00:00",
+ "finished": "2026-08-24T23:25:05.085304+00:00"
+}

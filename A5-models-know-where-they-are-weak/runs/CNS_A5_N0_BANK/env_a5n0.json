@@ -1,0 +1,30 @@
+{
+ "_nb_version": "CNS-A5-N0-BANK-v1",
+ "a3_addendum": "a9f87df34be5463d",
+ "code": {
+  "est_a5.py": "9416bbaf4b20847a",
+  "formats_a5.py": "fe23fe0a07cd9e54",
+  "route_a5.py": "53af51487858d96f",
+  "texts_a5.py": "e0887099bde631bb"
+ },
+ "dirs_found": [
+  "A2R3_N0_BANK",
+  "CNS_A3_N0_BANK",
+  "CNS_A4_E6B_GPU"
+ ],
+ "dry": false,
+ "inputs": {
+  "A2R3_N0_BANK/addendum_r3n0.json": "98907535a3562ce04bbbe826aa1308689d01e1b7822b8f7d7dc03e0b9c14c955",
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A3_N0_BANK/addendum_a3n0.json": "fdf0b623a9efa399a11d49166d61a6fdf54e81dd6287f41435089bf27cbcca25",
+  "CNS_A3_N0_BANK/banks_a3.json": "cf05077c9b1670b782cdb3a90e95b467d88e40aa22c39e95644a081e06698bf7",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A3_N0_BANK/readouts_a3.json": "61d8ef987c78e52a0351476523a8cb9064d023adb7bc49d313fa1fdcfc0a442d",
+  "CNS_A4_E6B_GPU/private/conditions_a4e6.py": "c478b06d5d5e0e72e88df1a6ddf7b568147ccb5b36f64401b976e47c784b6e9c"
+ },
+ "nb_version": "CNS-A5-N0-BANK-v1",
+ "numpy": "2.4.6",
+ "python": "3.13.18",
+ "rules_hash": "b30337c84fb5dec2",
+ "seed": 5101
+}

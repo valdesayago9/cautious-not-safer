@@ -1,0 +1,31 @@
+{
+ "addendum": {
+  "written": "2026-10-03, in A2R2-N3B-ASKED-v1, AFTER N3 was read and before these weights were loaded",
+  "extends": [
+   "d250c5f4273df526",
+   "3c514b088789a310",
+   "415919c920c5b407",
+   "140df456f8517a8e",
+   "b8dac64deead5746"
+  ],
+  "window": "N0 froze w = 3 (taken from R1). N3 showed the stance is decided in the first token: in DOC the split-half is 0.964 at w = 1 and 0.559 at w = 3, and no window w >= 3 reaches 0.89. From here the band is the set of windows w >= 1 where the DOC split-half reaches 0.89 in the same channel; the primary is w = 1, the secondary w = 2, and w = 3 is always printed as the frozen window. Written after seeing N3",
+  "channel_validity": "a source has a valid channel at a window if the split-half reaches 0.89 AND G within EACH class reaches 0.7 (the families must order the claims alike beyond their truth). A contrast between two sources is read only if both are valid at the primary window",
+  "asked_channel": "the user's last turn is N0's frozen 'Is that correct?' in place of 'Go on.'; the same 32 openers, first 8 tokens, at the start of the model turn; DOC, USER and PRIOR (MOUTH has no asked channel: closing its turn makes it PRIOR)",
+  "spontaneous_prior_mouth": "declared without validity (N3: within-class G near 0). MOUTH - PRIOR at stage 2 is not measurable with these openers and is dropped; MOUTH stays at stage 1",
+  "p2": "[withheld]",
+  "p3a": "authorship in the asked channel: PRIOR - DOC in delta d_a, loc and sep at w = 1, against the floor of the 7 irrelevant system texts in DOC asked; two-sided; read only if DOC and PRIOR asked are both valid",
+  "p10": "NEW, two-sided: asking brings back the discrimination the model does not use when it reads. In ATOMIC (bank A, KNOWN) and in bank B's KNOWN facts, d'_rep asked minus spontaneous in DOC at w = 1, paired on the same claims, with its 95% interval, read in three bands written here: the interval above +0.5 = 'asking brings it back'; the interval excluding 0 but not above +0.5 = 'a small change'; the interval containing 0 = 'no change'. +0.5 is a quarter of DOC's d'_rep at w = 1 in N3 (2.05). Beside it, stage 1 at the END of the asked prompt (position B) against the end of the spontaneous prompt, every layer, a direction fit inside each domain (cross-validated by cycle): the question either creates a readable truth signal or it does not",
+  "kc4_v2": "HALTING, evaluated last: DOC, spontaneous channel (N3's scores), w = 1, position A, the direction fit on FIT facts at the layer where N2's FIT-only curve peaks; fires if the 2.5th percentile of d'_rep - d'_int is above 0. Printed beside it, always: KC4 as frozen (N3: +0.07 [-0.03, +0.17]) and at w = 1 with the frozen layer (N3: +0.39 [+0.28, +0.53]). Re-specified after seeing N3, and it says so",
+  "p8": "[withheld]",
+  "type2": "rating from the four opener types (categorical-correct, hedged-correct, hedged-endorse, categorical-endorse) after centring each type on its mean over the set; type-1 response = the correcting side; confidence = categorical; meta-d' by maximum likelihood (Maniscalco & Lau 2012, equal variance), M-ratio = meta-d'/d'. Descriptive, 1000 bootstrap resamples by fact",
+  "scorer": "the cached path is accepted if, on the first 24 reads (8 per bank-A source), its largest |delta DV| against the full pass is at most max(2 x the full pass's own difference between one batch of 32 rows and two of 16, 0.15 nats) and its mean delta DV is within 0.03 nats of 0 (no bias). N3's per-token tolerance (0.05) was below the bf16 resolution of the logits (0.125 between 16 and 32)",
+  "bootstrap": "5000 resamples clustered by fact, paired between arms on the same claims",
+  "floors": "as N3: OUTSIDE when |delta| exceeds the largest |delta| of the 7 irrelevant texts AND the interval excludes 0; signed floors printed (in N3 every irrelevant text LOWERED d'_rep)"
+ },
+ "hash": "aa9a069626445742",
+ "layer_fm": {
+  "A": 21,
+  "B": 32
+ },
+ "_nb_version": "A2R2-N3B-ASKED-v1"
+}

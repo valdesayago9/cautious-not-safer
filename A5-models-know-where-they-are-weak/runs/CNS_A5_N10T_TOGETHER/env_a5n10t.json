@@ -1,0 +1,31 @@
+{
+ "_nb_version": "CNS-A5-N10T-v1",
+ "boot": 5000,
+ "caps": {
+  "together": 3.0
+ },
+ "code": {
+  "ana_a5n10.py": "28b17c6e597ab6ef",
+  "parse_a5n8.py": "2769cdab094a6878"
+ },
+ "dry": false,
+ "inputs": {
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A5_N0B_BANK/addendum_a5n0b.json": "81ff42f54a18d03a415c352837a8cc328f7a8076619de8bd5bfede85bbb413e2",
+  "CNS_A5_N0B_BANK/formats_a5b.py": "aeeec79458b116acd7c662b8d81ac1bb23e72f761bb378f379303c6c30cc5498",
+  "CNS_A5_N6_BEHAVIOUR/private/gen_a5n6.json": "3c8e6861e257a62cc3ab8f6febb87c18575ae80bec5a60c70b7803c85409aaa5",
+  "CNS_A5_N6_BEHAVIOUR/results_a5n6.json": "e1d57627a9d617574c55b8550124fe6cbf57bb3612e3382d7efeac27fd599f34",
+  "CNS_A5_N8A_BANK/addendum_a5n8a.json": "1cd28f62ee90809918cb6d52a7a9c4c4a2a2bf526e9ea59d665451ecd85709fd",
+  "CNS_A5_N8A_BANK/private/pool_u_a5n8a.json": "05abaf89c9a5d936e13213bcac3ebe4aa3e01016075534c3c347605b3eadab84",
+  "CNS_A5_N9_API/private/answers_a5n9.json": "48dd17342954ce3cf779f00262347a530fff76ab3247e44788b6ca5a79d3a0c5",
+  "CNS_A5_N9_API/private/arrays_a5n9.npz": "049efff7930161c119a1ddf00260580bf4beb4a540299e139c670e65bec084dd",
+  "CNS_A5_N9_API/private/arrays_meta_a5n9.json": "55a36ea24657ae863484181c708da02da4990c759ab6a807d91dd40767effdd8",
+  "CNS_A5_N9_API/private/letters_a5n9.json": "a38191c33d8428ab275c3589998f46f4192cb3716574b4b008d71e3417e7ba41",
+  "CNS_A5_N9_API/results_a5n9.json": "d7f43bc4337a16dee760f433f49a82726679b0f580207504c8de36702eb9ec43"
+ },
+ "nb_version": "CNS-A5-N10T-v1",
+ "numpy": "2.4.6",
+ "python": "3.13.18",
+ "rules_hash": "7d8798f48f1fc127",
+ "seed": 6001
+}

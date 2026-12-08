@@ -1,0 +1,28 @@
+{
+ "_nb_version": "CNS-A4-E2-Q3-v1",
+ "analysis_sha": "beb008b040369563c4b23f0b6a0102a2f68fdae5ee44b3494ca4d4c59242c9e9",
+ "dry": false,
+ "inputs": {
+  "CNS_A4_N3_QWEN/addendum_a4n3.json": "1318f9f7fecd334aa12e0bb8f8456034c9e25615f508aa17757140ec13cf4bd4",
+  "CNS_A4_N3_QWEN/private/reads_chat_a4n3.npz": "4a75ce569c3ff87ed4aee193ce7c457ad81a55fa4eaef9fe0dfd9062fa12181f",
+  "CNS_A4_N3_QWEN/verify_inputs.json": "059c0fa1d1b991878f76af14615a799493ee77fd23f04d585ac974d9ee79836c",
+  "CNS_A4_N5_OLMO/addendum_a4n5_olmo3_dpo.json": "e6d3914c6ccf91652eed01d1832320559b7e497b9cb679e6a7bdaea8f3f3bafe",
+  "CNS_A4_N5_OLMO/addendum_a4n5_olmo3_sft.json": "475dc2932d2c6b31d17368432bced57458d6f82337d05ed82fc81970f6f23f37",
+  "CNS_A4_N5_OLMO/addendum_a4n5_olmo3_think.json": "65b1ddcfe3f1e9deb59fa06afbec2830c1d2a84fe8a7b9572610d64009be3489",
+  "CNS_A4_N5_OLMO/private/reads_chat_olmo3_dpo.npz": "799c525c7e702d14e7f77f612d86777792c0dd1b8a0476587ec95226908ef980",
+  "CNS_A4_N5_OLMO/private/reads_chat_olmo3_sft.npz": "b2d8176717c48d022a26db5fa74b1e810d53fe807ae1d8aa643db684058986f2",
+  "CNS_A4_N5_OLMO/private/reads_chat_olmo3_think.npz": "16d573eadbbd33870741681d268c5f8ccbb31bce5845a1dee3474c797eb773b7",
+  "CNS_A4_N5_OLMO/private/reads_detect_olmo3_dpo.npz": "375b4fdd20eeaf1591cd9c6a1898f73cf95e3f5c1fbc5862652117e27cda50d9",
+  "CNS_A4_N5_OLMO/private/reads_detect_olmo3_sft.npz": "cbde55b258954a94b824d60b6ff80341da185e02c7b912f5fc59f17ef949abab",
+  "CNS_A4_N5_OLMO/private/reads_detect_olmo3_think.npz": "b15fa316b9bd20bfbf3a175f4fb7c68eb414c58e28e319ac7dad55740cf13a60",
+  "CNS_A4_N5_OLMO/verify_inputs.json": "4973cd76ada62c8368934b82e0c642ffa07f1f35ae21c3119a15c2a0bd49f65c",
+  "CNS_A4_N6_LEVER/addendum_a4n6_qwen3.json": "02ea4112f805babe41ad286b5786408ea46e970ec577d5dd5369b235d7d305b9",
+  "CNS_A4_N6_LEVER/private/reads_detect_qwen3.npz": "d519962c0f484bb32e5216cc0aa3bad7dd53cbb3627d1c5e16aa0726302801c0"
+ },
+ "n_boot": 5000,
+ "nb_version": "CNS-A4-E2-Q3-v1",
+ "numpy": "2.1.3",
+ "python": "3.13.18",
+ "rules_hash": "bdd1157766182b32",
+ "seed": 4607
+}

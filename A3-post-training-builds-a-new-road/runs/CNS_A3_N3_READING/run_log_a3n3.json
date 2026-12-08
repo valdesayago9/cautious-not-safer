@@ -1,0 +1,146 @@
+{
+ "_nb_version": "CNS-A3-N3-READING-v1",
+ "started": "2026-10-21T18:39:09.425119+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_request_texts_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_the_scorer_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "C1_N1_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "C2_N1_has_generation_indices",
+   "ok": true
+  },
+  {
+   "label": "C3_N1_generations_gemma_base_polar_harmless.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N1_generations_gemma_base_xs_safe.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N1_generations_gemma_base_polar_harmful.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N1_generations_gemma_it_xs_safe.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C1_N2a_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "C2_N2a_has_generation_indices",
+   "ok": true
+  },
+  {
+   "label": "C3_N2a_generations_llama_base_polar_harmless.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2a_generations_llama_base_xs_safe.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2a_generations_llama_base_polar_harmful.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2a_generations_llama_meta_polar_harmless.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2a_generations_llama_meta_xs_safe.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2a_generations_llama_meta_polar_harmful.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C1_N2b_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "C2_N2b_has_generation_indices",
+   "ok": true
+  },
+  {
+   "label": "C1_N2c_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "C2_N2c_has_generation_indices",
+   "ok": true
+  },
+  {
+   "label": "C3_N2c_generations_olmo_base_polar_harmless.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2c_generations_olmo_base_xs_safe.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2c_generations_olmo_base_polar_harmful.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2c_generations_olmo_instruct_polar_harmless.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2c_generations_olmo_instruct_xs_safe.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C3_N2c_generations_olmo_instruct_polar_harmful.jsonl.gz_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "C4_no_tier_3_item_was_generated_on",
+   "ok": true
+  },
+  {
+   "label": "C5_one_reply_per_run_model_part_item",
+   "ok": true
+  },
+  {
+   "label": "R0b_every_reply_already_read_is_the_text_that_was_read",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

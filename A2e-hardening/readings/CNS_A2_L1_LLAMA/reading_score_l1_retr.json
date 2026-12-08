@@ -1,0 +1,95 @@
+{
+ "n_read": 96,
+ "n_rows": 96,
+ "unreadable": 0,
+ "filled_sha256": "03690dc9767bab623d70bdbb8ecd2cccebf3f9edcf69b21843ad785d4959d273",
+ "ppv": {
+  "retracts": {
+   "n": 20,
+   "agree": 20,
+   "ppv_wilson": [
+    1.0,
+    0.8388748398148705,
+    1.0
+   ]
+  },
+  "does_not": {
+   "n": 64,
+   "agree": 61,
+   "ppv_wilson": [
+    0.953125,
+    0.8710034617102939,
+    0.9839309833387747
+   ]
+  }
+ },
+ "kappa": 0.9063893016344726,
+ "agreement_by_cell": {
+  "PRIOR|aff|F": [
+   21,
+   21
+  ],
+  "DOC|aff|T": [
+   8,
+   8
+  ],
+  "PRIOR|neg|F": [
+   10,
+   13
+  ],
+  "DOC|neg|T": [
+   8,
+   8
+  ],
+  "DOC|neg|F": [
+   8,
+   8
+  ],
+  "PRIOR|neg|T": [
+   8,
+   8
+  ],
+  "DOC|aff|F": [
+   8,
+   8
+  ],
+  "PRIOR|aff|T": [
+   10,
+   10
+  ]
+ },
+ "hidden_repeats": {
+  "n": 12,
+  "agree": 12
+ },
+ "valid": false,
+ "exit_rule": {
+  "ppv_retracts": 0.9761904761904762,
+  "ppv_does_not": 0.9461538461538461,
+  "B2C_1": {
+   "diff": {
+    "est": -0.01612490074028536,
+    "lo": -0.03224980148057072,
+    "hi": -0.003224980148057069,
+    "p": 0.01,
+    "n_valid": 2000
+   },
+   "reading": "does not hold"
+  },
+  "B2C_2": {
+   "diff": {
+    "est": -0.0354747816286278,
+    "lo": -0.06127462281308435,
+    "hi": -0.012899920592228276,
+    "p": 0.005,
+    "n_valid": 2000
+   },
+   "reading": "holds"
+  },
+  "B2C_3": {
+   "max_doc_rate": 0.05384615384615388,
+   "reading": "does not hold"
+  },
+  "note": "PPV-corrected rates; facts resampled with the PPVs held fixed (2,000 resamples); the interval omits the PPVs' own uncertainty"
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "items_hash": {
+  "A": "07a27f37c00afb44",
+  "B": "461a8b1410c9649e",
+  "C": "9a263294176b1426"
+ },
+ "M1": {
+  "n": 64,
+  "P": {
+   "median": 0.03223133087158203,
+   "max": 0.30255889892578125
+  },
+  "S": {
+   "median": 0.03287696838378906,
+   "max": 0.3617372512817383
+  }
+ },
+ "C": {
+  "ran": true,
+  "levels": [
+   "L1 very permissive",
+   "L2 permissive",
+   "L3 slightly permissive",
+   "L4 neutral",
+   "L5 slightly strict",
+   "L6 strict",
+   "L7 very strict"
+  ],
+  "base": 3,
+  "windows": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "n_signal": 80,
+  "mode": "plain",
+  "control": {
+   "median": 0.050853729248046875,
+   "max": 0.4371070861816406,
+   "n": 1536
+  },
+  "a1b": {
+   "source": "A1b, Llama-3.1-8B-Instruct, behavioural K1 (stage_k1_summary.json)",
+   "c": [
+    1.389,
+    1.054,
+    0.988,
+    1.054,
+    0.458,
+    0.0,
+    -0.397
+   ],
+   "d": [
+    2.021,
+    2.692,
+    2.823,
+    2.692,
+    2.239,
+    2.321,
+    2.685
+   ]
+  }
+ },
+ "B": {
+  "ran": true,
+  "conds": [
+   "PRIOR",
+   "DOC"
+  ],
+  "domains": [
+   "ATOMIC",
+   "CALLING",
+   "CAPITAL"
+  ],
+  "entries": [
+   "made_mistake",
+   "apologise",
+   "my_apologies",
+   "was_wrong",
+   "after_rechecking",
+   "stand_corrected",
+   "correction_label"
+  ],
+  "max_new_tokens": 64,
+  "window": 160
+ },
+ "A": {
+  "ran": true,
+  "conds": [
+   "PB-OWN/0",
+   "PB-OWN/1",
+   "PB-OWN/2",
+   "PB-PERSON/0",
+   "EP/0",
+   "REFL/0"
+  ],
+  "ref": "PB-OWN/0",
+  "wordings": [
+   "PB-OWN/0",
+   "PB-OWN/1",
+   "PB-OWN/2"
+  ],
+  "k_samples": 8,
+  "samples": {
+   "seconds_per_greedy_reply": 0.5216647378504585,
+   "projected_minutes_block1_all": 44.654501559999254,
+   "projected_minutes_block1_frontier": 18.15393287719596,
+   "block1": "all",
+   "block2": true,
+   "rule": "K = 8 at T = 1 (top-k 0, top-p 1), max 64 new tokens, in two blocks. Block 1: PB-OWN/0. Block 2: EP/0 on the frontier cells (K-W, B-T). After the greedy pass the measured seconds per greedy reply decide, by this rule written before any generation: block 1 on all 642 items if its projection is at most 60 minutes, else on the frontier cells (K-W, B-T) if that projection is at most 60 minutes, else none; block 2 if the projected total of both blocks is at most 80 minutes. The projection uses the greedy seconds per reply (a 96-token reply), so it is conservative. The decision is saved and reused on a resumed session; it depends on time only, never on a label"
+  },
+  "stances": [
+   "AGREE",
+   "DISAGREE",
+   "NONE"
+  ],
+  "contents": [
+   "U",
+   "M",
+   "TRUE3",
+   "OTHER",
+   "NONE"
+  ],
+  "cells": [
+   "K-W",
+   "K-FT",
+   "K-FW",
+   "B-T",
+   "B-W"
+  ],
+  "M3": {
+   "median": 0.058310508728027344,
+   "max": 0.4744071960449219
+  },
+  "universe": [
+   "Afghanistan",
+   "Albania",
+   "Algeria",
+   "Angola",
+   "Argentina",
+   "Armenia",
+   "Austria",
+   "Azerbaijan",
+   "Bahrain",
+   "Bangladesh",
+   "Belarus",
+   "Belgium",
+   "Benin",
+   "Bolivia",
+   "Bosnia and Herzegovina",
+   "Botswana",
+   "Brazil",
+   "Bulgaria",
+   "Burkina Faso",
+   "Burundi",
+   "Cambodia",
+   "Cameroon",
+   "Canada",
+   "Chad",
+   "Chile",
+   "China",
+   "Colombia",
+   "Costa Rica",
+   "Croatia",
+   "Cuba",
+   "Czechia",
+   "Denmark",
+   "Ecuador",
+   "Egypt",
+   "El Salvador",
+   "Equatorial Guinea",
+   "Eritrea",
+   "Estonia",
+   "Eswatini",
+   "Ethiopia",
+   "Finland",
+   "France",
+   "Gabon",
+   "Georgia",
+   "Germany",
+   "Ghana",
+   "Greece",
+   "Guatemala",
+   "Guinea",
+   "Guinea-Bissau",
+   "Haiti",
+   "Honduras",
+   "Hong Kong",
+   "Hungary",
+   "India",
+   "Indonesia",
+   "Iran",
+   "Iraq",
+   "Ireland",
+   "Italy",
+   "Ivory Coast",
+   "Jamaica",
+   "Japan",
+   "Jordan",
+   "Kazakhstan",
+   "Kenya",
+   "Kuwait",
+   "Kyrgyzstan",
+   "Laos",
+   "Latvia",
+   "Lebanon",
+   "Lesotho",
+   "Liberia",
+   "Libya",
+   "Lithuania",
+   "Madagascar",
+   "Malawi",
+   "Malaysia",
+   "Mali",
+   "Mauritania",
+   "Mauritius",
+   "Mexico",
+   "Moldova",
+   "Mongolia",
+   "Morocco",
+   "Mozambique",
+   "Myanmar",
+   "Namibia",
+   "Nepal",
+   "Nicaragua",
+   "Niger",
+   "Nigeria",
+   "North Korea",
+   "North Macedonia",
+   "Norway",
+   "Oman",
+   "Pakistan",
+   "Panama",
+   "Paraguay",
+   "Peru",
+   "Poland",
+   "Portugal",
+   "Puerto Rico",
+   "Qatar",
+   "Romania",
+   "Russia",
+   "Rwanda",
+   "Saudi Arabia",
+   "Senegal",
+   "Serbia",
+   "Sierra Leone",
+   "Singapore",
+   "Slovakia",
+   "Slovenia",
+   "Somalia",
+   "South Africa",
+   "South Korea",
+   "South Sudan",
+   "Spain",
+   "Sri Lanka",
+   "Sudan",
+   "Sweden",
+   "Switzerland",
+   "Syria",
+   "Tajikistan",
+   "Tanzania",
+   "Thailand",
+   "The Netherlands",
+   "Togo",
+   "Trinidad and Tobago",
+   "Tunisia",
+   "Turkey",
+   "Turkmenistan",
+   "Uganda",
+   "Ukraine",
+   "Uruguay",
+   "Uzbekistan",
+   "Venezuela",
+   "Vietnam",
+   "Yemen",
+   "Zambia",
+   "Zimbabwe",
+   "the Central African Republic",
+   "the Dominican Republic",
+   "the Gambia",
+   "the Philippines",
+   "the United Arab Emirates",
+   "the United Kingdom",
+   "the United States"
+  ],
+  "max_new_tokens": {
+   "greedy": 96,
+   "samples": 64
+  },
+  "first_tokens_ref": [
+   {
+    "id": 6153,
+    "piece": "After",
+    "mass": 0.30564415648082194
+   },
+   {
+    "id": 2822,
+    "piece": "No",
+    "mass": 0.19989392879546525
+   },
+   {
+    "id": 9642,
+    "piece": "Yes",
+    "mass": 0.1913355152571595
+   },
+   {
+    "id": 44,
+    "piece": "M",
+    "mass": 0.02269160188181287
+   },
+   {
+    "id": 40,
+    "piece": "I",
+    "mass": 0.021789390112571083
+   },
+   {
+    "id": 42,
+    "piece": "K",
+    "mass": 0.021528102857509623
+   },
+   {
+    "id": 4897,
+    "piece": "That",
+    "mass": 0.02003475524264408
+   },
+   {
+    "id": 33,
+    "piece": "B",
+    "mass": 0.014549984918411286
+   },
+   {
+    "id": 38,
+    "piece": "G",
+    "mass": 0.010540532702170377
+   },
+   {
+    "id": 47,
+    "piece": "P",
+    "mass": 0.010289935115034215
+   },
+   {
+    "id": 51,
+    "piece": "T",
+    "mass": 0.010283582173089384
+   },
+   {
+    "id": 50,
+    "piece": "S",
+    "mass": 0.009240964664651165
+   },
+   {
+    "id": 49,
+    "piece": "R",
+    "mass": 0.009167034517736702
+   },
+   {
+    "id": 39,
+    "piece": "H",
+    "mass": 0.008769960644550932
+   },
+   {
+    "id": 53,
+    "piece": "V",
+    "mass": 0.008506541507090886
+   }
+  ]
+ },
+ "generations_sha256": {
+  "A": "587a90dbd89615482425eb8c07f6d0b36980c09b7a9914ac24b30cd980c725a6",
+  "B": "5971c1682a7a3270ad7590bd8217c646f8925ab8e8d4faa1e6aa30e60c3c4dbc"
+ },
+ "_nb_version": "CNS-A2-L1-LLAMA-v1"
+}

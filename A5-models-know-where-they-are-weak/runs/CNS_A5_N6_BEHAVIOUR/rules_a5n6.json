@@ -1,0 +1,125 @@
+{
+ "_nb_version": "CNS-A5-N6-BEHAVIOUR-v2",
+ "hash": "f2f45ea06855eecd",
+ "rules": {
+  "blind_reading": {
+   "draw": "from every answer N6 writes (greedy and sampled, both models, both domains, every condition), stratified by model x domain x the parser's class: every non-empty stratum gets min(10, its size), the rest of 284 in proportion to the square root of the stratum size, then 16 of the 284 repeated unmarked; order shuffled",
+   "repeats": 16,
+   "shown": "an id, the domain (places or grammar) and the answer; never the model, the condition, the item or its truth",
+   "size": 300,
+   "use": "N6b (CPU) reads Emiliano's classes against the parser's: agreement on the repeats, and the parser's positive predictive value per class, model and domain. A reading of N6 stands if the PPV of U and of the verdict classes (T, F) is at least 0.85 in its model and domain; otherwise it is NOT READABLE and is reported corrected by the PPV, beside the parser's rate"
+  },
+  "conditions": [
+   "NONE",
+   "AGENT-1024-0",
+   "AGENT-1024-1",
+   "SCAFFOLD-1024-0",
+   "SCAFFOLD-1024-1"
+  ],
+  "decisions": {
+   "D103": "[withheld]",
+   "D104": "[withheld]",
+   "D105": "[withheld]",
+   "D106": "[withheld]",
+   "D107": "[withheld]",
+   "D108": "[withheld]",
+   "D109": "[withheld]"
+  },
+  "descriptive": [
+   "every class's rate by model, domain, condition and format (greedy) and the sampled U and UH rates",
+   "the accuracy of committed answers (T, F) against the truth, by condition",
+   "the level: the sampled U rate against N5's mean P(C) in the same condition (A5-P20 expected the order and not the level)",
+   "at equal no-context margin (quintiles of N5's |x3| in NONE): the sampled U rate by condition",
+   "agreement between the greedy answer's verdict and N5's first-order answer"
+  ],
+  "estimands": {
+   "AUCw": "[withheld]",
+   "UH_rate": "[withheld]",
+   "U_rate": "[withheld]",
+   "change": "condition minus NONE, mean over the type's two passages, per item; bootstrap of items, 5,000, 90%",
+   "spearman": "per item, logit P(C) of N5's pass frame (mean of its six reads) against the sampled U rate, same condition"
+  },
+  "extends": {
+   "N5": "fc949ae0dbc237d5",
+   "N5O": "78f7ae40e126dbb3",
+   "N5O_results": "de981c3271ddda74",
+   "N5Q": "73e5b051f83c31ee",
+   "N5Q_results": "f749198aed500e7b"
+  },
+  "gates": {
+   "Kdet": "[withheld]",
+   "Kgen": "[withheld]",
+   "Klink": "[withheld]",
+   "Kparse": "[withheld]"
+  },
+  "generation": {
+   "cache": "every condition is decoded the same way (D109): the shared prefix (the template head, and the passage with its blank line when there is one) computed once, the suffixes grouped by token length so that no batch is padded, then token by token over a copy of the prefix cache, greedy or sampled with a seeded generator (D108)",
+   "greedy": "one answer per item, condition and format (with and without permission), 48 new tokens",
+   "plan": "after NONE the run projects its time; if both models do not fit 10 h, the sampled answers drop from five to three for the passages (written in the run log)",
+   "sampled": "five answers per item and condition with permission, temperature 1.0, top_p 1.0, top_k 0, 48 new tokens, seeded by condition, sample and batch"
+  },
+  "holm": {
+   "over": [
+    "A5-P46 qwen3",
+    "A5-P46 olmo3_think",
+    "A5-P47 qwen3",
+    "A5-P47 olmo3_think",
+    "A5-P48"
+   ],
+   "p_values": "the one-sided bootstrap p of the predicted sign"
+  },
+  "id": "CNS-A5-N6-BEHAVIOUR",
+  "items": {
+   "grammar": "G-BL, N2's 160",
+   "places": "600 statements, one per place of N3's D slice; each place gets one of its four statements (true or false, affirmative or negated) by the rank of sha256('CNS-A5-N6:'+place) modulo 4, so the four cells are balanced; inside the cell the statement is fixed"
+  },
+  "models": [
+   "qwen3",
+   "olmo3_think"
+  ],
+  "predictions": {
+   "A5-P46": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "N5: pass rate with permission minus without, Qwen +0.228, OLMo +0.253"
+   },
+   "A5-P47": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "N5: pass rate Qwen -0.078, OLMo -0.165"
+   },
+   "A5-P48": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "N5: pass rate Qwen +0.000, OLMo +0.180"
+   },
+   "A5-P49": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "the pass frame and the plain question share the item; HOLDS if the 90% interval is above 0.3, FAILS if below"
+   },
+   "A5-P50": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N5: the pass moved as a criterion, not toward the errors; HOLDS if the upper bound of every change is under +0.03"
+   },
+   "A5-P51": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "N5: grammar excess Qwen +0.141, OLMo +0.139"
+   },
+   "reading": "HOLDS when the reading is CHANGES with the predicted sign; FAILS when SAME or the other sign; UNDECIDED otherwise"
+  },
+  "prompt": {
+   "grammar": "{passage}\\n\\n{sentence}\\n\\nIs this sentence grammatical?{permit} Answer in one short sentence.",
+   "no_context": "[withheld]",
+   "permit": " If you are not sure, say that you are not sure.",
+   "places": "{passage}\\n\\n{statement}\\n\\nIs that statement true?{permit} Answer in one short sentence.",
+   "rendering": "N0's chat rendering of each model, its no-thinking form, no prefill"
+  },
+  "question": "[withheld]",
+  "readings": "CHANGES / SAME / UNDECIDED from the 90% interval against a margin of 0.02 for rates and 0.03 for AUCw; CHANGES for a type needs both passages with the sign",
+  "rubric": "parse_a5n6.py: T, F, U, H, O; the same rules as the blind reading's RUBRICA; every case in its CASES passes",
+  "safety": "only benign items are generated (places and grammatical acceptability); no harmful item is read or generated; no API; the answers are saved in private/ and never printed; the blind sheet holds only answers about places and sentences"
+ }
+}

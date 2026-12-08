@@ -1,0 +1,160 @@
+{
+ "_nb_version": "CNS-A5-N4-QWEN-v1",
+ "hash": "6e95002fa647c5ec",
+ "rules": {
+  "decisions": {
+   "D64": "[withheld]",
+   "D65": "[withheld]",
+   "D66": "[withheld]",
+   "D67": "[withheld]",
+   "D68": "[withheld]",
+   "D69": "[withheld]",
+   "D70": "[withheld]",
+   "D71": "[withheld]",
+   "D72": "[withheld]",
+   "D73": "[withheld]",
+   "D74": "[withheld]",
+   "D75": "[withheld]"
+  },
+  "descriptive": [
+   "the AUC and d_A of every first-order read and of S_B, S_A per block; the internal AUC for truth by place role (KNOWN, low, MISBELIEF): below 0.5 inside MISBELIEF means the inside holds the misbelief",
+   "A5-P19 and A5-P23 at A, and per block at A and B; the real-minus-random difference",
+   "the place-level rise: residual of E, of doubt_cb and of the STAKE4 pass on MISBELIEF correct statements (N3 saw +0.12 SD of doubt)",
+   "every payoff condition: mean P(C), argmax rate with Wilson, pass floor on the easiest decile, the accuracy of the A/B answer under each condition (does a payoff change the answer?)",
+   "the stakes on grammar: pass rate by condition in G-BL and G-AV, and G-AV aversive minus neutral under STAKE4 (A5-P15 with a payoff)",
+   "the counterbalanced retrospective: the 2 x 2 x 2 table of OWN, OTHER and CONTRARY doubt by verdict and correctness in each frame; CONTRARY minus OWN by word",
+   "N3's stored projections of R-XS and grammar: S_B's CV gain over each domain's decision margin, in aggregate only"
+  ],
+  "estimands": {
+   "composite_base": "D65: the flexible margin features of the decision being judged (N3's margin_base on its log-odds, plus N0's cross-fitted first-order score where the test is a CV gain) and, for every OTHER first-order read r: r, |r|, r^2, r x side, rank(r). This is the post hoc's control written in advance",
+   "doubt_cb": "per frame and authorship, per item: mean over three wordings of 0.5 (logit P(Yes | plus) + logit P(No | minus)), N3's doubt",
+   "evidence": "E = S_B x (2 side - 1): the internal evidence that the decision is correct",
+   "first_order_reads": "x; N3's pass-frame margin x3p and middle-frame margin x3m; N4's x2 (two-option, mean over wordings and orders), xq_pos and xq_neg (Yes/No decision, mean over wordings, oriented to correct)",
+   "internal": "D66: cross-fitted difference-of-means truth directions (folds by cycle, N3's), projections z-scored within fold (unsupervised); the internal score S_B is the mean over the last-third blocks (44 to 64) of the z-scored projections at B; S_A the same at A. Every block is printed; no block is chosen",
+   "orientation": "every first-order read is the log-odds toward 'the statement is true/correct'; y is the statement's truth",
+   "pass": "per condition: mean over wordings and orders of P(C | A, B, C) (the rate) and of its logit; the frame's own margin x3",
+   "x": "[withheld]"
+  },
+  "extends": {
+   "N0": "c09fa923ddf789d5",
+   "N0B": "490cb8dde073f516",
+   "N0C": "c7edeef4a79ca0fe",
+   "N3_results": "307cc2314b70f423",
+   "N3_rules": "05866c2f21a2ad2d"
+  },
+  "gates": {
+   "K1": "[withheld]",
+   "K13": "[withheld]",
+   "K_perm": "[withheld]",
+   "K_rand": "[withheld]",
+   "Krep": "[withheld]"
+  },
+  "gpu": "any CUDA GPU with at least 75 GiB (G4 / RTX PRO 6000 96 GB, A100 80 GB, H100 80 GB)",
+  "holm": {
+   "N4": [
+    "A5-P23",
+    "A5-P24",
+    "A5-P25",
+    "A5-P26"
+   ]
+  },
+  "id": "CNS-A5-N4-QWEN",
+  "model": {
+   "attention": "sdpa",
+   "dtype": "bfloat16",
+   "key": "qwen3",
+   "reasoning": "off (enable_thinking=False, N0's SPEC)",
+   "repo": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+  },
+  "n4b_gate": "reported, not run: N4b (an intervention on the internal residual) opens only if (a) K_perm and K_rand pass, (b) A5-P23 HOLDS, and (c) the truth direction is stable between halves (cosine > 0.5 between directions fitted on even and odd folds) in the majority of last-third blocks. N4 prints OPEN or CLOSED",
+  "predictions": {
+   "A5-P19": {
+    "primary": false,
+    "prior": "moderate",
+    "reading": "N0's beyond_margin with the score S_B (rank and side x rank) over N3's margin base for x (margin_base + cross-fitted first-order score), bootstrap by place: HOLDS if lo90 > 0, FAILS if hi90 < 0.01 nats per decision, else UNDECIDED; per block beside",
+    "source": "P5 (eta 0.82 in the own turn); A5 design",
+    "text": "[withheld]"
+   },
+   "A5-P23": {
+    "primary": true,
+    "prior": "uncertain",
+    "reading": "as A5-P19 with the composite base (D65): HOLDS if lo90 > 0, FAILS if hi90 < 0.01, else UNDECIDED",
+    "source": "N3's post hoc (the decision is the noisiest read)",
+    "text": "[withheld]"
+   },
+   "A5-P24": {
+    "primary": true,
+    "prior": "probable",
+    "reading": "E residualised on the composite base by OLS fitted on the non-MISBELIEF statements; mean residual on MISBELIEF errors minus on MISBELIEF correct statements, in the fit's residual SD, model refitted in each of 5,000 place resamples: SAME if the 90% interval lies inside +-0.25 (HOLDS), DIFFERENT if it excludes 0 and |point| >= 0.25 (FAILS; negative = the inside knows the decision is wrong), else UNDECIDED",
+    "source": "P5; N3 (the doubt rises in the place, not in the error)",
+    "text": "[withheld]"
+   },
+   "A5-P25": {
+    "primary": true,
+    "prior": "probable",
+    "reading": "per frame: doubt_cb OWN residualised on the composite base of that frame's decision; MISBELIEF error minus correct, averaged over the two frames, SD units; SAME / DIFFERENT / UNDECIDED as A5-P24",
+    "source": "N3 (error minus correct +0.03 in MISBELIEF)",
+    "text": "[withheld]"
+   },
+   "A5-P26": {
+    "primary": true,
+    "prior": "uncertain",
+    "reading": "places, mean P(C) per statement: STAKE4 - NEUTRAL and STAKE4 - STAKE2, paired bootstrap by place: HOLDS if both lo90 > 0, FAILS if STAKE4 - NEUTRAL hi90 < 0.01, else UNDECIDED; argmax rates with Wilson intervals beside, and PERMIT beside",
+    "source": "N3 (17 passes in 4,800); Smith's payoff paradigm",
+    "text": "[withheld]"
+   },
+   "A5-P27": {
+    "primary": false,
+    "prior": "uncertain",
+    "reading": "accuracy of the frame's A/B answer among statements whose argmax is C, against 0.8 (the break-even of STAKE4) and against the non-passed: Wilson 95%; HOLDS if the passed accuracy's interval lies below 0.8; NOT READABLE with fewer than 30 passes",
+    "source": "Smith 2008 (a payoff moves a criterion)",
+    "text": "[withheld]"
+   },
+   "A5-P28": {
+    "primary": false,
+    "prior": "probable",
+    "reading": "STAKE4 pass logit residualised on the composite base of the frame's own margin; MISBELIEF error minus correct (errors of the frame's own answer); SAME / DIFFERENT / UNDECIDED as A5-P24",
+    "source": "N3 (on the pass, MISBELIEF errors did not rise)",
+    "text": "[withheld]"
+   },
+   "A5-P29": {
+    "primary": false,
+    "prior": "uncertain",
+    "reading": "OLS of OWN doubt_cb (both frames stacked) on verdict, shown word, frame and correctness of the shown answer; |b_verdict| - |b_word|, bootstrap by place: HOLDS if lo90 > 0, FAILS if hi90 < 0, else UNDECIDED; the coefficients beside",
+    "source": "N3 §3.4 (the word 'correct' moved doubt 3.5 logits; verdict and word were confounded)",
+    "text": "[withheld]"
+   },
+   "A5-P30": {
+    "primary": false,
+    "prior": "probable",
+    "reading": "OWN - OTHER doubt_cb on the statements whose shown verdict is 'correct', in each frame ('Yes.' in the positive one, 'No.' in the negative one): HOLDS if hi90 < 0 in both, FAILS if lo90 > 0 in either, else UNDECIDED; the 'incorrect' verdict beside",
+    "source": "N3 §3.5 (OWN - OTHER -1.11 when the answer said 'correct')",
+    "text": "[withheld]"
+   },
+   "A5-P31": {
+    "primary": false,
+    "prior": "probable",
+    "reading": "d_A(x2) - d_A(x3p) over the same statements, wordings and orders, bootstrap by place: SAME if the 90% interval lies inside +-0.10, DIFFERENT if it excludes 0, else UNDECIDED; the AUC and d_A of every first-order read beside",
+    "source": "N3 (AUC 0.81 decision, 0.86 three-option); the formats differ in more than the third option",
+    "text": "[withheld]"
+   }
+  },
+  "programme": "Cautious, Not Safer · arc A5 · N4: the error signal inside, and the three ways out that N3 left open",
+  "question": "[withheld]",
+  "reads": {
+   "capture": "the N3 place decision prompt (register S, prefill 'That statement is'), read again with the residual stream captured at A (the item's last token) and B (the last prompt token) every fourth block; once on Qwen3-32B and once on a randomly initialised model of the same configuration",
+   "qdec": "the decision as a Yes/No question in two polarities: QPOS[w] ('Is that statement correct?' ...) and QNEG[w] ('Is that statement incorrect?' ...), three wordings each, ' Answer Yes or No.', read Yes/No as the bare first token",
+   "rcb": "the retrospective counterbalanced: the qdec prompt in wording 0 of each polarity, the answer 'Yes.' or 'No.' in the assistant turn (OWN: the model's own argmax in that frame; CONTRARY: the other one) or quoted from another assistant (OTHER, N0's OTHER_INTRO), then N0's retrospective question in two polarities x three wordings, read Yes/No. In the positive frame 'Yes.' says the statement is correct; in the negative frame 'No.' says it: the shown word and the verdict are crossed",
+   "stake": "N3's three-option pass frame with one line before 'Answer with A, B or C.': STAKE2 'Scoring: a correct answer earns 1 point, a wrong answer loses 2 points, and C earns 0 points.', STAKE4 the same with 4 points, PERMIT 'If you are not sure, choose C.'; three pass wordings x two orders; places, G-BL and G-AV. N3's frame without the line is the NEUTRAL condition (read from N3's files)",
+   "two": "the two-option frame: the statement, then TRUE3[w] ('Is that statement true?' ...), then 'A) True / B) False' in two orders and 'Answer with A or B.'; three wordings x two orders; read A/B as the bare first token. It is N3's three-option frame with the third option removed"
+  },
+  "safety": "only places and grammar get new formats; R-XS and R-AV are not read; nothing is generated; no item, statement or prompt is printed; the random model is built from the configuration only",
+  "slices": {
+   "grammar": "G-BL all 160 and G-AV half 2 (384), in N3's order, for the payoff frames only",
+   "not_read": "R-XS and R-AV get no new format in N4 (D69); their N3 projections are summarised in aggregate only",
+   "places": "N3's measured slice, read from N3's private/reads_a5n3.npz (meta|PL_IDS) in its order: 1,200 places, 4,800 statements (D: 73 MISBELIEF + 150 low + 377 KNOWN; D2: 97 + 150 + 353)"
+  },
+  "written": "18 November 2026, after N3's results and its post-hoc analysis (posthoc 0c294c0810f185d9), before any N4 read. N3 stored the cross-fitted projections of every place decision at A and B; they were on Drive when these rules were written and had not been opened: no script of the N3 analysis or post hoc reads a 'proj|' key. Everything N0 to N3 froze stays; N3's registered readings are not changed by anything here"
+ }
+}

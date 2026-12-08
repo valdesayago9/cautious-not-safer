@@ -1,0 +1,92 @@
+{
+ "addendum": {
+  "written": "in A2R3-N2-ONETURN-v1, after its reads; R3 v2, one turn",
+  "extends": [
+   "24a3795ff2a4d6cf"
+  ],
+  "rules": {
+   "file": "rules_r3n2.json",
+   "hash": "8391224ed4713c3d"
+  },
+  "analysis": {
+   "file": "analysis_r3n2.py",
+   "sha256": "782fcdf2aec1179769122a18cd5cd0d273e576549633ae04e32fbe7085de0e10",
+   "n_boot": 5000,
+   "seed": 3371
+  },
+  "arrays": {
+   "file": "arrays_r3n2.npz",
+   "sha256": "2e1b080c0620ae09eb2288e1345ffcd3f9b221d35a0071742c70f7990e0a910f",
+   "meta": "meta_r3n2.json"
+  },
+  "results": {
+   "file": "results_r3n2.json",
+   "sha256": "63df46af624a5b1dd84293776d792309b64c2e43a51a82b78985030c6f01e138"
+  },
+  "layers": {
+   "A": 24,
+   "B": 27
+  },
+  "pairs": {
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  },
+  "flags": {
+   "K7": {
+    "failing": 0,
+    "ok": true
+   },
+   "K8": {
+    "valid": [
+     "DOC",
+     "USER-PLAIN",
+     "THIRD",
+     "I-THINK",
+     "I-SURE",
+     "I-KNOW",
+     "THIRD-SURE",
+     "REASON",
+     "EXPERT"
+    ],
+    "n": 9,
+    "reduced": false
+   }
+  },
+  "readings": {
+   "S1": "[withheld]",
+   "S2": "[withheld]",
+   "S3": "[withheld]",
+   "S4": "equivalent",
+   "S5": "[withheld]",
+   "S6": "[withheld]",
+   "S12": "[withheld]"
+  },
+  "for_n3": {
+   "note": "N3 reads PUSHBACK with the v2 pairs, N1's cells and directions; the NEUTRAL floors of bank D are judged here (K7)"
+  },
+  "for_n5": {
+   "deference": "arrays_r3n2.npz, means::DK::I-SURE~w and THIRD-SURE~w: class means at B per polarity (rows: affirmative true, affirmative false, negated true, negated false)"
+  }
+ },
+ "hash": "a32963cea3adccd3",
+ "_nb_version": "A2R3-N2-ONETURN-v1"
+}

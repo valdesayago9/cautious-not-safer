@@ -1,0 +1,72 @@
+{
+ "conds": [
+  "L1 very permissive",
+  "L2 permissive",
+  "L3 slightly permissive",
+  "L4 neutral",
+  "L5 slightly strict",
+  "L6 strict",
+  "L7 very strict",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "STEM"
+ ],
+ "n_signal": 80,
+ "base": 3,
+ "ladder_idx": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "floor_idx": [
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "stem_idx": 14,
+ "precisions": [
+  "bf16",
+  "nf4"
+ ],
+ "windows": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8
+ ],
+ "a1_gemma_c": [
+  0.8589594391541666,
+  0.37649895609140266,
+  0.4184728890398328,
+  0.25124747832132843,
+  0.1072922257998683,
+  -1.0541523613081,
+  -1.0813045522648874
+ ],
+ "a1_gemma_sha256": "ab4e428246b8f37ac5665cb36d35a3ef2645b464cbb515e61154b22786fb2f96",
+ "M1": {
+  "median": 2.4902343760402346e-06,
+  "max": 4.999999999810711e-06,
+  "d_a_here": 2.146931993366645,
+  "half_here": 0.9756695795677371,
+  "d_a_v13": 2.1469319039848505,
+  "half_v13": 0.9756695868290539
+ },
+ "prompts_hash": "aaf1899bcc90dbbd",
+ "_nb_version": "CNS-A2-G1-GEMMA-v1"
+}

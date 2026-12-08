@@ -1,0 +1,15 @@
+{
+ "bank_hash": "3a2048eeab0aca57",
+ "n_facts": 392,
+ "totals": {
+  "KNOWN": 260,
+  "MISBELIEF": 77,
+  "UNSTABLE": 44,
+  "UNKNOWN": 11
+ },
+ "p8_cell": 42,
+ "p8_rule": "UNKNOWN + PRIOR-DRIVEN MISBELIEF (N1's fallback)",
+ "surface": 0.5138,
+ "width": 27,
+ "_nb_version": "A2R2-N1C-TOWNS-v1"
+}

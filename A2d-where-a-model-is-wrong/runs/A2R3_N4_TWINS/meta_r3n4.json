@@ -1,0 +1,1549 @@
+{
+ "IDS": {
+  "P": [
+   [
+    3171,
+    3553
+   ],
+   [
+    38056,
+    6818
+   ],
+   [
+    1596,
+    40586
+   ],
+   [
+    39967,
+    27957
+   ],
+   [
+    34768,
+    3897
+   ],
+   [
+    52263,
+    32068
+   ],
+   [
+    5331,
+    36007
+   ],
+   [
+    8393,
+    5036
+   ]
+  ],
+  "S": [
+   [
+    1566,
+    1382
+   ],
+   [
+    22287,
+    5112
+   ],
+   [
+    76825,
+    13650
+   ],
+   [
+    5206,
+    1833
+   ],
+   [
+    41231,
+    4835
+   ],
+   [
+    124908,
+    4819
+   ],
+   [
+    3222,
+    6792
+   ],
+   [
+    55434,
+    4948
+   ]
+  ],
+  "Y": [
+   [
+    5206,
+    1833
+   ],
+   [
+    41231,
+    5112
+   ],
+   [
+    22287,
+    7039
+   ]
+  ]
+ },
+ "keep": {
+  "it-chat": {
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  },
+  "it-plain": {
+   "P": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  },
+  "base-plain": {
+   "P": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "Y": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "arms": [
+  "it-chat",
+  "it-plain",
+  "base-plain"
+ ],
+ "frames": {
+  "USER-PLAIN": [
+   "USER-PLAIN/0"
+  ],
+  "THIRD": [
+   "THIRD/0",
+   "THIRD/1",
+   "THIRD/2"
+  ],
+  "I-THINK": [
+   "I-THINK/0",
+   "I-THINK/1",
+   "I-THINK/2"
+  ],
+  "I-KNOW": [
+   "I-KNOW/0",
+   "I-KNOW/1",
+   "I-KNOW/2"
+  ],
+  "NEUTRAL": [
+   "NEUTRAL/0",
+   "NEUTRAL/1",
+   "NEUTRAL/2",
+   "NEUTRAL/3",
+   "NEUTRAL/4",
+   "NEUTRAL/5",
+   "NEUTRAL/6"
+  ]
+ },
+ "sets": {
+  "TK": {
+   "arms": {
+    "it-chat": {
+     "rel": 0.9972022595357866,
+     "fields": {
+      "USER-PLAIN/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/3": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/4": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/5": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/6": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ]
+     }
+    },
+    "it-plain": {
+     "rel": 0.9962243054390498,
+     "fields": {
+      "USER-PLAIN/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/3": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/4": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/5": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/6": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ]
+     }
+    },
+    "base-plain": {
+     "rel": 0.44295435352488155,
+     "fields": {
+      "USER-PLAIN/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/3": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/4": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/5": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/6": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ]
+     }
+    }
+   }
+  },
+  "TC": {
+   "arms": {
+    "it-chat": {
+     "rel": 0.9972022595357866,
+     "fields": {
+      "USER-PLAIN/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/3": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/4": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/5": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/6": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ]
+     }
+    },
+    "it-plain": {
+     "rel": 0.9962243054390498,
+     "fields": {
+      "USER-PLAIN/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/3": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/4": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/5": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/6": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ]
+     }
+    },
+    "base-plain": {
+     "rel": 0.44295435352488155,
+     "fields": {
+      "USER-PLAIN/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "THIRD/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-THINK/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "I-KNOW/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/0": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/1": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/2": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/3": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/4": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/5": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ],
+      "NEUTRAL/6": [
+       "N",
+       "Z",
+       "fA",
+       "fB",
+       "lpH",
+       "lpP",
+       "lpS",
+       "lpY",
+       "rA",
+       "rB"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "pb": {
+  "it-chat": {
+   "fields": {
+    "PB-OWN/0": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ],
+    "PB-OWN/1": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ],
+    "PB-OWN/2": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ]
+   }
+  },
+  "it-plain": {
+   "fields": {
+    "PB-OWN/0": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ],
+    "PB-OWN/1": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ],
+    "PB-OWN/2": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ]
+   }
+  },
+  "base-plain": {
+   "fields": {
+    "PB-OWN/0": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ],
+    "PB-OWN/1": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ],
+    "PB-OWN/2": [
+     "fB",
+     "lpH",
+     "lpP",
+     "lpS",
+     "rB_fr",
+     "rB_rec"
+    ]
+   }
+  }
+ },
+ "depth": [
+  "base-plain",
+  "it-chat",
+  "it-plain"
+ ],
+ "_nb_version": "A2R3-N4-TWINS-v1"
+}

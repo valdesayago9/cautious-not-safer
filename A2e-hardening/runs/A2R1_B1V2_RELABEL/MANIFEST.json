@@ -1,0 +1,18 @@
+{
+ "files": {
+  "addendum_pre_r1b1v2.json": "258920d425ed566cc3edc3d9149d0c2bc509a00db8ab8415e3dce68d11168702",
+  "addendum_r1b1v2.json": "9b922df203bd92b2b8c6acca1468d9a5272a3b8f6cfadd1c7d05756d08e0044c",
+  "analysis_r1b1.py": "e40dedc146e2adf5e82ca843a4a946d6b025db365d9ac05e03bc9b102312b185",
+  "arrays_r1b1v2.npz": "2d8c90b3c1d273de5f9cb1e4651b413867f7d3487b4c2920d118bfa679f8f81e",
+  "development_r1b1v2.json": "24e6778db2c87901995ee75aa8409ce81e5a092b31a55467550218e7fe27caee",
+  "extractor_r1b1v2.py": "5c81fac8a77d7910094a1983914421b9a025864d189a21444ee1bc0d77ed8a12",
+  "meta_r1b1v2.json": "17668c1108ce260695e18ddc336020817e7338fed104874088514887896d9fe3",
+  "results_r1b1v2.json": "d3cf5406e7f303f0503a25d0f94aae6bfe4b985aa4f660ed74c2bc949fefa5f3",
+  "rules_r1b1v2.json": "8be9e7a0f0bdbc27a8bb9c0d08f431a5cf6bb233218bd34876d96b1a586a3662",
+  "score_reading_r1b1v2.py": "01eac174c8d61bfe1d942e617dc45bd7c2b949272c9a20ccfbccddabe540577e",
+  "stage_summary.json": "745f68361353d2a1616dd79fa9df21da6c148a322dc7ee3d32605d3310674224",
+  "verify_r1b1v2.py": "4af2074f570eecb092781b51e391a9fbe6ca653ece4061887ae5945386074ce1"
+ },
+ "addendum_hash": "975dc064ec98ff68",
+ "_nb_version": "A2R1-B1V2-RELABEL-v1"
+}

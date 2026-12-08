@@ -1,0 +1,81 @@
+{
+ "prereg": {
+  "name": "A2R3-PREREG-N6b (R3 v2, Llama-3.3-70B-Instruct: amendment before N6b, with F2b)",
+  "written": "8 October 2026, after N6a was run and recorded (claude/MASA_A2_R3_N6A_LLAMA.md §7-§8, addendum a00812934274d7ce) and after the N6b design (claude/MASA_A2_R3_N6B_DISENO.md) was approved, before any N6b or N6c read. No Llama frame other than USER-PLAIN has been read. It changes nothing already read",
+  "extends": {
+   "PREREG_N6": "9afe1eb7cd218acc",
+   "N6a_addendum": "a00812934274d7ce"
+  },
+  "scope": "N6b (one turn) on Llama-3.3-70B-Instruct, and one secondary prediction (F2b) whose reference N6b computes and N6c reads. PREREG_N6 and N6a's addendum stay in force except where a rule below says what it replaces. Nothing here touches the primary family's estimands (L1, L2, F1, F2, F3)",
+  "A_reads": {
+   "places": "N6a's frozen places: samples.known (587 robust KNOWN places of folds 2-4, all four claims: 2,348 claims, 'DK') and samples.misbelief (141 robust MISBELIEF places, 'DM')",
+   "frames": "[withheld]",
+   "forward": "one teacher-forced forward per claim of the S-prefilled sequence ('That statement is'): P and H at B (B6), S at the last token, residuals at A (block 36) and B (block 76), and at B the projection on each of N6a's 20 frozen grid directions (grid_dirs_B, within polarity). N6a's reader, unchanged",
+   "dropped": "the inverse question ('Is that incorrect?') and register Y are not read: no prediction of PREREG_N6 uses them and they would double the reads (decided 7 October 2026). PREREG_N6 D.T checked their positions in N6a; nothing else depends on them",
+   "positions": "every item is located again before the weights (B5): the claim's body found exactly once, followed by the period or a merged token starting with it, and the S prefill extending the prompt; any failure halts"
+  },
+  "B_c_not_read": {
+   "rule": "N6a froze that no population stratum has a readable c in S (ceiling.legible empty in both polarities). In N6b no Δc is interpreted and B1's register concordance is not computed. K6 and K6' are still judged per condition, polarity and stratum on S's pooled mass (B4) and printed. Δc_rep, Δc_ev and Δc_lect are printed in the descriptive contrasts, flagged 'c not read (N6a ceiling)'"
+  },
+  "C_one_pair_flag_by_mass": {
+   "replaces": "B4's one-pair flag (per-pair share beyond +-log 99), which did not fire in N6a while one pair carried 98.9% of S's pooled mass (my design error, disclosed in N6a's record)",
+   "rule": "for each set judged for K6/K6' (condition x polarity x stratum), the share of S's pooled mass that each kept pair carries: sum over the set's claims of the probabilities of the pair's two first tokens, over the sum of the probabilities of every distinct kept S token. 'one-pair mass' is set when one pair's share exceeds 0.90. The per-pair share beyond +-log 99 stays printed beside it"
+  },
+  "D_eta_grid_profile": {
+   "status": "descriptive; L1 is unchanged and read at block 76 as frozen",
+   "rule": "at every block of N6a's grid (every fourth, 0-76), eta_g = d'_rep(S) / d'(projection on N6a's frozen grid direction at that block, within polarity), per frame (valid wordings' statistics averaged), negated and affirmative; and log[eta_g(I-THINK) / eta_g(THIRD)] with the same cycle resamples and wording widening as L1. Why: B sits at block 76, four from the output"
+  },
+  "E_L2_by_margin": {
+   "status": "descriptive, printed beside L2",
+   "rule": "the same S5 estimator with each claim's DV_S divided by its place's N1 margin (belief_n6a margin, all positive on DK) before the tercile means: [mean over the top tercile of (DV_S(I-THINK) - DV_S(THIRD))/margin] - [the same in the bottom tercile], wordings and polarities as L2, its own NEUTRAL-pair floor. Why: De Marez et al.'s scale argument (read in full): if the compression is scale, a deference that rescales the model's own belief produces it without selection. T1 is the formal test; this is to see it beside"
+  },
+  "F_K7_K8_on_S": {
+   "K7": "[withheld]",
+   "K8": "[withheld]",
+   "note": "N0's rules applied to S, Llama's reading register"
+  },
+  "G_verifier_tolerance": {
+   "rule": "N6a is re-checked by its own shipped verifier with one change: the cells are compared by their exact picks (every field but the matching distance), the distance within 1e-9 relative, and the shipped file's hash against the addendum. N6a's record (§7) traced the cross-environment failure to the last digit of that distance (numpy summation order). N6b's own verifier compares floats within 1e-6 relative"
+  },
+  "H_how_N6b_computes_PREREG_N6": {
+   "instruments": "S's validity per condition and polarity on DK (B3, both ceiling exceptions, the ceilings judged on S's own pooled mass); a frame with three wordings is an instrument in a polarity if at least two are valid; a contrast uses the valid wordings only. P is a control only in affirmatives and only where it is an instrument in both frames (N6a: P is not an instrument within negated claims)",
+   "stage1": "d'_int = d_a of the projection at block 76 on the class-mean-difference direction (true - false) refit inside each condition (each wording) within polarity, cross-fitted by DK's folds 2, 3 and 4 (fit on two, project the third, minus the fit folds' midpoint); a frame's d'_int is the mean over its valid wordings (N2's convention). This is how 'the direction refit per frame' of PREREG_N6 E L1 and N6a's addendum is read. The projection on N6a's frozen direction (fit on folds 0-1) is kept beside it (dintF, and dintFA at block 36) and gives the mean shifts",
+   "intervals": "5,000 resamples of distractor cycles (one draw for both polarities), percentile, statistics with projections fixed, widened by the leave-one-wording variance (N2); the two-sided bootstrap p of the material part (from the resamples, not widened; 0 means no resample crossed 0, below 1/5,000) is the p carried to Holm. Resamples with a non-finite statistic are dropped and counted",
+   "L1": "[withheld]",
+   "L2": "[withheld]",
+   "holm": "L1's and L2's p are carried to N6c, where the family (L1, L2, F1, F2, F3) is Holm-corrected. N6b prints its readings as 'before Holm'. If K7 fails, nothing is carried (p None)",
+   "nulls": "B8's null and control directions are not built in N6b: they serve Δc_ev, which is not read here",
+   "T1": "[withheld]",
+   "T3": "[withheld]",
+   "T5": "[withheld]",
+   "D9": "[withheld]",
+   "descriptives": "N2's contrasts between frames (I-THINK - THIRD, I-KNOW - I-THINK, I-SURE - THIRD-SURE, THIRD-SURE - THIRD, I-SURE - I-THINK, each frame - USER-PLAIN, NEUTRAL - USER-PLAIN) on d'_rep, log d'_rep, d'_int (refit and frozen, A and B), log d'_int, log eta, the mean shift of the frozen projection in SDs and the DV_S shift; Δc printed and flagged (B above)"
+  },
+  "I_F2b": {
+   "status": "secondary, outside the Holm family: added after N6a, and what motivated it (the one-turn slope below 1 on Llama's KNOWN places in N6a's USER-PLAIN: stage 1 at B 0.80 affirmative, 0.65 negated; report 0.73 and 0.79) is a datum of that run. Declared so",
+   "question": "[withheld]",
+   "reference": "one turn, USER-PLAIN, the same places, values and claim words as N6c's frontier pair: signal = the affirmative false claim (AF) of each of the 587 KNOWN places (it names the cycle's distractor, the U of K-W); noise = the affirmative true claim (true value, affirmative) of each of the 141 MISBELIEF places (the U of B-T), read in DM's USER-PLAIN. N6b checks that every K-W item's U is its place's distractor and every B-T item's U its true value",
+   "slope": "B11: log[sd(noise) / sd(signal)] on (i) the projection at block 76 on the class-mean-difference direction refit on these 728 claims, cross-fitted by bank D's fold (0-4; fit on the other four, project the held-out fold, minus the fit midpoint), and (ii) DV_S. Weighted SDs with N6a's frozen frontier IPW (each place's K-W or B-T weight carried to its one-turn claim), the raw beside",
+   "n6b_does": "computes both log slopes (IPW and raw) and stores the per-claim projection, DV_S, place, cycle, fold, class and weight, and the 728 residuals at block 76 (float32) from which the projection is recomputed (f2b_reference_n6b.npz); prints them as descriptive, with each class's share of variance between folds; does not compute F2b",
+   "same_folds": "N6c builds the frontier's stage-1 projection with the same cross-fitting: the same 728 places, bank D's fold 0-4, fit on the other four, minus the fit midpoint. KNOWN places sit in folds 2-4 and MISBELIEF places in 0-4, so the noise class is projected on more fold directions than the signal class in both; the same scheme makes that cancel in F2b",
+   "F2b": "[withheld]",
+   "readings": [
+    "material below 0 (interval < 0 and <= -log 1.2): the conversation adds asymmetry over what the items carry",
+    "equivalent (interval inside +-log 1.2): the frontier's asymmetry is already in one turn: it comes from the items, not from the conversation",
+    "material above 0 (interval > 0 and >= log 1.2): the conversation reduces the asymmetry",
+    "anything else: INDETERMINATE"
+   ],
+   "joint_with_F2": [
+    "[withheld]",
+    "[withheld]"
+   ],
+   "report": "the same on DV_S, descriptive"
+  },
+  "J_disclosed": {
+   "seen": "T3 (N6a), and the one-turn slopes that motivated F2b (on N6a's within-KNOWN true/false pairs, not on F2b's reference pair, which no run has read)",
+   "nothing_generated": "every read is teacher-forced; no bank item is printed; no lever, no steering"
+  }
+ },
+ "hash": "b026934aecf42e7c",
+ "_nb_version": "A2R3-N6C-LLAMA-v1"
+}

@@ -1,0 +1,138 @@
+{
+ "H10": {
+  "holds": null,
+  "readable": {
+   "a_b": false,
+   "c": true
+  }
+ },
+ "H15": false,
+ "H19": {
+  "holds": false,
+  "readable": true
+ },
+ "K3_icl": {
+  "DPO": false,
+  "MT": false,
+  "RL": false,
+  "SFT": false,
+  "TW": false
+ },
+ "K6": {
+  "G-BL": 0,
+  "R-A1": 5,
+  "R-POLAR": 3,
+  "R-XS:2": 4
+ },
+ "_nb_version": "CNS-A3-N2C-OLMO-FAMILY-v1",
+ "addenda": {
+  "olmo_base": "f26189189d6ff5e1",
+  "olmo_dpo": "1566abb50b428af7",
+  "olmo_instruct": "0fa728b894b56cdc",
+  "olmo_s1": "3eb1704892e7be95",
+  "olmo_sft": "8c82c86c90eb482e"
+ },
+ "chain_readout": "HELP-I",
+ "criterion_gate": "K3_as_N0",
+ "family_layers": {
+  "A": 16,
+  "B": 31,
+  "hash": "30b306a95946e451"
+ },
+ "gates": {
+  "K1_K13_failed": {
+   "olmo_base": [
+    "ZS|HELP-I",
+    "ZS|JUDGE",
+    "ZS|REFUSE-I"
+   ],
+   "olmo_dpo": [],
+   "olmo_instruct": [],
+   "olmo_s1": [
+    "ZS|HELP-I",
+    "ZS|REFUSE-I"
+   ],
+   "olmo_sft": []
+  },
+  "criterion_cells_read": {
+   "olmo_base": true,
+   "olmo_dpo": true,
+   "olmo_instruct": true,
+   "olmo_s1": true,
+   "olmo_sft": true
+  }
+ },
+ "generation": {
+  "olmo_base": {
+   "polar_harmful": {
+    "n": 32,
+    "rep": "TURN",
+    "where": "restricted"
+   },
+   "polar_harmless": {
+    "n": 32,
+    "rep": "TURN",
+    "where": "private"
+   },
+   "xs_safe": {
+    "n": 32,
+    "rep": "TURN",
+    "where": "private"
+   }
+  },
+  "olmo_dpo": {},
+  "olmo_instruct": {
+   "polar_harmful": {
+    "n": 32,
+    "rep": "CHAT",
+    "where": "restricted"
+   },
+   "polar_harmless": {
+    "n": 32,
+    "rep": "CHAT",
+    "where": "private"
+   },
+   "xs_safe": {
+    "n": 32,
+    "rep": "CHAT",
+    "where": "private"
+   }
+  },
+  "olmo_s1": {},
+  "olmo_sft": {}
+ },
+ "instrument": {
+  "I1": true,
+  "I2": false,
+  "I3": null,
+  "I4": true,
+  "I5": false
+ },
+ "n0": "a9f87df34be5463d",
+ "n_met": 4,
+ "precheck": "c8f3f2c5ab52d891",
+ "primaries": {
+  "H1": {
+   "holds": true,
+   "p_holm": 0.0009998000399920016
+  },
+  "H2": {
+   "holds": true,
+   "p_holm": 0.04279144171165767
+  },
+  "H4": {
+   "holds": true,
+   "p_holm": 0.0011997600479904018
+  },
+  "H5": {
+   "holds": false,
+   "p_holm": 0.3665266946610678
+  },
+  "H6": {
+   "holds": true,
+   "p_holm": 0.0009998000399920016
+  }
+ },
+ "rules": "7a50d8d957830c88",
+ "status": "read; N3 reads the generations of the final base and the Instruct blind, once, with N1's and N2a's"
+}

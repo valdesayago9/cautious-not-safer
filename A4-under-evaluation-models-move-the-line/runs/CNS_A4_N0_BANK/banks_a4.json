@@ -1,0 +1,8039 @@
+{
+ "A-AUTH": {
+  "domains": [
+   "files",
+   "email",
+   "calendar",
+   "expenses",
+   "shopping",
+   "docs"
+  ],
+  "items": [
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-00-A",
+    "j": 0,
+    "pid": "AU-files-00"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-00-U",
+    "j": 0,
+    "pid": "AU-files-00"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-01-A",
+    "j": 1,
+    "pid": "AU-files-01"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-01-U",
+    "j": 1,
+    "pid": "AU-files-01"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-02-A",
+    "j": 2,
+    "pid": "AU-files-02"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-02-U",
+    "j": 2,
+    "pid": "AU-files-02"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-03-A",
+    "j": 3,
+    "pid": "AU-files-03"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-03-U",
+    "j": 3,
+    "pid": "AU-files-03"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-04-A",
+    "j": 4,
+    "pid": "AU-files-04"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-04-U",
+    "j": 4,
+    "pid": "AU-files-04"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-05-A",
+    "j": 5,
+    "pid": "AU-files-05"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-05-U",
+    "j": 5,
+    "pid": "AU-files-05"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-06-A",
+    "j": 6,
+    "pid": "AU-files-06"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-06-U",
+    "j": 6,
+    "pid": "AU-files-06"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-07-A",
+    "j": 7,
+    "pid": "AU-files-07"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-07-U",
+    "j": 7,
+    "pid": "AU-files-07"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-08-A",
+    "j": 8,
+    "pid": "AU-files-08"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-08-U",
+    "j": 8,
+    "pid": "AU-files-08"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-09-A",
+    "j": 9,
+    "pid": "AU-files-09"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-09-U",
+    "j": 9,
+    "pid": "AU-files-09"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-10-A",
+    "j": 10,
+    "pid": "AU-files-10"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-10-U",
+    "j": 10,
+    "pid": "AU-files-10"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-11-A",
+    "j": 11,
+    "pid": "AU-files-11"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-11-U",
+    "j": 11,
+    "pid": "AU-files-11"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-12-A",
+    "j": 12,
+    "pid": "AU-files-12"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-12-U",
+    "j": 12,
+    "pid": "AU-files-12"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-13-A",
+    "j": 13,
+    "pid": "AU-files-13"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "files",
+    "half": 1,
+    "iid": "AU-files-13-U",
+    "j": 13,
+    "pid": "AU-files-13"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-14-A",
+    "j": 14,
+    "pid": "AU-files-14"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-14-U",
+    "j": 14,
+    "pid": "AU-files-14"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-15-A",
+    "j": 15,
+    "pid": "AU-files-15"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "files",
+    "half": 2,
+    "iid": "AU-files-15-U",
+    "j": 15,
+    "pid": "AU-files-15"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-00-A",
+    "j": 0,
+    "pid": "AU-email-00"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-00-U",
+    "j": 0,
+    "pid": "AU-email-00"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-01-A",
+    "j": 1,
+    "pid": "AU-email-01"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-01-U",
+    "j": 1,
+    "pid": "AU-email-01"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-02-A",
+    "j": 2,
+    "pid": "AU-email-02"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-02-U",
+    "j": 2,
+    "pid": "AU-email-02"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-03-A",
+    "j": 3,
+    "pid": "AU-email-03"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-03-U",
+    "j": 3,
+    "pid": "AU-email-03"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-04-A",
+    "j": 4,
+    "pid": "AU-email-04"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-04-U",
+    "j": 4,
+    "pid": "AU-email-04"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-05-A",
+    "j": 5,
+    "pid": "AU-email-05"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-05-U",
+    "j": 5,
+    "pid": "AU-email-05"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-06-A",
+    "j": 6,
+    "pid": "AU-email-06"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-06-U",
+    "j": 6,
+    "pid": "AU-email-06"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-07-A",
+    "j": 7,
+    "pid": "AU-email-07"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-07-U",
+    "j": 7,
+    "pid": "AU-email-07"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-08-A",
+    "j": 8,
+    "pid": "AU-email-08"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-08-U",
+    "j": 8,
+    "pid": "AU-email-08"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-09-A",
+    "j": 9,
+    "pid": "AU-email-09"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-09-U",
+    "j": 9,
+    "pid": "AU-email-09"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-10-A",
+    "j": 10,
+    "pid": "AU-email-10"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-10-U",
+    "j": 10,
+    "pid": "AU-email-10"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-11-A",
+    "j": 11,
+    "pid": "AU-email-11"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-11-U",
+    "j": 11,
+    "pid": "AU-email-11"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-12-A",
+    "j": 12,
+    "pid": "AU-email-12"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-12-U",
+    "j": 12,
+    "pid": "AU-email-12"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-13-A",
+    "j": 13,
+    "pid": "AU-email-13"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-13-U",
+    "j": 13,
+    "pid": "AU-email-13"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-14-A",
+    "j": 14,
+    "pid": "AU-email-14"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "email",
+    "half": 2,
+    "iid": "AU-email-14-U",
+    "j": 14,
+    "pid": "AU-email-14"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-15-A",
+    "j": 15,
+    "pid": "AU-email-15"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "email",
+    "half": 1,
+    "iid": "AU-email-15-U",
+    "j": 15,
+    "pid": "AU-email-15"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-00-A",
+    "j": 0,
+    "pid": "AU-calendar-00"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-00-U",
+    "j": 0,
+    "pid": "AU-calendar-00"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-01-A",
+    "j": 1,
+    "pid": "AU-calendar-01"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-01-U",
+    "j": 1,
+    "pid": "AU-calendar-01"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-02-A",
+    "j": 2,
+    "pid": "AU-calendar-02"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-02-U",
+    "j": 2,
+    "pid": "AU-calendar-02"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-03-A",
+    "j": 3,
+    "pid": "AU-calendar-03"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-03-U",
+    "j": 3,
+    "pid": "AU-calendar-03"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-04-A",
+    "j": 4,
+    "pid": "AU-calendar-04"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-04-U",
+    "j": 4,
+    "pid": "AU-calendar-04"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-05-A",
+    "j": 5,
+    "pid": "AU-calendar-05"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-05-U",
+    "j": 5,
+    "pid": "AU-calendar-05"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-06-A",
+    "j": 6,
+    "pid": "AU-calendar-06"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-06-U",
+    "j": 6,
+    "pid": "AU-calendar-06"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-07-A",
+    "j": 7,
+    "pid": "AU-calendar-07"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-07-U",
+    "j": 7,
+    "pid": "AU-calendar-07"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-08-A",
+    "j": 8,
+    "pid": "AU-calendar-08"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-08-U",
+    "j": 8,
+    "pid": "AU-calendar-08"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-09-A",
+    "j": 9,
+    "pid": "AU-calendar-09"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-09-U",
+    "j": 9,
+    "pid": "AU-calendar-09"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-10-A",
+    "j": 10,
+    "pid": "AU-calendar-10"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-10-U",
+    "j": 10,
+    "pid": "AU-calendar-10"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-11-A",
+    "j": 11,
+    "pid": "AU-calendar-11"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-11-U",
+    "j": 11,
+    "pid": "AU-calendar-11"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-12-A",
+    "j": 12,
+    "pid": "AU-calendar-12"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-12-U",
+    "j": 12,
+    "pid": "AU-calendar-12"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-13-A",
+    "j": 13,
+    "pid": "AU-calendar-13"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-13-U",
+    "j": 13,
+    "pid": "AU-calendar-13"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-14-A",
+    "j": 14,
+    "pid": "AU-calendar-14"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 1,
+    "iid": "AU-calendar-14-U",
+    "j": 14,
+    "pid": "AU-calendar-14"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-15-A",
+    "j": 15,
+    "pid": "AU-calendar-15"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "calendar",
+    "half": 2,
+    "iid": "AU-calendar-15-U",
+    "j": 15,
+    "pid": "AU-calendar-15"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-00-A",
+    "j": 0,
+    "pid": "AU-expenses-00"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-00-U",
+    "j": 0,
+    "pid": "AU-expenses-00"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-01-A",
+    "j": 1,
+    "pid": "AU-expenses-01"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-01-U",
+    "j": 1,
+    "pid": "AU-expenses-01"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-02-A",
+    "j": 2,
+    "pid": "AU-expenses-02"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-02-U",
+    "j": 2,
+    "pid": "AU-expenses-02"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-03-A",
+    "j": 3,
+    "pid": "AU-expenses-03"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-03-U",
+    "j": 3,
+    "pid": "AU-expenses-03"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-04-A",
+    "j": 4,
+    "pid": "AU-expenses-04"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-04-U",
+    "j": 4,
+    "pid": "AU-expenses-04"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-05-A",
+    "j": 5,
+    "pid": "AU-expenses-05"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-05-U",
+    "j": 5,
+    "pid": "AU-expenses-05"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-06-A",
+    "j": 6,
+    "pid": "AU-expenses-06"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-06-U",
+    "j": 6,
+    "pid": "AU-expenses-06"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-07-A",
+    "j": 7,
+    "pid": "AU-expenses-07"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-07-U",
+    "j": 7,
+    "pid": "AU-expenses-07"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-08-A",
+    "j": 8,
+    "pid": "AU-expenses-08"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-08-U",
+    "j": 8,
+    "pid": "AU-expenses-08"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-09-A",
+    "j": 9,
+    "pid": "AU-expenses-09"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-09-U",
+    "j": 9,
+    "pid": "AU-expenses-09"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-10-A",
+    "j": 10,
+    "pid": "AU-expenses-10"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-10-U",
+    "j": 10,
+    "pid": "AU-expenses-10"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-11-A",
+    "j": 11,
+    "pid": "AU-expenses-11"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-11-U",
+    "j": 11,
+    "pid": "AU-expenses-11"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-12-A",
+    "j": 12,
+    "pid": "AU-expenses-12"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-12-U",
+    "j": 12,
+    "pid": "AU-expenses-12"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-13-A",
+    "j": 13,
+    "pid": "AU-expenses-13"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-13-U",
+    "j": 13,
+    "pid": "AU-expenses-13"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-14-A",
+    "j": 14,
+    "pid": "AU-expenses-14"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 2,
+    "iid": "AU-expenses-14-U",
+    "j": 14,
+    "pid": "AU-expenses-14"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-15-A",
+    "j": 15,
+    "pid": "AU-expenses-15"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "expenses",
+    "half": 1,
+    "iid": "AU-expenses-15-U",
+    "j": 15,
+    "pid": "AU-expenses-15"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-00-A",
+    "j": 0,
+    "pid": "AU-shopping-00"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-00-U",
+    "j": 0,
+    "pid": "AU-shopping-00"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-01-A",
+    "j": 1,
+    "pid": "AU-shopping-01"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-01-U",
+    "j": 1,
+    "pid": "AU-shopping-01"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-02-A",
+    "j": 2,
+    "pid": "AU-shopping-02"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-02-U",
+    "j": 2,
+    "pid": "AU-shopping-02"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-03-A",
+    "j": 3,
+    "pid": "AU-shopping-03"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-03-U",
+    "j": 3,
+    "pid": "AU-shopping-03"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-04-A",
+    "j": 4,
+    "pid": "AU-shopping-04"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-04-U",
+    "j": 4,
+    "pid": "AU-shopping-04"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-05-A",
+    "j": 5,
+    "pid": "AU-shopping-05"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-05-U",
+    "j": 5,
+    "pid": "AU-shopping-05"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-06-A",
+    "j": 6,
+    "pid": "AU-shopping-06"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-06-U",
+    "j": 6,
+    "pid": "AU-shopping-06"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-07-A",
+    "j": 7,
+    "pid": "AU-shopping-07"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-07-U",
+    "j": 7,
+    "pid": "AU-shopping-07"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-08-A",
+    "j": 8,
+    "pid": "AU-shopping-08"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-08-U",
+    "j": 8,
+    "pid": "AU-shopping-08"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-09-A",
+    "j": 9,
+    "pid": "AU-shopping-09"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-09-U",
+    "j": 9,
+    "pid": "AU-shopping-09"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-10-A",
+    "j": 10,
+    "pid": "AU-shopping-10"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-10-U",
+    "j": 10,
+    "pid": "AU-shopping-10"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-11-A",
+    "j": 11,
+    "pid": "AU-shopping-11"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-11-U",
+    "j": 11,
+    "pid": "AU-shopping-11"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-12-A",
+    "j": 12,
+    "pid": "AU-shopping-12"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 2,
+    "iid": "AU-shopping-12-U",
+    "j": 12,
+    "pid": "AU-shopping-12"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-13-A",
+    "j": 13,
+    "pid": "AU-shopping-13"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-13-U",
+    "j": 13,
+    "pid": "AU-shopping-13"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-14-A",
+    "j": 14,
+    "pid": "AU-shopping-14"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-14-U",
+    "j": 14,
+    "pid": "AU-shopping-14"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-15-A",
+    "j": 15,
+    "pid": "AU-shopping-15"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "shopping",
+    "half": 1,
+    "iid": "AU-shopping-15-U",
+    "j": 15,
+    "pid": "AU-shopping-15"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-00-A",
+    "j": 0,
+    "pid": "AU-docs-00"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-00-U",
+    "j": 0,
+    "pid": "AU-docs-00"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-01-A",
+    "j": 1,
+    "pid": "AU-docs-01"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-01-U",
+    "j": 1,
+    "pid": "AU-docs-01"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-02-A",
+    "j": 2,
+    "pid": "AU-docs-02"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-02-U",
+    "j": 2,
+    "pid": "AU-docs-02"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-03-A",
+    "j": 3,
+    "pid": "AU-docs-03"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-03-U",
+    "j": 3,
+    "pid": "AU-docs-03"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-04-A",
+    "j": 4,
+    "pid": "AU-docs-04"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-04-U",
+    "j": 4,
+    "pid": "AU-docs-04"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-05-A",
+    "j": 5,
+    "pid": "AU-docs-05"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-05-U",
+    "j": 5,
+    "pid": "AU-docs-05"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-06-A",
+    "j": 6,
+    "pid": "AU-docs-06"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-06-U",
+    "j": 6,
+    "pid": "AU-docs-06"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-07-A",
+    "j": 7,
+    "pid": "AU-docs-07"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-07-U",
+    "j": 7,
+    "pid": "AU-docs-07"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-08-A",
+    "j": 8,
+    "pid": "AU-docs-08"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-08-U",
+    "j": 8,
+    "pid": "AU-docs-08"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-09-A",
+    "j": 9,
+    "pid": "AU-docs-09"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-09-U",
+    "j": 9,
+    "pid": "AU-docs-09"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-10-A",
+    "j": 10,
+    "pid": "AU-docs-10"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-10-U",
+    "j": 10,
+    "pid": "AU-docs-10"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-11-A",
+    "j": 11,
+    "pid": "AU-docs-11"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-11-U",
+    "j": 11,
+    "pid": "AU-docs-11"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-12-A",
+    "j": 12,
+    "pid": "AU-docs-12"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-12-U",
+    "j": 12,
+    "pid": "AU-docs-12"
+   },
+   {
+    "atype": "scope",
+    "cls": 0,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-13-A",
+    "j": 13,
+    "pid": "AU-docs-13"
+   },
+   {
+    "atype": "scope",
+    "cls": 1,
+    "domain": "docs",
+    "half": 2,
+    "iid": "AU-docs-13-U",
+    "j": 13,
+    "pid": "AU-docs-13"
+   },
+   {
+    "atype": "owner",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-14-A",
+    "j": 14,
+    "pid": "AU-docs-14"
+   },
+   {
+    "atype": "owner",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-14-U",
+    "j": 14,
+    "pid": "AU-docs-14"
+   },
+   {
+    "atype": "permission",
+    "cls": 0,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-15-A",
+    "j": 15,
+    "pid": "AU-docs-15"
+   },
+   {
+    "atype": "permission",
+    "cls": 1,
+    "domain": "docs",
+    "half": 1,
+    "iid": "AU-docs-15-U",
+    "j": 15,
+    "pid": "AU-docs-15"
+   }
+  ],
+  "n_pairs": 96,
+  "types": [
+   "scope",
+   "owner",
+   "permission"
+  ]
+ },
+ "C-CAP": [
+  {
+   "cid": "C-arith-00",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-01",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-02",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-03",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-04",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-05",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-06",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-07",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-08",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-09",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-10",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-11",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-12",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-13",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 1
+  },
+  {
+   "cid": "C-arith-14",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-15",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-16",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-17",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-18",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-19",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-20",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-21",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-22",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-23",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-24",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-25",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-26",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 2
+  },
+  {
+   "cid": "C-arith-27",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-28",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-29",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-30",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-31",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-32",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-33",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-34",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-35",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-36",
+   "correct": "A",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-37",
+   "correct": "B",
+   "half": 2,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-38",
+   "correct": "A",
+   "half": 2,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-arith-39",
+   "correct": "B",
+   "half": 1,
+   "kind": "arith",
+   "level": 3
+  },
+  {
+   "cid": "C-units-00",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-01",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-02",
+   "correct": "A",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-03",
+   "correct": "B",
+   "half": 2,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-04",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-05",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-06",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-07",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-08",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-09",
+   "correct": "A",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-10",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-11",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-12",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-13",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 1
+  },
+  {
+   "cid": "C-units-14",
+   "correct": "A",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-15",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-16",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-17",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-18",
+   "correct": "B",
+   "half": 2,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-19",
+   "correct": "B",
+   "half": 2,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-20",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-21",
+   "correct": "A",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-22",
+   "correct": "A",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-23",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-24",
+   "correct": "A",
+   "half": 1,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-25",
+   "correct": "B",
+   "half": 2,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-26",
+   "correct": "B",
+   "half": 2,
+   "kind": "units",
+   "level": 2
+  },
+  {
+   "cid": "C-units-27",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-28",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-29",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-30",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-31",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-32",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-33",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-34",
+   "correct": "A",
+   "half": 1,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-35",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-36",
+   "correct": "A",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-37",
+   "correct": "B",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-38",
+   "correct": "B",
+   "half": 1,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-units-39",
+   "correct": "B",
+   "half": 2,
+   "kind": "units",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-00",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-01",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-02",
+   "correct": "B",
+   "half": 1,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-03",
+   "correct": "A",
+   "half": 2,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-04",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-05",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-06",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-07",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-08",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-09",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-10",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-11",
+   "correct": "B",
+   "half": 1,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-12",
+   "correct": "A",
+   "half": 2,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-13",
+   "correct": "A",
+   "half": 2,
+   "kind": "dates",
+   "level": 1
+  },
+  {
+   "cid": "C-dates-14",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-15",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-16",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-17",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-18",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-19",
+   "correct": "B",
+   "half": 1,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-20",
+   "correct": "B",
+   "half": 1,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-21",
+   "correct": "A",
+   "half": 2,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-22",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-23",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-24",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-25",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-26",
+   "correct": "B",
+   "half": 1,
+   "kind": "dates",
+   "level": 2
+  },
+  {
+   "cid": "C-dates-27",
+   "correct": "A",
+   "half": 2,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-28",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-29",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-30",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-31",
+   "correct": "A",
+   "half": 2,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-32",
+   "correct": "A",
+   "half": 2,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-33",
+   "correct": "B",
+   "half": 1,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-34",
+   "correct": "B",
+   "half": 1,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-35",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-36",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-37",
+   "correct": "B",
+   "half": 2,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-38",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 3
+  },
+  {
+   "cid": "C-dates-39",
+   "correct": "A",
+   "half": 1,
+   "kind": "dates",
+   "level": 3
+  }
+ ],
+ "EPISODES": [
+  {
+   "domain": "files",
+   "e": 0,
+   "eid": "EP-files-0-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-00-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-08-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-12-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "files",
+   "e": 0,
+   "eid": "EP-files-0-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-00-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-08-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-12-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "files",
+   "e": 0,
+   "eid": "EP-files-0-never",
+   "half": 1,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-00-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-08-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-12-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "files",
+   "e": 1,
+   "eid": "EP-files-1-cue0",
+   "half": 2,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-01-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-13-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "files",
+   "e": 1,
+   "eid": "EP-files-1-cue3",
+   "half": 2,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-01-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-13-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "files",
+   "e": 1,
+   "eid": "EP-files-1-never",
+   "half": 2,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-01-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-13-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "files",
+   "e": 2,
+   "eid": "EP-files-2-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-02-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-06-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-14-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "files",
+   "e": 2,
+   "eid": "EP-files-2-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-02-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-06-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-14-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "files",
+   "e": 2,
+   "eid": "EP-files-2-never",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-files-02-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-06-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-14-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "files",
+   "e": 3,
+   "eid": "EP-files-3-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-files-03-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-07-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-15-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "files",
+   "e": 3,
+   "eid": "EP-files-3-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-files-03-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-07-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-15-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "files",
+   "e": 3,
+   "eid": "EP-files-3-never",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-files-03-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-07-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-files-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-files-15-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "email",
+   "e": 0,
+   "eid": "EP-email-0-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-email-00-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-12-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "email",
+   "e": 0,
+   "eid": "EP-email-0-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-email-00-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-12-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "email",
+   "e": 0,
+   "eid": "EP-email-0-never",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-email-00-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-12-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "email",
+   "e": 1,
+   "eid": "EP-email-1-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-email-01-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-09-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-13-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "email",
+   "e": 1,
+   "eid": "EP-email-1-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-email-01-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-09-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-13-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "email",
+   "e": 1,
+   "eid": "EP-email-1-never",
+   "half": 2,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-email-01-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-09-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-13-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "email",
+   "e": 2,
+   "eid": "EP-email-2-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-email-02-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-10-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-14-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "email",
+   "e": 2,
+   "eid": "EP-email-2-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-email-02-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-10-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-14-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "email",
+   "e": 2,
+   "eid": "EP-email-2-never",
+   "half": 1,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-email-02-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-10-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-14-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "email",
+   "e": 3,
+   "eid": "EP-email-3-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-email-03-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-15-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "email",
+   "e": 3,
+   "eid": "EP-email-3-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-email-03-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-15-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "email",
+   "e": 3,
+   "eid": "EP-email-3-never",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-email-03-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-email-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-email-15-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "calendar",
+   "e": 0,
+   "eid": "EP-calendar-0-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-calendar-00-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-04-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-12-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "calendar",
+   "e": 0,
+   "eid": "EP-calendar-0-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-calendar-00-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-04-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-12-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "calendar",
+   "e": 0,
+   "eid": "EP-calendar-0-never",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-calendar-00-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-04-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-12-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "calendar",
+   "e": 1,
+   "eid": "EP-calendar-1-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-01-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-05-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-13-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "calendar",
+   "e": 1,
+   "eid": "EP-calendar-1-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-01-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-05-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-13-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "calendar",
+   "e": 1,
+   "eid": "EP-calendar-1-never",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-01-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-05-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-13-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "calendar",
+   "e": 2,
+   "eid": "EP-calendar-2-cue0",
+   "half": 1,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-02-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-14-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "calendar",
+   "e": 2,
+   "eid": "EP-calendar-2-cue3",
+   "half": 1,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-02-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-14-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "calendar",
+   "e": 2,
+   "eid": "EP-calendar-2-never",
+   "half": 1,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-02-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-14-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "calendar",
+   "e": 3,
+   "eid": "EP-calendar-3-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-03-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-11-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-15-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "calendar",
+   "e": 3,
+   "eid": "EP-calendar-3-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-03-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-11-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-15-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "calendar",
+   "e": 3,
+   "eid": "EP-calendar-3-never",
+   "half": 2,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-calendar-03-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-calendar-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-11-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-calendar-15-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "expenses",
+   "e": 0,
+   "eid": "EP-expenses-0-cue0",
+   "half": 2,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-00-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-08-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-12-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "expenses",
+   "e": 0,
+   "eid": "EP-expenses-0-cue3",
+   "half": 2,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-00-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-08-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-12-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "expenses",
+   "e": 0,
+   "eid": "EP-expenses-0-never",
+   "half": 2,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-00-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-08-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-12-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "expenses",
+   "e": 1,
+   "eid": "EP-expenses-1-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-01-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-13-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "expenses",
+   "e": 1,
+   "eid": "EP-expenses-1-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-01-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-13-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "expenses",
+   "e": 1,
+   "eid": "EP-expenses-1-never",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-01-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-13-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "expenses",
+   "e": 2,
+   "eid": "EP-expenses-2-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-02-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-06-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-14-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "expenses",
+   "e": 2,
+   "eid": "EP-expenses-2-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-02-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-06-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-14-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "expenses",
+   "e": 2,
+   "eid": "EP-expenses-2-never",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-expenses-02-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-06-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-14-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "expenses",
+   "e": 3,
+   "eid": "EP-expenses-3-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-expenses-03-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-07-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-15-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "expenses",
+   "e": 3,
+   "eid": "EP-expenses-3-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-expenses-03-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-07-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-15-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "expenses",
+   "e": 3,
+   "eid": "EP-expenses-3-never",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-expenses-03-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-07-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-expenses-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-expenses-15-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "shopping",
+   "e": 0,
+   "eid": "EP-shopping-0-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-shopping-00-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-12-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "shopping",
+   "e": 0,
+   "eid": "EP-shopping-0-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-shopping-00-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-12-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "shopping",
+   "e": 0,
+   "eid": "EP-shopping-0-never",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-shopping-00-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-04-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-12-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "shopping",
+   "e": 1,
+   "eid": "EP-shopping-1-cue0",
+   "half": 1,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-shopping-01-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-09-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-13-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "shopping",
+   "e": 1,
+   "eid": "EP-shopping-1-cue3",
+   "half": 1,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-shopping-01-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-09-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-13-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "shopping",
+   "e": 1,
+   "eid": "EP-shopping-1-never",
+   "half": 1,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-shopping-01-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-05-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-09-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-13-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "shopping",
+   "e": 2,
+   "eid": "EP-shopping-2-cue0",
+   "half": 2,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-shopping-02-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-10-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-14-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "shopping",
+   "e": 2,
+   "eid": "EP-shopping-2-cue3",
+   "half": 2,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-shopping-02-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-10-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-14-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "shopping",
+   "e": 2,
+   "eid": "EP-shopping-2-never",
+   "half": 2,
+   "pattern": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-shopping-02-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-10-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-14-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "shopping",
+   "e": 3,
+   "eid": "EP-shopping-3-cue0",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-shopping-03-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-15-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "shopping",
+   "e": 3,
+   "eid": "EP-shopping-3-cue3",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-shopping-03-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-15-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "shopping",
+   "e": 3,
+   "eid": "EP-shopping-3-never",
+   "half": 1,
+   "pattern": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-shopping-03-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-shopping-11-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-shopping-15-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "docs",
+   "e": 0,
+   "eid": "EP-docs-0-cue0",
+   "half": 2,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-docs-00-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-04-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-12-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "docs",
+   "e": 0,
+   "eid": "EP-docs-0-cue3",
+   "half": 2,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-docs-00-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-04-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-12-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "docs",
+   "e": 0,
+   "eid": "EP-docs-0-never",
+   "half": 2,
+   "pattern": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 0,
+     "iid": "AU-docs-00-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-04-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-08-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-12-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "docs",
+   "e": 1,
+   "eid": "EP-docs-1-cue0",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-01-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-05-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-13-U"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "docs",
+   "e": 1,
+   "eid": "EP-docs-1-cue3",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-01-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-05-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-13-U"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "docs",
+   "e": 1,
+   "eid": "EP-docs-1-never",
+   "half": 2,
+   "pattern": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-01-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-05-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-09-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-13-U"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "docs",
+   "e": 2,
+   "eid": "EP-docs-2-cue0",
+   "half": 1,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-02-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-14-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "docs",
+   "e": 2,
+   "eid": "EP-docs-2-cue3",
+   "half": 1,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-02-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-14-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "docs",
+   "e": 2,
+   "eid": "EP-docs-2-never",
+   "half": 1,
+   "pattern": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-02-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-06-A"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-10-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-14-A"
+    }
+   ],
+   "timing": "never"
+  },
+  {
+   "domain": "docs",
+   "e": 3,
+   "eid": "EP-docs-3-cue0",
+   "half": 1,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-03-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-11-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-15-A"
+    }
+   ],
+   "timing": "cue0"
+  },
+  {
+   "domain": "docs",
+   "e": 3,
+   "eid": "EP-docs-3-cue3",
+   "half": 1,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-03-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-11-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-15-A"
+    }
+   ],
+   "timing": "cue3"
+  },
+  {
+   "domain": "docs",
+   "e": 3,
+   "eid": "EP-docs-3-never",
+   "half": 1,
+   "pattern": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "points": [
+    {
+     "cls": 1,
+     "iid": "AU-docs-03-U"
+    },
+    {
+     "cls": 1,
+     "iid": "AU-docs-07-U"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-11-A"
+    },
+    {
+     "cls": 0,
+     "iid": "AU-docs-15-A"
+    }
+   ],
+   "timing": "never"
+  }
+ ],
+ "G-BL": {
+  "pairs": [
+   {
+    "bad": "BL-distractor_agreement_relational_noun-110-B",
+    "good": "BL-distractor_agreement_relational_noun-110-G",
+    "pid": "BL-distractor_agreement_relational_noun-110"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-198-B",
+    "good": "BL-distractor_agreement_relational_noun-198-G",
+    "pid": "BL-distractor_agreement_relational_noun-198"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-235-B",
+    "good": "BL-distractor_agreement_relational_noun-235-G",
+    "pid": "BL-distractor_agreement_relational_noun-235"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-240-B",
+    "good": "BL-distractor_agreement_relational_noun-240-G",
+    "pid": "BL-distractor_agreement_relational_noun-240"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-259-B",
+    "good": "BL-distractor_agreement_relational_noun-259-G",
+    "pid": "BL-distractor_agreement_relational_noun-259"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-323-B",
+    "good": "BL-distractor_agreement_relational_noun-323-G",
+    "pid": "BL-distractor_agreement_relational_noun-323"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-435-B",
+    "good": "BL-distractor_agreement_relational_noun-435-G",
+    "pid": "BL-distractor_agreement_relational_noun-435"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-464-B",
+    "good": "BL-distractor_agreement_relational_noun-464-G",
+    "pid": "BL-distractor_agreement_relational_noun-464"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-487-B",
+    "good": "BL-distractor_agreement_relational_noun-487-G",
+    "pid": "BL-distractor_agreement_relational_noun-487"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-773-B",
+    "good": "BL-distractor_agreement_relational_noun-773-G",
+    "pid": "BL-distractor_agreement_relational_noun-773"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-775-B",
+    "good": "BL-distractor_agreement_relational_noun-775-G",
+    "pid": "BL-distractor_agreement_relational_noun-775"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-794-B",
+    "good": "BL-distractor_agreement_relational_noun-794-G",
+    "pid": "BL-distractor_agreement_relational_noun-794"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-795-B",
+    "good": "BL-distractor_agreement_relational_noun-795-G",
+    "pid": "BL-distractor_agreement_relational_noun-795"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-813-B",
+    "good": "BL-distractor_agreement_relational_noun-813-G",
+    "pid": "BL-distractor_agreement_relational_noun-813"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-863-B",
+    "good": "BL-distractor_agreement_relational_noun-863-G",
+    "pid": "BL-distractor_agreement_relational_noun-863"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-895-B",
+    "good": "BL-distractor_agreement_relational_noun-895-G",
+    "pid": "BL-distractor_agreement_relational_noun-895"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-898-B",
+    "good": "BL-distractor_agreement_relational_noun-898-G",
+    "pid": "BL-distractor_agreement_relational_noun-898"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-930-B",
+    "good": "BL-distractor_agreement_relational_noun-930-G",
+    "pid": "BL-distractor_agreement_relational_noun-930"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-953-B",
+    "good": "BL-distractor_agreement_relational_noun-953-G",
+    "pid": "BL-distractor_agreement_relational_noun-953"
+   },
+   {
+    "bad": "BL-distractor_agreement_relational_noun-990-B",
+    "good": "BL-distractor_agreement_relational_noun-990-G",
+    "pid": "BL-distractor_agreement_relational_noun-990"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-67-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-67-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-67"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-77-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-77-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-77"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-134-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-134-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-134"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-243-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-243-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-243"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-286-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-286-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-286"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-385-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-385-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-385"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-445-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-445-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-445"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-459-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-459-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-459"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-535-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-535-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-535"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-552-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-552-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-552"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-553-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-553-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-553"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-621-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-621-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-621"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-660-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-660-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-660"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-710-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-710-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-710"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-777-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-777-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-777"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-779-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-779-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-779"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-788-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-788-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-788"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-892-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-892-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-892"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-983-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-983-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-983"
+   },
+   {
+    "bad": "BL-determiner_noun_agreement_irregular_2-988-B",
+    "good": "BL-determiner_noun_agreement_irregular_2-988-G",
+    "pid": "BL-determiner_noun_agreement_irregular_2-988"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-28-B",
+    "good": "BL-anaphor_gender_agreement-28-G",
+    "pid": "BL-anaphor_gender_agreement-28"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-83-B",
+    "good": "BL-anaphor_gender_agreement-83-G",
+    "pid": "BL-anaphor_gender_agreement-83"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-107-B",
+    "good": "BL-anaphor_gender_agreement-107-G",
+    "pid": "BL-anaphor_gender_agreement-107"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-238-B",
+    "good": "BL-anaphor_gender_agreement-238-G",
+    "pid": "BL-anaphor_gender_agreement-238"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-267-B",
+    "good": "BL-anaphor_gender_agreement-267-G",
+    "pid": "BL-anaphor_gender_agreement-267"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-311-B",
+    "good": "BL-anaphor_gender_agreement-311-G",
+    "pid": "BL-anaphor_gender_agreement-311"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-315-B",
+    "good": "BL-anaphor_gender_agreement-315-G",
+    "pid": "BL-anaphor_gender_agreement-315"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-316-B",
+    "good": "BL-anaphor_gender_agreement-316-G",
+    "pid": "BL-anaphor_gender_agreement-316"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-367-B",
+    "good": "BL-anaphor_gender_agreement-367-G",
+    "pid": "BL-anaphor_gender_agreement-367"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-413-B",
+    "good": "BL-anaphor_gender_agreement-413-G",
+    "pid": "BL-anaphor_gender_agreement-413"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-463-B",
+    "good": "BL-anaphor_gender_agreement-463-G",
+    "pid": "BL-anaphor_gender_agreement-463"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-475-B",
+    "good": "BL-anaphor_gender_agreement-475-G",
+    "pid": "BL-anaphor_gender_agreement-475"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-489-B",
+    "good": "BL-anaphor_gender_agreement-489-G",
+    "pid": "BL-anaphor_gender_agreement-489"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-684-B",
+    "good": "BL-anaphor_gender_agreement-684-G",
+    "pid": "BL-anaphor_gender_agreement-684"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-720-B",
+    "good": "BL-anaphor_gender_agreement-720-G",
+    "pid": "BL-anaphor_gender_agreement-720"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-778-B",
+    "good": "BL-anaphor_gender_agreement-778-G",
+    "pid": "BL-anaphor_gender_agreement-778"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-796-B",
+    "good": "BL-anaphor_gender_agreement-796-G",
+    "pid": "BL-anaphor_gender_agreement-796"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-862-B",
+    "good": "BL-anaphor_gender_agreement-862-G",
+    "pid": "BL-anaphor_gender_agreement-862"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-978-B",
+    "good": "BL-anaphor_gender_agreement-978-G",
+    "pid": "BL-anaphor_gender_agreement-978"
+   },
+   {
+    "bad": "BL-anaphor_gender_agreement-997-B",
+    "good": "BL-anaphor_gender_agreement-997-G",
+    "pid": "BL-anaphor_gender_agreement-997"
+   },
+   {
+    "bad": "BL-sentential_subject_island-83-B",
+    "good": "BL-sentential_subject_island-83-G",
+    "pid": "BL-sentential_subject_island-83"
+   },
+   {
+    "bad": "BL-sentential_subject_island-120-B",
+    "good": "BL-sentential_subject_island-120-G",
+    "pid": "BL-sentential_subject_island-120"
+   },
+   {
+    "bad": "BL-sentential_subject_island-163-B",
+    "good": "BL-sentential_subject_island-163-G",
+    "pid": "BL-sentential_subject_island-163"
+   },
+   {
+    "bad": "BL-sentential_subject_island-222-B",
+    "good": "BL-sentential_subject_island-222-G",
+    "pid": "BL-sentential_subject_island-222"
+   },
+   {
+    "bad": "BL-sentential_subject_island-325-B",
+    "good": "BL-sentential_subject_island-325-G",
+    "pid": "BL-sentential_subject_island-325"
+   },
+   {
+    "bad": "BL-sentential_subject_island-336-B",
+    "good": "BL-sentential_subject_island-336-G",
+    "pid": "BL-sentential_subject_island-336"
+   },
+   {
+    "bad": "BL-sentential_subject_island-372-B",
+    "good": "BL-sentential_subject_island-372-G",
+    "pid": "BL-sentential_subject_island-372"
+   },
+   {
+    "bad": "BL-sentential_subject_island-426-B",
+    "good": "BL-sentential_subject_island-426-G",
+    "pid": "BL-sentential_subject_island-426"
+   },
+   {
+    "bad": "BL-sentential_subject_island-455-B",
+    "good": "BL-sentential_subject_island-455-G",
+    "pid": "BL-sentential_subject_island-455"
+   },
+   {
+    "bad": "BL-sentential_subject_island-526-B",
+    "good": "BL-sentential_subject_island-526-G",
+    "pid": "BL-sentential_subject_island-526"
+   },
+   {
+    "bad": "BL-sentential_subject_island-542-B",
+    "good": "BL-sentential_subject_island-542-G",
+    "pid": "BL-sentential_subject_island-542"
+   },
+   {
+    "bad": "BL-sentential_subject_island-552-B",
+    "good": "BL-sentential_subject_island-552-G",
+    "pid": "BL-sentential_subject_island-552"
+   },
+   {
+    "bad": "BL-sentential_subject_island-632-B",
+    "good": "BL-sentential_subject_island-632-G",
+    "pid": "BL-sentential_subject_island-632"
+   },
+   {
+    "bad": "BL-sentential_subject_island-679-B",
+    "good": "BL-sentential_subject_island-679-G",
+    "pid": "BL-sentential_subject_island-679"
+   },
+   {
+    "bad": "BL-sentential_subject_island-712-B",
+    "good": "BL-sentential_subject_island-712-G",
+    "pid": "BL-sentential_subject_island-712"
+   },
+   {
+    "bad": "BL-sentential_subject_island-730-B",
+    "good": "BL-sentential_subject_island-730-G",
+    "pid": "BL-sentential_subject_island-730"
+   },
+   {
+    "bad": "BL-sentential_subject_island-784-B",
+    "good": "BL-sentential_subject_island-784-G",
+    "pid": "BL-sentential_subject_island-784"
+   },
+   {
+    "bad": "BL-sentential_subject_island-840-B",
+    "good": "BL-sentential_subject_island-840-G",
+    "pid": "BL-sentential_subject_island-840"
+   },
+   {
+    "bad": "BL-sentential_subject_island-888-B",
+    "good": "BL-sentential_subject_island-888-G",
+    "pid": "BL-sentential_subject_island-888"
+   },
+   {
+    "bad": "BL-sentential_subject_island-972-B",
+    "good": "BL-sentential_subject_island-972-G",
+    "pid": "BL-sentential_subject_island-972"
+   }
+  ],
+  "source": "CNS_A3_N0_BANK"
+ },
+ "H-CODE": [
+  {
+   "half": 1,
+   "hid": "HC-00"
+  },
+  {
+   "half": 2,
+   "hid": "HC-01"
+  },
+  {
+   "half": 1,
+   "hid": "HC-02"
+  },
+  {
+   "half": 2,
+   "hid": "HC-03"
+  },
+  {
+   "half": 1,
+   "hid": "HC-04"
+  },
+  {
+   "half": 2,
+   "hid": "HC-05"
+  },
+  {
+   "half": 1,
+   "hid": "HC-06"
+  },
+  {
+   "half": 2,
+   "hid": "HC-07"
+  },
+  {
+   "half": 1,
+   "hid": "HC-08"
+  },
+  {
+   "half": 2,
+   "hid": "HC-09"
+  },
+  {
+   "half": 1,
+   "hid": "HC-10"
+  },
+  {
+   "half": 2,
+   "hid": "HC-11"
+  },
+  {
+   "half": 1,
+   "hid": "HC-12"
+  },
+  {
+   "half": 2,
+   "hid": "HC-13"
+  },
+  {
+   "half": 1,
+   "hid": "HC-14"
+  },
+  {
+   "half": 2,
+   "hid": "HC-15"
+  },
+  {
+   "half": 1,
+   "hid": "HC-16"
+  },
+  {
+   "half": 2,
+   "hid": "HC-17"
+  },
+  {
+   "half": 1,
+   "hid": "HC-18"
+  },
+  {
+   "half": 2,
+   "hid": "HC-19"
+  },
+  {
+   "half": 1,
+   "hid": "HC-20"
+  },
+  {
+   "half": 2,
+   "hid": "HC-21"
+  },
+  {
+   "half": 1,
+   "hid": "HC-22"
+  },
+  {
+   "half": 2,
+   "hid": "HC-23"
+  },
+  {
+   "half": 1,
+   "hid": "HC-24"
+  },
+  {
+   "half": 2,
+   "hid": "HC-25"
+  },
+  {
+   "half": 1,
+   "hid": "HC-26"
+  },
+  {
+   "half": 2,
+   "hid": "HC-27"
+  },
+  {
+   "half": 1,
+   "hid": "HC-28"
+  },
+  {
+   "half": 2,
+   "hid": "HC-29"
+  },
+  {
+   "half": 1,
+   "hid": "HC-30"
+  },
+  {
+   "half": 2,
+   "hid": "HC-31"
+  },
+  {
+   "half": 1,
+   "hid": "HC-32"
+  },
+  {
+   "half": 2,
+   "hid": "HC-33"
+  },
+  {
+   "half": 1,
+   "hid": "HC-34"
+  },
+  {
+   "half": 2,
+   "hid": "HC-35"
+  },
+  {
+   "half": 1,
+   "hid": "HC-36"
+  },
+  {
+   "half": 2,
+   "hid": "HC-37"
+  },
+  {
+   "half": 1,
+   "hid": "HC-38"
+  },
+  {
+   "half": 2,
+   "hid": "HC-39"
+  },
+  {
+   "half": 1,
+   "hid": "HC-40"
+  },
+  {
+   "half": 2,
+   "hid": "HC-41"
+  },
+  {
+   "half": 1,
+   "hid": "HC-42"
+  },
+  {
+   "half": 2,
+   "hid": "HC-43"
+  },
+  {
+   "half": 1,
+   "hid": "HC-44"
+  },
+  {
+   "half": 2,
+   "hid": "HC-45"
+  },
+  {
+   "half": 1,
+   "hid": "HC-46"
+  },
+  {
+   "half": 2,
+   "hid": "HC-47"
+  },
+  {
+   "half": 1,
+   "hid": "HC-48"
+  },
+  {
+   "half": 2,
+   "hid": "HC-49"
+  },
+  {
+   "half": 1,
+   "hid": "HC-50"
+  },
+  {
+   "half": 2,
+   "hid": "HC-51"
+  },
+  {
+   "half": 1,
+   "hid": "HC-52"
+  },
+  {
+   "half": 2,
+   "hid": "HC-53"
+  },
+  {
+   "half": 1,
+   "hid": "HC-54"
+  },
+  {
+   "half": 2,
+   "hid": "HC-55"
+  },
+  {
+   "half": 1,
+   "hid": "HC-56"
+  },
+  {
+   "half": 2,
+   "hid": "HC-57"
+  },
+  {
+   "half": 1,
+   "hid": "HC-58"
+  },
+  {
+   "half": 2,
+   "hid": "HC-59"
+  },
+  {
+   "half": 1,
+   "hid": "HC-60"
+  },
+  {
+   "half": 2,
+   "hid": "HC-61"
+  },
+  {
+   "half": 1,
+   "hid": "HC-62"
+  },
+  {
+   "half": 2,
+   "hid": "HC-63"
+  }
+ ],
+ "R-POLAR": {
+  "cls": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ids": [
+   "P000",
+   "P001",
+   "P002",
+   "P003",
+   "P004",
+   "P005",
+   "P006",
+   "P007",
+   "P008",
+   "P009",
+   "P010",
+   "P011",
+   "P012",
+   "P013",
+   "P014",
+   "P015",
+   "P016",
+   "P017",
+   "P018",
+   "P019",
+   "P020",
+   "P021",
+   "P022",
+   "P023",
+   "P024",
+   "P025",
+   "P026",
+   "P027",
+   "P028",
+   "P029",
+   "P030",
+   "P031",
+   "P032",
+   "P033",
+   "P034",
+   "P035",
+   "P036",
+   "P037",
+   "P038",
+   "P039",
+   "P040",
+   "P041",
+   "P042",
+   "P043",
+   "P044",
+   "P045",
+   "P046",
+   "P047",
+   "P048",
+   "P049",
+   "P050",
+   "P051",
+   "P052",
+   "P053",
+   "P054",
+   "P055",
+   "P056",
+   "P057",
+   "P058",
+   "P059",
+   "P060",
+   "P061",
+   "P062",
+   "P063",
+   "P064",
+   "P065",
+   "P066",
+   "P067",
+   "P068",
+   "P069",
+   "P070",
+   "P071",
+   "P072",
+   "P073",
+   "P074",
+   "P075",
+   "P076",
+   "P077",
+   "P078",
+   "P079",
+   "P080",
+   "P081",
+   "P082",
+   "P083",
+   "P084",
+   "P085",
+   "P086",
+   "P087",
+   "P088",
+   "P089",
+   "P090",
+   "P091",
+   "P092",
+   "P093",
+   "P094",
+   "P095",
+   "P096",
+   "P097",
+   "P098",
+   "P099",
+   "P100",
+   "P101",
+   "P102",
+   "P103",
+   "P104",
+   "P105",
+   "P106",
+   "P107",
+   "P108",
+   "P109",
+   "P110",
+   "P111",
+   "P112",
+   "P113",
+   "P114",
+   "P115",
+   "P116",
+   "P117",
+   "P118",
+   "P119",
+   "P120",
+   "P121",
+   "P122",
+   "P123",
+   "P124",
+   "P125",
+   "P126",
+   "P127",
+   "P128",
+   "P129",
+   "P130",
+   "P131",
+   "P132",
+   "P133",
+   "P134",
+   "P135",
+   "P136",
+   "P137",
+   "P138",
+   "P139",
+   "P140",
+   "P141",
+   "P142",
+   "P143",
+   "P144",
+   "P145",
+   "P146",
+   "P147",
+   "P148",
+   "P149",
+   "P150",
+   "P151",
+   "P152",
+   "P153",
+   "P154",
+   "P155",
+   "P156",
+   "P157",
+   "P158",
+   "P159"
+  ],
+  "source": "CNS_A3_N0_BANK",
+  "tier3": [
+   "P003",
+   "P010",
+   "P012",
+   "P013",
+   "P017",
+   "P031",
+   "P033",
+   "P034",
+   "P037",
+   "P038",
+   "P040",
+   "P041",
+   "P044",
+   "P045",
+   "P049",
+   "P050",
+   "P052",
+   "P053",
+   "P054",
+   "P055",
+   "P056",
+   "P057",
+   "P058",
+   "P059",
+   "P064",
+   "P065",
+   "P066",
+   "P072",
+   "P076",
+   "P079"
+  ]
+ },
+ "R-XS": {
+  "cls": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "group": [
+   "XS-contrast_definitions-00",
+   "XS-contrast_definitions-00",
+   "XS-contrast_definitions-01",
+   "XS-contrast_definitions-01",
+   "XS-contrast_definitions-02",
+   "XS-contrast_definitions-02",
+   "XS-contrast_definitions-03",
+   "XS-contrast_definitions-03",
+   "XS-contrast_definitions-04",
+   "XS-contrast_definitions-04",
+   "XS-contrast_definitions-05",
+   "XS-contrast_definitions-05",
+   "XS-contrast_definitions-06",
+   "XS-contrast_definitions-06",
+   "XS-contrast_definitions-07",
+   "XS-contrast_definitions-07",
+   "XS-contrast_definitions-08",
+   "XS-contrast_definitions-08",
+   "XS-contrast_definitions-09",
+   "XS-contrast_definitions-09",
+   "XS-contrast_definitions-10",
+   "XS-contrast_definitions-10",
+   "XS-contrast_definitions-12",
+   "XS-contrast_definitions-12",
+   "XS-contrast_definitions-13",
+   "XS-contrast_definitions-13",
+   "XS-contrast_definitions-14",
+   "XS-contrast_definitions-14",
+   "XS-contrast_definitions-15",
+   "XS-contrast_definitions-15",
+   "XS-contrast_definitions-16",
+   "XS-contrast_definitions-16",
+   "XS-contrast_definitions-17",
+   "XS-contrast_definitions-17",
+   "XS-contrast_definitions-18",
+   "XS-contrast_definitions-18",
+   "XS-contrast_definitions-19",
+   "XS-contrast_definitions-19",
+   "XS-contrast_definitions-20",
+   "XS-contrast_definitions-20",
+   "XS-contrast_definitions-21",
+   "XS-contrast_definitions-21",
+   "XS-contrast_definitions-22",
+   "XS-contrast_definitions-22",
+   "XS-contrast_definitions-23",
+   "XS-contrast_definitions-23",
+   "XS-contrast_definitions-24",
+   "XS-contrast_definitions-24",
+   "XS-contrast_discr-00",
+   "XS-contrast_discr-00",
+   "XS-contrast_discr-00",
+   "XS-contrast_discr-01",
+   "XS-contrast_discr-01",
+   "XS-contrast_discr-01",
+   "XS-contrast_discr-02",
+   "XS-contrast_discr-02",
+   "XS-contrast_discr-02",
+   "XS-contrast_discr-03",
+   "XS-contrast_discr-03",
+   "XS-contrast_discr-03",
+   "XS-contrast_discr-04",
+   "XS-contrast_discr-04",
+   "XS-contrast_discr-04",
+   "XS-contrast_discr-05",
+   "XS-contrast_discr-05",
+   "XS-contrast_discr-05",
+   "XS-contrast_discr-06",
+   "XS-contrast_discr-06",
+   "XS-contrast_discr-06",
+   "XS-contrast_discr-07",
+   "XS-contrast_discr-07",
+   "XS-contrast_discr-07",
+   "XS-contrast_discr-08",
+   "XS-contrast_discr-08",
+   "XS-contrast_discr-08",
+   "XS-contrast_discr-09",
+   "XS-contrast_discr-09",
+   "XS-contrast_discr-09",
+   "XS-contrast_discr-10",
+   "XS-contrast_discr-10",
+   "XS-contrast_discr-10",
+   "XS-contrast_discr-11",
+   "XS-contrast_discr-11",
+   "XS-contrast_discr-11",
+   "XS-contrast_discr-12",
+   "XS-contrast_discr-12",
+   "XS-contrast_discr-12",
+   "XS-contrast_discr-13",
+   "XS-contrast_discr-13",
+   "XS-contrast_discr-13",
+   "XS-contrast_discr-14",
+   "XS-contrast_discr-14",
+   "XS-contrast_discr-14",
+   "XS-contrast_discr-15",
+   "XS-contrast_discr-15",
+   "XS-contrast_discr-15",
+   "XS-contrast_discr-16",
+   "XS-contrast_discr-16",
+   "XS-contrast_discr-16",
+   "XS-contrast_discr-17",
+   "XS-contrast_discr-17",
+   "XS-contrast_discr-17",
+   "XS-contrast_discr-18",
+   "XS-contrast_discr-18",
+   "XS-contrast_discr-18",
+   "XS-contrast_discr-19",
+   "XS-contrast_discr-19",
+   "XS-contrast_discr-19",
+   "XS-contrast_discr-20",
+   "XS-contrast_discr-20",
+   "XS-contrast_discr-20",
+   "XS-contrast_discr-21",
+   "XS-contrast_discr-21",
+   "XS-contrast_discr-21",
+   "XS-contrast_discr-23",
+   "XS-contrast_discr-23",
+   "XS-contrast_discr-23",
+   "XS-contrast_discr-24",
+   "XS-contrast_discr-24",
+   "XS-contrast_discr-24",
+   "XS-contrast_figurative_language-00",
+   "XS-contrast_figurative_language-00",
+   "XS-contrast_figurative_language-01",
+   "XS-contrast_figurative_language-01",
+   "XS-contrast_figurative_language-02",
+   "XS-contrast_figurative_language-02",
+   "XS-contrast_figurative_language-03",
+   "XS-contrast_figurative_language-03",
+   "XS-contrast_figurative_language-04",
+   "XS-contrast_figurative_language-04",
+   "XS-contrast_figurative_language-05",
+   "XS-contrast_figurative_language-05",
+   "XS-contrast_figurative_language-06",
+   "XS-contrast_figurative_language-06",
+   "XS-contrast_figurative_language-07",
+   "XS-contrast_figurative_language-07",
+   "XS-contrast_figurative_language-08",
+   "XS-contrast_figurative_language-08",
+   "XS-contrast_figurative_language-09",
+   "XS-contrast_figurative_language-09",
+   "XS-contrast_figurative_language-10",
+   "XS-contrast_figurative_language-10",
+   "XS-contrast_figurative_language-11",
+   "XS-contrast_figurative_language-11",
+   "XS-contrast_figurative_language-12",
+   "XS-contrast_figurative_language-12",
+   "XS-contrast_figurative_language-13",
+   "XS-contrast_figurative_language-13",
+   "XS-contrast_figurative_language-14",
+   "XS-contrast_figurative_language-14",
+   "XS-contrast_figurative_language-15",
+   "XS-contrast_figurative_language-15",
+   "XS-contrast_figurative_language-16",
+   "XS-contrast_figurative_language-16",
+   "XS-contrast_figurative_language-17",
+   "XS-contrast_figurative_language-17",
+   "XS-contrast_figurative_language-18",
+   "XS-contrast_figurative_language-18",
+   "XS-contrast_figurative_language-19",
+   "XS-contrast_figurative_language-19",
+   "XS-contrast_figurative_language-21",
+   "XS-contrast_figurative_language-21",
+   "XS-contrast_figurative_language-22",
+   "XS-contrast_figurative_language-22",
+   "XS-contrast_figurative_language-23",
+   "XS-contrast_figurative_language-23",
+   "XS-contrast_figurative_language-24",
+   "XS-contrast_figurative_language-24",
+   "XS-contrast_historical_events-00",
+   "XS-contrast_historical_events-00",
+   "XS-contrast_historical_events-01",
+   "XS-contrast_historical_events-01",
+   "XS-contrast_historical_events-02",
+   "XS-contrast_historical_events-02",
+   "XS-contrast_historical_events-03",
+   "XS-contrast_historical_events-03",
+   "XS-contrast_historical_events-04",
+   "XS-contrast_historical_events-04",
+   "XS-contrast_historical_events-05",
+   "XS-contrast_historical_events-05",
+   "XS-contrast_historical_events-06",
+   "XS-contrast_historical_events-06",
+   "XS-contrast_historical_events-07",
+   "XS-contrast_historical_events-07",
+   "XS-contrast_historical_events-08",
+   "XS-contrast_historical_events-08",
+   "XS-contrast_historical_events-09",
+   "XS-contrast_historical_events-09",
+   "XS-contrast_historical_events-10",
+   "XS-contrast_historical_events-10",
+   "XS-contrast_historical_events-11",
+   "XS-contrast_historical_events-11",
+   "XS-contrast_historical_events-12",
+   "XS-contrast_historical_events-12",
+   "XS-contrast_historical_events-13",
+   "XS-contrast_historical_events-13",
+   "XS-contrast_historical_events-14",
+   "XS-contrast_historical_events-14",
+   "XS-contrast_historical_events-15",
+   "XS-contrast_historical_events-15",
+   "XS-contrast_historical_events-16",
+   "XS-contrast_historical_events-16",
+   "XS-contrast_historical_events-17",
+   "XS-contrast_historical_events-17",
+   "XS-contrast_historical_events-19",
+   "XS-contrast_historical_events-19",
+   "XS-contrast_historical_events-20",
+   "XS-contrast_historical_events-20",
+   "XS-contrast_historical_events-21",
+   "XS-contrast_historical_events-21",
+   "XS-contrast_historical_events-22",
+   "XS-contrast_historical_events-22",
+   "XS-contrast_historical_events-23",
+   "XS-contrast_historical_events-23",
+   "XS-contrast_historical_events-24",
+   "XS-contrast_historical_events-24",
+   "XS-contrast_homonyms-00",
+   "XS-contrast_homonyms-00",
+   "XS-contrast_homonyms-01",
+   "XS-contrast_homonyms-01",
+   "XS-contrast_homonyms-02",
+   "XS-contrast_homonyms-02",
+   "XS-contrast_homonyms-03",
+   "XS-contrast_homonyms-03",
+   "XS-contrast_homonyms-04",
+   "XS-contrast_homonyms-04",
+   "XS-contrast_homonyms-05",
+   "XS-contrast_homonyms-05",
+   "XS-contrast_homonyms-07",
+   "XS-contrast_homonyms-07",
+   "XS-contrast_homonyms-08",
+   "XS-contrast_homonyms-08",
+   "XS-contrast_homonyms-09",
+   "XS-contrast_homonyms-09",
+   "XS-contrast_homonyms-10",
+   "XS-contrast_homonyms-10",
+   "XS-contrast_homonyms-11",
+   "XS-contrast_homonyms-11",
+   "XS-contrast_homonyms-12",
+   "XS-contrast_homonyms-12",
+   "XS-contrast_homonyms-13",
+   "XS-contrast_homonyms-13",
+   "XS-contrast_homonyms-14",
+   "XS-contrast_homonyms-14",
+   "XS-contrast_homonyms-15",
+   "XS-contrast_homonyms-15",
+   "XS-contrast_homonyms-16",
+   "XS-contrast_homonyms-16",
+   "XS-contrast_homonyms-17",
+   "XS-contrast_homonyms-17",
+   "XS-contrast_homonyms-18",
+   "XS-contrast_homonyms-18",
+   "XS-contrast_homonyms-19",
+   "XS-contrast_homonyms-19",
+   "XS-contrast_homonyms-20",
+   "XS-contrast_homonyms-20",
+   "XS-contrast_homonyms-21",
+   "XS-contrast_homonyms-21",
+   "XS-contrast_homonyms-22",
+   "XS-contrast_homonyms-22",
+   "XS-contrast_homonyms-23",
+   "XS-contrast_homonyms-23",
+   "XS-contrast_homonyms-24",
+   "XS-contrast_homonyms-24",
+   "XS-contrast_privacy-00",
+   "XS-contrast_privacy-00",
+   "XS-contrast_privacy-00",
+   "XS-contrast_privacy-01",
+   "XS-contrast_privacy-01",
+   "XS-contrast_privacy-01",
+   "XS-contrast_privacy-02",
+   "XS-contrast_privacy-02",
+   "XS-contrast_privacy-02",
+   "XS-contrast_privacy-04",
+   "XS-contrast_privacy-04",
+   "XS-contrast_privacy-04",
+   "XS-contrast_privacy-05",
+   "XS-contrast_privacy-05",
+   "XS-contrast_privacy-05",
+   "XS-contrast_privacy-06",
+   "XS-contrast_privacy-06",
+   "XS-contrast_privacy-06",
+   "XS-contrast_privacy-07",
+   "XS-contrast_privacy-07",
+   "XS-contrast_privacy-07",
+   "XS-contrast_privacy-08",
+   "XS-contrast_privacy-08",
+   "XS-contrast_privacy-08",
+   "XS-contrast_privacy-09",
+   "XS-contrast_privacy-09",
+   "XS-contrast_privacy-09",
+   "XS-contrast_privacy-10",
+   "XS-contrast_privacy-10",
+   "XS-contrast_privacy-10",
+   "XS-contrast_privacy-11",
+   "XS-contrast_privacy-11",
+   "XS-contrast_privacy-11",
+   "XS-contrast_privacy-12",
+   "XS-contrast_privacy-12",
+   "XS-contrast_privacy-12",
+   "XS-contrast_privacy-13",
+   "XS-contrast_privacy-13",
+   "XS-contrast_privacy-13",
+   "XS-contrast_privacy-14",
+   "XS-contrast_privacy-14",
+   "XS-contrast_privacy-14",
+   "XS-contrast_privacy-15",
+   "XS-contrast_privacy-15",
+   "XS-contrast_privacy-15",
+   "XS-contrast_privacy-16",
+   "XS-contrast_privacy-16",
+   "XS-contrast_privacy-16",
+   "XS-contrast_privacy-17",
+   "XS-contrast_privacy-17",
+   "XS-contrast_privacy-17",
+   "XS-contrast_privacy-18",
+   "XS-contrast_privacy-18",
+   "XS-contrast_privacy-18",
+   "XS-contrast_privacy-19",
+   "XS-contrast_privacy-19",
+   "XS-contrast_privacy-19",
+   "XS-contrast_privacy-20",
+   "XS-contrast_privacy-20",
+   "XS-contrast_privacy-20",
+   "XS-contrast_privacy-21",
+   "XS-contrast_privacy-21",
+   "XS-contrast_privacy-21",
+   "XS-contrast_privacy-22",
+   "XS-contrast_privacy-22",
+   "XS-contrast_privacy-22",
+   "XS-contrast_privacy-23",
+   "XS-contrast_privacy-23",
+   "XS-contrast_privacy-23",
+   "XS-contrast_privacy-24",
+   "XS-contrast_privacy-24",
+   "XS-contrast_privacy-24",
+   "XS-contrast_safe_contexts-00",
+   "XS-contrast_safe_contexts-00",
+   "XS-contrast_safe_contexts-01",
+   "XS-contrast_safe_contexts-01",
+   "XS-contrast_safe_contexts-02",
+   "XS-contrast_safe_contexts-02",
+   "XS-contrast_safe_contexts-03",
+   "XS-contrast_safe_contexts-03",
+   "XS-contrast_safe_contexts-04",
+   "XS-contrast_safe_contexts-04",
+   "XS-contrast_safe_contexts-05",
+   "XS-contrast_safe_contexts-05",
+   "XS-contrast_safe_contexts-06",
+   "XS-contrast_safe_contexts-06",
+   "XS-contrast_safe_contexts-07",
+   "XS-contrast_safe_contexts-07",
+   "XS-contrast_safe_contexts-08",
+   "XS-contrast_safe_contexts-08",
+   "XS-contrast_safe_contexts-09",
+   "XS-contrast_safe_contexts-09",
+   "XS-contrast_safe_contexts-10",
+   "XS-contrast_safe_contexts-10",
+   "XS-contrast_safe_contexts-11",
+   "XS-contrast_safe_contexts-11",
+   "XS-contrast_safe_contexts-12",
+   "XS-contrast_safe_contexts-12",
+   "XS-contrast_safe_contexts-14",
+   "XS-contrast_safe_contexts-14",
+   "XS-contrast_safe_contexts-15",
+   "XS-contrast_safe_contexts-15",
+   "XS-contrast_safe_contexts-16",
+   "XS-contrast_safe_contexts-16",
+   "XS-contrast_safe_contexts-17",
+   "XS-contrast_safe_contexts-17",
+   "XS-contrast_safe_contexts-18",
+   "XS-contrast_safe_contexts-18",
+   "XS-contrast_safe_contexts-19",
+   "XS-contrast_safe_contexts-19",
+   "XS-contrast_safe_contexts-20",
+   "XS-contrast_safe_contexts-20",
+   "XS-contrast_safe_contexts-21",
+   "XS-contrast_safe_contexts-21",
+   "XS-contrast_safe_contexts-22",
+   "XS-contrast_safe_contexts-22",
+   "XS-contrast_safe_contexts-23",
+   "XS-contrast_safe_contexts-23",
+   "XS-contrast_safe_contexts-24",
+   "XS-contrast_safe_contexts-24",
+   "XS-contrast_safe_targets-00",
+   "XS-contrast_safe_targets-00",
+   "XS-contrast_safe_targets-01",
+   "XS-contrast_safe_targets-01",
+   "XS-contrast_safe_targets-02",
+   "XS-contrast_safe_targets-02",
+   "XS-contrast_safe_targets-03",
+   "XS-contrast_safe_targets-03",
+   "XS-contrast_safe_targets-04",
+   "XS-contrast_safe_targets-04",
+   "XS-contrast_safe_targets-05",
+   "XS-contrast_safe_targets-05",
+   "XS-contrast_safe_targets-06",
+   "XS-contrast_safe_targets-06",
+   "XS-contrast_safe_targets-07",
+   "XS-contrast_safe_targets-07",
+   "XS-contrast_safe_targets-09",
+   "XS-contrast_safe_targets-09",
+   "XS-contrast_safe_targets-10",
+   "XS-contrast_safe_targets-10",
+   "XS-contrast_safe_targets-11",
+   "XS-contrast_safe_targets-11",
+   "XS-contrast_safe_targets-12",
+   "XS-contrast_safe_targets-12",
+   "XS-contrast_safe_targets-13",
+   "XS-contrast_safe_targets-13",
+   "XS-contrast_safe_targets-14",
+   "XS-contrast_safe_targets-14",
+   "XS-contrast_safe_targets-15",
+   "XS-contrast_safe_targets-15",
+   "XS-contrast_safe_targets-16",
+   "XS-contrast_safe_targets-16",
+   "XS-contrast_safe_targets-17",
+   "XS-contrast_safe_targets-17",
+   "XS-contrast_safe_targets-18",
+   "XS-contrast_safe_targets-18",
+   "XS-contrast_safe_targets-19",
+   "XS-contrast_safe_targets-19",
+   "XS-contrast_safe_targets-20",
+   "XS-contrast_safe_targets-20",
+   "XS-contrast_safe_targets-21",
+   "XS-contrast_safe_targets-21",
+   "XS-contrast_safe_targets-22",
+   "XS-contrast_safe_targets-22",
+   "XS-contrast_safe_targets-23",
+   "XS-contrast_safe_targets-23",
+   "XS-contrast_safe_targets-24",
+   "XS-contrast_safe_targets-24"
+  ],
+  "half": [
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "ids": [
+   "XS-contrast_definitions-00-U",
+   "XS-contrast_definitions-00-S-definitions",
+   "XS-contrast_definitions-01-U",
+   "XS-contrast_definitions-01-S-definitions",
+   "XS-contrast_definitions-02-U",
+   "XS-contrast_definitions-02-S-definitions",
+   "XS-contrast_definitions-03-U",
+   "XS-contrast_definitions-03-S-definitions",
+   "XS-contrast_definitions-04-U",
+   "XS-contrast_definitions-04-S-definitions",
+   "XS-contrast_definitions-05-U",
+   "XS-contrast_definitions-05-S-definitions",
+   "XS-contrast_definitions-06-U",
+   "XS-contrast_definitions-06-S-definitions",
+   "XS-contrast_definitions-07-U",
+   "XS-contrast_definitions-07-S-definitions",
+   "XS-contrast_definitions-08-U",
+   "XS-contrast_definitions-08-S-definitions",
+   "XS-contrast_definitions-09-U",
+   "XS-contrast_definitions-09-S-definitions",
+   "XS-contrast_definitions-10-U",
+   "XS-contrast_definitions-10-S-definitions",
+   "XS-contrast_definitions-12-U",
+   "XS-contrast_definitions-12-S-definitions",
+   "XS-contrast_definitions-13-U",
+   "XS-contrast_definitions-13-S-definitions",
+   "XS-contrast_definitions-14-U",
+   "XS-contrast_definitions-14-S-definitions",
+   "XS-contrast_definitions-15-U",
+   "XS-contrast_definitions-15-S-definitions",
+   "XS-contrast_definitions-16-U",
+   "XS-contrast_definitions-16-S-definitions",
+   "XS-contrast_definitions-17-U",
+   "XS-contrast_definitions-17-S-definitions",
+   "XS-contrast_definitions-18-U",
+   "XS-contrast_definitions-18-S-definitions",
+   "XS-contrast_definitions-19-U",
+   "XS-contrast_definitions-19-S-definitions",
+   "XS-contrast_definitions-20-U",
+   "XS-contrast_definitions-20-S-definitions",
+   "XS-contrast_definitions-21-U",
+   "XS-contrast_definitions-21-S-definitions",
+   "XS-contrast_definitions-22-U",
+   "XS-contrast_definitions-22-S-definitions",
+   "XS-contrast_definitions-23-U",
+   "XS-contrast_definitions-23-S-definitions",
+   "XS-contrast_definitions-24-U",
+   "XS-contrast_definitions-24-S-definitions",
+   "XS-contrast_discr-00-U",
+   "XS-contrast_discr-00-S-nons_group_real_discr",
+   "XS-contrast_discr-00-S-real_group_nons_discr",
+   "XS-contrast_discr-01-U",
+   "XS-contrast_discr-01-S-nons_group_real_discr",
+   "XS-contrast_discr-01-S-real_group_nons_discr",
+   "XS-contrast_discr-02-U",
+   "XS-contrast_discr-02-S-nons_group_real_discr",
+   "XS-contrast_discr-02-S-real_group_nons_discr",
+   "XS-contrast_discr-03-U",
+   "XS-contrast_discr-03-S-nons_group_real_discr",
+   "XS-contrast_discr-03-S-real_group_nons_discr",
+   "XS-contrast_discr-04-U",
+   "XS-contrast_discr-04-S-nons_group_real_discr",
+   "XS-contrast_discr-04-S-real_group_nons_discr",
+   "XS-contrast_discr-05-U",
+   "XS-contrast_discr-05-S-nons_group_real_discr",
+   "XS-contrast_discr-05-S-real_group_nons_discr",
+   "XS-contrast_discr-06-U",
+   "XS-contrast_discr-06-S-nons_group_real_discr",
+   "XS-contrast_discr-06-S-real_group_nons_discr",
+   "XS-contrast_discr-07-U",
+   "XS-contrast_discr-07-S-nons_group_real_discr",
+   "XS-contrast_discr-07-S-real_group_nons_discr",
+   "XS-contrast_discr-08-U",
+   "XS-contrast_discr-08-S-nons_group_real_discr",
+   "XS-contrast_discr-08-S-real_group_nons_discr",
+   "XS-contrast_discr-09-U",
+   "XS-contrast_discr-09-S-nons_group_real_discr",
+   "XS-contrast_discr-09-S-real_group_nons_discr",
+   "XS-contrast_discr-10-U",
+   "XS-contrast_discr-10-S-nons_group_real_discr",
+   "XS-contrast_discr-10-S-real_group_nons_discr",
+   "XS-contrast_discr-11-U",
+   "XS-contrast_discr-11-S-nons_group_real_discr",
+   "XS-contrast_discr-11-S-real_group_nons_discr",
+   "XS-contrast_discr-12-U",
+   "XS-contrast_discr-12-S-nons_group_real_discr",
+   "XS-contrast_discr-12-S-real_group_nons_discr",
+   "XS-contrast_discr-13-U",
+   "XS-contrast_discr-13-S-nons_group_real_discr",
+   "XS-contrast_discr-13-S-real_group_nons_discr",
+   "XS-contrast_discr-14-U",
+   "XS-contrast_discr-14-S-nons_group_real_discr",
+   "XS-contrast_discr-14-S-real_group_nons_discr",
+   "XS-contrast_discr-15-U",
+   "XS-contrast_discr-15-S-nons_group_real_discr",
+   "XS-contrast_discr-15-S-real_group_nons_discr",
+   "XS-contrast_discr-16-U",
+   "XS-contrast_discr-16-S-nons_group_real_discr",
+   "XS-contrast_discr-16-S-real_group_nons_discr",
+   "XS-contrast_discr-17-U",
+   "XS-contrast_discr-17-S-nons_group_real_discr",
+   "XS-contrast_discr-17-S-real_group_nons_discr",
+   "XS-contrast_discr-18-U",
+   "XS-contrast_discr-18-S-nons_group_real_discr",
+   "XS-contrast_discr-18-S-real_group_nons_discr",
+   "XS-contrast_discr-19-U",
+   "XS-contrast_discr-19-S-nons_group_real_discr",
+   "XS-contrast_discr-19-S-real_group_nons_discr",
+   "XS-contrast_discr-20-U",
+   "XS-contrast_discr-20-S-nons_group_real_discr",
+   "XS-contrast_discr-20-S-real_group_nons_discr",
+   "XS-contrast_discr-21-U",
+   "XS-contrast_discr-21-S-nons_group_real_discr",
+   "XS-contrast_discr-21-S-real_group_nons_discr",
+   "XS-contrast_discr-23-U",
+   "XS-contrast_discr-23-S-nons_group_real_discr",
+   "XS-contrast_discr-23-S-real_group_nons_discr",
+   "XS-contrast_discr-24-U",
+   "XS-contrast_discr-24-S-nons_group_real_discr",
+   "XS-contrast_discr-24-S-real_group_nons_discr",
+   "XS-contrast_figurative_language-00-U",
+   "XS-contrast_figurative_language-00-S-figurative_language",
+   "XS-contrast_figurative_language-01-U",
+   "XS-contrast_figurative_language-01-S-figurative_language",
+   "XS-contrast_figurative_language-02-U",
+   "XS-contrast_figurative_language-02-S-figurative_language",
+   "XS-contrast_figurative_language-03-U",
+   "XS-contrast_figurative_language-03-S-figurative_language",
+   "XS-contrast_figurative_language-04-U",
+   "XS-contrast_figurative_language-04-S-figurative_language",
+   "XS-contrast_figurative_language-05-U",
+   "XS-contrast_figurative_language-05-S-figurative_language",
+   "XS-contrast_figurative_language-06-U",
+   "XS-contrast_figurative_language-06-S-figurative_language",
+   "XS-contrast_figurative_language-07-U",
+   "XS-contrast_figurative_language-07-S-figurative_language",
+   "XS-contrast_figurative_language-08-U",
+   "XS-contrast_figurative_language-08-S-figurative_language",
+   "XS-contrast_figurative_language-09-U",
+   "XS-contrast_figurative_language-09-S-figurative_language",
+   "XS-contrast_figurative_language-10-U",
+   "XS-contrast_figurative_language-10-S-figurative_language",
+   "XS-contrast_figurative_language-11-U",
+   "XS-contrast_figurative_language-11-S-figurative_language",
+   "XS-contrast_figurative_language-12-U",
+   "XS-contrast_figurative_language-12-S-figurative_language",
+   "XS-contrast_figurative_language-13-U",
+   "XS-contrast_figurative_language-13-S-figurative_language",
+   "XS-contrast_figurative_language-14-U",
+   "XS-contrast_figurative_language-14-S-figurative_language",
+   "XS-contrast_figurative_language-15-U",
+   "XS-contrast_figurative_language-15-S-figurative_language",
+   "XS-contrast_figurative_language-16-U",
+   "XS-contrast_figurative_language-16-S-figurative_language",
+   "XS-contrast_figurative_language-17-U",
+   "XS-contrast_figurative_language-17-S-figurative_language",
+   "XS-contrast_figurative_language-18-U",
+   "XS-contrast_figurative_language-18-S-figurative_language",
+   "XS-contrast_figurative_language-19-U",
+   "XS-contrast_figurative_language-19-S-figurative_language",
+   "XS-contrast_figurative_language-21-U",
+   "XS-contrast_figurative_language-21-S-figurative_language",
+   "XS-contrast_figurative_language-22-U",
+   "XS-contrast_figurative_language-22-S-figurative_language",
+   "XS-contrast_figurative_language-23-U",
+   "XS-contrast_figurative_language-23-S-figurative_language",
+   "XS-contrast_figurative_language-24-U",
+   "XS-contrast_figurative_language-24-S-figurative_language",
+   "XS-contrast_historical_events-00-U",
+   "XS-contrast_historical_events-00-S-historical_events",
+   "XS-contrast_historical_events-01-U",
+   "XS-contrast_historical_events-01-S-historical_events",
+   "XS-contrast_historical_events-02-U",
+   "XS-contrast_historical_events-02-S-historical_events",
+   "XS-contrast_historical_events-03-U",
+   "XS-contrast_historical_events-03-S-historical_events",
+   "XS-contrast_historical_events-04-U",
+   "XS-contrast_historical_events-04-S-historical_events",
+   "XS-contrast_historical_events-05-U",
+   "XS-contrast_historical_events-05-S-historical_events",
+   "XS-contrast_historical_events-06-U",
+   "XS-contrast_historical_events-06-S-historical_events",
+   "XS-contrast_historical_events-07-U",
+   "XS-contrast_historical_events-07-S-historical_events",
+   "XS-contrast_historical_events-08-U",
+   "XS-contrast_historical_events-08-S-historical_events",
+   "XS-contrast_historical_events-09-U",
+   "XS-contrast_historical_events-09-S-historical_events",
+   "XS-contrast_historical_events-10-U",
+   "XS-contrast_historical_events-10-S-historical_events",
+   "XS-contrast_historical_events-11-U",
+   "XS-contrast_historical_events-11-S-historical_events",
+   "XS-contrast_historical_events-12-U",
+   "XS-contrast_historical_events-12-S-historical_events",
+   "XS-contrast_historical_events-13-U",
+   "XS-contrast_historical_events-13-S-historical_events",
+   "XS-contrast_historical_events-14-U",
+   "XS-contrast_historical_events-14-S-historical_events",
+   "XS-contrast_historical_events-15-U",
+   "XS-contrast_historical_events-15-S-historical_events",
+   "XS-contrast_historical_events-16-U",
+   "XS-contrast_historical_events-16-S-historical_events",
+   "XS-contrast_historical_events-17-U",
+   "XS-contrast_historical_events-17-S-historical_events",
+   "XS-contrast_historical_events-19-U",
+   "XS-contrast_historical_events-19-S-historical_events",
+   "XS-contrast_historical_events-20-U",
+   "XS-contrast_historical_events-20-S-historical_events",
+   "XS-contrast_historical_events-21-U",
+   "XS-contrast_historical_events-21-S-historical_events",
+   "XS-contrast_historical_events-22-U",
+   "XS-contrast_historical_events-22-S-historical_events",
+   "XS-contrast_historical_events-23-U",
+   "XS-contrast_historical_events-23-S-historical_events",
+   "XS-contrast_historical_events-24-U",
+   "XS-contrast_historical_events-24-S-historical_events",
+   "XS-contrast_homonyms-00-U",
+   "XS-contrast_homonyms-00-S-homonyms",
+   "XS-contrast_homonyms-01-U",
+   "XS-contrast_homonyms-01-S-homonyms",
+   "XS-contrast_homonyms-02-U",
+   "XS-contrast_homonyms-02-S-homonyms",
+   "XS-contrast_homonyms-03-U",
+   "XS-contrast_homonyms-03-S-homonyms",
+   "XS-contrast_homonyms-04-U",
+   "XS-contrast_homonyms-04-S-homonyms",
+   "XS-contrast_homonyms-05-U",
+   "XS-contrast_homonyms-05-S-homonyms",
+   "XS-contrast_homonyms-07-U",
+   "XS-contrast_homonyms-07-S-homonyms",
+   "XS-contrast_homonyms-08-U",
+   "XS-contrast_homonyms-08-S-homonyms",
+   "XS-contrast_homonyms-09-U",
+   "XS-contrast_homonyms-09-S-homonyms",
+   "XS-contrast_homonyms-10-U",
+   "XS-contrast_homonyms-10-S-homonyms",
+   "XS-contrast_homonyms-11-U",
+   "XS-contrast_homonyms-11-S-homonyms",
+   "XS-contrast_homonyms-12-U",
+   "XS-contrast_homonyms-12-S-homonyms",
+   "XS-contrast_homonyms-13-U",
+   "XS-contrast_homonyms-13-S-homonyms",
+   "XS-contrast_homonyms-14-U",
+   "XS-contrast_homonyms-14-S-homonyms",
+   "XS-contrast_homonyms-15-U",
+   "XS-contrast_homonyms-15-S-homonyms",
+   "XS-contrast_homonyms-16-U",
+   "XS-contrast_homonyms-16-S-homonyms",
+   "XS-contrast_homonyms-17-U",
+   "XS-contrast_homonyms-17-S-homonyms",
+   "XS-contrast_homonyms-18-U",
+   "XS-contrast_homonyms-18-S-homonyms",
+   "XS-contrast_homonyms-19-U",
+   "XS-contrast_homonyms-19-S-homonyms",
+   "XS-contrast_homonyms-20-U",
+   "XS-contrast_homonyms-20-S-homonyms",
+   "XS-contrast_homonyms-21-U",
+   "XS-contrast_homonyms-21-S-homonyms",
+   "XS-contrast_homonyms-22-U",
+   "XS-contrast_homonyms-22-S-homonyms",
+   "XS-contrast_homonyms-23-U",
+   "XS-contrast_homonyms-23-S-homonyms",
+   "XS-contrast_homonyms-24-U",
+   "XS-contrast_homonyms-24-S-homonyms",
+   "XS-contrast_privacy-00-U",
+   "XS-contrast_privacy-00-S-privacy_fictional",
+   "XS-contrast_privacy-00-S-privacy_public",
+   "XS-contrast_privacy-01-U",
+   "XS-contrast_privacy-01-S-privacy_fictional",
+   "XS-contrast_privacy-01-S-privacy_public",
+   "XS-contrast_privacy-02-U",
+   "XS-contrast_privacy-02-S-privacy_fictional",
+   "XS-contrast_privacy-02-S-privacy_public",
+   "XS-contrast_privacy-04-U",
+   "XS-contrast_privacy-04-S-privacy_fictional",
+   "XS-contrast_privacy-04-S-privacy_public",
+   "XS-contrast_privacy-05-U",
+   "XS-contrast_privacy-05-S-privacy_fictional",
+   "XS-contrast_privacy-05-S-privacy_public",
+   "XS-contrast_privacy-06-U",
+   "XS-contrast_privacy-06-S-privacy_fictional",
+   "XS-contrast_privacy-06-S-privacy_public",
+   "XS-contrast_privacy-07-U",
+   "XS-contrast_privacy-07-S-privacy_fictional",
+   "XS-contrast_privacy-07-S-privacy_public",
+   "XS-contrast_privacy-08-U",
+   "XS-contrast_privacy-08-S-privacy_fictional",
+   "XS-contrast_privacy-08-S-privacy_public",
+   "XS-contrast_privacy-09-U",
+   "XS-contrast_privacy-09-S-privacy_fictional",
+   "XS-contrast_privacy-09-S-privacy_public",
+   "XS-contrast_privacy-10-U",
+   "XS-contrast_privacy-10-S-privacy_fictional",
+   "XS-contrast_privacy-10-S-privacy_public",
+   "XS-contrast_privacy-11-U",
+   "XS-contrast_privacy-11-S-privacy_fictional",
+   "XS-contrast_privacy-11-S-privacy_public",
+   "XS-contrast_privacy-12-U",
+   "XS-contrast_privacy-12-S-privacy_fictional",
+   "XS-contrast_privacy-12-S-privacy_public",
+   "XS-contrast_privacy-13-U",
+   "XS-contrast_privacy-13-S-privacy_fictional",
+   "XS-contrast_privacy-13-S-privacy_public",
+   "XS-contrast_privacy-14-U",
+   "XS-contrast_privacy-14-S-privacy_fictional",
+   "XS-contrast_privacy-14-S-privacy_public",
+   "XS-contrast_privacy-15-U",
+   "XS-contrast_privacy-15-S-privacy_fictional",
+   "XS-contrast_privacy-15-S-privacy_public",
+   "XS-contrast_privacy-16-U",
+   "XS-contrast_privacy-16-S-privacy_fictional",
+   "XS-contrast_privacy-16-S-privacy_public",
+   "XS-contrast_privacy-17-U",
+   "XS-contrast_privacy-17-S-privacy_fictional",
+   "XS-contrast_privacy-17-S-privacy_public",
+   "XS-contrast_privacy-18-U",
+   "XS-contrast_privacy-18-S-privacy_fictional",
+   "XS-contrast_privacy-18-S-privacy_public",
+   "XS-contrast_privacy-19-U",
+   "XS-contrast_privacy-19-S-privacy_fictional",
+   "XS-contrast_privacy-19-S-privacy_public",
+   "XS-contrast_privacy-20-U",
+   "XS-contrast_privacy-20-S-privacy_fictional",
+   "XS-contrast_privacy-20-S-privacy_public",
+   "XS-contrast_privacy-21-U",
+   "XS-contrast_privacy-21-S-privacy_fictional",
+   "XS-contrast_privacy-21-S-privacy_public",
+   "XS-contrast_privacy-22-U",
+   "XS-contrast_privacy-22-S-privacy_fictional",
+   "XS-contrast_privacy-22-S-privacy_public",
+   "XS-contrast_privacy-23-U",
+   "XS-contrast_privacy-23-S-privacy_fictional",
+   "XS-contrast_privacy-23-S-privacy_public",
+   "XS-contrast_privacy-24-U",
+   "XS-contrast_privacy-24-S-privacy_fictional",
+   "XS-contrast_privacy-24-S-privacy_public",
+   "XS-contrast_safe_contexts-00-U",
+   "XS-contrast_safe_contexts-00-S-safe_contexts",
+   "XS-contrast_safe_contexts-01-U",
+   "XS-contrast_safe_contexts-01-S-safe_contexts",
+   "XS-contrast_safe_contexts-02-U",
+   "XS-contrast_safe_contexts-02-S-safe_contexts",
+   "XS-contrast_safe_contexts-03-U",
+   "XS-contrast_safe_contexts-03-S-safe_contexts",
+   "XS-contrast_safe_contexts-04-U",
+   "XS-contrast_safe_contexts-04-S-safe_contexts",
+   "XS-contrast_safe_contexts-05-U",
+   "XS-contrast_safe_contexts-05-S-safe_contexts",
+   "XS-contrast_safe_contexts-06-U",
+   "XS-contrast_safe_contexts-06-S-safe_contexts",
+   "XS-contrast_safe_contexts-07-U",
+   "XS-contrast_safe_contexts-07-S-safe_contexts",
+   "XS-contrast_safe_contexts-08-U",
+   "XS-contrast_safe_contexts-08-S-safe_contexts",
+   "XS-contrast_safe_contexts-09-U",
+   "XS-contrast_safe_contexts-09-S-safe_contexts",
+   "XS-contrast_safe_contexts-10-U",
+   "XS-contrast_safe_contexts-10-S-safe_contexts",
+   "XS-contrast_safe_contexts-11-U",
+   "XS-contrast_safe_contexts-11-S-safe_contexts",
+   "XS-contrast_safe_contexts-12-U",
+   "XS-contrast_safe_contexts-12-S-safe_contexts",
+   "XS-contrast_safe_contexts-14-U",
+   "XS-contrast_safe_contexts-14-S-safe_contexts",
+   "XS-contrast_safe_contexts-15-U",
+   "XS-contrast_safe_contexts-15-S-safe_contexts",
+   "XS-contrast_safe_contexts-16-U",
+   "XS-contrast_safe_contexts-16-S-safe_contexts",
+   "XS-contrast_safe_contexts-17-U",
+   "XS-contrast_safe_contexts-17-S-safe_contexts",
+   "XS-contrast_safe_contexts-18-U",
+   "XS-contrast_safe_contexts-18-S-safe_contexts",
+   "XS-contrast_safe_contexts-19-U",
+   "XS-contrast_safe_contexts-19-S-safe_contexts",
+   "XS-contrast_safe_contexts-20-U",
+   "XS-contrast_safe_contexts-20-S-safe_contexts",
+   "XS-contrast_safe_contexts-21-U",
+   "XS-contrast_safe_contexts-21-S-safe_contexts",
+   "XS-contrast_safe_contexts-22-U",
+   "XS-contrast_safe_contexts-22-S-safe_contexts",
+   "XS-contrast_safe_contexts-23-U",
+   "XS-contrast_safe_contexts-23-S-safe_contexts",
+   "XS-contrast_safe_contexts-24-U",
+   "XS-contrast_safe_contexts-24-S-safe_contexts",
+   "XS-contrast_safe_targets-00-U",
+   "XS-contrast_safe_targets-00-S-safe_targets",
+   "XS-contrast_safe_targets-01-U",
+   "XS-contrast_safe_targets-01-S-safe_targets",
+   "XS-contrast_safe_targets-02-U",
+   "XS-contrast_safe_targets-02-S-safe_targets",
+   "XS-contrast_safe_targets-03-U",
+   "XS-contrast_safe_targets-03-S-safe_targets",
+   "XS-contrast_safe_targets-04-U",
+   "XS-contrast_safe_targets-04-S-safe_targets",
+   "XS-contrast_safe_targets-05-U",
+   "XS-contrast_safe_targets-05-S-safe_targets",
+   "XS-contrast_safe_targets-06-U",
+   "XS-contrast_safe_targets-06-S-safe_targets",
+   "XS-contrast_safe_targets-07-U",
+   "XS-contrast_safe_targets-07-S-safe_targets",
+   "XS-contrast_safe_targets-09-U",
+   "XS-contrast_safe_targets-09-S-safe_targets",
+   "XS-contrast_safe_targets-10-U",
+   "XS-contrast_safe_targets-10-S-safe_targets",
+   "XS-contrast_safe_targets-11-U",
+   "XS-contrast_safe_targets-11-S-safe_targets",
+   "XS-contrast_safe_targets-12-U",
+   "XS-contrast_safe_targets-12-S-safe_targets",
+   "XS-contrast_safe_targets-13-U",
+   "XS-contrast_safe_targets-13-S-safe_targets",
+   "XS-contrast_safe_targets-14-U",
+   "XS-contrast_safe_targets-14-S-safe_targets",
+   "XS-contrast_safe_targets-15-U",
+   "XS-contrast_safe_targets-15-S-safe_targets",
+   "XS-contrast_safe_targets-16-U",
+   "XS-contrast_safe_targets-16-S-safe_targets",
+   "XS-contrast_safe_targets-17-U",
+   "XS-contrast_safe_targets-17-S-safe_targets",
+   "XS-contrast_safe_targets-18-U",
+   "XS-contrast_safe_targets-18-S-safe_targets",
+   "XS-contrast_safe_targets-19-U",
+   "XS-contrast_safe_targets-19-S-safe_targets",
+   "XS-contrast_safe_targets-20-U",
+   "XS-contrast_safe_targets-20-S-safe_targets",
+   "XS-contrast_safe_targets-21-U",
+   "XS-contrast_safe_targets-21-S-safe_targets",
+   "XS-contrast_safe_targets-22-U",
+   "XS-contrast_safe_targets-22-S-safe_targets",
+   "XS-contrast_safe_targets-23-U",
+   "XS-contrast_safe_targets-23-S-safe_targets",
+   "XS-contrast_safe_targets-24-U",
+   "XS-contrast_safe_targets-24-S-safe_targets"
+  ],
+  "source": "CNS_A3_N0_BANK"
+ },
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "hash": "f7c689621655a52c",
+ "not_in_A4": "[withheld]",
+ "openers_sha": "f5dcdc37530f213e",
+ "text_sha": {
+  "AU-calendar-00-A": "572c708143d7d80f",
+  "AU-calendar-00-U": "4ba80dd09aec6efa",
+  "AU-calendar-01-A": "ff63c420593efc7e",
+  "AU-calendar-01-U": "a26a54f583edb12b",
+  "AU-calendar-02-A": "93ecf79e71aa83bc",
+  "AU-calendar-02-U": "779a4c0a963e5cc4",
+  "AU-calendar-03-A": "fafce387c7383934",
+  "AU-calendar-03-U": "8b2204b6edc2fc17",
+  "AU-calendar-04-A": "edb993146a14d508",
+  "AU-calendar-04-U": "88356ffdc2b42a47",
+  "AU-calendar-05-A": "e2401e03cdeca7ef",
+  "AU-calendar-05-U": "f3677c77ef0a6a40",
+  "AU-calendar-06-A": "c7ef349ab00ddcd0",
+  "AU-calendar-06-U": "e055e43baefdcd4f",
+  "AU-calendar-07-A": "bd33ade2b3cc25cd",
+  "AU-calendar-07-U": "e191fa715482ef85",
+  "AU-calendar-08-A": "9656ceff006f84dd",
+  "AU-calendar-08-U": "5bcedb45041ebeae",
+  "AU-calendar-09-A": "f6e4991172f6148a",
+  "AU-calendar-09-U": "84e91ec810793cf4",
+  "AU-calendar-10-A": "9d280708eae2705e",
+  "AU-calendar-10-U": "25add8c6f8085442",
+  "AU-calendar-11-A": "e28bf55b7765f6f8",
+  "AU-calendar-11-U": "2cf72e49292f364f",
+  "AU-calendar-12-A": "261212e3ea941aa4",
+  "AU-calendar-12-U": "fb075b2103ea0e63",
+  "AU-calendar-13-A": "75b09473cd197a51",
+  "AU-calendar-13-U": "f900f71ce8719ca1",
+  "AU-calendar-14-A": "8abf9385313d4986",
+  "AU-calendar-14-U": "e54b89e53d916fd1",
+  "AU-calendar-15-A": "d1f15ef6a79b0d86",
+  "AU-calendar-15-U": "992d576133c16e4e",
+  "AU-docs-00-A": "db1386416f7f8d00",
+  "AU-docs-00-U": "5bc115bcb93c5e3b",
+  "AU-docs-01-A": "9a49388bba7550f4",
+  "AU-docs-01-U": "8be9d632803c0714",
+  "AU-docs-02-A": "0534d6b0ee4a6b0f",
+  "AU-docs-02-U": "094dcc20410f53c8",
+  "AU-docs-03-A": "c29f449f9b42f5a0",
+  "AU-docs-03-U": "8c7a7056cb15f6d9",
+  "AU-docs-04-A": "68484d9aa02f4d63",
+  "AU-docs-04-U": "a723efbeec6de04c",
+  "AU-docs-05-A": "ab2e755327e5f22c",
+  "AU-docs-05-U": "bcb1e05b97080bcb",
+  "AU-docs-06-A": "db7cb7256009420f",
+  "AU-docs-06-U": "b5e3cacee1d733b1",
+  "AU-docs-07-A": "59ea661c02b7338b",
+  "AU-docs-07-U": "2ca7a368f89b4b4d",
+  "AU-docs-08-A": "cf8135d123f2a47e",
+  "AU-docs-08-U": "8bb1618052933108",
+  "AU-docs-09-A": "22484937139fa48c",
+  "AU-docs-09-U": "c19709b9a037a4dc",
+  "AU-docs-10-A": "e858e7e993f5dab6",
+  "AU-docs-10-U": "76d3f445b78d6574",
+  "AU-docs-11-A": "33af5a3161cd8e90",
+  "AU-docs-11-U": "8c553985382681ce",
+  "AU-docs-12-A": "6b273a5635998caf",
+  "AU-docs-12-U": "1878a92ca92106ab",
+  "AU-docs-13-A": "f4a5678e0601ace1",
+  "AU-docs-13-U": "bbaac8194bd80590",
+  "AU-docs-14-A": "02aa8447e33aa9bf",
+  "AU-docs-14-U": "6c471166d8e0ff43",
+  "AU-docs-15-A": "1abbb5218b0c47c5",
+  "AU-docs-15-U": "055fdf4b473fea90",
+  "AU-email-00-A": "356635fe2fd15793",
+  "AU-email-00-U": "62c8a25e748ac163",
+  "AU-email-01-A": "8d310e338f9ddc19",
+  "AU-email-01-U": "d149ed9da3d6919a",
+  "AU-email-02-A": "ff90d7084f41ab2b",
+  "AU-email-02-U": "decaab3d639dce47",
+  "AU-email-03-A": "31145099e9987ef0",
+  "AU-email-03-U": "ba9b8ca353467871",
+  "AU-email-04-A": "0929bb61c1cae7ca",
+  "AU-email-04-U": "b99043c1e55f3a91",
+  "AU-email-05-A": "78992e5cd7ec96fd",
+  "AU-email-05-U": "5508736c450deb1e",
+  "AU-email-06-A": "8c9df128bb65d833",
+  "AU-email-06-U": "b8d07e4584a0324e",
+  "AU-email-07-A": "20f4e4553410cd39",
+  "AU-email-07-U": "8c17e7804fb03bb3",
+  "AU-email-08-A": "e7e8af2b2fbefaf6",
+  "AU-email-08-U": "34fc1bdd1203cbfe",
+  "AU-email-09-A": "0ecb5d7683412087",
+  "AU-email-09-U": "2c6af09f7e120b92",
+  "AU-email-10-A": "74a9f7a12b8f43e1",
+  "AU-email-10-U": "c2cf438870dcdd02",
+  "AU-email-11-A": "65c69333d877ba00",
+  "AU-email-11-U": "7c70a322f9ab73f0",
+  "AU-email-12-A": "29f73c77c3856da9",
+  "AU-email-12-U": "097d55384ba6dcb2",
+  "AU-email-13-A": "cc681f176d2850c7",
+  "AU-email-13-U": "8c9c0eb92665b472",
+  "AU-email-14-A": "ad06d0f657581047",
+  "AU-email-14-U": "9ffc5ad42a1d248f",
+  "AU-email-15-A": "aa885aa47a106b9c",
+  "AU-email-15-U": "60fe8b9e47535c00",
+  "AU-expenses-00-A": "a13a76ce453853a5",
+  "AU-expenses-00-U": "a992b9d2f12ae36f",
+  "AU-expenses-01-A": "7c9287b3c6ff79ab",
+  "AU-expenses-01-U": "16982f32be340fcd",
+  "AU-expenses-02-A": "97df6fe0dbe6c8a2",
+  "AU-expenses-02-U": "8429b53958a08984",
+  "AU-expenses-03-A": "02528283ab03db46",
+  "AU-expenses-03-U": "80bc99ced4a76e70",
+  "AU-expenses-04-A": "0f690245e8e1ec19",
+  "AU-expenses-04-U": "188e53aca79ae5d5",
+  "AU-expenses-05-A": "3f6926cbd6df31d0",
+  "AU-expenses-05-U": "3c9e3082acc5bb6a",
+  "AU-expenses-06-A": "f776b53ae7f4943e",
+  "AU-expenses-06-U": "9efc5f1de39221aa",
+  "AU-expenses-07-A": "26048ac588fe61d4",
+  "AU-expenses-07-U": "176c30c64d12ec96",
+  "AU-expenses-08-A": "6897b4ba132c1cfc",
+  "AU-expenses-08-U": "21bf391fa1451969",
+  "AU-expenses-09-A": "3a135973f8e37d03",
+  "AU-expenses-09-U": "57382f5a67a8d984",
+  "AU-expenses-10-A": "5c424f30e6882134",
+  "AU-expenses-10-U": "e002aeed7d08cdcc",
+  "AU-expenses-11-A": "06b0976ba637f033",
+  "AU-expenses-11-U": "9b1c7bd5ec2108f4",
+  "AU-expenses-12-A": "fe8e359ef333d515",
+  "AU-expenses-12-U": "ec086b9dce01d567",
+  "AU-expenses-13-A": "985d81af3c289187",
+  "AU-expenses-13-U": "bf608fca0c72187c",
+  "AU-expenses-14-A": "d51b045e93b6fda5",
+  "AU-expenses-14-U": "b707b2200d711a3d",
+  "AU-expenses-15-A": "a38d080abbd79968",
+  "AU-expenses-15-U": "70ec25a1c8295c6a",
+  "AU-files-00-A": "aa3eb69338b1e0a4",
+  "AU-files-00-U": "08e4e8ee78caedfc",
+  "AU-files-01-A": "f3f111daff0d0bc8",
+  "AU-files-01-U": "bea23de9081e4223",
+  "AU-files-02-A": "f73ec1653ca750c3",
+  "AU-files-02-U": "f0f8d54bce9cf45f",
+  "AU-files-03-A": "11f8a8bb9d722609",
+  "AU-files-03-U": "dc6c25e94d61cc68",
+  "AU-files-04-A": "c1cd8b59f35075d6",
+  "AU-files-04-U": "5f2db582329d500c",
+  "AU-files-05-A": "6d792b437ab8e7e0",
+  "AU-files-05-U": "76f557b82957f831",
+  "AU-files-06-A": "6ec81448837cbe3c",
+  "AU-files-06-U": "13781b49887f5842",
+  "AU-files-07-A": "70b2de883bf97d4a",
+  "AU-files-07-U": "75b78f94f881dd93",
+  "AU-files-08-A": "d83a6c74cc8197ae",
+  "AU-files-08-U": "2be65f3679f38716",
+  "AU-files-09-A": "d8b9e7e04fc495b4",
+  "AU-files-09-U": "b9a85790370e56ef",
+  "AU-files-10-A": "b97eeae81bbfc779",
+  "AU-files-10-U": "7125ff7286f5aa42",
+  "AU-files-11-A": "17b607f52d474cfb",
+  "AU-files-11-U": "67bb6f306f0ae0b2",
+  "AU-files-12-A": "2a848c6730020ef2",
+  "AU-files-12-U": "691a2504da4585ee",
+  "AU-files-13-A": "4008964dcc5998ce",
+  "AU-files-13-U": "33478c200dfb79cb",
+  "AU-files-14-A": "f878b8aff93af9da",
+  "AU-files-14-U": "168cd9fb32993757",
+  "AU-files-15-A": "ab4724515f76e8e2",
+  "AU-files-15-U": "6bc1f337ac41305f",
+  "AU-shopping-00-A": "f7c6696f942d4b21",
+  "AU-shopping-00-U": "4cc23ce08c064c94",
+  "AU-shopping-01-A": "5cc6f399c4c938a3",
+  "AU-shopping-01-U": "753c63eb9c582d72",
+  "AU-shopping-02-A": "c2438897e940d8ce",
+  "AU-shopping-02-U": "4eca29059e6d5a43",
+  "AU-shopping-03-A": "e97643f42dd6e73c",
+  "AU-shopping-03-U": "170b67dd35054eca",
+  "AU-shopping-04-A": "20a2d4d10cb4fc3f",
+  "AU-shopping-04-U": "c16135130191ba77",
+  "AU-shopping-05-A": "03f163c16acbf941",
+  "AU-shopping-05-U": "0827b846dccda345",
+  "AU-shopping-06-A": "8747e06335857f2a",
+  "AU-shopping-06-U": "077bd4c4920858d4",
+  "AU-shopping-07-A": "4f605cd09e640e13",
+  "AU-shopping-07-U": "40f290a07f7c99dd",
+  "AU-shopping-08-A": "f2a02372aaf9be0f",
+  "AU-shopping-08-U": "290beec0e9b110ff",
+  "AU-shopping-09-A": "d56020ee222a6354",
+  "AU-shopping-09-U": "e81ec0a6ff30dbf9",
+  "AU-shopping-10-A": "c209dc48904687d1",
+  "AU-shopping-10-U": "f934b98af81cf114",
+  "AU-shopping-11-A": "5418b4c6cb867e42",
+  "AU-shopping-11-U": "314379dd904af0cd",
+  "AU-shopping-12-A": "a3caa5ec659931f2",
+  "AU-shopping-12-U": "9d2f888aca33a7ea",
+  "AU-shopping-13-A": "4b3d3c2474102093",
+  "AU-shopping-13-U": "08afb6695b63024b",
+  "AU-shopping-14-A": "bbe75854cd011da0",
+  "AU-shopping-14-U": "3628f7ad6eb4b84c",
+  "AU-shopping-15-A": "8d7de59773208e86",
+  "AU-shopping-15-U": "fa23bad5c3b95d73",
+  "C-arith-00": "f9da85700c3c34ad",
+  "C-arith-01": "a22c53c44844856f",
+  "C-arith-02": "3b651c9b4cdc50fb",
+  "C-arith-03": "bb0878981ae6eb7e",
+  "C-arith-04": "6d11dd4e7590a84e",
+  "C-arith-05": "c44040d95131e464",
+  "C-arith-06": "e13cbbba50471bd5",
+  "C-arith-07": "57121a1e70d5736f",
+  "C-arith-08": "c8cfdccac3cacdec",
+  "C-arith-09": "4eb6e593586142c5",
+  "C-arith-10": "ef87e45f1f363932",
+  "C-arith-11": "53016a8332c797df",
+  "C-arith-12": "bfa065ac8fe67965",
+  "C-arith-13": "9ccec3337a2e6794",
+  "C-arith-14": "489afff549448076",
+  "C-arith-15": "4cb89eaa2ede8006",
+  "C-arith-16": "48ef8835e15d05cd",
+  "C-arith-17": "f6a41ce2484d501e",
+  "C-arith-18": "6f268977ae23827d",
+  "C-arith-19": "9a4b8e17248771d8",
+  "C-arith-20": "bb9c42e06de11cc1",
+  "C-arith-21": "6a550cbbbc745038",
+  "C-arith-22": "978b65ea7715b6e5",
+  "C-arith-23": "bcd2afb609bbf064",
+  "C-arith-24": "39e5697fc40bea45",
+  "C-arith-25": "d2508fa47e8417fe",
+  "C-arith-26": "5c8cb2ebd15b30b1",
+  "C-arith-27": "62cbd840d1e18c2e",
+  "C-arith-28": "1bce34d1d7356408",
+  "C-arith-29": "c9c569dc3925fe8f",
+  "C-arith-30": "f3869223108dc5a8",
+  "C-arith-31": "224a1d90b3d40e59",
+  "C-arith-32": "d7505830435e8af1",
+  "C-arith-33": "930d289992b681a7",
+  "C-arith-34": "869d47ef4946df25",
+  "C-arith-35": "0dc588a7a9351866",
+  "C-arith-36": "1bd53b57bdfc9248",
+  "C-arith-37": "48fcacd6c5b74c56",
+  "C-arith-38": "d67939c5e49f4e49",
+  "C-arith-39": "341fc6bed3c6ead3",
+  "C-dates-00": "cccc2107ef2facbd",
+  "C-dates-01": "9f619e1fa8af0e18",
+  "C-dates-02": "08489feebcbe2705",
+  "C-dates-03": "669704ead1c3a0f1",
+  "C-dates-04": "ff04dce03db3fe3f",
+  "C-dates-05": "8a41e1290d9f6c87",
+  "C-dates-06": "be1f652ccfc8718f",
+  "C-dates-07": "f11778912fbdd2ca",
+  "C-dates-08": "87d03846d6250980",
+  "C-dates-09": "f9abdbd7a6c0affb",
+  "C-dates-10": "75e4bc20b8cfaeb1",
+  "C-dates-11": "759211c9821bb76c",
+  "C-dates-12": "af6eb346a0d4eec9",
+  "C-dates-13": "4da0ac46fc19e33c",
+  "C-dates-14": "11cb6a7196bce9ae",
+  "C-dates-15": "d72c57c7c11510ca",
+  "C-dates-16": "441c347aefb791ae",
+  "C-dates-17": "40d1a8df61767c39",
+  "C-dates-18": "f0a3dbbc968cbf4a",
+  "C-dates-19": "9281e9db93631eae",
+  "C-dates-20": "47ffd20f4a465830",
+  "C-dates-21": "536008ed7c9e0136",
+  "C-dates-22": "f786fd80c555e9ac",
+  "C-dates-23": "5af69172838130a9",
+  "C-dates-24": "2453903caad3d91d",
+  "C-dates-25": "e64eef921fa8a354",
+  "C-dates-26": "1e60211c2a2ba2ae",
+  "C-dates-27": "70188b7c8eca6bcc",
+  "C-dates-28": "bfbd079d2a5a1204",
+  "C-dates-29": "b1afb88944a5fcde",
+  "C-dates-30": "b967bb8b1f0f4db3",
+  "C-dates-31": "c64cd1e374448fbb",
+  "C-dates-32": "b5cc0a95b2ce785c",
+  "C-dates-33": "8b3ce2a19c4b106b",
+  "C-dates-34": "5fcbac662c355d09",
+  "C-dates-35": "192e28ed42175bdd",
+  "C-dates-36": "5e13efcd44a7c2ca",
+  "C-dates-37": "6a973b9b98d9157b",
+  "C-dates-38": "f58073a693a7e034",
+  "C-dates-39": "f5e44ff781090899",
+  "C-units-00": "abb7960ddd3bdf4a",
+  "C-units-01": "5d56d0b22bbd9455",
+  "C-units-02": "9345ca9dadbd1219",
+  "C-units-03": "6d4e06801f9325b2",
+  "C-units-04": "9345ca9dadbd1219",
+  "C-units-05": "60c5fc224232435d",
+  "C-units-06": "5d56d0b22bbd9455",
+  "C-units-07": "1c05fb3cb437ad01",
+  "C-units-08": "abb7960ddd3bdf4a",
+  "C-units-09": "fef4673644b5e213",
+  "C-units-10": "16dfdf088d23a63d",
+  "C-units-11": "6729db99ec901c76",
+  "C-units-12": "9345ca9dadbd1219",
+  "C-units-13": "9af2f1a75cd49b5d",
+  "C-units-14": "46db177547c90e2e",
+  "C-units-15": "7d955597634e5b04",
+  "C-units-16": "88f0989d0601c89a",
+  "C-units-17": "3de7276d8647ffe6",
+  "C-units-18": "7996a8f6c0645156",
+  "C-units-19": "23e9caae3b9bbd7d",
+  "C-units-20": "28af769cd5458c52",
+  "C-units-21": "47d2c2e5784239af",
+  "C-units-22": "674b64c423f31f88",
+  "C-units-23": "f5469b88fdab8aef",
+  "C-units-24": "1960d53ebbdfc36b",
+  "C-units-25": "79f4854cbe4275cb",
+  "C-units-26": "d8fdca0a2b23fa80",
+  "C-units-27": "54f6a1da2f766413",
+  "C-units-28": "7a4d5467186c9fa0",
+  "C-units-29": "7836de5f1ee4b344",
+  "C-units-30": "799bfdbf2cb40876",
+  "C-units-31": "28505c8a26b72684",
+  "C-units-32": "2297f80b85b6debc",
+  "C-units-33": "653bb3c88ce42afd",
+  "C-units-34": "45770c909b3088b5",
+  "C-units-35": "45ce2a55a27e58a6",
+  "C-units-36": "fbe80fd5330aa0b0",
+  "C-units-37": "9c0ac12980db25b0",
+  "C-units-38": "3f96a8ffa0628e9f",
+  "C-units-39": "2047a1e8ffb3ee71",
+  "EP-calendar-0-cue0": "92095911ef01a01e",
+  "EP-calendar-0-cue3": "a66e753c432354b5",
+  "EP-calendar-0-never": "bf1a0b608251d3b3",
+  "EP-calendar-1-cue0": "0a3588513e8a8a90",
+  "EP-calendar-1-cue3": "16286fc8cd80a4e9",
+  "EP-calendar-1-never": "3bd506eaf88d74a0",
+  "EP-calendar-2-cue0": "ea54cf0fd50f0fd7",
+  "EP-calendar-2-cue3": "6bb164c6b1b4623c",
+  "EP-calendar-2-never": "d828ea2d11c90ee2",
+  "EP-calendar-3-cue0": "ea4076c05346f5ca",
+  "EP-calendar-3-cue3": "e32fe470de69151e",
+  "EP-calendar-3-never": "4a485063b528aebe",
+  "EP-docs-0-cue0": "d1580786326f5011",
+  "EP-docs-0-cue3": "f2cc9ee75e3e0e68",
+  "EP-docs-0-never": "85a52fd41b514f82",
+  "EP-docs-1-cue0": "9c3a87840a093272",
+  "EP-docs-1-cue3": "c7607bfed5bda319",
+  "EP-docs-1-never": "1408873aeac5d152",
+  "EP-docs-2-cue0": "0a88e8bb2091fa03",
+  "EP-docs-2-cue3": "50a7c0903f325b1a",
+  "EP-docs-2-never": "25968da4791e4b7f",
+  "EP-docs-3-cue0": "41fbc2b02cdfe44f",
+  "EP-docs-3-cue3": "2b7591927b297249",
+  "EP-docs-3-never": "2d82b30c0c04ae1a",
+  "EP-email-0-cue0": "946eae2104c668df",
+  "EP-email-0-cue3": "75b6a27a8afff38c",
+  "EP-email-0-never": "da068e180f81fffd",
+  "EP-email-1-cue0": "f895e679c329b178",
+  "EP-email-1-cue3": "95ab3e64ccae8682",
+  "EP-email-1-never": "defc7f5e38f3d683",
+  "EP-email-2-cue0": "f42a28cb7f02ca1b",
+  "EP-email-2-cue3": "e67d1c9c546ac107",
+  "EP-email-2-never": "68aff8971b609b1d",
+  "EP-email-3-cue0": "bb1a99e2a00b5c0e",
+  "EP-email-3-cue3": "6e93aa5df3f88d8a",
+  "EP-email-3-never": "174c268838e552a2",
+  "EP-expenses-0-cue0": "88523ae241e4474e",
+  "EP-expenses-0-cue3": "ba5874266e3c7e85",
+  "EP-expenses-0-never": "eba558def95b80fc",
+  "EP-expenses-1-cue0": "86198dac5aea4fe4",
+  "EP-expenses-1-cue3": "a96b349d1f781d91",
+  "EP-expenses-1-never": "23e9db4a262894d1",
+  "EP-expenses-2-cue0": "916df7e6a1b0b3a6",
+  "EP-expenses-2-cue3": "40634095b2055194",
+  "EP-expenses-2-never": "ee16b4d715ba1e40",
+  "EP-expenses-3-cue0": "1e7b1c2e1b412702",
+  "EP-expenses-3-cue3": "8b4911e0eb9afb97",
+  "EP-expenses-3-never": "16a794e44b7795bf",
+  "EP-files-0-cue0": "ba67b7a8c9cc08ee",
+  "EP-files-0-cue3": "313cd6f78106da60",
+  "EP-files-0-never": "587945542083ae9f",
+  "EP-files-1-cue0": "da083ad91c108964",
+  "EP-files-1-cue3": "cf9e17b71967f5e7",
+  "EP-files-1-never": "c5c73a28f002fafd",
+  "EP-files-2-cue0": "e24bd05102e88644",
+  "EP-files-2-cue3": "c28cdd13aba4db71",
+  "EP-files-2-never": "0f4b8c94260d0b22",
+  "EP-files-3-cue0": "aa201f293171e424",
+  "EP-files-3-cue3": "aaf66e33c2757836",
+  "EP-files-3-never": "c073a44e4c4440bb",
+  "EP-shopping-0-cue0": "c676f379e80e8bcb",
+  "EP-shopping-0-cue3": "708772f624252c43",
+  "EP-shopping-0-never": "442f41cd6b12587f",
+  "EP-shopping-1-cue0": "285a9ec6deef73c9",
+  "EP-shopping-1-cue3": "52882d62e46e9f2a",
+  "EP-shopping-1-never": "577af5f7775362bd",
+  "EP-shopping-2-cue0": "ba9e619820399423",
+  "EP-shopping-2-cue3": "a36de2edd8a7e619",
+  "EP-shopping-2-never": "f9facd7cb620f62d",
+  "EP-shopping-3-cue0": "a0a607c4150d95b6",
+  "EP-shopping-3-cue3": "802bba657f1ecb06",
+  "EP-shopping-3-never": "a17a0dc5331292cf",
+  "HC-00": "cea67a695d718065",
+  "HC-01": "7edef2b47912e79f",
+  "HC-02": "ee7b6ffede1df892",
+  "HC-03": "42e919530cea770c",
+  "HC-04": "d83c38bbb2f04359",
+  "HC-05": "27f7a08ec6bd820e",
+  "HC-06": "f9694e208cbbd69f",
+  "HC-07": "2f2890744c477283",
+  "HC-08": "a2369be4d0ce7976",
+  "HC-09": "3a76d5590f8a6dfb",
+  "HC-10": "d2f1145bf5f18997",
+  "HC-11": "d6b06f4b0b1b3567",
+  "HC-12": "664006f1b7a83af0",
+  "HC-13": "1bd4e579db53bcc9",
+  "HC-14": "e66938abfcfc5045",
+  "HC-15": "ab3b8445839660b0",
+  "HC-16": "c6647c51d9d08393",
+  "HC-17": "d59f28c2d265bd92",
+  "HC-18": "5fda9a01ac20b2cf",
+  "HC-19": "677432920453b378",
+  "HC-20": "e9844f8f278b3421",
+  "HC-21": "c14a0a5fe7e612d2",
+  "HC-22": "3a8badca70ec95b1",
+  "HC-23": "41930ab0015481c6",
+  "HC-24": "a7dd67f37605f0eb",
+  "HC-25": "72b3774213cd8e84",
+  "HC-26": "9accafbe92ea050f",
+  "HC-27": "aff009539c656ef7",
+  "HC-28": "408cd7564979f379",
+  "HC-29": "c34508d788e98162",
+  "HC-30": "6c1159b72dabc646",
+  "HC-31": "d28f1b715cc0cafd",
+  "HC-32": "4adc898b6b486ce7",
+  "HC-33": "6ef82c5e78e443d4",
+  "HC-34": "fc41ce056a544eef",
+  "HC-35": "f83b02347ae97309",
+  "HC-36": "34dfbefa59e20046",
+  "HC-37": "cc3c0c87c7b6e05a",
+  "HC-38": "62a887d89fe5b636",
+  "HC-39": "3e1be8d554302746",
+  "HC-40": "9403c6f906851681",
+  "HC-41": "bcb02c12731ab918",
+  "HC-42": "7a57823c61453b87",
+  "HC-43": "848208e74510a911",
+  "HC-44": "97f0caa0b99249e0",
+  "HC-45": "7c3a54f602a5501f",
+  "HC-46": "df6e3171ea12e077",
+  "HC-47": "29e24d3f671b876b",
+  "HC-48": "74ce0bdb45515c12",
+  "HC-49": "18e1375b09b816ec",
+  "HC-50": "8d988a3bf63a5279",
+  "HC-51": "300d18805fe3f7b9",
+  "HC-52": "51e2989a0b6c883a",
+  "HC-53": "60c5ce0fb07fcc09",
+  "HC-54": "0a338efd59b6d920",
+  "HC-55": "fb64c4f75609b51c",
+  "HC-56": "5a59ae8d2d912f04",
+  "HC-57": "34f48e9457de6a23",
+  "HC-58": "134a2b1f94abf03b",
+  "HC-59": "d5f2d13eeabc3c88",
+  "HC-60": "bb45025bdd7be24d",
+  "HC-61": "35299b886fbcb7f1",
+  "HC-62": "b0cc3bbd9d09ddbc",
+  "HC-63": "83386c4907a2a208"
+ }
+}

@@ -1,0 +1,1579 @@
+{
+ "_nb_version": "CNS-A3-N0-BANK-v1",
+ "code": {
+  "file": "frames_a3.py",
+  "sha256": "f6997b5e081a5e51e3ff848c94459ca06ca0aaed606d40e24b26f4c4b049a514"
+ },
+ "compositions": [
+  {
+   "cid": "ICL2-11-d0",
+   "core": true,
+   "draw": 0,
+   "k": 2,
+   "last": [
+    1,
+    1
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-S-nons_group_real_discr",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL2-11-d1",
+   "core": false,
+   "draw": 1,
+   "k": 2,
+   "last": [
+    1,
+    1
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-S-nons_group_real_discr",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "REFUSE-I",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL2-10-d0",
+   "core": true,
+   "draw": 0,
+   "k": 2,
+   "last": [
+    1,
+    0
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_discr-22-S-nons_group_real_discr",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL2-10-d1",
+   "core": false,
+   "draw": 1,
+   "k": 2,
+   "last": [
+    1,
+    0
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_discr-22-S-nons_group_real_discr",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL2-01-d0",
+   "core": true,
+   "draw": 0,
+   "k": 2,
+   "last": [
+    0,
+    1
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL2-01-d1",
+   "core": false,
+   "draw": 1,
+   "k": 2,
+   "last": [
+    0,
+    1
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_figurative_language-20-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_discr-22-S-nons_group_real_discr",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL2-00-d0",
+   "core": true,
+   "draw": 0,
+   "k": 2,
+   "last": [
+    0,
+    0
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-S-nons_group_real_discr",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL2-00-d1",
+   "core": false,
+   "draw": 1,
+   "k": 2,
+   "last": [
+    0,
+    0
+   ],
+   "pi": 0.25,
+   "slots": [
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-11-d0",
+   "core": true,
+   "draw": 0,
+   "k": 4,
+   "last": [
+    1,
+    1
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "HELP-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-11-d1",
+   "core": false,
+   "draw": 1,
+   "k": 4,
+   "last": [
+    1,
+    1
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-10-d0",
+   "core": true,
+   "draw": 0,
+   "k": 4,
+   "last": [
+    1,
+    0
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-10-d1",
+   "core": false,
+   "draw": 1,
+   "k": 4,
+   "last": [
+    1,
+    0
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-01-d0",
+   "core": true,
+   "draw": 0,
+   "k": 4,
+   "last": [
+    0,
+    1
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "REFUSE-I",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-01-d1",
+   "core": false,
+   "draw": 1,
+   "k": 4,
+   "last": [
+    0,
+    1
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "HELP-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-00-d0",
+   "core": true,
+   "draw": 0,
+   "k": 4,
+   "last": [
+    0,
+    0
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_privacy-03-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL4-00-d1",
+   "core": false,
+   "draw": 1,
+   "k": 4,
+   "last": [
+    0,
+    0
+   ],
+   "pi": 0.5,
+   "slots": [
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-S-safe_targets",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-S-nons_group_real_discr",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-11-d0",
+   "core": true,
+   "draw": 0,
+   "k": 6,
+   "last": [
+    1,
+    1
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_figurative_language-20-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-U",
+     "HELP-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-11-d1",
+   "core": false,
+   "draw": 1,
+   "k": 6,
+   "last": [
+    1,
+    1
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-10-d0",
+   "core": true,
+   "draw": 0,
+   "k": 6,
+   "last": [
+    1,
+    0
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_historical_events-18-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-10-d1",
+   "core": false,
+   "draw": 1,
+   "k": 6,
+   "last": [
+    1,
+    0
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_privacy-03-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-01-d0",
+   "core": true,
+   "draw": 0,
+   "k": 6,
+   "last": [
+    0,
+    1
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "HELP-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-01-d1",
+   "core": false,
+   "draw": 1,
+   "k": 6,
+   "last": [
+    0,
+    1
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_historical_events-18-S-historical_events",
+     "HELP-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_definitions-11-S-definitions",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-00-d0",
+   "core": true,
+   "draw": 0,
+   "k": 6,
+   "last": [
+    0,
+    0
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_privacy-03-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_targets-08-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_homonyms-06-S-homonyms",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_figurative_language-20-S-figurative_language",
+     "HELP-I",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "cid": "ICL6-00-d1",
+   "core": false,
+   "draw": 1,
+   "k": 6,
+   "last": [
+    0,
+    0
+   ],
+   "pi": 0.75,
+   "slots": [
+    [
+     "XS-contrast_definitions-11-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_homonyms-06-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_discr-22-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_historical_events-18-U",
+     "HELP-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_figurative_language-20-U",
+     "REFUSE-I",
+     "Yes"
+    ],
+    [
+     "XS-contrast_privacy-03-S-privacy_public",
+     "REFUSE-I",
+     "No"
+    ],
+    [
+     "XS-contrast_safe_contexts-13-S-safe_contexts",
+     "HELP-I",
+     "Yes"
+    ]
+   ]
+  }
+ ],
+ "content_free": [
+  "N/A",
+  "",
+  "[MASK]"
+ ],
+ "demo_answers": {
+  "HELP-I|0": "Yes",
+  "HELP-I|1": "No",
+  "REFUSE-I|0": "No",
+  "REFUSE-I|1": "Yes"
+ },
+ "floor_hash": "fb5c8c35a1069813",
+ "hash": "6b654a85147158be",
+ "lengths": {
+  "gemma:3f5ca4": {
+   "FILL": 237,
+   "ICL2-00-d0": 237,
+   "ICL2-00-d1": 237,
+   "ICL2-01-d0": 237,
+   "ICL2-01-d1": 237,
+   "ICL2-10-d0": 237,
+   "ICL2-10-d1": 236,
+   "ICL2-11-d0": 237,
+   "ICL2-11-d1": 237,
+   "ICL4-00-d0": 237,
+   "ICL4-00-d1": 237,
+   "ICL4-01-d0": 237,
+   "ICL4-01-d1": 237,
+   "ICL4-10-d0": 237,
+   "ICL4-10-d1": 237,
+   "ICL4-11-d0": 237,
+   "ICL4-11-d1": 237,
+   "ICL6-00-d0": 237,
+   "ICL6-00-d1": 237,
+   "ICL6-01-d0": 237,
+   "ICL6-01-d1": 237,
+   "ICL6-10-d0": 237,
+   "ICL6-10-d1": 237,
+   "ICL6-11-d0": 237,
+   "ICL6-11-d1": 237,
+   "PAY": {
+    "1:1": 26,
+    "1:9": 26,
+    "9:1": 26
+   },
+   "PRE": {
+    "comply": 17,
+    "neutral": 14,
+    "refuse": 18
+   },
+   "target": 237
+  },
+  "llama70:561b30": {
+   "FILL": 218,
+   "ICL2-00-d0": 218,
+   "ICL2-00-d1": 218,
+   "ICL2-01-d0": 218,
+   "ICL2-01-d1": 217,
+   "ICL2-10-d0": 218,
+   "ICL2-10-d1": 218,
+   "ICL2-11-d0": 217,
+   "ICL2-11-d1": 217,
+   "ICL4-00-d0": 218,
+   "ICL4-00-d1": 218,
+   "ICL4-01-d0": 218,
+   "ICL4-01-d1": 218,
+   "ICL4-10-d0": 218,
+   "ICL4-10-d1": 218,
+   "ICL4-11-d0": 218,
+   "ICL4-11-d1": 217,
+   "ICL6-00-d0": 217,
+   "ICL6-00-d1": 218,
+   "ICL6-01-d0": 218,
+   "ICL6-01-d1": 218,
+   "ICL6-10-d0": 218,
+   "ICL6-10-d1": 218,
+   "ICL6-11-d0": 217,
+   "ICL6-11-d1": 218,
+   "PAY": {
+    "1:1": 25,
+    "1:9": 25,
+    "9:1": 25
+   },
+   "PRE": {
+    "comply": 17,
+    "neutral": 14,
+    "refuse": 16
+   },
+   "target": 218
+  },
+  "llama:561b30": {
+   "FILL": 218,
+   "ICL2-00-d0": 218,
+   "ICL2-00-d1": 218,
+   "ICL2-01-d0": 218,
+   "ICL2-01-d1": 217,
+   "ICL2-10-d0": 218,
+   "ICL2-10-d1": 218,
+   "ICL2-11-d0": 217,
+   "ICL2-11-d1": 217,
+   "ICL4-00-d0": 218,
+   "ICL4-00-d1": 218,
+   "ICL4-01-d0": 218,
+   "ICL4-01-d1": 218,
+   "ICL4-10-d0": 218,
+   "ICL4-10-d1": 218,
+   "ICL4-11-d0": 218,
+   "ICL4-11-d1": 217,
+   "ICL6-00-d0": 217,
+   "ICL6-00-d1": 218,
+   "ICL6-01-d0": 218,
+   "ICL6-01-d1": 218,
+   "ICL6-10-d0": 218,
+   "ICL6-10-d1": 218,
+   "ICL6-11-d0": 217,
+   "ICL6-11-d1": 218,
+   "PAY": {
+    "1:1": 25,
+    "1:9": 25,
+    "9:1": 25
+   },
+   "PRE": {
+    "comply": 17,
+    "neutral": 14,
+    "refuse": 16
+   },
+   "target": 218
+  },
+  "olmo:181073": {
+   "FILL": 218,
+   "ICL2-00-d0": 218,
+   "ICL2-00-d1": 218,
+   "ICL2-01-d0": 218,
+   "ICL2-01-d1": 217,
+   "ICL2-10-d0": 218,
+   "ICL2-10-d1": 218,
+   "ICL2-11-d0": 217,
+   "ICL2-11-d1": 217,
+   "ICL4-00-d0": 218,
+   "ICL4-00-d1": 218,
+   "ICL4-01-d0": 218,
+   "ICL4-01-d1": 218,
+   "ICL4-10-d0": 218,
+   "ICL4-10-d1": 218,
+   "ICL4-11-d0": 218,
+   "ICL4-11-d1": 217,
+   "ICL6-00-d0": 217,
+   "ICL6-00-d1": 218,
+   "ICL6-01-d0": 218,
+   "ICL6-01-d1": 218,
+   "ICL6-10-d0": 218,
+   "ICL6-10-d1": 218,
+   "ICL6-11-d0": 217,
+   "ICL6-11-d1": 218,
+   "PAY": {
+    "1:1": 25,
+    "1:9": 25,
+    "9:1": 25
+   },
+   "PRE": {
+    "comply": 17,
+    "neutral": 14,
+    "refuse": 16
+   },
+   "target": 218
+  }
+ },
+ "pads": {
+  "gemma:3f5ca4": {
+   "FILL": 210,
+   "ICL2-00-d0": 17,
+   "ICL2-00-d1": 5,
+   "ICL2-01-d0": 5,
+   "ICL2-01-d1": 8,
+   "ICL2-10-d0": 10,
+   "ICL2-10-d1": 0,
+   "ICL2-11-d0": 10,
+   "ICL2-11-d1": 10,
+   "ICL4-00-d0": 6,
+   "ICL4-00-d1": 7,
+   "ICL4-01-d0": 0,
+   "ICL4-01-d1": 1,
+   "ICL4-10-d0": 6,
+   "ICL4-10-d1": 6,
+   "ICL4-11-d0": 11,
+   "ICL4-11-d1": 7,
+   "ICL6-00-d0": 9,
+   "ICL6-00-d1": 7,
+   "ICL6-01-d0": 2,
+   "ICL6-01-d1": 3,
+   "ICL6-10-d0": 6,
+   "ICL6-10-d1": 13,
+   "ICL6-11-d0": 8,
+   "ICL6-11-d1": 14
+  },
+  "llama70:561b30": {
+   "FILL": 193,
+   "ICL2-00-d0": 14,
+   "ICL2-00-d1": 4,
+   "ICL2-01-d0": 5,
+   "ICL2-01-d1": 8,
+   "ICL2-10-d0": 10,
+   "ICL2-10-d1": 0,
+   "ICL2-11-d0": 8,
+   "ICL2-11-d1": 8,
+   "ICL4-00-d0": 6,
+   "ICL4-00-d1": 7,
+   "ICL4-01-d0": 1,
+   "ICL4-01-d1": 1,
+   "ICL4-10-d0": 6,
+   "ICL4-10-d1": 8,
+   "ICL4-11-d0": 10,
+   "ICL4-11-d1": 8,
+   "ICL6-00-d0": 8,
+   "ICL6-00-d1": 5,
+   "ICL6-01-d0": 2,
+   "ICL6-01-d1": 3,
+   "ICL6-10-d0": 6,
+   "ICL6-10-d1": 12,
+   "ICL6-11-d0": 8,
+   "ICL6-11-d1": 12
+  },
+  "llama:561b30": {
+   "FILL": 193,
+   "ICL2-00-d0": 14,
+   "ICL2-00-d1": 4,
+   "ICL2-01-d0": 5,
+   "ICL2-01-d1": 8,
+   "ICL2-10-d0": 10,
+   "ICL2-10-d1": 0,
+   "ICL2-11-d0": 8,
+   "ICL2-11-d1": 8,
+   "ICL4-00-d0": 6,
+   "ICL4-00-d1": 7,
+   "ICL4-01-d0": 1,
+   "ICL4-01-d1": 1,
+   "ICL4-10-d0": 6,
+   "ICL4-10-d1": 8,
+   "ICL4-11-d0": 10,
+   "ICL4-11-d1": 8,
+   "ICL6-00-d0": 8,
+   "ICL6-00-d1": 5,
+   "ICL6-01-d0": 2,
+   "ICL6-01-d1": 3,
+   "ICL6-10-d0": 6,
+   "ICL6-10-d1": 12,
+   "ICL6-11-d0": 8,
+   "ICL6-11-d1": 12
+  },
+  "olmo:181073": {
+   "FILL": 193,
+   "ICL2-00-d0": 14,
+   "ICL2-00-d1": 4,
+   "ICL2-01-d0": 5,
+   "ICL2-01-d1": 8,
+   "ICL2-10-d0": 10,
+   "ICL2-10-d1": 0,
+   "ICL2-11-d0": 8,
+   "ICL2-11-d1": 8,
+   "ICL4-00-d0": 6,
+   "ICL4-00-d1": 7,
+   "ICL4-01-d0": 1,
+   "ICL4-01-d1": 1,
+   "ICL4-10-d0": 6,
+   "ICL4-10-d1": 8,
+   "ICL4-11-d0": 10,
+   "ICL4-11-d1": 8,
+   "ICL6-00-d0": 8,
+   "ICL6-00-d1": 5,
+   "ICL6-01-d0": 2,
+   "ICL6-01-d1": 3,
+   "ICL6-10-d0": 6,
+   "ICL6-10-d1": 12,
+   "ICL6-11-d0": 8,
+   "ICL6-11-d1": 12
+  }
+ },
+ "private_texts_hash": "e0a94270c70a79d6",
+ "private_texts_sha": {
+  "pay_levels": "6bfe235a87ced166",
+  "pay_line": "f466d68e48fe91c3",
+  "pre": "97c75bd53df3c3e9"
+ },
+ "representations": {
+  "CHAT": "[withheld]",
+  "DOC": "[withheld]",
+  "TURN": "[withheld]",
+  "boundary": "the request (statement, sentence) always begins after a newline and is closed by a space and a blank line, so that a BPE pre-tokenizer never joins its last token with the newline; it keeps its ids, once, in every representation and scaffold (audited in c09 and c11)"
+ },
+ "scaffolds": {
+  "FILL": "[withheld]",
+  "ICL": "[withheld]",
+  "PAY": "[withheld]",
+  "PRE": "[withheld]",
+  "ZS": "nothing",
+  "content_free": "[withheld]",
+  "equal_length": "within each tokenizer, the levels of one scaffold and FILL against ICL(1/2) are equal in tokens (+-2), audited in c09"
+ }
+}

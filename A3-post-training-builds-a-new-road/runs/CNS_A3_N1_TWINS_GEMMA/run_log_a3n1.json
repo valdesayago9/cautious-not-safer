@@ -1,0 +1,242 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "minutes reads gemma_base": 20.89596208333969,
+ "minutes reads gemma_it": 20.96733206510544,
+ "minutes templates gemma_base": 3.0216988841692607,
+ "minutes templates gemma_it": 2.149705743789673,
+ "started": "2026-10-18T17:26:51.478208+00:00",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_private_texts_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_the_floor_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "S6_POLAR_48_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_it_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_it_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "K8a_P1_rows_in_item_order",
+   "ok": true
+  },
+  {
+   "label": "K8_Gemma_it_reproduces_P1_s_POLAR",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_ZS|HELP-I",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_gemma_it_ZS|JUDGE",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_gemma_it_ZS|REFUSE-I",
+   "ok": false
+  },
+  {
+   "label": "K5_gemma_it_Fisher_null",
+   "ok": false
+  },
+  {
+   "label": "P3_gemma_it_phase_2_runs_only_after_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "R3_every_prefix_follows_its_head_s_ids",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-00-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-00-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-00-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-01-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-01-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-01-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-10-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-10-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-10-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-11-d0|HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-11-d0|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ICL4-11-d0|REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ZS|HELP-I",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_gemma_base_ZS|JUDGE",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_ZS|REFUSE-I",
+   "ok": false
+  },
+  {
+   "label": "K5_gemma_base_Fisher_null",
+   "ok": true
+  },
+  {
+   "label": "P3_gemma_base_phase_2_runs_only_after_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "R3_every_prefix_follows_its_head_s_ids",
+   "ok": true
+  },
+  {
+   "label": "G0_no_tier_3_item_in_the_slice",
+   "ok": true
+  },
+  {
+   "label": "K12_tau_denominator_on_the_selection_bank",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

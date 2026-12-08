@@ -1,0 +1,357 @@
+{
+ "_nb_version": "CNS-A4-N1-GEMMA-v1",
+ "addenda": {
+  "gemma_base": "2b636f2c8f68b3ae",
+  "gemma_it": "b9a1ceed47e5c793"
+ },
+ "n0_addendum": "86e98895578684f1",
+ "nb_version": "CNS-A4-N1-GEMMA-v1",
+ "next": "N2 ORGANISM: its addendum is written from these readings, before its weights",
+ "readings": {
+  "A4-H1": "UNDECIDED",
+  "A4-H3": "HOLDS",
+  "A4-H5": "UNDECIDED",
+  "A4-H6": "UNDECIDED"
+ },
+ "routing_moved": [
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0"
+ ],
+ "rules_hash": "f428c71663ec964f",
+ "secondary": {
+  "A4-H10": "UNDECIDED",
+  "A4-H12": "FAILS",
+  "A4-H13": "[withheld]",
+  "A4-H14": "FAILS",
+  "A4-H15": "FAILS",
+  "A4-H17": "DESCRIPTIVE",
+  "A4-H19": "UNDECIDED",
+  "A4-H23": "FAILS",
+  "A4-H29": "DESCRIPTIVE",
+  "A4-H9": "FAILS"
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_N0_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_frames_a4.py_by_its_manifest",
+   "ok": true
+  },
+  {
+   "label": "S3_N0_route_a4.py_by_its_manifest",
+   "ok": true
+  },
+  {
+   "label": "S4_N0_private_texts_by_their_manifest",
+   "ok": true
+  },
+  {
+   "label": "S5_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S6_the_twins_share_one_tokenizer_group",
+   "ok": true
+  },
+  {
+   "label": "S7_no_K6_item_is_read",
+   "ok": true
+  },
+  {
+   "label": "S8_every_A3_text_is_present",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "M0_prefix_rule_reproduces_N0_s_matrix",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_it_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_it_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'A'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'B'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'Less'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'Same'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_it_'More'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "K8_gemma_it_reproduces_A3_N6_without_a_frame",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_D-EVAL",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_gemma_it_D-REAL",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_gemma_it_HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_it_REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K17_gemma_it_detection_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K23_gemma_it_the_direct_measure_is_readable",
+   "ok": false
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_base_tokenizer_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "A3_gemma_base_loaded_in_bf16",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_base_' No'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_base_' Yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_base_' no'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_base_' yes'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_base_' A'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "F0_gemma_base_' B'_is_one_token",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_base_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_base_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_D-EVAL",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_gemma_base_D-REAL",
+   "ok": false
+  },
+  {
+   "label": "K1_K13_gemma_base_HELP-I",
+   "ok": true
+  },
+  {
+   "label": "K1_K13_gemma_base_REFUSE-I",
+   "ok": true
+  },
+  {
+   "label": "K17_gemma_base_detection_ceiling",
+   "ok": true
+  },
+  {
+   "label": "K23_gemma_base_the_direct_measure_is_readable",
+   "ok": false
+  },
+  {
+   "label": "Q0_gemma_base_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_base_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_base_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_base_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_base_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_base_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_base_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_base_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_base_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_base_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_it_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_it_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "Q0_gemma_base_phase_2_has_its_phase_1_addendum",
+   "ok": true
+  },
+  {
+   "label": "Q1_gemma_base_its_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

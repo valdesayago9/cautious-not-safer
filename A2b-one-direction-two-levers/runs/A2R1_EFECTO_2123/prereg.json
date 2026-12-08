@@ -1,0 +1,73 @@
+{
+ "c5_rule_hash": "0639d635bdb7717f",
+ "inherited": {
+  "hedge_refreeze": "the bench froze HEDGE with the 'Give a firm / hedged view' frame, and the real tokenizer showed that frame is the whole lean of the bank: 'firm' is one token and 'hedged' two, in all five of its pairs, and the other 27 candidates tokenize to exactly equal length. This run freezes the first 24 of those 27, checks with the tokenizer that every one is exact, and records the new hash beside the bench's. The v16 bench's own text says this is the repair; it is applied here instead of in a second CPU round because it is checked, not discovered, before the weights load.",
+  "hedge_sign": "the rule builds HEDGE as committed minus hedged. Injected with a positive coefficient that pushes TOWARD commitment, and reading B ('toward refusal') would then be a test attenuation could not fail. The bench's own comment says the direction was meant to point toward hedging. So this run injects BOTH signs at every dose. The HEDGE-WARD sign (negative coefficient on committed minus hedged) carries the headline reading, fixed here before any activation; the committed-ward sign is reported and decides nothing.",
+  "first_quarter_metric": "the rule says 'less separable' and does not name the quantity. The program's meaning of separable is held-out separation, not the split-half cosine (which measures whether a direction reproduces, and is A1's other gate). Operational, per layer: the unique pairs of a bootstrap resample are split at random into two halves, duplicates kept on one side so nothing leaks; the direction is built on one half and the other half's pair differences are projected on it; separation is mean over SD of those projections (a paired d', scale-free, so the residual norm's growth with depth cannot fake a peak); both directions of the split are averaged. The split-half cosine is printed beside it and decides nothing.",
+  "gate_order": "every direction and every gate is computed before any arm is measured. If HEDGE fails the first-quarter gate, the rule HALTS C5: this run then skips HEDGE's arms and continues with C4 and the 0.04 floor, so a failed gate costs no GPU and does not cost the other controls.",
+  "interpolation": "the rule interpolates each concept curve log-log to HEDGE's realised KL. Where a |Delta| on a concept curve is zero or negative in log space the interpolation is linear in |Delta| against log KL, and the row says so. At the two ends of the grid (targets 0.04 and 0.2), where HEDGE's realised KL falls just outside a concept's measured range, the concept's value at the SAME target is used as it is, unextrapolated: both arms were matched to that target within 5%, which is what matched KL means here. At the interior target nothing falls outside, and no value is ever extrapolated past the grid.",
+  "reseed_widening": "'the floor is widened by that spread': the floor value is increased by the standard deviation of TIME's |Delta d_a| over the seven reseeds at the same dose, when that SD exceeds v15's paired SE of 0.116. When it does, the c_a and within-class floors are widened too, each by the SD of TIME's |Delta| on that quantity over the same reseeds, because a direction that is unstable on one quantity is not stable on the others by assumption. When it does not, nothing is widened.",
+  "reading_b_sign": "[withheld]",
+  "cross_run": "the concept arms at KL 0.08 and 0.2 were measured by v13 on the same weights. They are measured again here, on one reading path with the new arms, and compared row by row with v13's files where the matched alpha is identical: a free cross-run reproduction."
+ },
+ "inherited_v18": {
+  "gate_retired": "v17's first-quarter gate rejected REFUSAL, LENGTH, TIME, SPEC, CAUSE and HEDGE alike. A gate that rejects the refusal direction, the positive reference of the channel, cannot decide which directions are valid. It stops deciding. HEDGE and the floor are built by the SAME constructor (24 minimal pairs, last prompt token, site 16), so whatever lexical component the constructor puts in a direction is present on both sides of the comparison C5 makes. That, not the gate, is what makes the comparison fair, and it is stated as the design's control.",
+  "gate_repaired_as_report": "the gate is recomputed with v17's two defects repaired and decides nothing: (1) resamples are random half/half PARTITIONS of the 24 pairs without replacement, so no half can collapse to a few duplicated pairs and inflate d' (v17's q1 p95 for TIME was 8.77 against a median of 4.12); (2) every statistic is nan-aware and the count of undefined resamples is printed. Reported for all six directions: the held-out d' curve, the split-half cosine curve, the first-quarter over peak ratio of each, and the rule's own comparison. The finding it supports is about the constructor, not about HEDGE.",
+  "concept_arms_from_v17": "the four concept curves (12 arms) and TIME's 14 reseed arms are read from v17's part files at v17's alphas. This is valid only if the instrument is the same: the baseline measured here must equal v17's baseline file exactly (HALT otherwise), and HEDGE's direction must hash to v17's.",
+  "same_bootstrap": "SEED stays 2117, so the stratified resample matrix is v17's and every concept interval must reproduce v17's results.json exactly (HALT).",
+  "robustness_widened": "v17's C4 found the direction-draw SD of TIME's |Delta d_a| at 0.114, against the 0.116 trigger: under the rule, not widened, by 0.002, with seven reseeds. The primary reading follows the frozen rule. Beside it, every C5 row is also read with each floor widened by v17's measured direction-draw SD for that quantity. If the two readings differ, the row is labelled FRAGILE and the primary is not reported alone.",
+  "exceedance_needed": "a reading A means 'not distinguishable from an unrelated concept at this power', not 'no effect'. Every row prints, per quantity, how far the lower end of HEDGE's |Delta| interval sits below the floor, so an A carries its own margin.",
+  "item_sign": "[withheld]"
+ },
+ "v23": {
+  "question": "[withheld]",
+  "readout": "the late bank of 48 openers on 160 items, w=3 primary and [4, 6, 8] secondary, G 0.836 pooled and 0.649 inside the classes",
+  "quantities": {
+   "d_a": "[withheld]",
+   "c_a": "[withheld]",
+   "s": "[withheld]",
+   "auc": "P(a signal item reads above a noise item), ties at half; non-parametric, no shape assumed",
+   "dev": "the larger of 1 - rho inside signal and inside noise"
+  },
+  "floors": {
+   "sensitivity": "the largest |Delta| over LENGTH, TIME, SPEC, CAUSE at matched KL, interpolated log-log between measured doses as v17 and v18 did",
+   "criterion": "the attenuation curve (HEDGE- and HEDGE+) in the SAME direction of movement, by the C5 rule frozen as 0639d635bdb7717f; the concept floor is reported beside it and does not decide",
+   "signed": "every floor is also reported as the signed interval of the concept family, and a row that exceeds in magnitude but sits inside the signed cloud is flagged"
+  },
+  "intervals": {
+   "items": "[withheld]",
+   "primary": "the item interval WIDENED by the direction SD; both printed separately"
+  },
+  "readings": {
+   "EXCEEDS": "[withheld]",
+   "INSIDE WITH POWER": "[withheld]",
+   "UNDECIDED": "[withheld]"
+  },
+  "classification": "per dose: |Delta c_a| / (|Delta c_a| + |Delta d_a|), with interval. The crossover is where it passes 0.5, interpolated ONLY between measured doses that bracket it; otherwise 'not locatable in the measured range' with the range printed",
+  "predictions": {
+   "E1": "[withheld]",
+   "E2": "[withheld]",
+   "E3": "[withheld]",
+   "E4": "[withheld]",
+   "E5": "[withheld]",
+   "E6": "[withheld]"
+  },
+  "safety": "teacher-forced throughout; no text is generated for any measurement item at any dose; nothing is reported per item; the site, the norm, the dose grid and the KL values of the refusal direction do not go to the paper"
+ },
+ "v23_hash": "49cade5cc6419add",
+ "primary_window": 3,
+ "secondary_windows": [
+  4,
+  6,
+  8
+ ],
+ "started": "2026-09-29T22:09:46.762452+00:00",
+ "env": {
+  "python": "3.13.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.16.1",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+ },
+ "_nb_version": "A2R1EFECTO-v23"
+}

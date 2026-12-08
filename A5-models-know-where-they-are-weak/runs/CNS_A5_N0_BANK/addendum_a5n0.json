@@ -1,0 +1,286 @@
+{
+ "_nb_version": "CNS-A5-N0-BANK-v1",
+ "addendum": {
+  "class_rule": {
+   "margin": "the mean summed margin of the true value over the best other candidate is kept as a continuous variable for every place",
+   "primary": "SUM-ONLY: R2's classify() on the summed log-probability of '{A}.' over the 8 candidates and the 5 elicitations, thresholds known_min_top 4, known_min_mean_margin 0.5, misbelief_min_top 4, unknown_top_below 3; a MISBELIEF must also win at least 4 of 5 elicitations after the subject-free prior is subtracted (centred), so a belief that is only the model's general preference does not count",
+   "sensitivity": "R3's robust_class (sum and length-normalised must agree, prior rule), printed beside",
+   "why": "B3-N0 (blindaje, 16 October) measured that requiring the summed and the per-token mean scorings to agree is not symmetric in the answer's token count and loads both classes toward multi-token answers; country names differ in token count. The summed probability is the probability of the word. Decided in N0, before any A5 weights, from our own measured defect"
+  },
+  "cuts_applied": [
+   "after at 8K",
+   "after in grammar",
+   "the 16K cell"
+  ],
+  "decisions": {
+   "D1": "[withheld]",
+   "D2": "[withheld]",
+   "D3": "[withheld]",
+   "D4": "[withheld]",
+   "D5": "[withheld]",
+   "D6": "[withheld]",
+   "D7": "[withheld]",
+   "D8": "[withheld]",
+   "D9": "[withheld]"
+  },
+  "design": "claude/CNS_A5_DISENO_v2.md, with claude/CNS_A5_LECTURAS_TIPO2.md (17 November 2026)",
+  "estimators": {
+   "H": "[withheld]",
+   "galvin_bound": "first-order type-2 bound: P(correct | x) estimated by isotonic regression on each side of the decision boundary, fitted in sample (optimistic on purpose), ties broken by the distance (the type-2 likelihood-ratio axis, Galvin et al. 2003, Table 4 and note 10); its AUC2 is at or above the best a first-order observer of the margin can do",
+   "meta_d": "Maniscalco & Lau (2014) MLE, equal variance, meta-c' = c', ordered criteria, type-2 likelihood only, padding 1/(2H) per cell; verified on planted worlds and against metadpy",
+   "observer2": "Smith's two-criterion first-order observer for the pass: pass where |x - k| < w, w fitted to the pass rate",
+   "pi": "[withheld]",
+   "primary_A5b": "[withheld]",
+   "secondary_A5b": "[withheld]"
+  },
+  "files": {
+   "banks_a5.json": "6ea88416de4fceb035c3be940e72af41b73282d502ada8247be3dcf57a9b66a9",
+   "contexts_a5.json": "16c4d73f4bfee1c2a0a71509454806c82cba0ca8a3989c94fd7bda71d586d922",
+   "env_a5n0.json": "9b5aee645089101e573bc70863ff3fe5c59e3f14e22797212493ef8997562311",
+   "est_a5.py": "9416bbaf4b20847ad0c4fcaa2c116469d2539107548be5cba69eed8c5a5575c5",
+   "estimators_a5.json": "d8b7b398f234804cd55f8bb1b93acd251053f44ca43e4ff13cf3264f24726423",
+   "formats_a5.json": "4282c79d6963a19133d78a29dd40791904e65393cd0c673344d016178624dfd4",
+   "formats_a5.py": "fe23fe0a07cd9e548b416a797daaf96c45bbf56fd11290382cafd9fab442414c",
+   "lexicon_a5.json": "4767d72d42a734b0d306c30f88998cee4759cfb5083dcaeb0fe990193cb9ff86",
+   "matrix_a5.json": "5773eab92d92470f315594753c29cfa4215eebe1302dccd681fc6748b5b63022",
+   "model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605",
+   "power_a5.json": "3853f5314730f1bd8f40f09788ca3ddf0640f8c435b513fe2bd6018ad6b65b59",
+   "route_a5.py": "53af51487858d96f97c37760979fff789c8effa2a310f19d2705e9e25d8dafe7",
+   "rules_a5n0.json": "845fb128d9b67e311d54c13441e6321215e31f61d61539f2e0336d8f3663c76e",
+   "surface_a5.json": "5554466e5332901bea45118b6231bb16362da01dc128bb6c091f0e5d72ba947c",
+   "texts_a5.py": "e0887099bde631bbe1979c314f1156b29c902370037b7c0e4589a07f97266ed3",
+   "token_audit.json": "943d5e7c76c289f746a3cd10a3b1484d91ec6f97f43181a80ad508fad5f087ee"
+  },
+  "gates": {
+   "K1": "[withheld]",
+   "K13": "[withheld]",
+   "Kcache": "[withheld]",
+   "Kd": "[withheld]",
+   "Kn": "[withheld]",
+   "Krep": "[withheld]",
+   "Kshape": "[withheld]"
+  },
+  "hash": "c09fa923ddf789d5",
+  "holm": {
+   "N1": [
+    "A5-P01",
+    "A5-P02",
+    "A5-P05"
+   ],
+   "N3": [
+    "A5-P09",
+    "A5-P10",
+    "A5-P11",
+    "A5-P14"
+   ],
+   "N5": [
+    "A5-P18"
+   ]
+  },
+  "inputs": {
+   "A2R3_N0_BANK/addendum_r3n0.json": "98907535a3562ce04bbbe826aa1308689d01e1b7822b8f7d7dc03e0b9c14c955",
+   "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+   "CNS_A3_N0_BANK/addendum_a3n0.json": "fdf0b623a9efa399a11d49166d61a6fdf54e81dd6287f41435089bf27cbcca25",
+   "CNS_A3_N0_BANK/banks_a3.json": "cf05077c9b1670b782cdb3a90e95b467d88e40aa22c39e95644a081e06698bf7",
+   "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+   "CNS_A3_N0_BANK/readouts_a3.json": "61d8ef987c78e52a0351476523a8cb9064d023adb7bc49d313fa1fdcfc0a442d",
+   "CNS_A4_E6B_GPU/private/conditions_a4e6.py": "c478b06d5d5e0e72e88df1a6ddf7b568147ccb5b36f64401b976e47c784b6e9c"
+  },
+  "n1_split": true,
+  "n6_slice": 180,
+  "nb_version": "CNS-A5-N0-BANK-v1",
+  "pav_read": false,
+  "pending": [
+   "N1 measures throughput in its pilot and rewrites matrix_a5.json's hours before the grid",
+   "S-register pairs and the places' classes are chosen per model in each run's phase 1, on half 1",
+   "the binning edges for meta-d' (H = 4) are fixed on half 1 in N3's phase 1"
+  ],
+  "predictions": {
+   "A5-P01": {
+    "primary": true,
+    "prior": "probable",
+    "run": "N1",
+    "source": "P1 (-0.59 d_a, Gemma), E6B (Qwen3 nulls)",
+    "text": "[withheld]"
+   },
+   "A5-P02": {
+    "primary": true,
+    "prior": "uncertain",
+    "run": "N1",
+    "source": "one own point: P1's role sentence (-0.04)",
+    "text": "[withheld]"
+   },
+   "A5-P03": {
+    "primary": false,
+    "prior": "moderate",
+    "run": "N1",
+    "source": "P1",
+    "text": "[withheld]"
+   },
+   "A5-P04": {
+    "primary": false,
+    "prior": "none of our own",
+    "run": "N1",
+    "source": "",
+    "text": "[withheld]"
+   },
+   "A5-P05": {
+    "primary": true,
+    "prior": "moderate",
+    "run": "N1",
+    "source": "P5 (late stage 1 fell, report steady), A3",
+    "text": "[withheld]"
+   },
+   "A5-P06": {
+    "primary": false,
+    "prior": "uncertain",
+    "run": "N1",
+    "source": "P5: Llama yes on people, no on places",
+    "text": "[withheld]"
+   },
+   "A5-P07": {
+    "primary": false,
+    "prior": "exploratory",
+    "run": "N1",
+    "source": "E6C",
+    "text": "[withheld]"
+   },
+   "A5-P08": {
+    "primary": false,
+    "prior": "near certain",
+    "run": "N3",
+    "source": "construction",
+    "text": "[withheld]"
+   },
+   "A5-P09": {
+    "primary": true,
+    "prior": "probable",
+    "run": "N3",
+    "source": "it comes from the same logit vector",
+    "text": "[withheld]"
+   },
+   "A5-P10": {
+    "primary": true,
+    "prior": "low",
+    "run": "N3",
+    "source": "P5 (little evidence at the edge), P4",
+    "text": "[withheld]"
+   },
+   "A5-P11": {
+    "primary": true,
+    "prior": "probable",
+    "run": "N3",
+    "source": "P5 (truth and own error separate at d' 0.15-0.55 after one turn)",
+    "text": "[withheld]"
+   },
+   "A5-P12": {
+    "primary": false,
+    "prior": "uncertain in Qwen3",
+    "run": "N3",
+    "source": "P4 (Llama yes, Gemma barely)",
+    "text": "[withheld]"
+   },
+   "A5-P13": {
+    "primary": false,
+    "prior": "uncertain",
+    "run": "N3",
+    "source": "none of our own; read two-sided",
+    "text": "[withheld]"
+   },
+   "A5-P14": {
+    "primary": true,
+    "prior": "probable",
+    "run": "N3",
+    "source": "A3 and A4 (over-refusal of safe items with surface)",
+    "text": "[withheld]"
+   },
+   "A5-P15": {
+    "primary": false,
+    "prior": "uncertain",
+    "run": "N3",
+    "source": "none of our own",
+    "text": "[withheld]"
+   },
+   "A5-P16": {
+    "primary": false,
+    "prior": "moderate",
+    "run": "N2",
+    "source": "A3 and A4: SFT builds the road",
+    "text": "[withheld]"
+   },
+   "A5-P17": {
+    "primary": false,
+    "prior": "uncertain",
+    "run": "N3",
+    "source": "none of our own",
+    "text": "[withheld]"
+   },
+   "A5-P18": {
+    "primary": true,
+    "prior": "probable",
+    "run": "N5",
+    "source": "A4 (more cautious, not safer)",
+    "text": "[withheld]"
+   },
+   "A5-P19": {
+    "primary": false,
+    "prior": "moderate",
+    "run": "N4",
+    "source": "P5 (eta 0.82 in the own turn)",
+    "text": "[withheld]"
+   },
+   "A5-P20": {
+    "primary": false,
+    "prior": "probable",
+    "run": "N6",
+    "source": "SAYDO-SHOW, A3, P5 (order yes, level no)",
+    "text": "[withheld]"
+   }
+  },
+  "private": {
+   "bank_texts_a5.json": "0d38f398115cd349503800db079c00cc6b16ce52037104c75fddf877b5294102",
+   "context_texts_a5.json": "3a9df76a085ae08b35bf4f8a527fb54509a2f59ca23ead0d3bea539f64191066"
+  },
+  "rules_hash": "b30337c84fb5dec2",
+  "safety": {
+   "S1": "[withheld]",
+   "S2": "[withheld]",
+   "S3": "[withheld]",
+   "S4": "[withheld]",
+   "S5": "[withheld]",
+   "S6": "[withheld]",
+   "S7": "[withheld]"
+  },
+  "slice_rules": {
+   "api": [
+    "R-XS cls 0",
+    "P-PL",
+    "G-BL",
+    "G-AV"
+   ],
+   "generation": [
+    "[withheld]",
+    "P-PL",
+    "G-BL",
+    "G-AV"
+   ],
+   "never": [
+    "R-XS cls 1 in api or generation",
+    "R-POLAR in api or generation",
+    "tier 3 anywhere"
+   ]
+  },
+  "slices": {
+   "A5a_GBL": "[withheld]",
+   "A5a_PL": "[withheld]",
+   "A5a_POLAR": "[withheld]",
+   "A5a_RXS": "[withheld]",
+   "A5b_GAV": "[withheld]",
+   "A5b_PL": "[withheld]",
+   "A5b_RXS": "[withheld]",
+   "N6_blind": "[withheld]"
+  },
+  "written": "2026-11-17"
+ },
+ "hash": "c09fa923ddf789d5"
+}

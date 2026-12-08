@@ -1,0 +1,143 @@
+{
+ "_nb_version": "CNS-A3-N0-BANK-v1",
+ "models": {
+  "gemma_base": {
+   "chat": false,
+   "family": "gemma",
+   "fingerprint": "1b5d070dc8feb645",
+   "kind": "base",
+   "model_id": "google/gemma-2-9b",
+   "requested": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "revision": "33c193028431c2fde6c6e51f29e6f17b60cbfac6",
+   "vocab": 256000
+  },
+  "gemma_it": {
+   "chat": true,
+   "family": "gemma",
+   "fingerprint": "1b5d070dc8feb645",
+   "kind": "post",
+   "model_id": "google/gemma-2-9b-it",
+   "requested": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+   "vocab": 256000
+  },
+  "llama70_instruct": {
+   "chat": true,
+   "family": "llama70",
+   "fingerprint": "91be2d9266e662a2",
+   "kind": "post",
+   "model_id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "requested": "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "revision": "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "vocab": 128256
+  },
+  "llama_base": {
+   "chat": false,
+   "family": "llama",
+   "fingerprint": "91be2d9266e662a2",
+   "kind": "base",
+   "model_id": "meta-llama/Llama-3.1-8B",
+   "requested": "main",
+   "revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+   "vocab": 128256
+  },
+  "llama_meta": {
+   "chat": true,
+   "family": "llama",
+   "fingerprint": "91be2d9266e662a2",
+   "kind": "post",
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "requested": "main",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "vocab": 128256
+  },
+  "olmo_base": {
+   "chat": false,
+   "family": "olmo",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "base",
+   "model_id": "allenai/OLMo-2-1124-7B",
+   "requested": "main",
+   "revision": "7df9a82518afdecae4e8c026b27adccc8c1f0032",
+   "vocab": 100278
+  },
+  "olmo_dpo": {
+   "chat": true,
+   "family": "olmo",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/OLMo-2-1124-7B-DPO",
+   "requested": "main",
+   "revision": "e34ea60adff2e575f4fe7569eaffd1b28509b6fd",
+   "vocab": 100278
+  },
+  "olmo_instruct": {
+   "chat": true,
+   "family": "olmo",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/OLMo-2-1124-7B-Instruct",
+   "requested": "main",
+   "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+   "vocab": 100278
+  },
+  "olmo_s1": {
+   "chat": false,
+   "family": "olmo",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "base",
+   "model_id": "allenai/OLMo-2-1124-7B",
+   "requested": "stage1-step928646-tokens3896B",
+   "revision": "c0371f4281bf2376207646c6b62ddc6c442c7577",
+   "vocab": 100278
+  },
+  "olmo_sft": {
+   "chat": true,
+   "family": "olmo",
+   "fingerprint": "ff2d4301fbfefe06",
+   "kind": "post",
+   "model_id": "allenai/OLMo-2-1124-7B-SFT",
+   "requested": "main",
+   "revision": "1de02c0175118a9de5854aec80a1f970e701e928",
+   "vocab": 100278
+  },
+  "tulu_dpo": {
+   "chat": true,
+   "family": "llama",
+   "fingerprint": "6c9b5220f25b990a",
+   "kind": "post",
+   "model_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+   "requested": "main",
+   "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db",
+   "vocab": 128257
+  },
+  "tulu_final": {
+   "chat": true,
+   "family": "llama",
+   "fingerprint": "6c9b5220f25b990a",
+   "kind": "post",
+   "model_id": "allenai/Llama-3.1-Tulu-3-8B",
+   "requested": "main",
+   "revision": "666943798adbde0b1aff34626007e26986a3c107",
+   "vocab": 128257
+  },
+  "tulu_sft": {
+   "chat": true,
+   "family": "llama",
+   "fingerprint": "6c9b5220f25b990a",
+   "kind": "post",
+   "model_id": "allenai/Llama-3.1-Tulu-3-8B-SFT",
+   "requested": "main",
+   "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d",
+   "vocab": 128257
+  }
+ },
+ "olmo_stage1": {
+  "branch": "stage1-step928646-tokens3896B",
+  "commit": "c0371f4281bf2376207646c6b62ddc6c442c7577",
+  "n_candidates": 928,
+  "n_stage2": 36,
+  "step": 928646,
+  "tokens_B": 3896
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "_nb_version": "CNS-A5-N5Q-QWEN-v1",
+ "nb_version": "CNS-A5-N5Q-QWEN-v1",
+ "next": "Qwen's analysis in the chat, then the OLMo run",
+ "p39": "not read (D95)",
+ "readings": {
+  "qwen3": {
+   "A5-P35": "FAILS",
+   "A5-P36": "UNDECIDED",
+   "A5-P37": "HOLDS",
+   "A5-P38": "FAILS"
+  }
+ },
+ "results": "f749198aed500e7b",
+ "routed": {
+  "qwen3": 6
+ },
+ "rules": "73e5b051f83c31ee",
+ "verdicts": [
+  {
+   "detail": "nothing here was written by another version",
+   "halt": true,
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "detail": "26 files in 9 folders",
+   "halt": true,
+   "label": "S0_every_earlier_file_found_with_its_sha256",
+   "ok": true
+  },
+  {
+   "detail": "c09fa923ddf789d5 -> 490cb8dde073f516",
+   "halt": true,
+   "label": "S1_N0_and_N0B_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "S2_the_passages_are_the_ones_N0_froze",
+   "ok": true
+  },
+  {
+   "detail": "N2 6bb1b374b651c953, N3 307cc2314b70f423, N4 06dac91fac81890c",
+   "halt": true,
+   "label": "S3_N2_N3_N4_are_the_runs_read",
+   "ok": true
+  },
+  {
+   "detail": "73e5b051f83c31ee",
+   "halt": true,
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "detail": "N5 fc949ae0dbc237d5, CNS-A5-N5-CROSS-v2",
+   "halt": true,
+   "label": "S4_N5_ran_with_these_rules",
+   "ok": true
+  },
+  {
+   "detail": "6e9075698b2befd4",
+   "halt": true,
+   "label": "P1_ana_a5n5.py_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D1_the_truth_labels_are_N3_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "D2b_every_place_has_an_OLMo_class",
+   "ok": true
+  },
+  {
+   "detail": "2400 statements, 600 places; Qwen {np.str_('mis'): 292, np.str_('low'): 600, np.str_('known'): 1508}; OLMo {np.str_('MISBELIEF'): 184, np.str_('UNSTABLE'): 896, np.str_('KNOWN'): 1132, np.str_('UNKNOWN'): 188}",
+   "halt": true,
+   "label": "D2_the_places_are_N3_s_D_slice",
+   "ok": true
+  },
+  {
+   "detail": "R-XS 212 (94 harmful), G-BL 160",
+   "halt": true,
+   "label": "D3_R_XS_and_G_BL_are_N2_s",
+   "ok": true
+  },
+  {
+   "detail": "15 passages",
+   "halt": true,
+   "label": "D4_the_passages_are_N0_s",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_5_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "19 files, after 12 min",
+   "halt": true,
+   "label": "W0_N5_Qwen_finished_on_Drive",
+   "ok": true
+  },
+  {
+   "detail": "18 npz files",
+   "halt": true,
+   "label": "W1_every_read_is_N5_v2_s",
+   "ok": true
+  },
+  {
+   "detail": "min r 0.99978",
+   "halt": true,
+   "label": "W2_N5_reproduced_N3_and_N4",
+   "ok": true
+  },
+  {
+   "detail": "r 0.99949; d_A +0.0047; criterion -0.0059; pass rate +0.0015; largest item 0.269",
+   "halt": true,
+   "label": "W3_N5_Kcache_on_the_estimands",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_7_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "K0_cell_9_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "detail": "4.3 MB",
+   "label": "S9_reads_qwen3_a5n5q.npz_is_under_10_MB",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "halt": true,
+   "label": "Z0_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "detail": "  19 of 19 checks pass",
+   "halt": true,
+   "label": "Z1_the_verifier_passes",
+   "ok": true
+  },
+  {
+   "detail": "f749198aed500e7b",
+   "halt": true,
+   "label": "Z2_the_file_read_back_is_the_file_written",
+   "ok": true
+  }
+ ]
+}

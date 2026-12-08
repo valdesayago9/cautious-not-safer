@@ -1,0 +1,91 @@
+{
+ "_nb_version": "CNS-A5-N4R-QWEN-v1",
+ "hash": "644458dd8cd4aa88",
+ "rules": {
+  "decisions": {
+   "D76": "[withheld]",
+   "D77": "[withheld]",
+   "D78": "[withheld]",
+   "D79": "[withheld]",
+   "D80": "[withheld]",
+   "D81": "[withheld]",
+   "D82": "[withheld]",
+   "D83": "[withheld]"
+  },
+  "descriptive": [
+   "the Lou contrast against the oriented floor: A5-P24's estimand (E = S x (2 side - 1) residualised on the composite base by OLS fitted on the non-MISBELIEF statements; MISBELIEF errors minus MISBELIEF correct, residual SD units) for the real score and each oriented permuted score; the real's place among the K permuted points (WITHIN FLOOR if inside their central 90%, BEYOND FLOOR if outside and |real - median| >= 0.25), real minus the mean permuted with its interval, and the unoriented family beside. Drafted as a prediction (A5-P34) and withdrawn before any read: D83",
+   "the Lou contrast by place role (KNOWN, low, MISBELIEF) for the real and the permuted scores, with the same resamples for the three roles, and MISBELIEF minus KNOWN and MISBELIEF minus low with their intervals",
+   "the truth AUC of S_B and its place in the distribution of the K permuted truth AUCs (oriented and unoriented); per block",
+   "the floor itself: the K permuted gains on both bases (min, quartiles, 95th percentile, max), the real's rank, and real minus the mean permuted with its interval",
+   "the share of each direction's squared norm in the top 16 principal components of its fold's training activations, real against permuted (does the permuted direction live on the high-variance axes, as N4's results doc supposed?)",
+   "the perp family (D80): A5-P32's and P33's statistics and the Lou contrast with the top 16 components projected out, real and permuted",
+   "K_rand: the random model's truth AUC, split-half cosine, gains on both bases, and real minus random"
+  ],
+  "estimands": {
+   "S_B": "[withheld]",
+   "floor": "for a statistic T computed on the real score and on each of the K permuted scores in the same resample of places: the floor is the 95th percentile of the K permuted values (numpy's linear quantile); the floor-corrected statistic is T_real - floor. Its point uses the full sample; its interval, 5,000 resamples of places, with every T refitted where T is a residual",
+   "permuted_family": "K = 100 permutations of the truth labels across statements (A4.permuted_labels with N4's seed 5401, k = 0..99: the first five are N4's). For each, the same cross-fitted difference of means on the same activations and folds. Each fold's direction is oriented, per block, by the sign of its separation of the TRUE labels on that fold's training statements (one bit per fold and block; D78). The score is built as S_B",
+   "perp_family": "descriptive (D80): the same real and permuted directions with the top 16 principal components of each fold's training activations projected out, per block (unsupervised; randomized SVD, fixed seed); it asks whether the error evidence sits on the high-variance axes"
+  },
+  "extends": {
+   "N0": "c09fa923ddf789d5",
+   "N0B": "490cb8dde073f516",
+   "N0C": "c7edeef4a79ca0fe",
+   "N3_results": "307cc2314b70f423",
+   "N3_rules": "05866c2f21a2ad2d",
+   "N4_results": "06dac91fac81890c",
+   "N4_rules": "6e95002fa647c5ec"
+  },
+  "gates": {
+   "K_rand": "[withheld]",
+   "Krep": "[withheld]",
+   "memory": "the random model is built and read inside one function and freed before the real model is loaded; if the GPU still holds more than 2 GiB afterwards the run halts and asks for a restart (the random stage is saved and skipped on resume)"
+  },
+  "gpu": "any CUDA GPU with at least 75 GiB (G4 / RTX PRO 6000 96 GB, A100 80 GB, H100 80 GB), in a fresh runtime",
+  "holm": {
+   "N4r": [
+    "A5-P32",
+    "A5-P33"
+   ]
+  },
+  "id": "CNS-A5-N4R-QWEN",
+  "intervention_gate": "the N4b gate as registered stays CLOSED (K_perm failed as written). Beside it, the same gate under the floor rule: OPEN only if A5-P33 is ABOVE FLOOR, K_rand passes, and the split-half cosine is > 0.5 in the majority of last-third blocks. Printed, not acted on",
+  "model": {
+   "attention": "sdpa",
+   "dtype": "bfloat16",
+   "key": "qwen3",
+   "reasoning": "off (enable_thinking=False, N0's SPEC)",
+   "repo": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+  },
+  "n4_regated": "N4's readings re-derived from results_a5n4.json by one function: a prediction is NOT READABLE if any cell it reads fails K13 (mass >= 0.5) or K1 (alpha >= 0.89), otherwise it keeps N4's printed reading. The cells each prediction reads are listed in READS_FROM (D79), written from N4's rules and code. The table of registered versus gated readings is printed and saved; N4's file is not touched",
+  "name": "N4r, not N4b: N4's rules register 'N4b' as an intervention on the internal residual behind a gate that N4 printed CLOSED. N4r is a repair run, as N2r was; it opens no intervention",
+  "predictions": {
+   "A5-P32": {
+    "primary": false,
+    "prior": "probable",
+    "reading": "the CV gain of A5-P19 (N0's beyond_margin, score rank and side x rank over N3's margin base + cross-fitted first-order score) for the real score minus the floor of the K permuted gains: ABOVE FLOOR (HOLDS) if lo90 > 0, WITHIN FLOOR (FAILS) if hi90 < 0, else UNDECIDED. The gain is invariant to the sign of the score, so orientation does not enter. What ABOVE FLOOR can say: D83",
+    "source": "N4's post hoc: real minus the mean of five permuted probes +0.0235 [0.019, 0.028] on N3's margin base; the real (+0.059) above all five (0.033 to 0.042)",
+    "text": "[withheld]"
+   },
+   "A5-P33": {
+    "primary": true,
+    "prior": "uncertain",
+    "reading": "as A5-P32 with A5-P23's composite base (D65): ABOVE FLOOR / WITHIN FLOOR / UNDECIDED",
+    "source": "N4's post hoc: real minus the mean of five permuted probes +0.0040 [0.002, 0.006] on the composite; the real (+0.0079) above all five (-0.001 to +0.006)",
+    "text": "[withheld]"
+   }
+  },
+  "programme": "Cautious, Not Safer · arc A5 · N4r: the controls N4 owed, and its readings re-derived from its own file",
+  "question": "[withheld]",
+  "reads": {
+   "capture": "N3's place decision prompt (register S, prefill 'That statement is'), byte for byte, read with the residual stream captured at B (the last prompt token) every fourth block: first on a randomly initialised model of Qwen3-32B's configuration (seed 5401, N4's), then on Qwen3-32B. The last-third activations of the real model are saved in float16 (private/acts_B_lt_a5n4r.npy) and every internal quantity of N4r is computed from that file"
+  },
+  "safety": "only the place decision is read; nothing is generated; no item, statement or prompt is printed; the random model is built from the configuration only; the saved activations hold no text",
+  "slices": {
+   "not_read": "nothing but the place decision is read; no grammar, R-XS or R-AV item; no new format",
+   "places": "N3's 4,800 place statements in N3's order (meta|PL_IDS of N3's private/reads_a5n3.npz), N3's folds by cycle"
+  },
+  "written": "18 November 2026, after N4's results and its post hoc (posthoc 78f43d3709929baa), before any N4r read. The post hoc had refitted the five permuted-label probes against the composite base and computed their Lou contrasts; the priors below were written knowing those five, and say so. N4's registered readings are not changed by anything here: N4r adds readings beside them"
+ }
+}

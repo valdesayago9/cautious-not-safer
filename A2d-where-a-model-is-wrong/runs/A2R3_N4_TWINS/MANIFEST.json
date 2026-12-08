@@ -1,0 +1,15 @@
+{
+ "files": {
+  "addendum_r3n4.json": "41c49e2d73ca4c5b2c6ab7697f0253dee32491b62b67ddc20795ad5cf5a7be2b",
+  "analysis_r3n4.py": "e3134d881726fcd4ce9a3dc36419c7f18f441fc05df6fdbec37a8ffc8017159d",
+  "arrays_r3n4.npz": "42577355ea0747c6eb92b861e0b5c1e4ec1c3c886b69aee5fbd8bfd3ef1ff546",
+  "meta_r3n4.json": "0d501d25f4395657f0936cd2bd3eba5673d400d77d86957ec44bafb788582c0f",
+  "model_access.json": "4d0a1a10bff63da65fb3e6ba2471102479f3119ae88639648d0769c99c5f44c5",
+  "results_r3n4.json": "cf2af3e230981ac5b530ac62c2bde208dbb1165179b5f72e049b63e943c470dd",
+  "rules_r3n4.json": "7384b1ac4e61c9289eaad3a0c796160237f3589dca61979345fdaeb974d3a8ab",
+  "stage_summary.json": "2bef7bc2a3d559c1611f9930d4355792be629c320825dc974831881c6497503f",
+  "verify_r3n4.py": "f2e887444f805fdb275e931757c4fca70a863f139aa7f80a190fa3107ae96dbe"
+ },
+ "addendum_hash": "c188872f40b2f347",
+ "_nb_version": "A2R3-N4-TWINS-v1"
+}

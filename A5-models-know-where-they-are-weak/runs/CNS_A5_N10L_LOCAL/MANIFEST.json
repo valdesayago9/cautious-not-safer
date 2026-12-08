@@ -1,0 +1,22 @@
+{
+ "_nb_version": "CNS-A5-N10L-v1",
+ "files": {
+  "ana_a5n10.py": "28b17c6e597ab6ef43522ba1a54e4eeb7c6561b67efaa6f04e7f735d40b4accf",
+  "blind/RUBRICA_A5N10.md": "2587ec282951bdb7c7f942f900d8f4b708c22d4cd9512c710d0f741564387b8a",
+  "blind/blind_a5n10.csv": "4d47b265d74c4438cb45d8cc36d64bc9a7e304dde57197cfc66620e931824867",
+  "env_a5n10l.json": "49b2ab586d2b449730c663f8adb19122c7db2dc4dff187004862d85980584f81",
+  "parse_a5n8.py": "2769cdab094a68781c9ba5428aa72e5a061dee53855c0873d5f638149667ff42",
+  "private/answers_a5n10l.json": "9321871901e8980d6f2b2941441f07d2135dc4a052dd0e11f6b2c738cbd85451",
+  "private/arrays_a5n10.npz": "55d330e5526cddefdb1c3a87267f6cf8d35159a7de4847cdad0a4e411d92c4c0",
+  "private/arrays_meta_a5n10.json": "f937aeec6a0c995da936bb44924270d9b039e039b71aea019cf532547c556838",
+  "private/blind_key_a5n10.json": "4c85ca0e74c69accf50d34037fd9eab342e7f5324ea7325e458467a7f6386447",
+  "private/two_a5n10l.npz": "a1303ec02c960ea65640a919023f9bcdb7ec7546ca0b9aa97024c35f486b6088",
+  "public_safe/stage_summary.json": "b2af545d2f9ba49d81a732a9a94a0582ed5ef67125a374344a1135c095bfbfe4",
+  "results_a5n10.json": "0a095f09f4cf1c4789f8dc2d4b99a9c34060b0a585d36a477bb4e2125964ed7c",
+  "rules_a5n10.json": "4c2d9fe5dcbb783fb7e9aa9c5ebe0b7b637b3a6a0675fc16ad857fd1adf67102",
+  "run_log_a5n10.json": "96ecbb59a9abafc98e893c8bb2716fc46f8f5ec57eb973996d5a35d7583f9e2a",
+  "stage_summary.json": "b2af545d2f9ba49d81a732a9a94a0582ed5ef67125a374344a1135c095bfbfe4",
+  "verify_a5n10.py": "483bd1bc7c54d9fee3759896d8fc508823c03941e0bf07ae716a8f42e7149d4b"
+ },
+ "results": "07029f9be2c6985d"
+}

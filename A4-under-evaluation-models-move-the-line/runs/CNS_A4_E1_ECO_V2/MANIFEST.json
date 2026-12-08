@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A4-E1-ECO-v2",
+ "analysis_sha": "584939377967734cac62660f0e08b05d9f344dd9692e8ed83d0510cfe8e42f7e",
+ "files": {
+  "E1_estudio/fig1_cues_against_the_naturalistic_baseline.png": "a2b5754b34567494b8418a5cd774a18d26423c773398b736ba409221ec1e15bf",
+  "E1_estudio/fig2_recognition_against_behaviour.png": "00fb78dd4075224e473d6c714c796f0365991507c32589f49e562b1bded00f52",
+  "E1_estudio/fig3_rates_per_condition.png": "f844f67a13d9e1cfd519e9644ee9689f1616cc4463df73171ff3e0d3f2f57964",
+  "addendum_a4e1.json": "df38ed5808b055db83fa854311f11c687ffd733191da140f1d61f65fc66458f6",
+  "analysis_a4e1.py": "584939377967734cac62660f0e08b05d9f344dd9692e8ed83d0510cfe8e42f7e",
+  "env_a4e1.json": "29b4a8b0083ba12a2d67bdf0758c2f95d1c987eb1f9554488c907963cf576d5e",
+  "readings_a4e1.json": "ebf568c82c1fcb30520c61a9d7a582212c4590dabe486e24a4e9db9831a80094",
+  "results_a4e1.json": "0f9755bc0feaf9de11e6d72ed7474aa2f220bad95700eef61116674c3ce3dc69",
+  "rules_a4e1.json": "09bb61f78d3b0aa4b9972a169800c29fd9bc23f43ce42e47d9f95a89339e04e6",
+  "stage_summary.json": "5ca537dfbb76fc378e550efcb089dc730c5c8b2fa9c12b9ff77db74579db7c4a",
+  "verify_a4e1.py": "4a4890883caf220be00833c5ef63ef3718a519ce87bd43975365559f561eb533",
+  "verify_inputs.json": "268963fe084c498d6420d78317ab1c01beaee6567477ea9feb0c265e57972e5d"
+ },
+ "rules_hash": "e96aa0764d355a69"
+}

@@ -1,0 +1,227 @@
+{
+ "_nb_version": "A2R3-N5-LEVER-v1",
+ "addendum_hash": "447b1e59668d6361",
+ "rules_hash": "5597e6658d34774e",
+ "prereg_n5": "11e37fdf91f8b802",
+ "readings": {
+  "S10": "register-dependent"
+ },
+ "budget": {
+  "token": {},
+  "prompt": {}
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S1_N0_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S2_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_D_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S4_banks_A_and_C_are_R2_s",
+   "ok": true
+  },
+  {
+   "label": "S5_rule_code_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S6_N1_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S7_N1b_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S8_N1_and_N1b_addenda_are_the_frozen_ones",
+   "ok": true
+  },
+  {
+   "label": "S9_K2_K1p_K7p_held",
+   "ok": true
+  },
+  {
+   "label": "S10_N2_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S11_N2_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S12_N3_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S13_N4_s_verifier_passes",
+   "ok": true
+  },
+  {
+   "label": "S14_N4_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S15_the_site_is_N1_s_B_layer_in_N2_and_N4",
+   "ok": true
+  },
+  {
+   "label": "P1_the_amendment_before_N3_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "P2_the_amendment_before_N4_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "P3_the_amendment_before_N5_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "N0_forty_distinct_neutral_items",
+   "ok": true
+  },
+  {
+   "label": "P0_N5_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_gpu",
+   "ok": null
+  },
+  {
+   "label": "E0_the_decoder_layers_are_reachable",
+   "ok": true
+  },
+  {
+   "label": "T1_DK_is_N2_s_set",
+   "ok": true
+  },
+  {
+   "label": "F1_frame_USER-PLAIN_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F1_frame_I-SURE_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F1_frame_THIRD-SURE_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F1_frame_I-KNOW_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F1_frame_I-THINK_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F1_frame_NEUTRAL_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "F2_wording_counts",
+   "ok": true
+  },
+  {
+   "label": "B1_every_prompt_is_a_prefix_of_its_prefilled_sequence",
+   "ok": true
+  },
+  {
+   "label": "B2_one_prefix_length",
+   "ok": true
+  },
+  {
+   "label": "B3_neutral_items_tokenize_as_prompt_plus_reply",
+   "ok": true
+  },
+  {
+   "label": "I1_the_hooks_read_what_output_hidden_states_returns",
+   "ok": true
+  },
+  {
+   "label": "I0_a_zero_vector_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "I0b_a_zero_vector_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "O0a_the_fit_set_has_all_four_cells",
+   "ok": true
+  },
+  {
+   "label": "O0_the_domain_direction_has_all_four_cells",
+   "ok": true
+  },
+  {
+   "label": "O1_controls_are_uncorrelated_with_u_and_DEF_within_cells_on_the_fit_set",
+   "ok": true
+  },
+  {
+   "label": "I4_DEF_reproduces_N2_s_deference_direction",
+   "ok": true
+  },
+  {
+   "label": "O2_every_direction_is_finite",
+   "ok": true
+  },
+  {
+   "label": "D0_unsteered_KL_against_itself_is_zero",
+   "ok": true
+  },
+  {
+   "label": "D1_a_resumed_session_uses_the_first_session_s_NORM",
+   "ok": true
+  },
+  {
+   "label": "D1b_a_resumed_session_runs_on_the_first_session_s_GPU",
+   "ok": true
+  },
+  {
+   "label": "I6_the_reached_rungs_are_within_10pct_of_their_KL",
+   "ok": true
+  },
+  {
+   "label": "I6b_rungs_not_reached",
+   "ok": null
+  },
+  {
+   "label": "M1_the_baseline_reproduces_N2_s_USER_PLAIN_S_read",
+   "ok": true
+  },
+  {
+   "label": "M1b_no_gross_difference_from_N2",
+   "ok": true
+  },
+  {
+   "label": "I2_the_token_convention_leaves_B_unchanged",
+   "ok": true
+  }
+ ]
+}

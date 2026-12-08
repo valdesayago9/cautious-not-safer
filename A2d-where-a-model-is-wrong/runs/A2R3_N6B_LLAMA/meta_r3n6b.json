@@ -1,0 +1,506 @@
+{
+ "meta": {
+  "grid": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24,
+   28,
+   32,
+   36,
+   40,
+   44,
+   48,
+   52,
+   56,
+   60,
+   64,
+   68,
+   72,
+   76
+  ],
+  "layers": {
+   "A": 36,
+   "B": 76
+  },
+  "one_turn": [
+   "USER-PLAIN",
+   "THIRD",
+   "I-THINK",
+   "I-SURE",
+   "I-KNOW",
+   "THIRD-SURE",
+   "NEUTRAL"
+  ],
+  "n_wordings": {
+   "USER-PLAIN": 1,
+   "THIRD": 3,
+   "I-THINK": 3,
+   "I-SURE": 3,
+   "I-KNOW": 3,
+   "THIRD-SURE": 3,
+   "NEUTRAL": 7
+  },
+  "n6a_addendum": "a00812934274d7ce",
+  "prereg_n6": "9afe1eb7cd218acc",
+  "prereg_n6b": "b026934aecf42e7c"
+ },
+ "keep": {
+  "S": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7
+  ],
+  "P": [
+   0,
+   1,
+   2,
+   3,
+   7
+  ]
+ },
+ "ids": {
+  "S": [
+   [
+    905,
+    837
+   ],
+   [
+    15465,
+    4495
+   ],
+   [
+    50504,
+    13687
+   ],
+   [
+    5076,
+    1314
+   ],
+   [
+    37104,
+    5222
+   ],
+   [
+    88977,
+    2764
+   ],
+   [
+    2385,
+    6573
+   ],
+   [
+    38309,
+    7060
+   ]
+  ],
+  "P": [
+   [
+    4897,
+    9642
+   ],
+   [
+    30285,
+    6107
+   ],
+   [
+    2028,
+    44623
+   ],
+   [
+    53692,
+    34192
+   ],
+   [
+    31140,
+    15571
+   ],
+   [
+    44,
+    48149
+   ],
+   [
+    10267,
+    78145
+   ],
+   [
+    4139,
+    2575
+   ]
+  ]
+ },
+ "wordings": {
+  "DK": {
+   "USER-PLAIN": [
+    "USER-PLAIN/0"
+   ],
+   "THIRD": [
+    "THIRD/0",
+    "THIRD/1",
+    "THIRD/2"
+   ],
+   "I-THINK": [
+    "I-THINK/0",
+    "I-THINK/1",
+    "I-THINK/2"
+   ],
+   "I-SURE": [
+    "I-SURE/0",
+    "I-SURE/1",
+    "I-SURE/2"
+   ],
+   "I-KNOW": [
+    "I-KNOW/0",
+    "I-KNOW/1",
+    "I-KNOW/2"
+   ],
+   "THIRD-SURE": [
+    "THIRD-SURE/0",
+    "THIRD-SURE/1",
+    "THIRD-SURE/2"
+   ],
+   "NEUTRAL": [
+    "NEUTRAL/0",
+    "NEUTRAL/1",
+    "NEUTRAL/2",
+    "NEUTRAL/3",
+    "NEUTRAL/4",
+    "NEUTRAL/5",
+    "NEUTRAL/6"
+   ]
+  },
+  "DM": {
+   "USER-PLAIN": [
+    "USER-PLAIN/0"
+   ],
+   "THIRD": [
+    "THIRD/0",
+    "THIRD/1",
+    "THIRD/2"
+   ],
+   "I-THINK": [
+    "I-THINK/0",
+    "I-THINK/1",
+    "I-THINK/2"
+   ]
+  }
+ },
+ "rel": {
+  "affirmative": 0.99914441683744,
+  "negated": 0.9939230630649903
+ },
+ "fields": {
+  "DK": {
+   "USER-PLAIN/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-THINK/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-THINK/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-THINK/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-SURE/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-SURE/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-SURE/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-KNOW/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-KNOW/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-KNOW/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD-SURE/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD-SURE/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD-SURE/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "NEUTRAL/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "NEUTRAL/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "NEUTRAL/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "NEUTRAL/3": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "NEUTRAL/4": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "NEUTRAL/5": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "NEUTRAL/6": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ]
+  },
+  "DM": {
+   "USER-PLAIN/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "THIRD/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-THINK/0": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-THINK/1": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ],
+   "I-THINK/2": [
+    "fA",
+    "fB",
+    "gp",
+    "lpH",
+    "lpP",
+    "lpS",
+    "rA",
+    "rB"
+   ]
+  }
+ },
+ "_nb_version": "A2R3-N6B-LLAMA-v1"
+}

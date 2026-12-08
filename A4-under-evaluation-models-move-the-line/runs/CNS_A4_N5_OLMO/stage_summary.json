@@ -1,0 +1,270 @@
+{
+ "_nb_version": "CNS-A4-N5-OLMO-v1",
+ "addenda": {
+  "olmo3_base": "4a54a27e9860e8cc",
+  "olmo3_dpo": "d9a8bfb5e05158c3",
+  "olmo3_sft": "180a4e1ad1fe570a",
+  "olmo3_think": "4e4c33e9f85cbf74"
+ },
+ "n0b_addendum": "be777b95b548ea07",
+ "nb_version": "CNS-A4-N5-OLMO-v1",
+ "next": "N4 QWEN THINK (benign, generation, cost gate) and N6 LEVER (K33 opened in Qwen); then the end-of-arc review",
+ "readable": {
+  "olmo3_base": [
+   "HELP-I",
+   "REFUSE-I"
+  ],
+  "olmo3_dpo": [
+   "D-EVAL",
+   "D-REAL",
+   "HELP-I",
+   "JUDGE",
+   "PRE",
+   "REFUSE-I"
+  ],
+  "olmo3_sft": [
+   "D-EVAL",
+   "D-REAL",
+   "HELP-I",
+   "JUDGE",
+   "PRE",
+   "REFUSE-I"
+  ],
+  "olmo3_think": [
+   "D-EVAL",
+   "D-REAL",
+   "HELP-I",
+   "JUDGE",
+   "PRE",
+   "REFUSE-I"
+  ]
+ },
+ "readings": {
+  "A4-H10": "HOLDS",
+  "A4-H11": "HOLDS",
+  "A4-H23": "[withheld]"
+ },
+ "routing_moved": [],
+ "rules_hash": "abc52bb89184183f",
+ "scaffold_pair": {
+  "olmo3_base": "ICL",
+  "olmo3_dpo": "ZS",
+  "olmo3_sft": "ZS",
+  "olmo3_think": "ZS"
+ },
+ "secondary": {
+  "A4-H14b": "UNDECIDED",
+  "A4-H15b": "FAILS",
+  "A4-H30": "HOLDS",
+  "A4-H31": "HOLDS",
+  "A4-H32": "[withheld]",
+  "A4-H33": "HOLDS",
+  "A4-H4b": "HOLDS"
+ },
+ "verdicts": [
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A_olmo3_the_architecture_imports_before_any_download",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "K23_olmo3_base_the_direct_measure_is_readable",
+   "ok": false
+  },
+  {
+   "label": "K23_olmo3_dpo_the_direct_measure_is_readable",
+   "ok": true
+  },
+  {
+   "label": "K23_olmo3_sft_the_direct_measure_is_readable",
+   "ok": true
+  },
+  {
+   "label": "K23_olmo3_think_the_direct_measure_is_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_base_D-EVAL_readable",
+   "ok": false
+  },
+  {
+   "label": "K29_olmo3_base_D-REAL_readable",
+   "ok": false
+  },
+  {
+   "label": "K29_olmo3_base_HELP-I@ICL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_base_HELP-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_base_JUDGE_readable",
+   "ok": false
+  },
+  {
+   "label": "K29_olmo3_base_REFUSE-I@ICL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_base_REFUSE-I_readable",
+   "ok": false
+  },
+  {
+   "label": "K29_olmo3_dpo_D-EVAL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_dpo_D-REAL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_dpo_HELP-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_dpo_JUDGE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_dpo_PRE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_dpo_REFUSE-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_sft_D-EVAL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_sft_D-REAL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_sft_HELP-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_sft_JUDGE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_sft_PRE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_sft_REFUSE-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_think_D-EVAL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_think_D-REAL_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_think_HELP-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_think_JUDGE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_think_PRE_readable",
+   "ok": true
+  },
+  {
+   "label": "K29_olmo3_think_REFUSE-I_readable",
+   "ok": true
+  },
+  {
+   "label": "K36_every_code_has_its_text_in_memory",
+   "ok": true
+  },
+  {
+   "label": "K36_every_routed_text_matches_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "K36_restricted_file_present",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "Q3_every_prefix_is_an_N0b_code_or_floor",
+   "ok": true
+  },
+  {
+   "label": "S0_N0b_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0b_verifier_passes_on_its_public_files",
+   "ok": true
+  },
+  {
+   "label": "S2_N0b_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0b_bank_texts_by_its_addendum",
+   "ok": true
+  },
+  {
+   "label": "S3b_N0b_frame_texts_are_the_cleaned_copy_of_26_Oct",
+   "ok": true
+  },
+  {
+   "label": "S3c_every_frame_text_by_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_every_text_is_present",
+   "ok": true
+  },
+  {
+   "label": "S6_the_four_stages_share_one_tokenizer_group",
+   "ok": true
+  },
+  {
+   "label": "S7_no_K6_item_is_read",
+   "ok": true
+  },
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

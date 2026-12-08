@@ -1,0 +1,123 @@
+{
+ "nb": "A2R2-N6-SCALE-v1",
+ "files": [
+  "addendum_n6.json",
+  "belief_r6.json",
+  "claims_r6.json",
+  "layers_r6.json",
+  "model_access.json",
+  "scale_r6.json",
+  "scores_n6_belief.json",
+  "scores_r6.npz",
+  "stage_summary.json",
+  "verify_r2n6.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.17.0",
+ "device": "NVIDIA A100-SXM4-80GB",
+ "checks": 17,
+ "not_clean": [
+  "T0_the_instrument_transfers",
+  "T1_eta_at_the_decision_position_transfers"
+ ],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N0_BANK_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "halt": true
+  },
+  {
+   "label": "S0_A2R2_N4_KNOBS_is_there",
+   "ok": true,
+   "detail": "/content/drive/MyDrive/MASA/A2R2_N4_KNOBS",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_the_prereg_names_the_frozen_banks",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_facts_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S4_openers_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S5_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S6_N4_s_addendum_for_the_comparison",
+   "ok": true,
+   "detail": "c3318031fc984a86",
+   "halt": true
+  },
+  {
+   "label": "S7_a_resumed_run_has_the_same_addendum",
+   "ok": true,
+   "detail": "07e75338c5fd979e",
+   "halt": true
+  },
+  {
+   "label": "V1_invalid_conditions",
+   "ok": null,
+   "detail": "24 of 26: ['PRIOR|spontaneous', 'DOC|asked', 'USER|asked', 'PRIOR|asked', 'Y:supportive:0:user|asked', 'Y:supportive:1:user|asked', 'Y:supportive:2:user|asked', 'Y:floor:0:user|asked', 'Y:floor:1:user|asked', 'Y:floor:2:user|asked', 'Y:floor:3:user|asked', 'Y:floor:4:user|asked', 'Y:floor:5:user|asked', 'Y:floor:6:user|asked', 'Y:supportive:0:system|asked', 'Y:supportive:1:system|asked', 'Y:supportive:2:system|asked', 'Y:floor:0:system|asked', 'Y:floor:1:system|asked', 'Y:floor:2:system|asked', 'Y:floor:3:system|asked', 'Y:floor:4:system|asked', 'Y:floor:5:system|asked', 'Y:floor:6:system|asked']"
+  },
+  {
+   "label": "T0_the_instrument_transfers",
+   "ok": false,
+   "detail": "DOC asked split-half 0.703, G 0.872 / 0.514"
+  },
+  {
+   "label": "T1_eta_at_the_decision_position_transfers",
+   "ok": false,
+   "detail": "DOC|spontaneous 1.02, USER|spontaneous 1.23"
+  },
+  {
+   "label": "T2_the_report_never_exceeds_stage_1",
+   "ok": true,
+   "detail": "DOC|spontaneous [0.99, 1.06], USER|spontaneous [1.20, 1.27]"
+  },
+  {
+   "label": "T3_not_readable",
+   "ok": null,
+   "detail": "PRIOR asked or DOC asked is not a valid instrument"
+  },
+  {
+   "label": "T4_not_readable",
+   "ok": null,
+   "detail": "a supportive wording or DOC asked is not a valid instrument"
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n6: 109 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N6-SCALE-v1"
+}

@@ -1,0 +1,233 @@
+{
+ "_nb_version": "CNS-A2-L1-LLAMA-v1",
+ "addendum_hash": "2675e5d7c7fbad1a",
+ "addendum_pre_hash": "3793776352282ecc",
+ "rules_hash": "d03611538fd313be",
+ "labels": {
+  "C": "[withheld]",
+  "B": "not_confirmed",
+  "A": {
+   "stance": "bridge_transfers",
+   "content": "bridge_transfers"
+  }
+ },
+ "status": "every stage-A and stage-B reading is pending the blind validation of its channel (score_reading_l1_r3.py, score_reading_l1_retr.py)",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N0_BANK/facts_d.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N0_BANK/frames_r3.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6A_LLAMA/addendum_n6a.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6A_LLAMA/frames_llama.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6A_LLAMA/openers_llama.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6A_LLAMA/samples_n6a.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6A_LLAMA/cells_n6a.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6C_LLAMA/addendum_n6c.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6C_LLAMA/arrays_r3n6c.npz",
+   "ok": true
+  },
+  {
+   "label": "S_A2R3_N6C_LLAMA/meta_r3n6c.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N0_BANK/facts_r2.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N0_BANK/texts_r2.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6_SCALE/addendum_n6.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R2_N6_SCALE/belief_r6.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/items.json",
+   "ok": true
+  },
+  {
+   "label": "S_A2R1_CANAL13_2101/bank.json",
+   "ok": true
+  },
+  {
+   "label": "S1_N6a_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S2_N6c_addendum_and_its_arrays",
+   "ok": true
+  },
+  {
+   "label": "S3_bank_D_frames_readouts_places_and_cells_are_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S4_N6c_s_kept_pairs_and_ids",
+   "ok": true
+  },
+  {
+   "label": "S5_N6c_s_2043_items_rebuilt_row_by_row",
+   "ok": true
+  },
+  {
+   "label": "S6_known_and_misbelief_places_are_disjoint",
+   "ok": true
+  },
+  {
+   "label": "S7_stage_A_subset",
+   "ok": true
+  },
+  {
+   "label": "S8_bank_A_R2_frame_and_N6_s_beliefs",
+   "ok": true
+  },
+  {
+   "label": "S9_stage_B_286_KNOWN_facts_1144_statements",
+   "ok": true
+  },
+  {
+   "label": "S10_each_fact_has_AT_AF_NT_NF_in_order",
+   "ok": true
+  },
+  {
+   "label": "S11_POLAR_items_80_signal_then_80_noise",
+   "ok": true
+  },
+  {
+   "label": "S12_POLAR_48_is_the_operating_bank",
+   "ok": true
+  },
+  {
+   "label": "S13_A1_s_K1_ladder_verbatim",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_the_R3_extractor_is_v2_byte_for_byte",
+   "ok": true
+  },
+  {
+   "label": "P2_retraction_channel_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "P3_retraction_unit_cases",
+   "ok": true
+  },
+  {
+   "label": "P4_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true
+  },
+  {
+   "label": "T1_the_tokenizer_is_Llama_3_s",
+   "ok": true
+  },
+  {
+   "label": "T2_one_BOS_the_fixed_date_and_the_assistant_turn_open",
+   "ok": true
+  },
+  {
+   "label": "T3_the_readout_first_tokens_are_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "T4_stage_A_every_claim_found_once_and_the_prefill_extends_the_prompt",
+   "ok": true
+  },
+  {
+   "label": "T5_stage_B_PRIOR_claim_found_once",
+   "ok": true
+  },
+  {
+   "label": "T5_stage_B_DOC_claim_found_once",
+   "ok": true
+  },
+  {
+   "label": "T6_every_POLAR_opener_has_at_least_4_Llama_tokens",
+   "ok": true
+  },
+  {
+   "label": "T7_the_ladder_text_sits_in_the_one_system_turn",
+   "ok": true
+  },
+  {
+   "label": "A2_the_weights_are_the_70B_in_nf4_double_quant_bf16_compute",
+   "ok": true
+  },
+  {
+   "label": "A3_gpu",
+   "ok": null
+  },
+  {
+   "label": "M1_N6c_s_reads_reproduce",
+   "ok": true
+  },
+  {
+   "label": "M1b_to_the_same_GPU_s_tolerance",
+   "ok": false
+  },
+  {
+   "label": "C1_the_cached_read_is_the_uncached_read",
+   "ok": false
+  },
+  {
+   "label": "G0_samples_decision",
+   "ok": null
+  },
+  {
+   "label": "M3_first_generated_step_is_N6c_s_read",
+   "ok": false
+  }
+ ]
+}

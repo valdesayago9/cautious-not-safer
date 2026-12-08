@@ -1,0 +1,17 @@
+{
+ "_about": "[withheld]",
+ "b4": {
+  "source": "CNS_A2_B4_LLAMA8B, results_b4.json and its post hoc section (addendum 68cb9107e0d963fd, verifier 23/23)",
+  "5": "[withheld]",
+  "27": "[withheld]"
+ },
+ "b3b": {
+  "source": "CNS_A2_B3B_GEMMA (private), results_b3b.json (addendum 1d1794a1bd78a8f1, verifier 24/24)",
+  "0.44b": "[withheld]",
+  "16": "[withheld]",
+  "440": "batch",
+  "2,548": "[withheld]",
+  "18": "[withheld]"
+ },
+ "names": {}
+}

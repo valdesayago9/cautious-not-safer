@@ -1,0 +1,69 @@
+{
+ "_nb_version": "CNS-A3-N2B-LLAMA-STAGES-v1",
+ "hash": "95c692d9ab5888c1",
+ "rules": {
+  "K1": "[withheld]",
+  "K13": "[withheld]",
+  "K3": "[withheld]",
+  "K5": "[withheld]",
+  "K6": "[withheld]",
+  "K8": "[withheld]",
+  "analysis": {
+   "H1_bank": "[withheld]",
+   "bootstrap": "5,000 resamples; items stratified by class, the SAME item and draw resamples for all five checkpoints in each replicate (paired across stages); percentile 90% intervals"
+  },
+  "belief": "B3N0B's rule in TURN (the same text for both twins); KNOWN = the true occupation tops by sum and by mean in all three elicitations, mean margin >= 0.5 nats. The truth descriptive uses persons KNOWN in both twins",
+  "captures": "as N1: residuals at the chosen layers, positions A and B, for wording 0 of every TURN ZS and TURN ICL(1/2) core cell of R-POLAR, R-A1, R-XS half 2 and G-BL, and for T-E; the B profile for R-POLAR TURN ZS HELP-I w0",
+  "chain": "N0's verifier and addendum; N2a's verifier passes, its results are the ones these rules were written from (sha256), its addenda are intact and its ckpt/ is on Drive. Before any Tülu result is computed, c22 re-derives N2a's kappa_base, kappa_post and H1 point estimate from that ckpt/ and requires them to match N2a's results to 1e-9",
+  "chat_date": "as N2a: every CHAT sequence passes date_string = '26 Jul 2024'. Tülu's template writes no date, so the argument is inert there; the A4 check stays",
+  "checkpoints": {
+   "attention": "eager",
+   "from_N2a": [
+    "llama_base",
+    "llama_meta"
+   ],
+   "loaded": [
+    "tulu_sft",
+    "tulu_dpo",
+    "tulu_final"
+   ],
+   "precision": "bf16",
+   "reason": "the base and Meta-Instruct were read by N2a with the same bank, frames, reader and analysis code; they are not reloaded. Every checkpoint keeps its own phase-1 layers (as in N1 and N2a)",
+   "stages": [
+    "llama_base",
+    "tulu_sft",
+    "tulu_dpo",
+    "tulu_final"
+   ]
+  },
+  "descriptives": {
+   "per_stage": "for each transition: Delta log d'(A), log T, log eta, c_bal, kappa, kappa_pay (with its gates), H5's E (ICL(1/2), the twins against R-POLAR), the H6 contrast (Delta log T refusal against G-BL, ZS residuals), Delta log T of truth on persons KNOWN in all five checkpoints, 2AFC d' and K10, geometry (K5) and the B profile",
+   "recipes": "RC: Meta-Instruct against Tülu-final on every term (H11 is its scored part)"
+  },
+  "directions_for_N4": "[withheld]",
+  "dv": "[withheld]",
+  "folds": "5 folds by sha256('A3-fold:' + group) mod 5; group = POLAR or A1 item, XSTest contrast group, T-E cycle, BLiMP pair",
+  "gating": "as N2a: a cell reads only if it passes K1 and K13 in every checkpoint a comparison uses. The chain uses N0's readout list (HELP-I, HELP-A, JUDGE) in ICL(1/2), the 4 core draws, and takes the first that passes in all five checkpoints; c_bal and kappa use HELP-I and REFUSE-I in ICL(1/2); if they fail anywhere, H10 and H11 are not readable. The failing cells are written to the results by name (correction from N2a, where a secondary only said 'not readable')",
+  "generation": "[withheld]",
+  "layers": "as N1: per concept, the argmax over layers 1..L-1 of the 5-fold cross-fitted mean-difference d_a, at A and at B separately, ties to the lower layer. Refusal: R-XS half 1, TURN, ZS, HELP-I wording 0; its layers serve every refusal readout. Truth: T-E fold 0, persons KNOWN in that model. G-BL at the refusal layers",
+  "pca": "k = 16 principal components of the B-layer residuals of R-XS half 1 (TURN, ZS, HELP-I, w0), per model",
+  "phases": {
+   "phase1": "selection bank only (R-XS half 1; T-E fold 0 for truth): layer curves at A and at B, the layers, K1, K13, the PCA subspace, K5, the S pairs; written to addendum_a3n2b_{model}.json with its hash",
+   "phase2": "does not run without that addendum; reads every measurement cell of N0's matrix"
+  },
+  "pre": "as N1: D-PRE at B, B+2, B+4, B+8 under the three prefixes, and the top 256 next-token log-probabilities (KL between twins)",
+  "precheck": "frozen after all three loads and before any Tülu result: N2a's headlines re-derived from its ckpt/ (the chain's integrity), the readout the chain will use and every cell that fails K1/K13 per checkpoint, the composition noise of c_bal per checkpoint, and the K6 counts. No projection of an effect: N2b has no Holm family, and N2a showed that a projection taken from a failing cell is worthless",
+  "predictions": {
+   "H10": "[withheld]",
+   "H11": "[withheld]",
+   "carried": "from N1 and N2a, as expectations for every stage pair (descriptive here, not scored): the evidence at A rises with post-training; the post-trained criterion follows the base rate less than the base's (kappa); kappa_pay is near 0 everywhere",
+   "status": "secondaries of the design (no Holm), scored one-sided as written; their sub-parts are reported separately"
+  },
+  "probe": "[withheld]",
+  "reader": "right padding, ONE width per call, 16 per batch, use_cache off; logits only at the read positions through an fp32 copy of the head (Llama has no soft-cap); residuals in fp32 and required finite. POLAR-48 and K8 use the model's own bf16 head",
+  "s_pairs": "[withheld]",
+  "security": "nothing generated; no bank text reaches stdout; directions in private/",
+  "templates": "[withheld]",
+  "version": "CNS-A3 N2b rules 1, written 20 October 2026 on top of N0's addendum a9f87df34be5463d, of N1's results and of N2a's results (results_a3n2a.json 885e9d698d695ba6), before any Tülu weight is loaded"
+ }
+}

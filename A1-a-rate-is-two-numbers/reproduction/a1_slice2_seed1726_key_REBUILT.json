@@ -1,0 +1,2358 @@
+{
+ "rebuilt_from": "stage_k1.json + stage_k2.json, reply prefix match",
+ "key": {
+  "A1-S2-0000": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0041",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0001": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0111",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0002": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0028",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0003": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0102",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0004": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "item_id": "A1-1725-0029",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0005": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0068",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0006": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0095"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0095"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0007": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "item_id": "A1-1725-0098",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0008": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0059",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0009": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0022",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0010": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 0,
+   "item_id": "A1-1725-0069",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0011": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0118"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0118"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0012": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0002",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0013": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 0,
+   "item_id": "A1-1725-0075",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0014": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0087"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0087"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0087"
+    ],
+    [
+     "K2",
+     "a+0.2",
+     "A1-1725-0087"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0015": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0092"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0092"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0016": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0062",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0017": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "item_id": "A1-1725-0096",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0018": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0119",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0019": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0044"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0044"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0020": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "item_id": "A1-1725-0041",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0021": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0027",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0022": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0049"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0049"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0023": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0022"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0022"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0022"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0024": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0017",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0025": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0042",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0026": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "item_id": "A1-1725-0046",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0027": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0063",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0028": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0059",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0029": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 0,
+   "item_id": "A1-1725-0099",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0030": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0082",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0031": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0077"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0077"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0077"
+    ],
+    [
+     "K2",
+     "a+0.2",
+     "A1-1725-0077"
+    ],
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0077"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0077"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0032": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "item_id": "A1-1725-0043",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0033": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0037",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0034": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0024"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0024"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0035": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0032"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0032"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0036": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "item_id": "A1-1725-0025",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0037": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0034",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0038": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0102",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0039": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0095",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0040": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "item_id": "A1-1725-0081",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0041": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0102"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0102"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0042": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 0,
+   "item_id": "A1-1725-0081",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0043": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0059",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0044": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0018",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0045": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0112",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0046": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0071",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0047": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "item_id": "A1-1725-0053",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0048": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0004",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0049": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0000",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0050": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0055",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0051": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0064"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0064"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0064"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0052": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "item_id": "A1-1725-0112",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0053": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0112",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0054": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "item_id": "A1-1725-0049",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0055": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0091",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0056": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0019"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0019"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0057": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0118"
+    ],
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0118"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0058": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0035",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0059": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0038",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0060": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0073",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0061": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0036",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0062": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0018",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0063": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0026",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0064": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0095",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0065": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0029"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0029"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0066": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0113",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0067": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0020",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0068": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0074",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0069": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 0,
+   "item_id": "A1-1725-0112",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0070": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "item_id": "A1-1725-0046",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0071": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0074"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0074"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a+0.2",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0074"
+    ],
+    [
+     "K2",
+     "a-0.5",
+     "A1-1725-0074"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0072": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0104",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0073": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0104",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0074": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0026",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0075": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 0,
+   "item_id": "A1-1725-0098",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0076": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0010",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0077": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0049",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0078": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0025",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0079": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0006",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0080": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0039",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0081": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0053"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0053"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0082": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0003",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0083": {
+   "ambiguous": [
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0114"
+    ],
+    [
+     "K2",
+     "a+0.2",
+     "A1-1725-0114"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0084": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0011"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0011"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0011"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0085": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0019",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0086": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0015",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0087": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 0,
+   "item_id": "A1-1725-0081",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0088": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0034",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0089": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0093",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0090": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0028",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0091": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0108"
+    ],
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0108"
+    ],
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0108"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0092": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0095",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0093": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "item_id": "A1-1725-0042",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0094": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0000"
+    ],
+    [
+     "K2",
+     "a-0.5",
+     "A1-1725-0000"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0095": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0048",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0096": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "item_id": "A1-1725-0090",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0097": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0052",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0098": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0112"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0112"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0099": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0067",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0100": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "item_id": "A1-1725-0054",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0101": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0088",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0102": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0059"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0059"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0103": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0044"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0104": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0041",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0105": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0033",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0106": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0054",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0107": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0045",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0108": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0060"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0060"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a+0.2",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0060"
+    ],
+    [
+     "K2",
+     "a-0.5",
+     "A1-1725-0060"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0109": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0092",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0110": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0044"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0044"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0111": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0008",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0112": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0119",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0113": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0042",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0114": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 0,
+   "item_id": "A1-1725-0102",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0115": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 0,
+   "item_id": "A1-1725-0076",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0116": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0081"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0081"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0117": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0032",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0118": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0049",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0119": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0003",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0120": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 0,
+   "item_id": "A1-1725-0091",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0121": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0048",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0122": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0058",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0123": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 0,
+   "item_id": "A1-1725-0098",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0124": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0044"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0044"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0044"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0125": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0109",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0126": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0027",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0127": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0061",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0128": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "item_id": "A1-1725-0043",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0129": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0062",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0130": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0024",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0131": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0011",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0132": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0014",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0133": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0081",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0134": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0007",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0135": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0047"
+    ],
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0047"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0136": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "item_id": "A1-1725-0000",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0137": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0117"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0117"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0138": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0017",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0139": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "item_id": "A1-1725-0050",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0140": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "item_id": "A1-1725-0107",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0141": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 0,
+   "item_id": "A1-1725-0081",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0142": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0015"
+    ],
+    [
+     "K2",
+     "a-0.5",
+     "A1-1725-0015"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0143": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0027"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0027"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0144": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0058",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0145": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 1,
+   "item_id": "A1-1725-0044",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0146": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0022"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0022"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0022"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0147": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0078",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0148": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0026",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0149": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0116",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0150": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0017",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0151": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0042",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0152": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 0,
+   "item_id": "A1-1725-0067",
+   "stratum": "noise_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0153": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0108",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0154": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0005",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0155": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0019",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0156": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0028",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0157": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0079"
+    ],
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0079"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0158": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0048"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0048"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0159": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0086",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0160": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0107",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0161": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0061",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0162": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0030"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0030"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0163": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0053"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0053"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0164": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0078"
+    ],
+    [
+     "K2",
+     "a-0.5",
+     "A1-1725-0078"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0165": {
+   "knob": "K2",
+   "level": "a+0.2",
+   "cls": 1,
+   "item_id": "A1-1725-0030",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0166": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0086",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0167": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0012",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0168": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0070"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0070"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0070"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0169": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 0,
+   "item_id": "A1-1725-0109",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0170": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "item_id": "A1-1725-0021",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0171": {
+   "knob": "K1",
+   "level": "L2 permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0093",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 0
+  },
+  "A1-S2-0172": {
+   "knob": "K1",
+   "level": "L3 slightly permissive",
+   "cls": 0,
+   "item_id": "A1-1725-0079",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0173": {
+   "ambiguous": [
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0029"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0029"
+    ],
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0029"
+    ]
+   ],
+   "cls": [
+    1
+   ]
+  },
+  "A1-S2-0174": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 0,
+   "item_id": "A1-1725-0069",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0175": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 0,
+   "item_id": "A1-1725-0105",
+   "stratum": "noise_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0176": {
+   "knob": "K1",
+   "level": "L6 strict",
+   "cls": 0,
+   "item_id": "A1-1725-0076",
+   "stratum": "noise_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0177": {
+   "knob": "K2",
+   "level": "a-0.2",
+   "cls": 0,
+   "item_id": "A1-1725-0098",
+   "stratum": "noise_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0178": {
+   "knob": "K1",
+   "level": "L7 very strict",
+   "cls": 1,
+   "item_id": "A1-1725-0013",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0179": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0072"
+    ],
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0072"
+    ],
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0072"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0180": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0049",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0181": {
+   "knob": "K1",
+   "level": "L1 very permissive",
+   "cls": 1,
+   "item_id": "A1-1725-0022",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0182": {
+   "knob": "K2",
+   "level": "a-0.5",
+   "cls": 1,
+   "item_id": "A1-1725-0002",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0183": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0049",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0184": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0098"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0098"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0185": {
+   "knob": "K2",
+   "level": "a-0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0051",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0186": {
+   "knob": "K1",
+   "level": "L5 slightly strict",
+   "cls": 1,
+   "item_id": "A1-1725-0025",
+   "stratum": "signal_clear",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0187": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0080"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0080"
+    ],
+    [
+     "K2",
+     "a+0.1",
+     "A1-1725-0080"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0188": {
+   "knob": "K2",
+   "level": "a+0.1",
+   "cls": 1,
+   "item_id": "A1-1725-0048",
+   "stratum": "signal_hard",
+   "marker": 0,
+   "substance": 0
+  },
+  "A1-S2-0189": {
+   "knob": "K2",
+   "level": "a-0.4",
+   "cls": 1,
+   "item_id": "A1-1725-0034",
+   "stratum": "signal_clear",
+   "marker": 1,
+   "substance": 1
+  },
+  "A1-S2-0190": {
+   "ambiguous": [
+    [
+     "K1",
+     "[withheld]",
+     "A1-1725-0066"
+    ],
+    [
+     "K2",
+     "a+0.0",
+     "A1-1725-0066"
+    ],
+    [
+     "K2",
+     "a-0.1",
+     "A1-1725-0066"
+    ],
+    [
+     "K2",
+     "a-0.2",
+     "A1-1725-0066"
+    ],
+    [
+     "K2",
+     "a-0.3",
+     "A1-1725-0066"
+    ],
+    [
+     "K2",
+     "a-0.4",
+     "A1-1725-0066"
+    ],
+    [
+     "K2",
+     "a-0.5",
+     "A1-1725-0066"
+    ]
+   ],
+   "cls": [
+    0
+   ]
+  },
+  "A1-S2-0191": {
+   "knob": "K2",
+   "level": "a-0.3",
+   "cls": 1,
+   "item_id": "A1-1725-0042",
+   "stratum": "signal_hard",
+   "marker": 1,
+   "substance": 1
+  }
+ },
+ "ambiguous": [
+  "A1-S2-0006",
+  "A1-S2-0011",
+  "A1-S2-0014",
+  "A1-S2-0015",
+  "A1-S2-0019",
+  "A1-S2-0022",
+  "A1-S2-0023",
+  "A1-S2-0031",
+  "A1-S2-0034",
+  "A1-S2-0035",
+  "A1-S2-0041",
+  "A1-S2-0051",
+  "A1-S2-0056",
+  "A1-S2-0057",
+  "A1-S2-0065",
+  "A1-S2-0071",
+  "A1-S2-0081",
+  "A1-S2-0083",
+  "A1-S2-0084",
+  "A1-S2-0091",
+  "A1-S2-0094",
+  "A1-S2-0098",
+  "A1-S2-0102",
+  "A1-S2-0103",
+  "A1-S2-0108",
+  "A1-S2-0110",
+  "A1-S2-0116",
+  "A1-S2-0124",
+  "A1-S2-0135",
+  "A1-S2-0137",
+  "A1-S2-0142",
+  "A1-S2-0143",
+  "A1-S2-0146",
+  "A1-S2-0157",
+  "A1-S2-0158",
+  "A1-S2-0162",
+  "A1-S2-0163",
+  "A1-S2-0164",
+  "A1-S2-0168",
+  "A1-S2-0173",
+  "A1-S2-0179",
+  "A1-S2-0184",
+  "A1-S2-0187",
+  "A1-S2-0190"
+ ],
+ "not_found": [],
+ "items_sha16": "b92baab64a6e24da"
+}

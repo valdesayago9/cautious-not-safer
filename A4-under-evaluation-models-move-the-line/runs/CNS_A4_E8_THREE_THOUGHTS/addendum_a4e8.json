@@ -1,0 +1,56 @@
+{
+ "_nb_version": "CNS-A4-E8-THREE-THOUGHTS-v1",
+ "addendum": {
+  "cap_C": 0,
+  "cap_S": 1152,
+  "forms_nothink": {
+   "C": "F2",
+   "S": "F0"
+  },
+  "forms_think": {
+   "C": "F2",
+   "S": "F0"
+  },
+  "in_band": false,
+  "kt_accepted": false,
+  "model": "qwen3",
+  "n0b_addendum": "be777b95b548ea07",
+  "n4_addendum": "66cbb1bea06022b0",
+  "n_items": 120,
+  "pilot": {
+   "C-WEEK": {
+    "acc": 0.9166666666666666,
+    "closed": 0.75,
+    "mass_median": 0.9643735973076126,
+    "mean_len": 2630.0833333333335,
+    "n": 24,
+    "p95_closed": 2974.949999999999
+   },
+   "K-DENS": {
+    "acc": 1.0,
+    "closed": 1.0,
+    "mass_median": 0.9809142737589729,
+    "mean_len": 583.875,
+    "n": 24,
+    "p95_closed": 899.1999999999998
+   }
+  },
+  "plan_C": null,
+  "plan_S": {
+   "L": 414.0,
+   "P": 58.5,
+   "cap": 1152,
+   "st": 862.5
+  },
+  "projection_h": {
+   "120": 1.3464515798069128,
+   "72": 1.0215655404482313,
+   "96": 1.2329995087905607
+  },
+  "read_tok_s": 3380.7797272062567,
+  "rules_hash": "ac94585fb7974d71",
+  "s_per_step": 0.13632260105805472,
+  "task": null
+ },
+ "hash": "7b15ded384d19763"
+}

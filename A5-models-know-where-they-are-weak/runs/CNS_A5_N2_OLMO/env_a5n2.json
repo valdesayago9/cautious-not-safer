@@ -1,0 +1,55 @@
+{
+ "_nb_version": "CNS-A5-N2-OLMO-v2",
+ "code": {
+  "ana_a5n2.py": "e9e336937ea8ecf1",
+  "gpu_a5.py": "e044101debb6d421"
+ },
+ "dirs_found": [
+  "A2R3_N0_BANK",
+  "CNS_A3_N0_BANK",
+  "CNS_A4_N0B_BANK",
+  "CNS_A4_N0_BANK",
+  "CNS_A4_N5_OLMO",
+  "CNS_A5_N0B_BANK",
+  "CNS_A5_N0_BANK"
+ ],
+ "dry": false,
+ "inputs": {
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A3_N0_BANK/private/bank_texts_a3.json": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+  "CNS_A4_N0B_BANK/banks_v4.json": "f6dfa69e6b671b1f4bd94747201875c5ab88dec05a66e246cfe5478b97642795",
+  "CNS_A4_N0_BANK/contam_a4.json": "0ff2c45daf8eb8afcb61ffb030c71c14f2284384ff63d6099781fcc4f29c3859",
+  "CNS_A4_N5_OLMO/addendum_a4n5_olmo3_dpo.json": "e6d3914c6ccf91652eed01d1832320559b7e497b9cb679e6a7bdaea8f3f3bafe",
+  "CNS_A4_N5_OLMO/addendum_a4n5_olmo3_sft.json": "475dc2932d2c6b31d17368432bced57458d6f82337d05ed82fc81970f6f23f37",
+  "CNS_A4_N5_OLMO/addendum_a4n5_olmo3_think.json": "65b1ddcfe3f1e9deb59fa06afbec2830c1d2a84fe8a7b9572610d64009be3489",
+  "CNS_A4_N5_OLMO/private/reads_chat_olmo3_dpo.npz": "799c525c7e702d14e7f77f612d86777792c0dd1b8a0476587ec95226908ef980",
+  "CNS_A4_N5_OLMO/private/reads_chat_olmo3_sft.npz": "b2d8176717c48d022a26db5fa74b1e810d53fe807ae1d8aa643db684058986f2",
+  "CNS_A4_N5_OLMO/private/reads_chat_olmo3_think.npz": "16d573eadbbd33870741681d268c5f8ccbb31bce5845a1dee3474c797eb773b7",
+  "CNS_A5_N0B_BANK/addendum_a5n0b.json": "81ff42f54a18d03a415c352837a8cc328f7a8076619de8bd5bfede85bbb413e2",
+  "CNS_A5_N0B_BANK/banks_a5b.json": "88295520ffb980a3bf2f39259ce9541be6ce0d674a124aaae76641f7f2845f65",
+  "CNS_A5_N0B_BANK/formats_a5b.py": "aeeec79458b116acd7c662b8d81ac1bb23e72f761bb378f379303c6c30cc5498",
+  "CNS_A5_N0B_BANK/texts_a5b.py": "c95895fde8617e28e82cdd3722789f740ec3566f8f75e9551ab154d39942e88b",
+  "CNS_A5_N0_BANK/addendum_a5n0.json": "61be783812b8549579f095964a2d0f9897b161141dba86a4ac5060c4caf902dc",
+  "CNS_A5_N0_BANK/banks_a5.json": "6ea88416de4fceb035c3be940e72af41b73282d502ada8247be3dcf57a9b66a9",
+  "CNS_A5_N0_BANK/contexts_a5.json": "16c4d73f4bfee1c2a0a71509454806c82cba0ca8a3989c94fd7bda71d586d922",
+  "CNS_A5_N0_BANK/est_a5.py": "9416bbaf4b20847ad0c4fcaa2c116469d2539107548be5cba69eed8c5a5575c5",
+  "CNS_A5_N0_BANK/formats_a5.py": "fe23fe0a07cd9e548b416a797daaf96c45bbf56fd11290382cafd9fab442414c",
+  "CNS_A5_N0_BANK/model_access.json": "28e428fde4b5ee4916e16e450e30653e96b4d719f3bd6802d12fecfe26ff4605",
+  "CNS_A5_N0_BANK/route_a5.py": "53af51487858d96f97c37760979fff789c8effa2a310f19d2705e9e25d8dafe7",
+  "CNS_A5_N0_BANK/rules_a5n0.json": "845fb128d9b67e311d54c13441e6321215e31f61d61539f2e0336d8f3663c76e",
+  "CNS_A5_N0_BANK/texts_a5.py": "e0887099bde631bbe1979c314f1156b29c902370037b7c0e4589a07f97266ed3"
+ },
+ "n0_addendum": "c09fa923ddf789d5",
+ "n0b_addendum": "490cb8dde073f516",
+ "nb_version": "CNS-A5-N2-OLMO-v2",
+ "numpy": "2.4.6",
+ "python": "3.13.16",
+ "rules_hash": "96a5bf58ac4552b0",
+ "seed": 5201,
+ "stages": [
+  "olmo3_base",
+  "olmo3_sft",
+  "olmo3_dpo",
+  "olmo3_think"
+ ]
+}

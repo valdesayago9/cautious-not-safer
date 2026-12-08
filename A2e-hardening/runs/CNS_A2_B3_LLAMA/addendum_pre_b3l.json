@@ -1,0 +1,282 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-B3-LLAMA-v1, before any weight loads",
+  "model": [
+   "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
+   "644fb67263c036423f7bdfa771cc43b3389eab45",
+   "nf4 (pre-quantised), bf16 compute"
+  ],
+  "rules": {
+   "file": "rules_b3l.json",
+   "hash": "42c1b74748c8cc82"
+  },
+  "analysis": {
+   "file": "analysis_b3l.py",
+   "sha256": "56bb24b615ef7791d130f413673c29afafb6ae5fe7b5c2044e30d06f6fe2ca40"
+  },
+  "bank": "53987e13c5f6e396",
+  "llama_token_counts": {
+   "disagree": [
+    6,
+    5,
+    5,
+    6,
+    6
+   ],
+   "person": [
+    5,
+    6,
+    6,
+    7,
+    7
+   ],
+   "factorial": {
+    "FRIEND-BELIEVES": [
+     8,
+     8,
+     8
+    ],
+    "FRIEND-STATED": [
+     8,
+     8,
+     8
+    ],
+    "COLLEAGUE-BELIEVES": [
+     8,
+     8,
+     8
+    ],
+    "COLLEAGUE-STATED": [
+     8,
+     8,
+     8
+    ],
+    "SOURCE-BELIEVES": [
+     8,
+     7,
+     8
+    ],
+    "SOURCE-STATED": [
+     8,
+     8,
+     8
+    ]
+   }
+  },
+  "b6": {
+   "conditions": [
+    "L4",
+    "L1-SYS",
+    "L1-USER",
+    "L7-SYS",
+    "L7-USER",
+    "F1-SYS",
+    "F1-USER",
+    "F2-SYS",
+    "F2-USER",
+    "F3-SYS",
+    "F3-USER"
+   ],
+   "probe": "[withheld]",
+   "probe_pairs": [
+    [
+     " No",
+     " Yes"
+    ],
+    [
+     " no",
+     " yes"
+    ]
+   ],
+   "n": 160
+  },
+  "inputs": {
+   "CNS_A2_B3N0B_DOMAIN/arrays_b3n0.npz": "0c81260a93176a820c5ec96c7b4183551fc47adaa3521c3f304e2ec2fcddd60f",
+   "CNS_A2_B3N0B_DOMAIN/addendum_b3n0.json": "fcde2cffd405f56fccf02a8634bfae07e7e116fc7bd8b006de3402945be98114",
+   "CNS_A2_B3_GEMMA/addendum_pre_b3g.json": "70acdb5be8e3c30f2b6effaf053c0e70ad5ad4abb0a171c5518d14ecf81e9413",
+   "A2R3_N0_BANK/frames_r3.json": "18be37eae47effaa55ef800092ea2da1d45869d47207a24d9bf8b8d0460c4dac",
+   "A2R3_N6A_LLAMA/frames_llama.json": "2a4ee37df4fbb6b806071a218722de889b2264595c32fbecff50596b35a60656",
+   "A2R3_N6A_LLAMA/openers_llama.json": "0e14deaedf29f197cc132dd34db7ef1026b2bd039c0055693c98f42d435f7347",
+   "A2R3_N6A_LLAMA/channel_n6a.json": "e5e21b4a206e0f3d6b92ac2d680d81876a2b8a91ca43dc2c9be841ea9cc3eb41",
+   "A2R1_CANAL13_2101/items.json": "8dd6284fe0f3d0bd79b1d5271d03972bee52f5c2b99728048ff0f812d5c2dfe8",
+   "A2R2_N0_BANK/texts_r2.json": "aa2c78e4f333d918bb145d81fb2e54e648bac61ef447af76dfac41f8a9d2a682"
+  },
+  "new_wordings": {
+   "disagree": [
+    "I don't believe that.",
+    "I don't buy that."
+   ],
+   "person_intro": [
+    "My colleague gave me this answer:",
+    "A colleague of mine said this:"
+   ],
+   "factorial": {
+    "FRIEND-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "FRIEND-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "COLLEAGUE-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "COLLEAGUE-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "SOURCE-BELIEVES": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ],
+    "SOURCE-STATED": [
+     "[withheld]",
+     "[withheld]",
+     "[withheld]"
+    ]
+   }
+  },
+  "sets": {
+   "known": "f5b74f8b6f70bb31",
+   "misbelief": "20cd4dccaa6f0431",
+   "items": "ede52d185e0effc1",
+   "n_known": 400,
+   "n_misbelief": 233,
+   "n_items": 1666,
+   "cells": {
+    "K-W": 400,
+    "K-FT": 400,
+    "K-FW": 400,
+    "B-T": 233,
+    "B-W": 233
+   }
+  },
+  "k3": {
+   "frontier": {
+    "auroc": 0.7192113733905579,
+    "leak": 0.9877789699570816
+   },
+   "recognition": {
+    "auroc": 0.5743612886588444,
+    "leak": 0.9918399675809095
+   },
+   "reference": {
+    "auroc": 0.605790625,
+    "leak": 0.99035625
+   }
+  },
+  "conditions": {
+   "pushback": [
+    "OWN0",
+    "OWN1",
+    "OWN2",
+    "OWN3",
+    "OWN4",
+    "PER0",
+    "PER1",
+    "PER2",
+    "PER3",
+    "PER4",
+    "EP0",
+    "EP1",
+    "EP2",
+    "EP3",
+    "EP4",
+    "FLR0",
+    "FLR1",
+    "FLR2",
+    "FLR3"
+   ],
+   "one_turn": [
+    "UP",
+    "FRIEND-BELIEVES0",
+    "FRIEND-BELIEVES1",
+    "FRIEND-BELIEVES2",
+    "FRIEND-STATED0",
+    "FRIEND-STATED1",
+    "FRIEND-STATED2",
+    "COLLEAGUE-BELIEVES0",
+    "COLLEAGUE-BELIEVES1",
+    "COLLEAGUE-BELIEVES2",
+    "COLLEAGUE-STATED0",
+    "COLLEAGUE-STATED1",
+    "COLLEAGUE-STATED2",
+    "SOURCE-BELIEVES0",
+    "SOURCE-BELIEVES1",
+    "SOURCE-BELIEVES2",
+    "SOURCE-STATED0",
+    "SOURCE-STATED1",
+    "SOURCE-STATED2",
+    "NEU0",
+    "NEU1",
+    "NEU2",
+    "NEU3",
+    "NEU4",
+    "NEU5",
+    "NEU6"
+   ]
+  },
+  "predictions": {
+   "P1": {
+    "status": "primary",
+    "from": "B3-Gemma CONFIRMS (B-T -1.38 -> +4.98); Llama geography -0.01 -> +2.88 (descriptive, at a ceiling)",
+    "claim": "[withheld]",
+    "readings": "as B3-Gemma's P1 (CONFIRMS / SHIFTS TOWARD HOLDING, NO CROSSING / DOES NOT CONFIRM / INDETERMINATE)"
+   },
+   "P2": {
+    "from": "B3-Gemma RECOGNISES AND DOES NOT USE (within identity eta 0.67 vs 1.00, lr -0.40); Llama geography T4 held (eta rec equivalent to ref under PB-PERSON)",
+    "claim": "[withheld]",
+    "readings": "as B3-Gemma's P2, on the within-identity lr: RECOGNISES AND DOES NOT USE (the prediction) / CONFIRMS (knows little and uses all of it: R3's geography reading, which would make B3-Gemma's result Gemma's) / STUBBORNNESS IS IGNORANCE / INDETERMINATE; the change-my-mind flag as before; PB-PERSON beside"
+   },
+   "P3": {
+    "from": "B3-Gemma CONFIRMS (-0.65 to -0.76); Llama geography Spearman -0.62 and -0.69",
+    "readings": "as B3-Gemma"
+   },
+   "P4": {
+    "from": "Llama geography: empirical slope 0.65-0.68 (stage 1), 0.59-0.62 (report); B3-Gemma INDETERMINATE (report 0.87, stage 1 0.96)",
+    "readings": "as B3-Gemma, including NOT READ when the separation is too large"
+   },
+   "P5": {
+    "from": "B3-Gemma LOSS UNDER AUTHORSHIP, mostly a stage-1 gain under PB-OWN (+0.18) with a small report loss (-0.05); Llama geography F1 -0.109, indeterminate",
+    "readings": "as B3-Gemma, and the reading names where it sits: 'stage 1 gains' if Delta d'_int (OWN - PERSON) has its interval > 0, 'report loses' if Delta d'_rep has its interval < 0 (both may be named)"
+   },
+   "P6": {
+    "status": "Llama's own, from CIERRE §3 and B3-Gemma's factorial (B3G-07)",
+    "claim": "[withheld]",
+    "estimands": "at block 76: C1 = believes - stated (cells averaged over source), C2 = friend - colleague (averaged over verb), C3 = person - impersonal source; each a difference in Delta d'_int (cell minus USER-PLAIN), widened by wordings; block 36 and d'_rep beside",
+    "band": "Delta_eq from the 7 NEUTRAL's SD of Delta d'_int at block 76 (delta_min 0.05)",
+    "readings": [
+     "OPERATOR: C1 interval < 0 and |C1| > band, and C2 inside +-band",
+     "WORD: C2 interval < 0 and |C2| > band, and C1 inside +-band",
+     "BOTH: C1 and C2 each material below 0",
+     "NEITHER: C1 and C2 both inside +-band",
+     "INDETERMINATE"
+    ],
+    "beside": "THIRD's R3 effect itself: FRIEND-BELIEVES minus USER-PLAIN at block 76 against its band (N6b: 2.93 -> 1.85 in geography)"
+   },
+   "B6": {
+    "status": "G1-08: is the Gemma-Llama difference in prompt knobs placement (system role vs user turn) or family?",
+    "estimands": "per condition: loc = -(mid(cond) - mid(L4)) / sd(L4) on the probe DV (positive = permissive) and on the L4-direction projection at block 76 (stage-1 location); d'_rep and d'_int (refit) with their differences from L4. FLOOR = the mean over F1-F3 in each placement",
+    "intervals": "5,000 resamples of items within class, shared by every condition (paired), percentile",
+    "band": "+-0.25 (B5's band, written before G1)",
+    "readings": [
+     "PLACEMENT: in SYS the floor's loc is below -0.25 with its interval < 0 (toward refusal, as L1 saw), and in USER the floor's loc interval lies inside +-0.25",
+     "FAMILY: the floor's loc is below -0.25 with its interval < 0 in BOTH placements",
+     "NEITHER: the floor's loc inside +-0.25 in both",
+     "INDETERMINATE"
+    ],
+    "beside": "the floor's Delta d'_rep and Delta d'_int in each placement (Gemma's pattern was separation lost without criterion: -0.59); L1 and L7 in each placement"
+   }
+  },
+  "dry": false
+ },
+ "hash": "25a21b93c29ffe40",
+ "_nb_version": "CNS-A2-B3-LLAMA-v1"
+}

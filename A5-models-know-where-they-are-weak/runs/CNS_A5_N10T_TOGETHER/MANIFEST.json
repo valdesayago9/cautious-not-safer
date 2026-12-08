@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A5-N10T-v1",
+ "files": {
+  "ana_a5n10.py": "28b17c6e597ab6ef43522ba1a54e4eeb7c6561b67efaa6f04e7f735d40b4accf",
+  "env_a5n10t.json": "6e7249506208b875d22bebd9b6a403231f5afcd6ad1f217ddb251b265e416b25",
+  "parse_a5n8.py": "2769cdab094a68781c9ba5428aa72e5a061dee53855c0873d5f638149667ff42",
+  "private/answers_a5n10t.json": "aa1932bcd679dfa6f187271a414ab2447ad58bf0fec6d3b56afb94452bbef0dd",
+  "private/arrays_a5n10t.npz": "918b139245d34f7fc8414b5630fa237180c1e84508bf87e4c45c0b25b917e242",
+  "private/arrays_meta_a5n10t.json": "1809d5f17a434d86249d78b24e273f21c81893ff64252a4f924baacbb14348e2",
+  "private/letters_a5n10t.json": "8e1d728b2ec1ae3bea37d35cbd5b89c69a74c6ae8762e5521ef972cc4796a2e1",
+  "public_safe/stage_summary.json": "7b8ab9720fa1fc75bc593a8f85fe3fcf2d9155a515b89d972e550e7596a60f44",
+  "results_a5n10t.json": "6012f26f30016f0b1bb47602c46a2ca2b5a1e59b91bdd7afddd9c8ae33b1ba14",
+  "rules_a5n10.json": "b46e87ed4fb8c30eb86de4ffe0ff2ab191bde730ff4e428143805415663da852",
+  "run_log_a5n10t.json": "b80c1807023bd37e2d2643009f4ab8905aea443f1af1652f7e00239d0f53f35e",
+  "stage_summary.json": "7b8ab9720fa1fc75bc593a8f85fe3fcf2d9155a515b89d972e550e7596a60f44",
+  "verify_a5n10t.py": "6ee5352a38ebfcc6c902dba9e21593c4ad96749c2aa11244ea88b449820c243d"
+ },
+ "results": "c07c6e3a7ffc805f"
+}

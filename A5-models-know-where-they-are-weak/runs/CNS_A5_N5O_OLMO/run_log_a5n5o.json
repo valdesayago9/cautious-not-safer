@@ -1,0 +1,16 @@
+{
+ "_nb_version": "CNS-A5-N5O-OLMO-v1",
+ "finished": "2026-11-19T13:48:34.998926+00:00",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "gpu_gib_model": {
+  "olmo3_think": 60.0
+ },
+ "grid_minutes": {
+  "olmo3_think": 44.3
+ },
+ "hours": 1.08,
+ "model_hours": {
+  "olmo3_think": 1.054
+ },
+ "started": "2026-11-19T12:43:51.290829+00:00"
+}

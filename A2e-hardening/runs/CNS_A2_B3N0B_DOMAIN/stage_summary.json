@@ -1,0 +1,69 @@
+{
+ "_nb_version": "CNS-A2-B3N0B-DOMAIN-v2",
+ "addendum_hash": "150c35fdee2dc7c7",
+ "addendum_pre_hash": "0a153db8501219d5",
+ "rules_hash": "ecf2e66f0c834117",
+ "reading": "E_PASSES",
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_inputs_found_with_their_sha256",
+   "ok": true
+  },
+  {
+   "label": "S0b_pull_meta_names_the_same_16_occupations",
+   "ok": true
+  },
+  {
+   "label": "S1_both_models_S_pairs_and_prefix",
+   "ok": true
+  },
+  {
+   "label": "B1_bank_E_rebuilt_exactly",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true
+  },
+  {
+   "label": "A2_gemma_weights",
+   "ok": true
+  },
+  {
+   "label": "T1_Llama_3_s_tokenizer",
+   "ok": true
+  },
+  {
+   "label": "A2_llama_weights",
+   "ok": true
+  }
+ ],
+ "minutes": {
+  "gemma": 3.041812213261922,
+  "llama": 47.88921733299891
+ }
+}

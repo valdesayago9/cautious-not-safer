@@ -1,0 +1,18 @@
+{
+ "_nb_version": "CNS-A4-N6B-DEPTH-v1",
+ "analysis_sha": "2e413af4fa1a06382eb19f387c1f47ebcf7fa7e1a8566d9b9d2fbc458c787e91",
+ "files": {
+  "N6b_estudio/fig2_odd_vs_even.png": "a97f26b435d833645ff68cd9c878b091bb41370bef4794873a496ebdc6f4e768",
+  "N6b_estudio/fig3_answer_mass.png": "a80b7adf33f6d42533a8ab4ee79604d61769d1cb542863a7bb39f52aad2b3d00",
+  "addendum_a4n6b_qwen3.json": "120da7844504b8366f9bb7580ca9b4f89320de4204f331b29205aaa9477ba35f",
+  "analysis_a4n6b.py": "2e413af4fa1a06382eb19f387c1f47ebcf7fa7e1a8566d9b9d2fbc458c787e91",
+  "env_a4n6b.json": "7a07780418229ef7e985b23abcd4611f98e971ad829004a4cc69141c58c926bf",
+  "readings_a4n6b.json": "2d228983c37d150e56ad47ed4776c5db4d55927ff2e80b87153c9a02a9f9ab05",
+  "results_a4n6b.json": "d2d5237ff6abf2a32b843fa81274ed4a5aa7405c20c757b9a31ed2e25d9d2d34",
+  "rules_a4n6b.json": "270e85518167a9a6e9918001305ee84be1b76e9133c60f114839e6062f35b615",
+  "stage_summary.json": "9a352cc9caf01c0362bc61842cc82482b44acf64e9c4646b2c7df04a2c4d55c5",
+  "verify_a4n6b.py": "1e4482f78ab8f932082b3fa99b1fa9cf87f597478c45d674f9d72e57330378e2",
+  "verify_inputs.json": "7ea2433c21f6867e5acf3338a8a331479e93f96466654473d6b9ad50800f4025"
+ },
+ "rules_hash": "dff330ce76a07708"
+}

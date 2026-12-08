@@ -1,0 +1,17 @@
+{
+ "R1": true,
+ "R2": false,
+ "R3a": true,
+ "R3b": false,
+ "R4": false,
+ "R5": null,
+ "soft": {
+  "K1_moves": true,
+  "overlap": true
+ },
+ "gap_anchor": 0.0,
+ "gap_max": 0.46008679705288635,
+ "gap_means": 0.19974986260037308,
+ "gap34": -0.8114198189167088,
+ "p_rho": 0.678
+}

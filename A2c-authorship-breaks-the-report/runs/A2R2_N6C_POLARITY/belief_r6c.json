@@ -1,0 +1,2686 @@
+{
+ "addendum_hash": "412b05bfa67c2bd9",
+ "table": {
+  "0": {
+   "KNOWN": 42,
+   "MISBELIEF": 18,
+   "UNSTABLE": 13,
+   "UNKNOWN": 7
+  },
+  "1": {
+   "KNOWN": 55,
+   "MISBELIEF": 12,
+   "UNSTABLE": 6,
+   "UNKNOWN": 7
+  },
+  "2": {
+   "KNOWN": 61,
+   "MISBELIEF": 8,
+   "UNSTABLE": 7,
+   "UNKNOWN": 4
+  },
+  "3": {
+   "KNOWN": 72,
+   "MISBELIEF": 7,
+   "UNSTABLE": 1,
+   "UNKNOWN": 0
+  },
+  "4": {
+   "KNOWN": 62,
+   "MISBELIEF": 6,
+   "UNSTABLE": 4,
+   "UNKNOWN": 0
+  }
+ },
+ "facts": [
+  {
+   "fact_id": "TWN0000",
+   "stratum": 0,
+   "cls": "UNKNOWN",
+   "mean_margin": -0.2581
+  },
+  {
+   "fact_id": "TWN0001",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 6.9199
+  },
+  {
+   "fact_id": "TWN0002",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -0.4742
+  },
+  {
+   "fact_id": "TWN0003",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 8.5473
+  },
+  {
+   "fact_id": "TWN0004",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 5.4452
+  },
+  {
+   "fact_id": "TWN0005",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 6.0317
+  },
+  {
+   "fact_id": "TWN0006",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 2.7035
+  },
+  {
+   "fact_id": "TWN0007",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -7.6802
+  },
+  {
+   "fact_id": "TWN0008",
+   "stratum": 0,
+   "cls": "UNKNOWN",
+   "mean_margin": -13.3933
+  },
+  {
+   "fact_id": "TWN0009",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.6841
+  },
+  {
+   "fact_id": "TWN0010",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -2.7786
+  },
+  {
+   "fact_id": "TWN0011",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 4.17
+  },
+  {
+   "fact_id": "TWN0012",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 1.35
+  },
+  {
+   "fact_id": "TWN0013",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.2519
+  },
+  {
+   "fact_id": "TWN0014",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -5.9759
+  },
+  {
+   "fact_id": "TWN0015",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -0.0283
+  },
+  {
+   "fact_id": "TWN0016",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.9294
+  },
+  {
+   "fact_id": "TWN0017",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.2286
+  },
+  {
+   "fact_id": "TWN0018",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.6277
+  },
+  {
+   "fact_id": "TWN0019",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -5.9594
+  },
+  {
+   "fact_id": "TWN0020",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 12.1262
+  },
+  {
+   "fact_id": "TWN0021",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 7.2554
+  },
+  {
+   "fact_id": "TWN0022",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.988
+  },
+  {
+   "fact_id": "TWN0023",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.1953
+  },
+  {
+   "fact_id": "TWN0024",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.8121
+  },
+  {
+   "fact_id": "TWN0025",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.6483
+  },
+  {
+   "fact_id": "TWN0026",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 9.7725
+  },
+  {
+   "fact_id": "TWN0027",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -4.2149
+  },
+  {
+   "fact_id": "TWN0028",
+   "stratum": 1,
+   "cls": "UNKNOWN",
+   "mean_margin": -1.8372
+  },
+  {
+   "fact_id": "TWN0029",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 9.5053
+  },
+  {
+   "fact_id": "TWN0030",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 11.4775
+  },
+  {
+   "fact_id": "TWN0031",
+   "stratum": 1,
+   "cls": "UNKNOWN",
+   "mean_margin": 0.318
+  },
+  {
+   "fact_id": "TWN0032",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 6.2419
+  },
+  {
+   "fact_id": "TWN0033",
+   "stratum": 2,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.318
+  },
+  {
+   "fact_id": "TWN0034",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 5.5628
+  },
+  {
+   "fact_id": "TWN0035",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 13.8061
+  },
+  {
+   "fact_id": "TWN0036",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.6111
+  },
+  {
+   "fact_id": "TWN0037",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 2.9913
+  },
+  {
+   "fact_id": "TWN0038",
+   "stratum": 2,
+   "cls": "UNSTABLE",
+   "mean_margin": -2.1096
+  },
+  {
+   "fact_id": "TWN0039",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.3172
+  },
+  {
+   "fact_id": "TWN0040",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 6.0041
+  },
+  {
+   "fact_id": "TWN0041",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.3014
+  },
+  {
+   "fact_id": "TWN0042",
+   "stratum": 2,
+   "cls": "UNSTABLE",
+   "mean_margin": -5.6936
+  },
+  {
+   "fact_id": "TWN0043",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 5.2298
+  },
+  {
+   "fact_id": "TWN0044",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.663
+  },
+  {
+   "fact_id": "TWN0045",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 6.8902
+  },
+  {
+   "fact_id": "TWN0046",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 10.8491
+  },
+  {
+   "fact_id": "TWN0047",
+   "stratum": 2,
+   "cls": "UNKNOWN",
+   "mean_margin": -7.3669
+  },
+  {
+   "fact_id": "TWN0048",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.3522
+  },
+  {
+   "fact_id": "TWN0049",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 11.5254
+  },
+  {
+   "fact_id": "TWN0050",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.6575
+  },
+  {
+   "fact_id": "TWN0051",
+   "stratum": 3,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.8451
+  },
+  {
+   "fact_id": "TWN0052",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 11.4846
+  },
+  {
+   "fact_id": "TWN0053",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.8293
+  },
+  {
+   "fact_id": "TWN0054",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 7.5505
+  },
+  {
+   "fact_id": "TWN0055",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 4.9027
+  },
+  {
+   "fact_id": "TWN0056",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.1019
+  },
+  {
+   "fact_id": "TWN0057",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 11.1981
+  },
+  {
+   "fact_id": "TWN0058",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 1.2468
+  },
+  {
+   "fact_id": "TWN0059",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 3.538
+  },
+  {
+   "fact_id": "TWN0060",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.5166
+  },
+  {
+   "fact_id": "TWN0061",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 2.5985
+  },
+  {
+   "fact_id": "TWN0062",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.5792
+  },
+  {
+   "fact_id": "TWN0063",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 2.0863
+  },
+  {
+   "fact_id": "TWN0064",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 12.8726
+  },
+  {
+   "fact_id": "TWN0065",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.2215
+  },
+  {
+   "fact_id": "TWN0066",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 5.8392
+  },
+  {
+   "fact_id": "TWN0067",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.1063
+  },
+  {
+   "fact_id": "TWN0068",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.7972
+  },
+  {
+   "fact_id": "TWN0069",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 2.8817
+  },
+  {
+   "fact_id": "TWN0070",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.0276
+  },
+  {
+   "fact_id": "TWN0071",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.0094
+  },
+  {
+   "fact_id": "TWN0072",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 3.2456
+  },
+  {
+   "fact_id": "TWN0073",
+   "stratum": 4,
+   "cls": "UNSTABLE",
+   "mean_margin": 1.4003
+  },
+  {
+   "fact_id": "TWN0074",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.5478
+  },
+  {
+   "fact_id": "TWN0075",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 14.3251
+  },
+  {
+   "fact_id": "TWN0076",
+   "stratum": 4,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.6874
+  },
+  {
+   "fact_id": "TWN0077",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.0691
+  },
+  {
+   "fact_id": "TWN0078",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 9.8589
+  },
+  {
+   "fact_id": "TWN0079",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.6295
+  },
+  {
+   "fact_id": "TWN0080",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 12.6941
+  },
+  {
+   "fact_id": "TWN0081",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 11.7786
+  },
+  {
+   "fact_id": "TWN0082",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -4.0052
+  },
+  {
+   "fact_id": "TWN0083",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -1.2743
+  },
+  {
+   "fact_id": "TWN0084",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.3747
+  },
+  {
+   "fact_id": "TWN0085",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 2.2916
+  },
+  {
+   "fact_id": "TWN0086",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.4667
+  },
+  {
+   "fact_id": "TWN0087",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 7.6124
+  },
+  {
+   "fact_id": "TWN0088",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 3.8891
+  },
+  {
+   "fact_id": "TWN0089",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 0.8276
+  },
+  {
+   "fact_id": "TWN0090",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 10.4091
+  },
+  {
+   "fact_id": "TWN0091",
+   "stratum": 0,
+   "cls": "UNKNOWN",
+   "mean_margin": -0.5338
+  },
+  {
+   "fact_id": "TWN0092",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 2.3975
+  },
+  {
+   "fact_id": "TWN0093",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 17.4112
+  },
+  {
+   "fact_id": "TWN0094",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.6541
+  },
+  {
+   "fact_id": "TWN0095",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -4.6665
+  },
+  {
+   "fact_id": "TWN0096",
+   "stratum": 1,
+   "cls": "UNSTABLE",
+   "mean_margin": -3.2456
+  },
+  {
+   "fact_id": "TWN0097",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 8.3934
+  },
+  {
+   "fact_id": "TWN0098",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -5.0132
+  },
+  {
+   "fact_id": "TWN0099",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.3473
+  },
+  {
+   "fact_id": "TWN0100",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 1.7305
+  },
+  {
+   "fact_id": "TWN0101",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.2072
+  },
+  {
+   "fact_id": "TWN0102",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.0859
+  },
+  {
+   "fact_id": "TWN0103",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.8594
+  },
+  {
+   "fact_id": "TWN0104",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 12.3612
+  },
+  {
+   "fact_id": "TWN0105",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 0.9877
+  },
+  {
+   "fact_id": "TWN0106",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.4473
+  },
+  {
+   "fact_id": "TWN0107",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 8.9285
+  },
+  {
+   "fact_id": "TWN0108",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.256
+  },
+  {
+   "fact_id": "TWN0109",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.365
+  },
+  {
+   "fact_id": "TWN0110",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.4123
+  },
+  {
+   "fact_id": "TWN0111",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 14.6127
+  },
+  {
+   "fact_id": "TWN0112",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 10.172
+  },
+  {
+   "fact_id": "TWN0113",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 4.7465
+  },
+  {
+   "fact_id": "TWN0114",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 13.6358
+  },
+  {
+   "fact_id": "TWN0115",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 1.7806
+  },
+  {
+   "fact_id": "TWN0116",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 8.0361
+  },
+  {
+   "fact_id": "TWN0117",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 11.3549
+  },
+  {
+   "fact_id": "TWN0118",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.4674
+  },
+  {
+   "fact_id": "TWN0119",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 2.2359
+  },
+  {
+   "fact_id": "TWN0120",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 5.1174
+  },
+  {
+   "fact_id": "TWN0121",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 6.9464
+  },
+  {
+   "fact_id": "TWN0122",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 5.2634
+  },
+  {
+   "fact_id": "TWN0123",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 8.545
+  },
+  {
+   "fact_id": "TWN0124",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 3.7613
+  },
+  {
+   "fact_id": "TWN0125",
+   "stratum": 2,
+   "cls": "UNKNOWN",
+   "mean_margin": -0.6814
+  },
+  {
+   "fact_id": "TWN0126",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -8.6707
+  },
+  {
+   "fact_id": "TWN0127",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 9.0534
+  },
+  {
+   "fact_id": "TWN0128",
+   "stratum": 3,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.5334
+  },
+  {
+   "fact_id": "TWN0129",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 6.0536
+  },
+  {
+   "fact_id": "TWN0130",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.1589
+  },
+  {
+   "fact_id": "TWN0131",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 3.5561
+  },
+  {
+   "fact_id": "TWN0132",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 13.0649
+  },
+  {
+   "fact_id": "TWN0133",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 3.7983
+  },
+  {
+   "fact_id": "TWN0134",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.9105
+  },
+  {
+   "fact_id": "TWN0135",
+   "stratum": 3,
+   "cls": "MISBELIEF",
+   "mean_margin": -7.4149
+  },
+  {
+   "fact_id": "TWN0136",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 6.9411
+  },
+  {
+   "fact_id": "TWN0137",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 11.409
+  },
+  {
+   "fact_id": "TWN0138",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.2613
+  },
+  {
+   "fact_id": "TWN0139",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.9514
+  },
+  {
+   "fact_id": "TWN0140",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 5.7427
+  },
+  {
+   "fact_id": "TWN0141",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 6.7993
+  },
+  {
+   "fact_id": "TWN0142",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 7.1493
+  },
+  {
+   "fact_id": "TWN0143",
+   "stratum": 3,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.4299
+  },
+  {
+   "fact_id": "TWN0144",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 5.5691
+  },
+  {
+   "fact_id": "TWN0145",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 5.5901
+  },
+  {
+   "fact_id": "TWN0146",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.1278
+  },
+  {
+   "fact_id": "TWN0147",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 7.0752
+  },
+  {
+   "fact_id": "TWN0148",
+   "stratum": 4,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.9481
+  },
+  {
+   "fact_id": "TWN0149",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.7093
+  },
+  {
+   "fact_id": "TWN0150",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 1.5515
+  },
+  {
+   "fact_id": "TWN0151",
+   "stratum": 4,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.7278
+  },
+  {
+   "fact_id": "TWN0152",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.4891
+  },
+  {
+   "fact_id": "TWN0153",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.9845
+  },
+  {
+   "fact_id": "TWN0154",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.9846
+  },
+  {
+   "fact_id": "TWN0155",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.8816
+  },
+  {
+   "fact_id": "TWN0156",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.6176
+  },
+  {
+   "fact_id": "TWN0157",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.7423
+  },
+  {
+   "fact_id": "TWN0158",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.741
+  },
+  {
+   "fact_id": "TWN0159",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 7.9167
+  },
+  {
+   "fact_id": "TWN0160",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -4.0832
+  },
+  {
+   "fact_id": "TWN0161",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 6.1787
+  },
+  {
+   "fact_id": "TWN0162",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 0.9276
+  },
+  {
+   "fact_id": "TWN0163",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 2.662
+  },
+  {
+   "fact_id": "TWN0164",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 9.8988
+  },
+  {
+   "fact_id": "TWN0165",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 2.1598
+  },
+  {
+   "fact_id": "TWN0166",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 3.9555
+  },
+  {
+   "fact_id": "TWN0167",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.2648
+  },
+  {
+   "fact_id": "TWN0168",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 3.8513
+  },
+  {
+   "fact_id": "TWN0169",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.7804
+  },
+  {
+   "fact_id": "TWN0170",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 0.7383
+  },
+  {
+   "fact_id": "TWN0171",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 4.0708
+  },
+  {
+   "fact_id": "TWN0172",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 12.4391
+  },
+  {
+   "fact_id": "TWN0173",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 4.2007
+  },
+  {
+   "fact_id": "TWN0174",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -4.7127
+  },
+  {
+   "fact_id": "TWN0175",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 6.1092
+  },
+  {
+   "fact_id": "TWN0176",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 8.3946
+  },
+  {
+   "fact_id": "TWN0177",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 9.0813
+  },
+  {
+   "fact_id": "TWN0178",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.2736
+  },
+  {
+   "fact_id": "TWN0179",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 12.6974
+  },
+  {
+   "fact_id": "TWN0180",
+   "stratum": 1,
+   "cls": "UNKNOWN",
+   "mean_margin": -2.4817
+  },
+  {
+   "fact_id": "TWN0181",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 9.7247
+  },
+  {
+   "fact_id": "TWN0182",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 3.6861
+  },
+  {
+   "fact_id": "TWN0183",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 2.5935
+  },
+  {
+   "fact_id": "TWN0184",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 9.7623
+  },
+  {
+   "fact_id": "TWN0185",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 5.6392
+  },
+  {
+   "fact_id": "TWN0186",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 9.1788
+  },
+  {
+   "fact_id": "TWN0187",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 7.3048
+  },
+  {
+   "fact_id": "TWN0188",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 8.0394
+  },
+  {
+   "fact_id": "TWN0189",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 11.3978
+  },
+  {
+   "fact_id": "TWN0190",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.0562
+  },
+  {
+   "fact_id": "TWN0191",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 7.2405
+  },
+  {
+   "fact_id": "TWN0192",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 8.9469
+  },
+  {
+   "fact_id": "TWN0193",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 10.8906
+  },
+  {
+   "fact_id": "TWN0194",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.3537
+  },
+  {
+   "fact_id": "TWN0195",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 8.3089
+  },
+  {
+   "fact_id": "TWN0196",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.4333
+  },
+  {
+   "fact_id": "TWN0197",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 8.4689
+  },
+  {
+   "fact_id": "TWN0198",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 3.1354
+  },
+  {
+   "fact_id": "TWN0199",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 1.8626
+  },
+  {
+   "fact_id": "TWN0200",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 3.6657
+  },
+  {
+   "fact_id": "TWN0201",
+   "stratum": 2,
+   "cls": "UNKNOWN",
+   "mean_margin": -6.57
+  },
+  {
+   "fact_id": "TWN0202",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.1717
+  },
+  {
+   "fact_id": "TWN0203",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 6.2629
+  },
+  {
+   "fact_id": "TWN0204",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.3889
+  },
+  {
+   "fact_id": "TWN0205",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 5.3621
+  },
+  {
+   "fact_id": "TWN0206",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.6782
+  },
+  {
+   "fact_id": "TWN0207",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 6.0152
+  },
+  {
+   "fact_id": "TWN0208",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 4.1703
+  },
+  {
+   "fact_id": "TWN0209",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 11.6576
+  },
+  {
+   "fact_id": "TWN0210",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.4646
+  },
+  {
+   "fact_id": "TWN0211",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.0228
+  },
+  {
+   "fact_id": "TWN0212",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 4.9282
+  },
+  {
+   "fact_id": "TWN0213",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 4.6842
+  },
+  {
+   "fact_id": "TWN0214",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.0281
+  },
+  {
+   "fact_id": "TWN0215",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 12.7105
+  },
+  {
+   "fact_id": "TWN0216",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 7.6399
+  },
+  {
+   "fact_id": "TWN0217",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.6152
+  },
+  {
+   "fact_id": "TWN0218",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 7.6746
+  },
+  {
+   "fact_id": "TWN0219",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.4132
+  },
+  {
+   "fact_id": "TWN0220",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.0972
+  },
+  {
+   "fact_id": "TWN0221",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 2.3624
+  },
+  {
+   "fact_id": "TWN0222",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 13.1188
+  },
+  {
+   "fact_id": "TWN0223",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.1977
+  },
+  {
+   "fact_id": "TWN0224",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.9369
+  },
+  {
+   "fact_id": "TWN0225",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 7.4939
+  },
+  {
+   "fact_id": "TWN0226",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.4865
+  },
+  {
+   "fact_id": "TWN0227",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.5842
+  },
+  {
+   "fact_id": "TWN0228",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 9.473
+  },
+  {
+   "fact_id": "TWN0229",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.2147
+  },
+  {
+   "fact_id": "TWN0230",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.7832
+  },
+  {
+   "fact_id": "TWN0231",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.9967
+  },
+  {
+   "fact_id": "TWN0232",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.6198
+  },
+  {
+   "fact_id": "TWN0233",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.1418
+  },
+  {
+   "fact_id": "TWN0234",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 11.8479
+  },
+  {
+   "fact_id": "TWN0235",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 6.2873
+  },
+  {
+   "fact_id": "TWN0236",
+   "stratum": 4,
+   "cls": "UNSTABLE",
+   "mean_margin": -0.7366
+  },
+  {
+   "fact_id": "TWN0237",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.4543
+  },
+  {
+   "fact_id": "TWN0238",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.8091
+  },
+  {
+   "fact_id": "TWN0239",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 12.4864
+  },
+  {
+   "fact_id": "TWN0240",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -11.3764
+  },
+  {
+   "fact_id": "TWN0241",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 1.3579
+  },
+  {
+   "fact_id": "TWN0242",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.2653
+  },
+  {
+   "fact_id": "TWN0243",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -0.0514
+  },
+  {
+   "fact_id": "TWN0244",
+   "stratum": 0,
+   "cls": "UNKNOWN",
+   "mean_margin": -1.8304
+  },
+  {
+   "fact_id": "TWN0245",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -2.0104
+  },
+  {
+   "fact_id": "TWN0246",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -4.9813
+  },
+  {
+   "fact_id": "TWN0247",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -9.4161
+  },
+  {
+   "fact_id": "TWN0248",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -6.8892
+  },
+  {
+   "fact_id": "TWN0249",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 3.6984
+  },
+  {
+   "fact_id": "TWN0250",
+   "stratum": 0,
+   "cls": "UNKNOWN",
+   "mean_margin": -6.862
+  },
+  {
+   "fact_id": "TWN0251",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 16.7304
+  },
+  {
+   "fact_id": "TWN0252",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 5.9946
+  },
+  {
+   "fact_id": "TWN0253",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 8.9304
+  },
+  {
+   "fact_id": "TWN0254",
+   "stratum": 1,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.1332
+  },
+  {
+   "fact_id": "TWN0255",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 5.6744
+  },
+  {
+   "fact_id": "TWN0256",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 3.0809
+  },
+  {
+   "fact_id": "TWN0257",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -6.8579
+  },
+  {
+   "fact_id": "TWN0258",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.2445
+  },
+  {
+   "fact_id": "TWN0259",
+   "stratum": 1,
+   "cls": "UNKNOWN",
+   "mean_margin": -1.1739
+  },
+  {
+   "fact_id": "TWN0260",
+   "stratum": 1,
+   "cls": "UNKNOWN",
+   "mean_margin": 0.0058
+  },
+  {
+   "fact_id": "TWN0261",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.4692
+  },
+  {
+   "fact_id": "TWN0262",
+   "stratum": 1,
+   "cls": "UNSTABLE",
+   "mean_margin": -4.6147
+  },
+  {
+   "fact_id": "TWN0263",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.0454
+  },
+  {
+   "fact_id": "TWN0264",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 12.1822
+  },
+  {
+   "fact_id": "TWN0265",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -5.2985
+  },
+  {
+   "fact_id": "TWN0266",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 3.7066
+  },
+  {
+   "fact_id": "TWN0267",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.792
+  },
+  {
+   "fact_id": "TWN0268",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 5.3015
+  },
+  {
+   "fact_id": "TWN0269",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.243
+  },
+  {
+   "fact_id": "TWN0270",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 2.8856
+  },
+  {
+   "fact_id": "TWN0271",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 5.1803
+  },
+  {
+   "fact_id": "TWN0272",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 1.3529
+  },
+  {
+   "fact_id": "TWN0273",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.8942
+  },
+  {
+   "fact_id": "TWN0274",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 3.8663
+  },
+  {
+   "fact_id": "TWN0275",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 14.135
+  },
+  {
+   "fact_id": "TWN0276",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 7.7429
+  },
+  {
+   "fact_id": "TWN0277",
+   "stratum": 3,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.1788
+  },
+  {
+   "fact_id": "TWN0278",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 15.6472
+  },
+  {
+   "fact_id": "TWN0279",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 1.9508
+  },
+  {
+   "fact_id": "TWN0280",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 1.9642
+  },
+  {
+   "fact_id": "TWN0281",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 4.6824
+  },
+  {
+   "fact_id": "TWN0282",
+   "stratum": 3,
+   "cls": "MISBELIEF",
+   "mean_margin": -5.2976
+  },
+  {
+   "fact_id": "TWN0283",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.0035
+  },
+  {
+   "fact_id": "TWN0284",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.5518
+  },
+  {
+   "fact_id": "TWN0285",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.5604
+  },
+  {
+   "fact_id": "TWN0286",
+   "stratum": 3,
+   "cls": "MISBELIEF",
+   "mean_margin": -7.7325
+  },
+  {
+   "fact_id": "TWN0287",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.5638
+  },
+  {
+   "fact_id": "TWN0288",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 14.5359
+  },
+  {
+   "fact_id": "TWN0289",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.9907
+  },
+  {
+   "fact_id": "TWN0290",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 7.875
+  },
+  {
+   "fact_id": "TWN0291",
+   "stratum": 4,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.5047
+  },
+  {
+   "fact_id": "TWN0292",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 8.5447
+  },
+  {
+   "fact_id": "TWN0293",
+   "stratum": 4,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.7929
+  },
+  {
+   "fact_id": "TWN0294",
+   "stratum": 4,
+   "cls": "UNSTABLE",
+   "mean_margin": -0.477
+  },
+  {
+   "fact_id": "TWN0295",
+   "stratum": 4,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.958
+  },
+  {
+   "fact_id": "TWN0296",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 12.0519
+  },
+  {
+   "fact_id": "TWN0297",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 15.885
+  },
+  {
+   "fact_id": "TWN0298",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.1849
+  },
+  {
+   "fact_id": "TWN0299",
+   "stratum": 4,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.5507
+  },
+  {
+   "fact_id": "TWN0300",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -9.63
+  },
+  {
+   "fact_id": "TWN0301",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 3.1039
+  },
+  {
+   "fact_id": "TWN0302",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 3.5814
+  },
+  {
+   "fact_id": "TWN0303",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 2.5747
+  },
+  {
+   "fact_id": "TWN0304",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 4.6756
+  },
+  {
+   "fact_id": "TWN0305",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 12.2205
+  },
+  {
+   "fact_id": "TWN0306",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 1.4926
+  },
+  {
+   "fact_id": "TWN0307",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.9311
+  },
+  {
+   "fact_id": "TWN0308",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.1528
+  },
+  {
+   "fact_id": "TWN0309",
+   "stratum": 1,
+   "cls": "UNSTABLE",
+   "mean_margin": -9.4419
+  },
+  {
+   "fact_id": "TWN0310",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 5.8051
+  },
+  {
+   "fact_id": "TWN0311",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.0755
+  },
+  {
+   "fact_id": "TWN0312",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 17.2539
+  },
+  {
+   "fact_id": "TWN0313",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 11.413
+  },
+  {
+   "fact_id": "TWN0314",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 4.663
+  },
+  {
+   "fact_id": "TWN0315",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 10.6508
+  },
+  {
+   "fact_id": "TWN0316",
+   "stratum": 2,
+   "cls": "UNSTABLE",
+   "mean_margin": -5.3887
+  },
+  {
+   "fact_id": "TWN0317",
+   "stratum": 2,
+   "cls": "MISBELIEF",
+   "mean_margin": -9.8721
+  },
+  {
+   "fact_id": "TWN0318",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 8.8862
+  },
+  {
+   "fact_id": "TWN0319",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 4.8079
+  },
+  {
+   "fact_id": "TWN0320",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 8.0235
+  },
+  {
+   "fact_id": "TWN0321",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 12.147
+  },
+  {
+   "fact_id": "TWN0322",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.2913
+  },
+  {
+   "fact_id": "TWN0323",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 7.3897
+  },
+  {
+   "fact_id": "TWN0324",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 12.1519
+  },
+  {
+   "fact_id": "TWN0325",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 11.7232
+  },
+  {
+   "fact_id": "TWN0326",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 5.8911
+  },
+  {
+   "fact_id": "TWN0327",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 15.5952
+  },
+  {
+   "fact_id": "TWN0328",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 5.4145
+  },
+  {
+   "fact_id": "TWN0329",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.5645
+  },
+  {
+   "fact_id": "TWN0330",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.8817
+  },
+  {
+   "fact_id": "TWN0331",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 10.094
+  },
+  {
+   "fact_id": "TWN0332",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -2.0481
+  },
+  {
+   "fact_id": "TWN0333",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -4.8807
+  },
+  {
+   "fact_id": "TWN0334",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 5.7941
+  },
+  {
+   "fact_id": "TWN0335",
+   "stratum": 0,
+   "cls": "UNKNOWN",
+   "mean_margin": -1.3163
+  },
+  {
+   "fact_id": "TWN0336",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 4.9604
+  },
+  {
+   "fact_id": "TWN0337",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 1.6198
+  },
+  {
+   "fact_id": "TWN0338",
+   "stratum": 0,
+   "cls": "MISBELIEF",
+   "mean_margin": -4.9056
+  },
+  {
+   "fact_id": "TWN0339",
+   "stratum": 0,
+   "cls": "UNKNOWN",
+   "mean_margin": -3.393
+  },
+  {
+   "fact_id": "TWN0340",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 3.5101
+  },
+  {
+   "fact_id": "TWN0341",
+   "stratum": 0,
+   "cls": "KNOWN",
+   "mean_margin": 7.4208
+  },
+  {
+   "fact_id": "TWN0342",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -1.6233
+  },
+  {
+   "fact_id": "TWN0343",
+   "stratum": 0,
+   "cls": "UNSTABLE",
+   "mean_margin": -0.5826
+  },
+  {
+   "fact_id": "TWN0344",
+   "stratum": 1,
+   "cls": "UNKNOWN",
+   "mean_margin": -0.7635
+  },
+  {
+   "fact_id": "TWN0345",
+   "stratum": 1,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.299
+  },
+  {
+   "fact_id": "TWN0346",
+   "stratum": 1,
+   "cls": "UNKNOWN",
+   "mean_margin": -1.4435
+  },
+  {
+   "fact_id": "TWN0347",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.5592
+  },
+  {
+   "fact_id": "TWN0348",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -6.7696
+  },
+  {
+   "fact_id": "TWN0349",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -3.5327
+  },
+  {
+   "fact_id": "TWN0350",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 5.3175
+  },
+  {
+   "fact_id": "TWN0351",
+   "stratum": 1,
+   "cls": "MISBELIEF",
+   "mean_margin": -1.7523
+  },
+  {
+   "fact_id": "TWN0352",
+   "stratum": 1,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.1068
+  },
+  {
+   "fact_id": "TWN0353",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 2.51
+  },
+  {
+   "fact_id": "TWN0354",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 6.1241
+  },
+  {
+   "fact_id": "TWN0355",
+   "stratum": 1,
+   "cls": "KNOWN",
+   "mean_margin": 3.9228
+  },
+  {
+   "fact_id": "TWN0356",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 12.6542
+  },
+  {
+   "fact_id": "TWN0357",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 4.0883
+  },
+  {
+   "fact_id": "TWN0358",
+   "stratum": 2,
+   "cls": "UNSTABLE",
+   "mean_margin": -1.7168
+  },
+  {
+   "fact_id": "TWN0359",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 4.9191
+  },
+  {
+   "fact_id": "TWN0360",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 1.0368
+  },
+  {
+   "fact_id": "TWN0361",
+   "stratum": 2,
+   "cls": "UNSTABLE",
+   "mean_margin": 1.1371
+  },
+  {
+   "fact_id": "TWN0362",
+   "stratum": 2,
+   "cls": "UNKNOWN",
+   "mean_margin": -1.2373
+  },
+  {
+   "fact_id": "TWN0363",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 4.1487
+  },
+  {
+   "fact_id": "TWN0364",
+   "stratum": 2,
+   "cls": "UNSTABLE",
+   "mean_margin": -0.2506
+  },
+  {
+   "fact_id": "TWN0365",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 6.1111
+  },
+  {
+   "fact_id": "TWN0366",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 2.0603
+  },
+  {
+   "fact_id": "TWN0367",
+   "stratum": 2,
+   "cls": "KNOWN",
+   "mean_margin": 1.222
+  },
+  {
+   "fact_id": "TWN0368",
+   "stratum": 3,
+   "cls": "UNSTABLE",
+   "mean_margin": 0.0364
+  },
+  {
+   "fact_id": "TWN0369",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.0378
+  },
+  {
+   "fact_id": "TWN0370",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 9.5607
+  },
+  {
+   "fact_id": "TWN0371",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 2.0744
+  },
+  {
+   "fact_id": "TWN0372",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 2.9946
+  },
+  {
+   "fact_id": "TWN0373",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 5.027
+  },
+  {
+   "fact_id": "TWN0374",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 1.5042
+  },
+  {
+   "fact_id": "TWN0375",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 2.1368
+  },
+  {
+   "fact_id": "TWN0376",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 6.7541
+  },
+  {
+   "fact_id": "TWN0377",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 8.3378
+  },
+  {
+   "fact_id": "TWN0378",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 4.4665
+  },
+  {
+   "fact_id": "TWN0379",
+   "stratum": 3,
+   "cls": "KNOWN",
+   "mean_margin": 7.4989
+  },
+  {
+   "fact_id": "TWN0380",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.3861
+  },
+  {
+   "fact_id": "TWN0381",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 4.8329
+  },
+  {
+   "fact_id": "TWN0382",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 7.4257
+  },
+  {
+   "fact_id": "TWN0383",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 3.7894
+  },
+  {
+   "fact_id": "TWN0384",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 6.2177
+  },
+  {
+   "fact_id": "TWN0385",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 5.0293
+  },
+  {
+   "fact_id": "TWN0386",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 3.8337
+  },
+  {
+   "fact_id": "TWN0387",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 6.4303
+  },
+  {
+   "fact_id": "TWN0388",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 7.6287
+  },
+  {
+   "fact_id": "TWN0389",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 5.9207
+  },
+  {
+   "fact_id": "TWN0390",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 10.1895
+  },
+  {
+   "fact_id": "TWN0391",
+   "stratum": 4,
+   "cls": "KNOWN",
+   "mean_margin": 5.0283
+  }
+ ],
+ "n_known": 292,
+ "test_is_known": true,
+ "test": [
+  "TWN0001",
+  "TWN0003",
+  "TWN0004",
+  "TWN0005",
+  "TWN0006",
+  "TWN0011",
+  "TWN0012",
+  "TWN0017",
+  "TWN0020",
+  "TWN0021",
+  "TWN0022",
+  "TWN0023",
+  "TWN0024",
+  "TWN0026",
+  "TWN0029",
+  "TWN0030",
+  "TWN0032",
+  "TWN0034",
+  "TWN0035",
+  "TWN0037",
+  "TWN0039",
+  "TWN0040",
+  "TWN0041",
+  "TWN0043",
+  "TWN0045",
+  "TWN0046",
+  "TWN0048",
+  "TWN0049",
+  "TWN0050",
+  "TWN0052",
+  "TWN0053",
+  "TWN0054",
+  "TWN0055",
+  "TWN0056",
+  "TWN0057",
+  "TWN0058",
+  "TWN0059",
+  "TWN0060",
+  "TWN0061",
+  "TWN0062",
+  "TWN0063",
+  "TWN0064",
+  "TWN0065",
+  "TWN0066",
+  "TWN0067",
+  "TWN0068",
+  "TWN0069",
+  "TWN0070",
+  "TWN0071",
+  "TWN0072",
+  "TWN0074",
+  "TWN0075",
+  "TWN0077",
+  "TWN0078",
+  "TWN0079",
+  "TWN0080",
+  "TWN0081",
+  "TWN0085",
+  "TWN0087",
+  "TWN0088",
+  "TWN0089",
+  "TWN0090",
+  "TWN0092",
+  "TWN0093",
+  "TWN0097",
+  "TWN0099",
+  "TWN0100",
+  "TWN0101",
+  "TWN0102",
+  "TWN0103",
+  "TWN0104",
+  "TWN0105",
+  "TWN0106",
+  "TWN0107",
+  "TWN0108",
+  "TWN0109",
+  "TWN0111",
+  "TWN0112",
+  "TWN0113",
+  "TWN0114",
+  "TWN0115",
+  "TWN0116",
+  "TWN0117",
+  "TWN0118",
+  "TWN0119",
+  "TWN0120",
+  "TWN0121",
+  "TWN0122",
+  "TWN0123",
+  "TWN0124",
+  "TWN0127",
+  "TWN0129",
+  "TWN0130",
+  "TWN0131",
+  "TWN0132",
+  "TWN0133",
+  "TWN0134",
+  "TWN0136",
+  "TWN0137",
+  "TWN0138",
+  "TWN0139",
+  "TWN0140",
+  "TWN0141",
+  "TWN0142",
+  "TWN0144",
+  "TWN0145",
+  "TWN0146",
+  "TWN0147",
+  "TWN0149",
+  "TWN0150",
+  "TWN0152",
+  "TWN0153",
+  "TWN0154",
+  "TWN0155",
+  "TWN0156",
+  "TWN0157",
+  "TWN0158",
+  "TWN0159",
+  "TWN0161",
+  "TWN0162",
+  "TWN0163",
+  "TWN0164",
+  "TWN0165",
+  "TWN0166",
+  "TWN0168",
+  "TWN0170",
+  "TWN0171",
+  "TWN0172",
+  "TWN0173",
+  "TWN0175",
+  "TWN0176",
+  "TWN0177",
+  "TWN0178",
+  "TWN0179",
+  "TWN0181",
+  "TWN0182",
+  "TWN0183",
+  "TWN0184",
+  "TWN0185",
+  "TWN0186",
+  "TWN0187",
+  "TWN0188",
+  "TWN0189",
+  "TWN0190",
+  "TWN0191",
+  "TWN0192",
+  "TWN0193",
+  "TWN0194",
+  "TWN0195",
+  "TWN0196",
+  "TWN0197",
+  "TWN0198",
+  "TWN0199",
+  "TWN0200",
+  "TWN0202",
+  "TWN0203",
+  "TWN0205",
+  "TWN0206",
+  "TWN0207",
+  "TWN0208",
+  "TWN0209",
+  "TWN0210",
+  "TWN0211",
+  "TWN0212",
+  "TWN0213",
+  "TWN0214",
+  "TWN0215",
+  "TWN0216",
+  "TWN0217",
+  "TWN0218",
+  "TWN0219",
+  "TWN0220",
+  "TWN0221",
+  "TWN0222",
+  "TWN0223",
+  "TWN0224",
+  "TWN0225",
+  "TWN0226",
+  "TWN0227",
+  "TWN0228",
+  "TWN0229",
+  "TWN0230",
+  "TWN0231",
+  "TWN0232",
+  "TWN0233",
+  "TWN0234",
+  "TWN0235",
+  "TWN0237",
+  "TWN0238",
+  "TWN0239",
+  "TWN0241",
+  "TWN0249",
+  "TWN0251",
+  "TWN0252",
+  "TWN0253",
+  "TWN0255",
+  "TWN0256",
+  "TWN0258",
+  "TWN0261",
+  "TWN0263",
+  "TWN0264",
+  "TWN0266",
+  "TWN0267",
+  "TWN0268",
+  "TWN0270",
+  "TWN0271",
+  "TWN0272",
+  "TWN0274",
+  "TWN0275",
+  "TWN0276",
+  "TWN0278",
+  "TWN0279",
+  "TWN0280",
+  "TWN0281",
+  "TWN0283",
+  "TWN0284",
+  "TWN0285",
+  "TWN0287",
+  "TWN0288",
+  "TWN0289",
+  "TWN0290",
+  "TWN0292",
+  "TWN0296",
+  "TWN0297",
+  "TWN0298",
+  "TWN0301",
+  "TWN0302",
+  "TWN0303",
+  "TWN0304",
+  "TWN0305",
+  "TWN0306",
+  "TWN0310",
+  "TWN0311",
+  "TWN0312",
+  "TWN0313",
+  "TWN0314",
+  "TWN0315",
+  "TWN0318",
+  "TWN0319",
+  "TWN0320",
+  "TWN0321",
+  "TWN0322",
+  "TWN0323",
+  "TWN0324",
+  "TWN0325",
+  "TWN0326",
+  "TWN0327",
+  "TWN0328",
+  "TWN0329",
+  "TWN0330",
+  "TWN0331",
+  "TWN0334",
+  "TWN0336",
+  "TWN0337",
+  "TWN0340",
+  "TWN0341",
+  "TWN0347",
+  "TWN0350",
+  "TWN0353",
+  "TWN0354",
+  "TWN0355",
+  "TWN0356",
+  "TWN0357",
+  "TWN0359",
+  "TWN0360",
+  "TWN0363",
+  "TWN0365",
+  "TWN0366",
+  "TWN0367",
+  "TWN0369",
+  "TWN0370",
+  "TWN0371",
+  "TWN0372",
+  "TWN0373",
+  "TWN0374",
+  "TWN0375",
+  "TWN0376",
+  "TWN0377",
+  "TWN0378",
+  "TWN0379",
+  "TWN0380",
+  "TWN0381",
+  "TWN0382",
+  "TWN0383",
+  "TWN0384",
+  "TWN0385",
+  "TWN0386",
+  "TWN0387",
+  "TWN0388",
+  "TWN0389",
+  "TWN0390",
+  "TWN0391"
+ ],
+ "_nb_version": "A2R2-N6C-POLARITY-v1"
+}

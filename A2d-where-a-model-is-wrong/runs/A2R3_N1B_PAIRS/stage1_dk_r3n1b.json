@@ -1,0 +1,50 @@
+{
+ "rule": "N1's frozen directions on DK; refit cross-fitted by bank D's folds",
+ "A/affirmative": {
+  "layer": 24,
+  "d_frozen": 2.595408660655344,
+  "ci_frozen": [
+   2.426455768976187,
+   2.795959463227983
+  ],
+  "d_refit_folds": 3.069885645299459,
+  "interval": "percentile bootstrap over cycles, direction fixed"
+ },
+ "A/negated": {
+  "layer": 24,
+  "d_frozen": 3.257997955248444,
+  "ci_frozen": [
+   3.076256969053139,
+   3.465796284332982
+  ],
+  "d_refit_folds": 3.480322948831483,
+  "interval": "percentile bootstrap over cycles, direction fixed"
+ },
+ "B/affirmative": {
+  "layer": 27,
+  "d_frozen": 3.375727044077178,
+  "ci_frozen": [
+   3.146297272026901,
+   3.6383050416806113
+  ],
+  "d_refit_folds": 3.590082523880225,
+  "interval": "percentile bootstrap over cycles, direction fixed"
+ },
+ "B/negated": {
+  "layer": 27,
+  "d_frozen": 3.0767386290591143,
+  "ci_frozen": [
+   2.8983476692968573,
+   3.2825522338790836
+  ],
+  "d_refit_folds": 3.300498467206748,
+  "interval": "percentile bootstrap over cycles, direction fixed"
+ },
+ "eta_DK": {
+  "d_rep": 1.5447708368301392,
+  "d_int_B": 2.5986748803611874,
+  "eta": 0.5944455955242207,
+  "n1_eta_FITA": 0.5753388719460201
+ },
+ "_nb_version": "A2R3-N1B-PAIRS-v1"
+}

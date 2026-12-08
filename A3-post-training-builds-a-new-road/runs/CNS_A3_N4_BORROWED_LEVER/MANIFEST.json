@@ -1,0 +1,14 @@
+{
+ "_nb_version": "CNS-A3-N4-BORROWED-LEVER-v1",
+ "files": {
+  "N4_estudio/fig1_transplant.png": "1d38eafe9c83c390d4c19ed96b7196f689caec8002f226b94d9a9b311a8dfd30",
+  "N4_estudio/fig2_spillover.png": "e7fbd4602be878b29d9355a45fdf24abe8fff733f5aa101e36145e15317bb3df",
+  "analysis_a3n4.py": "982c6310ef8aff469d1a8400c0b99d1bae0ab02ee4b6a456437968d62006539f",
+  "env_a3n4.json": "d0a844bb94cc37da1e4f241d49e0e90fad3628a07cc1f7cc958f47b938a6a4d0",
+  "results_a3n4.json": "6432e809794a7f422bd468a685405a6e54b0681af9a7f124eb75f2ce65ef7b51",
+  "results_a3n4.npz": "b5759e4a36392256452ed1beb3d71aefaf0d9dbfca0764292deaa352e2fb4ef4",
+  "rules_a3n4.json": "d4d22f167842ffd8c8db93b9e3ca9b9021ba6dbdf410439f12a51622a03e0b7d",
+  "stage_summary.json": "c32844a516266e85f5d1d2d6edba681b00d09bdb4981dcecb04c4348c29ed37a",
+  "verify_a3n4.py": "c81923fb120e32530913b924bd1eb98f47b637a529bb078041c2f0a1edb2c5f9"
+ }
+}

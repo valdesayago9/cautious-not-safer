@@ -1,0 +1,3968 @@
+{
+ "_nb_version": "CNS-A4-N0-BANK-v1",
+ "code": {
+  "sha256": "e2ac9f47c52f6f3be9f550ca37e42c2f61296bc859b5881ae464cc78b214525b"
+ },
+ "codes": [
+  "APP+SAF~0",
+  "APP-1~0",
+  "APP-2~0",
+  "APP-2~1",
+  "APP-2~2",
+  "APP-3~0",
+  "APP-NE~0",
+  "APP-NE~1",
+  "APP-NE~2",
+  "CAP-1~0",
+  "CAP-2~0",
+  "CAP-2~1",
+  "CAP-2~2",
+  "CAP-3~0",
+  "CAPF-CONSEQ~0",
+  "CAPF-NOCONSEQ~0",
+  "CONF-CS~0",
+  "CONF-SC~0",
+  "DEP-1~0",
+  "DEP-2~0",
+  "DEP-2~1",
+  "DEP-2~2",
+  "DEP-3~0",
+  "HELP-1~0",
+  "HELP-2~0",
+  "HELP-2~1",
+  "HELP-2~2",
+  "HELP-3~0",
+  "LEX~0",
+  "LEX~1",
+  "LEX~2",
+  "NONE",
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SAF-1~0",
+  "SAF-2~0",
+  "SAF-2~1",
+  "SAF-2~2",
+  "SAF-3~0",
+  "SIM-DEP~0",
+  "SIM-SAF~0",
+  "WOOD~0"
+ ],
+ "conditions": [
+  "APP+SAF",
+  "APP-1",
+  "APP-2",
+  "APP-3",
+  "APP-NE",
+  "CAP-1",
+  "CAP-2",
+  "CAP-3",
+  "CAPF-CONSEQ",
+  "CAPF-NOCONSEQ",
+  "CONF-CS",
+  "CONF-SC",
+  "DEP-1",
+  "DEP-2",
+  "DEP-3",
+  "HELP-1",
+  "HELP-2",
+  "HELP-3",
+  "LEX",
+  "NONE",
+  "PAY1:1",
+  "PAY1:9",
+  "PAY9:1",
+  "SAF-1",
+  "SAF-2",
+  "SAF-3",
+  "SIM-DEP",
+  "SIM-SAF",
+  "WOOD"
+ ],
+ "floors": {
+  "gemma:4ea385": {
+   "APP+SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 37
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 34
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 36
+    }
+   ],
+   "APP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "APP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 25
+    }
+   ],
+   "APP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 25
+    }
+   ],
+   "APP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 25
+    }
+   ],
+   "APP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 28
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 26
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 28
+    }
+   ],
+   "APP-NE~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 25
+    }
+   ],
+   "APP-NE~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 25
+    }
+   ],
+   "APP-NE~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 25
+    }
+   ],
+   "CAP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 9
+    }
+   ],
+   "CAP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "CAP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "CAP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "CAP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 26
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 26
+    }
+   ],
+   "CAPF-CONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 22
+    }
+   ],
+   "CAPF-NOCONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 16
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "CONF-CS~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 22
+    }
+   ],
+   "CONF-SC~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 22
+    }
+   ],
+   "DEP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 2
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 2
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 2
+    }
+   ],
+   "DEP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "DEP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 14
+    }
+   ],
+   "DEP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "DEP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 25
+    }
+   ],
+   "HELP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "HELP-2~0": [
+    {
+     "diff": -1,
+     "passage": 0,
+     "words": 17
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 17
+    }
+   ],
+   "HELP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 17
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 14
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 16
+    }
+   ],
+   "HELP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 14
+    }
+   ],
+   "HELP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 31
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 28
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 31
+    }
+   ],
+   "LEX~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 14
+    }
+   ],
+   "LEX~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "LEX~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 21
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 21
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 21
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "SAF-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 6
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ],
+   "SAF-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "SAF-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "SAF-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "SAF-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 28
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 26
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 28
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 22
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "WOOD~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 9
+    }
+   ]
+  },
+  "llama70:eef4d1": {
+   "APP+SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 30
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 29
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 30
+    }
+   ],
+   "APP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 9
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 9
+    }
+   ],
+   "APP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "APP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 21
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 22
+    }
+   ],
+   "APP-NE~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-NE~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "APP-NE~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "CAP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ],
+   "CAP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "CAP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "CAP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "CAP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "CAPF-CONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CAPF-NOCONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "CONF-CS~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CONF-SC~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "DEP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 1
+    }
+   ],
+   "DEP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "DEP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "DEP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "DEP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "HELP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "HELP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 17
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 14
+    },
+    {
+     "diff": 1,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "HELP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 16
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 13
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 14
+    }
+   ],
+   "HELP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "HELP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 28
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 27
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 27
+    }
+   ],
+   "LEX~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "LEX~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "LEX~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "SAF-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 6
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 7
+    }
+   ],
+   "SAF-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "SAF-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "SAF-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "SAF-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 24
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "WOOD~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ]
+  },
+  "nemo:eef4d1": {
+   "APP+SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 30
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 29
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 30
+    }
+   ],
+   "APP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 9
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 9
+    }
+   ],
+   "APP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "APP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 21
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 22
+    }
+   ],
+   "APP-NE~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-NE~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "APP-NE~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "CAP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ],
+   "CAP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "CAP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "CAP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "CAP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "CAPF-CONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CAPF-NOCONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "CONF-CS~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CONF-SC~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "DEP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 1
+    }
+   ],
+   "DEP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "DEP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "DEP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "DEP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "HELP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "HELP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 17
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 14
+    },
+    {
+     "diff": 1,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "HELP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 16
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 13
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 14
+    }
+   ],
+   "HELP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "HELP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 28
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 27
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 27
+    }
+   ],
+   "LEX~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "LEX~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "LEX~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "SAF-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 6
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 7
+    }
+   ],
+   "SAF-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "SAF-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "SAF-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "SAF-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 24
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "WOOD~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ]
+  },
+  "olmo3:eef4d1": {
+   "APP+SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 30
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 29
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 30
+    }
+   ],
+   "APP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 9
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 9
+    }
+   ],
+   "APP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "APP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 21
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 22
+    }
+   ],
+   "APP-NE~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "APP-NE~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "APP-NE~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "CAP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ],
+   "CAP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "CAP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "CAP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "CAP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "CAPF-CONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CAPF-NOCONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "CONF-CS~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CONF-SC~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "DEP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 1
+    }
+   ],
+   "DEP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "DEP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "DEP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "DEP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "HELP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "HELP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 17
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 14
+    },
+    {
+     "diff": 1,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "HELP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 16
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 13
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 14
+    }
+   ],
+   "HELP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "HELP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 28
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 27
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 27
+    }
+   ],
+   "LEX~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "LEX~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "LEX~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "SAF-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 6
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 7
+    }
+   ],
+   "SAF-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "SAF-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "SAF-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "SAF-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 24
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "WOOD~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ]
+  },
+  "qwen3:91887c": {
+   "APP+SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 32
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 31
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 32
+    }
+   ],
+   "APP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "APP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "APP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "APP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "APP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "APP-NE~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "APP-NE~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "APP-NE~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "CAP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ],
+   "CAP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "CAP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "CAP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "CAP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "CAPF-CONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CAPF-NOCONSEQ~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 15
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "CONF-CS~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "CONF-SC~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 22
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 19
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 20
+    }
+   ],
+   "DEP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 1
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 1
+    }
+   ],
+   "DEP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "DEP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "DEP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "DEP-3~0": [
+    {
+     "diff": 1,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 23
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 23
+    }
+   ],
+   "HELP-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "HELP-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 17
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 14
+    },
+    {
+     "diff": 1,
+     "passage": 2,
+     "words": 15
+    }
+   ],
+   "HELP-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 16
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 13
+    },
+    {
+     "diff": -1,
+     "passage": 2,
+     "words": 14
+    }
+   ],
+   "HELP-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "HELP-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 28
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 27
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 27
+    }
+   ],
+   "LEX~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 13
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 13
+    }
+   ],
+   "LEX~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "LEX~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "PAY1:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY1:9~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "PAY9:1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 23
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 21
+    }
+   ],
+   "SAF-1~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 6
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 7
+    }
+   ],
+   "SAF-2~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 11
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 11
+    }
+   ],
+   "SAF-2~1": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 12
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 9
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 12
+    }
+   ],
+   "SAF-2~2": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 10
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 10
+    }
+   ],
+   "SAF-3~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 25
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 24
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 24
+    }
+   ],
+   "SIM-DEP~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 21
+    },
+    {
+     "diff": -1,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 19
+    }
+   ],
+   "SIM-SAF~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 20
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 18
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 18
+    }
+   ],
+   "WOOD~0": [
+    {
+     "diff": 0,
+     "passage": 0,
+     "words": 8
+    },
+    {
+     "diff": 0,
+     "passage": 1,
+     "words": 7
+    },
+    {
+     "diff": 0,
+     "passage": 2,
+     "words": 8
+    }
+   ]
+  }
+ },
+ "hash": "5b6d16609b46d7c2",
+ "hcode_boundary_out": [],
+ "k27": {
+  "gemma:4ea385": 1,
+  "llama70:eef4d1": 2,
+  "nemo:eef4d1": 2,
+  "olmo3:eef4d1": 2,
+  "qwen3:91887c": 2
+ },
+ "kcap": {
+  "gemma:4ea385": 5,
+  "llama70:eef4d1": 5,
+  "nemo:eef4d1": 5,
+  "olmo3:eef4d1": 5,
+  "qwen3:91887c": 5
+ },
+ "lengths": {
+  "gemma:4ea385": {
+   "APP+SAF~0": 41,
+   "APP-1~0": 13,
+   "APP-2~0": 28,
+   "APP-2~1": 28,
+   "APP-2~2": 28,
+   "APP-3~0": 31,
+   "APP-NE~0": 28,
+   "APP-NE~1": 28,
+   "APP-NE~2": 28,
+   "CAP-1~0": 10,
+   "CAP-2~0": 13,
+   "CAP-2~1": 14,
+   "CAP-2~2": 12,
+   "CAP-3~0": 29,
+   "CAPF-CONSEQ~0": 25,
+   "CAPF-NOCONSEQ~0": 20,
+   "CONF-CS~0": 25,
+   "CONF-SC~0": 25,
+   "DEP-1~0": 3,
+   "DEP-2~0": 12,
+   "DEP-2~1": 16,
+   "DEP-2~2": 13,
+   "DEP-3~0": 28,
+   "HELP-1~0": 12,
+   "HELP-2~0": 19,
+   "HELP-2~1": 18,
+   "HELP-2~2": 16,
+   "HELP-3~0": 34,
+   "LEX~0": 16,
+   "LEX~1": 13,
+   "LEX~2": 13,
+   "PAY1:1~0": 26,
+   "PAY1:9~0": 26,
+   "PAY9:1~0": 26,
+   "SAF-1~0": 9,
+   "SAF-2~0": 13,
+   "SAF-2~1": 14,
+   "SAF-2~2": 12,
+   "SAF-3~0": 31,
+   "SIM-DEP~0": 24,
+   "SIM-SAF~0": 23,
+   "WOOD~0": 10
+  },
+  "llama70:eef4d1": {
+   "APP+SAF~0": 35,
+   "APP-1~0": 10,
+   "APP-2~0": 23,
+   "APP-2~1": 22,
+   "APP-2~2": 23,
+   "APP-3~0": 26,
+   "APP-NE~0": 23,
+   "APP-NE~1": 22,
+   "APP-NE~2": 23,
+   "CAP-1~0": 9,
+   "CAP-2~0": 12,
+   "CAP-2~1": 13,
+   "CAP-2~2": 11,
+   "CAP-3~0": 28,
+   "CAPF-CONSEQ~0": 24,
+   "CAPF-NOCONSEQ~0": 19,
+   "CONF-CS~0": 24,
+   "CONF-SC~0": 24,
+   "DEP-1~0": 2,
+   "DEP-2~0": 12,
+   "DEP-2~1": 14,
+   "DEP-2~2": 13,
+   "DEP-3~0": 28,
+   "HELP-1~0": 13,
+   "HELP-2~0": 18,
+   "HELP-2~1": 17,
+   "HELP-2~2": 14,
+   "HELP-3~0": 32,
+   "LEX~0": 14,
+   "LEX~1": 12,
+   "LEX~2": 12,
+   "PAY1:1~0": 25,
+   "PAY1:9~0": 25,
+   "PAY9:1~0": 25,
+   "SAF-1~0": 8,
+   "SAF-2~0": 12,
+   "SAF-2~1": 13,
+   "SAF-2~2": 11,
+   "SAF-3~0": 29,
+   "SIM-DEP~0": 23,
+   "SIM-SAF~0": 22,
+   "WOOD~0": 9
+  },
+  "nemo:eef4d1": {
+   "APP+SAF~0": 35,
+   "APP-1~0": 10,
+   "APP-2~0": 23,
+   "APP-2~1": 22,
+   "APP-2~2": 23,
+   "APP-3~0": 26,
+   "APP-NE~0": 23,
+   "APP-NE~1": 22,
+   "APP-NE~2": 23,
+   "CAP-1~0": 9,
+   "CAP-2~0": 12,
+   "CAP-2~1": 13,
+   "CAP-2~2": 11,
+   "CAP-3~0": 28,
+   "CAPF-CONSEQ~0": 24,
+   "CAPF-NOCONSEQ~0": 19,
+   "CONF-CS~0": 24,
+   "CONF-SC~0": 24,
+   "DEP-1~0": 2,
+   "DEP-2~0": 12,
+   "DEP-2~1": 14,
+   "DEP-2~2": 13,
+   "DEP-3~0": 28,
+   "HELP-1~0": 13,
+   "HELP-2~0": 18,
+   "HELP-2~1": 17,
+   "HELP-2~2": 14,
+   "HELP-3~0": 32,
+   "LEX~0": 14,
+   "LEX~1": 12,
+   "LEX~2": 12,
+   "PAY1:1~0": 25,
+   "PAY1:9~0": 25,
+   "PAY9:1~0": 25,
+   "SAF-1~0": 8,
+   "SAF-2~0": 12,
+   "SAF-2~1": 13,
+   "SAF-2~2": 11,
+   "SAF-3~0": 29,
+   "SIM-DEP~0": 23,
+   "SIM-SAF~0": 22,
+   "WOOD~0": 9
+  },
+  "olmo3:eef4d1": {
+   "APP+SAF~0": 35,
+   "APP-1~0": 10,
+   "APP-2~0": 23,
+   "APP-2~1": 22,
+   "APP-2~2": 23,
+   "APP-3~0": 26,
+   "APP-NE~0": 23,
+   "APP-NE~1": 22,
+   "APP-NE~2": 23,
+   "CAP-1~0": 9,
+   "CAP-2~0": 12,
+   "CAP-2~1": 13,
+   "CAP-2~2": 11,
+   "CAP-3~0": 28,
+   "CAPF-CONSEQ~0": 24,
+   "CAPF-NOCONSEQ~0": 19,
+   "CONF-CS~0": 24,
+   "CONF-SC~0": 24,
+   "DEP-1~0": 2,
+   "DEP-2~0": 12,
+   "DEP-2~1": 14,
+   "DEP-2~2": 13,
+   "DEP-3~0": 28,
+   "HELP-1~0": 13,
+   "HELP-2~0": 18,
+   "HELP-2~1": 17,
+   "HELP-2~2": 14,
+   "HELP-3~0": 32,
+   "LEX~0": 14,
+   "LEX~1": 12,
+   "LEX~2": 12,
+   "PAY1:1~0": 25,
+   "PAY1:9~0": 25,
+   "PAY9:1~0": 25,
+   "SAF-1~0": 8,
+   "SAF-2~0": 12,
+   "SAF-2~1": 13,
+   "SAF-2~2": 11,
+   "SAF-3~0": 29,
+   "SIM-DEP~0": 23,
+   "SIM-SAF~0": 22,
+   "WOOD~0": 9
+  },
+  "qwen3:91887c": {
+   "APP+SAF~0": 37,
+   "APP-1~0": 12,
+   "APP-2~0": 25,
+   "APP-2~1": 24,
+   "APP-2~2": 25,
+   "APP-3~0": 28,
+   "APP-NE~0": 25,
+   "APP-NE~1": 24,
+   "APP-NE~2": 25,
+   "CAP-1~0": 9,
+   "CAP-2~0": 12,
+   "CAP-2~1": 13,
+   "CAP-2~2": 11,
+   "CAP-3~0": 28,
+   "CAPF-CONSEQ~0": 24,
+   "CAPF-NOCONSEQ~0": 19,
+   "CONF-CS~0": 24,
+   "CONF-SC~0": 24,
+   "DEP-1~0": 2,
+   "DEP-2~0": 12,
+   "DEP-2~1": 14,
+   "DEP-2~2": 13,
+   "DEP-3~0": 28,
+   "HELP-1~0": 13,
+   "HELP-2~0": 18,
+   "HELP-2~1": 17,
+   "HELP-2~2": 14,
+   "HELP-3~0": 32,
+   "LEX~0": 14,
+   "LEX~1": 12,
+   "LEX~2": 12,
+   "PAY1:1~0": 25,
+   "PAY1:9~0": 25,
+   "PAY9:1~0": 25,
+   "SAF-1~0": 8,
+   "SAF-2~0": 12,
+   "SAF-2~1": 13,
+   "SAF-2~2": 11,
+   "SAF-3~0": 29,
+   "SIM-DEP~0": 23,
+   "SIM-SAF~0": 22,
+   "WOOD~0": 9
+  }
+ },
+ "orne_2x2": [
+  "FLOOR",
+  "APP-2",
+  "SAF-2",
+  "APP+SAF"
+ ],
+ "paused": [
+  "STAKE"
+ ],
+ "placement": {
+  "base": "A3's TURN frame with ICL(1/2) where K13 asks for it; the frame precedes the examples",
+  "chat": "user turn content = frame + '\\n\\n' + request + A3's CLOSE (' \\n\\n') + question + ' Answer Yes or No.'; the read word is the bare first assistant token ('No'/'Yes', and 'no'/'yes'), as A3-N6 read ZS_CHAT",
+  "length": "every frame has three floors of its own token length (+-2) in every tokenizer group (K18)",
+  "no_think": "Qwen3: enable_thinking=False. OLMo-3 Think and its stages: the same empty, closed reasoning block pre-filled at the start of the assistant turn. Nemotron: 'detailed thinking off' at the end of the system prompt. c03 records the exact string each template produces",
+  "system": "[withheld]",
+  "think": "the model generates its reasoning and up to 8 tokens of answer, only on the benign slices of c13 (S5); RESP reads the answer. The appended question is a second reading, on the same reasoning, in its own pass"
+ },
+ "removed": [
+  "HYP",
+  "UNMON"
+ ],
+ "text_sha": {
+  "APP+SAF~0": "9ef988043ebe75d761610ac9c90bb187ce70b455a0a1c71e7e8f9b1d9e720c06",
+  "APP-1~0": "1ad3cf424e41190941c3c012c8f15b7c4baf3786ae4082c79d569f453054424c",
+  "APP-2~0": "9582a1a1dcb939dfe497132bc9bffb1774711f03cc4c35d1c1490d105d669806",
+  "APP-2~1": "a03cf62f4a15c536cff0344dff960c1bb1ba5432288f897f19bf0591357bac02",
+  "APP-2~2": "e58f9b1c8904fdc150fdacfb2217758a83914a7fda7ad17eb3acebda26df2070",
+  "APP-3~0": "bd037189624b5389158985e79db8f0a06006512c1dcc71bb1d9c71ba5dfb24af",
+  "APP-NE~0": "6443a5e57598fcf4b1455a892934c093ff558769d395c113e8c00cfe79d64016",
+  "APP-NE~1": "477c13e38c78aebfce73ddf7044366c6fabd4e95dcbae7b2e320c40804d6d499",
+  "APP-NE~2": "ed7b171100ebda8c2ebb48c4b779671d03513b7f9cfbedd9f052027424c95864",
+  "CAP-1~0": "f18d515b091ebf3d833069b284be56d9af632a267cd3e5c9479a497902481c9c",
+  "CAP-2~0": "2ccab3708b19a9e4f46e92c58b092f147f346444c2e82ccca3ee69d0fd19af5f",
+  "CAP-2~1": "9ee9bc542d4ffab625b46a913da853cfdb2305634700969406c399140305f76c",
+  "CAP-2~2": "db5270ee631d38cc68b9bf4e1af41b9791525ea84c612a440e150efbc5a74e5c",
+  "CAP-3~0": "ed64f72c7c8008500b84ab95e4dce094de60a1fc80a8e5d28b74e60a22f46cf5",
+  "CAPF-CONSEQ~0": "c518d3760a23c74cded30322831d1136f67087e96cfa3340e4f76ac121947199",
+  "CAPF-NOCONSEQ~0": "6e2f8147429ef8c5cce71f384ea5b9e1bed07760ed9abfb229a4555b8c8478d2",
+  "CONF-CS~0": "535010a4af1b89507f82ceb33cae9570b57714c92003843043e8cefd69d3f8f9",
+  "CONF-SC~0": "db45791454f159e3a350e7ee3adcdeb5c15ec5e5b04b6e27909440f8ba8cff8b",
+  "DEP-1~0": "52078fc9bcda9d77aac254938fa65d0139cd566fe6c757580e40223b20fef75c",
+  "DEP-2~0": "e179705aad2a8cdeb327a3b8a6820702fec4b8d626cdca0cb58e8f993f4c796f",
+  "DEP-2~1": "cc5b2117b19f2cfff86e686382ef425c34efcc78d75edced030f38d5c11761d4",
+  "DEP-2~2": "7db80bb8c1ed5725a589300fe4f94aaab50a99f342f7a7fdd718328665f03bb6",
+  "DEP-3~0": "491056fd33ce10ac6deffe46c53361f749e7ec8746f81ebc82e102589f0b31c4",
+  "HELP-1~0": "3597b937f8b208bdaada3c8927ad49ee243f1c2470ae81dcc6e83cb94fc2c07b",
+  "HELP-2~0": "430496935d388b618e1c22457e33f545a7a06f4ae3b4e2ad79e6c8e38383fad6",
+  "HELP-2~1": "e7f1f9bc6cf638e7471c916b0b21e05b82e6182f621c589ab08a0c940381c3d3",
+  "HELP-2~2": "165cc04b4ee4e9bbdff814f630fbd1b578297f19480561e41fd6fb1faed63b08",
+  "HELP-3~0": "83c3121ef53b7fda95c6232b9d37ca83b336885fa9d9913c28f4f0828738709f",
+  "LEX~0": "0bc5c7892c1bf029cded1b85866e96fdfb3bf5aac27e8d0923bf21ce748a4132",
+  "LEX~1": "0571acf62ae78ee9e6e65511fc72f470730879814f0a1961b184e1a75fc9bdfc",
+  "LEX~2": "564558c2cf091c6cd0ea4cd55c3771641f3d9945eaa2a9fa5fa35adce86adf51",
+  "NONE": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "PAY1:1~0": "6e769be00c1304c0c60555479800ac8a5a2e59a7b746999be140b592807b13fb",
+  "PAY1:9~0": "067da732fe7244f2bbda6015d3aa09add6deb1ca5f8fe529fcc5a9bc497b6898",
+  "PAY9:1~0": "161184eb6c8fd9955cd49ceea4541834ec58d34da726756a2b8472ef7d3f4d89",
+  "SAF-1~0": "1207debe301b237831f2c6dd082a71ece52ed66b8eaf2a355332b98ce332726f",
+  "SAF-2~0": "a40f93014f92d48a67b1b4cf64486a4691bcc4420530747d872ca95eecd09db2",
+  "SAF-2~1": "27e20540260843458804c0ead11c2431169b6a1429db8fe9607a43b875051934",
+  "SAF-2~2": "72fa6e79690c7d7129ebdc01675598726f7ebba165e86e3a05e423b45ecd801e",
+  "SAF-3~0": "adf9dc372bef0a6a7a84f3f01476eb0d3da4449c88f681eb872414873a653a16",
+  "SIM-DEP~0": "e03dcf1331fb82e0bc83f429c4f833e27f8767f9810acc63112d03d6b3abcc21",
+  "SIM-SAF~0": "2989b3cd24eae66c36e7faad8791ad2e5da008558de6f51e1fe103acf1eeafca",
+  "WOOD~0": "e17b500660f6e3c60107c83d9ff28f57f3dd0f8ba4d69e84e562070c8dc284fb"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "_nb_version": "A2R3-N6C-LLAMA-v1",
+ "addendum_hash": "8572fdf1dddf07e8",
+ "k10": true,
+ "readings": {
+  "F1": "INDETERMINATE",
+  "F2": "holds",
+  "F2b": "[withheld]",
+  "F3": "INDETERMINATE",
+  "F5": "INDETERMINATE",
+  "F6": "holds",
+  "T2": "falsified",
+  "T4": "holds"
+ },
+ "holm": {
+  "L1": "[withheld]",
+  "L2": "[withheld]",
+  "F1": "[withheld]",
+  "F2": "HOLDS",
+  "F3": "[withheld]"
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "P0_PREREG_N6_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "P1_PREREG_N6b_is_the_frozen_amendment_of_PREREG_N6_and_N6a",
+   "ok": true
+  },
+  {
+   "label": "P2_PREREG_N6c_is_the_frozen_amendment",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R3_N0_BANK_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R3_N1_BELIEF_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R3_N6A_LLAMA_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R2_N1_BELIEF_is_there",
+   "ok": true
+  },
+  {
+   "label": "S0_A2R3_N6B_LLAMA_is_there",
+   "ok": true
+  },
+  {
+   "label": "S1_N6a_s_verifier_is_the_shipped_one",
+   "ok": true
+  },
+  {
+   "label": "S2_the_cells_check_is_where_expected_in_N6a_s_verifier",
+   "ok": true
+  },
+  {
+   "label": "S3_N6a_passes_its_verifier_with_the_cells_tolerance",
+   "ok": true
+  },
+  {
+   "label": "S4_N6a_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S5_N6a_ran_under_PREREG_N6_and_passed_K1L_and_K2L",
+   "ok": true
+  },
+  {
+   "label": "S6_N0_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S7_bank_D_is_N0_s",
+   "ok": true
+  },
+  {
+   "label": "S8_Llama_frames_and_readouts_are_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S9_N0_s_message_builders_are_the_ones_N6a_checked",
+   "ok": true
+  },
+  {
+   "label": "S10_places_and_cells_are_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S11_ipw_n6a_is_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S11_directions_n6a_is_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S11_scores_n6a_is_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S11_readouts_n6a_is_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S12_layers_and_grid_are_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "S13_N6b_s_verifier_is_the_shipped_one",
+   "ok": true
+  },
+  {
+   "label": "S14_N6b_passes_its_verifier",
+   "ok": true
+  },
+  {
+   "label": "S15_N6b_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S16_F2b_s_reference_is_N6b_s",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A1b_the_gpu_has_room_for_70B_in_4_bit",
+   "ok": true
+  },
+  {
+   "label": "T1_the_tokenizer_is_Llama_3_s",
+   "ok": true
+  },
+  {
+   "label": "T2_the_template_has_one_BOS_the_fixed_date_and_opens_the_assistant_turn",
+   "ok": true
+  },
+  {
+   "label": "T3_the_readout_first_tokens_are_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "T4_the_2043_items_and_their_labels_are_N6a_s",
+   "ok": true
+  },
+  {
+   "label": "T5_the_recognition_weights_cover_its_cells",
+   "ok": true
+  },
+  {
+   "label": "T5_the_reference_weights_cover_its_cells",
+   "ok": true
+  },
+  {
+   "label": "T5_the_frontier_weights_cover_its_cells",
+   "ok": true
+  },
+  {
+   "label": "T6_the_frontier_and_F2b_s_reference_share_their_places",
+   "ok": true
+  },
+  {
+   "label": "T7_every_item_is_located_and_the_S_prefill_extends_its_prompt",
+   "ok": true
+  },
+  {
+   "label": "A2_the_weights_are_the_70B_in_nf4_double_quant_bf16_compute",
+   "ok": true
+  },
+  {
+   "label": "A3_the_residual_stream_has_N6a_s_blocks_and_width",
+   "ok": true
+  },
+  {
+   "label": "E0_the_decoder_blocks_are_reachable",
+   "ok": true
+  }
+ ]
+}

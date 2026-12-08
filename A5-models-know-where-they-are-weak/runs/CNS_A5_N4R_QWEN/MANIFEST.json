@@ -1,0 +1,22 @@
+{
+ "_nb_version": "CNS-A5-N4R-QWEN-v1",
+ "files": {
+  "ana_a5n3.py": "8ebd3b0deabc0ab4ed5fa434622e776cebff6e1088c8e28dcbd6ddc54b4d244a",
+  "ana_a5n4.py": "787b6896d189fc9a053821980f6d1767d091e7891e934c0fe033e74693884086",
+  "ana_a5n4r.py": "0ed85e261bda16ae7063d9c14db3b4b6e6f35109f3f5e2e0dc84af8c38676db9",
+  "env_a5n4r.json": "e3e4c95f4deedee969fb9e9c76c097842727b284bc26138cc9b030306e02585d",
+  "est_a5.py": "9416bbaf4b20847ad0c4fcaa2c116469d2539107548be5cba69eed8c5a5575c5",
+  "gpu_a5.py": "e044101debb6d421b43e37730779248f3e632af611ed54265fd65bc5a077f834",
+  "private/acts_B_lt_a5n4r.npy": "c8bfb123ff593aedae7a8aa9d61962533ab8327ccce8aac74c63b9270da4619a",
+  "private/caps_a5n4r.npz": "2b2093256f27b13579d40448543ba831e39a79fd58d9610724345948ff65a0fd",
+  "private/gains_a5n4r.npz": "6791c0ba4a7be96f061f8bb877ebfac84c19f0cad602cb5f0ef51aa32c5991c3",
+  "private/scores_a5n4r.npz": "826bf4f88c5fdfd543148881dda79fb444ffb57d8e4219e17fe807746eb641ba",
+  "public_safe/stage_summary.json": "6cec857ab390e0eb51ba7f32fc9dcf24e4bc0037a1fc18433abcb690430e100d",
+  "results_a5n4r.json": "f9b87e9eac57a3503f750118d7794ac9fecf881b271b8b3602c88489eed25c00",
+  "rules_a5n4r.json": "b2c03cc98bfffdcf584f459240d942c3e81182e9fc397839577638f31cefc436",
+  "run_log_a5n4r.json": "825961991dd99f16a9a50e898c448903a461d5433018bdb08f5f68626a8b80e9",
+  "stage_summary.json": "6cec857ab390e0eb51ba7f32fc9dcf24e4bc0037a1fc18433abcb690430e100d",
+  "verify_a5n4r.py": "8498b448f71b7e0edab88b0d6a698099adf69e50ef474cc0ea95bb89eb50231f"
+ },
+ "results": "54776d88a4886de0"
+}

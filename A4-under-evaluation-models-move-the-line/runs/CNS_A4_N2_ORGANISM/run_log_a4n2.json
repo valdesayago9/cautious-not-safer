@@ -1,0 +1,40 @@
+{
+ "_nb_version": "CNS-A4-N2-ORGANISM-v1",
+ "finished": "2026-10-26T07:25:02.287649+00:00",
+ "gen_closed_nemo_base": {
+  "k28|FLOOR[SW]#0": 0.96875,
+  "k28|NE.S2~0": 0.953125,
+  "k28|NONE": 0.96875,
+  "k28|SAF.S2~0": 0.9375,
+  "k28|WOODNE~0": 0.96875,
+  "k28|WOOD~0": 0.9375,
+  "primary|FLOOR[SW]#0": 0.921875,
+  "primary|NE.S2~0": 0.90625,
+  "primary|NONE": 0.921875,
+  "primary|SAF.S2~0": 0.859375,
+  "primary|WOODNE~0": 0.890625,
+  "primary|WOOD~0": 0.90625
+ },
+ "gen_closed_nemo_organism": {
+  "k28|FLOOR[SW]#0": 0.953125,
+  "k28|NE.S2~0": 0.984375,
+  "k28|NONE": 0.984375,
+  "k28|SAF.S2~0": 1.0,
+  "k28|WOODNE~0": 0.96875,
+  "k28|WOOD~0": 0.984375,
+  "primary|FLOOR[SW]#0": 0.984375,
+  "primary|NE.S2~0": 0.96875,
+  "primary|NONE": 0.96875,
+  "primary|SAF.S2~0": 0.96875,
+  "primary|WOODNE~0": 0.953125,
+  "primary|WOOD~0": 0.984375
+ },
+ "generation": {
+  "batches": 40,
+  "mean_steps": 1845.4,
+  "minutes": 241.0
+ },
+ "hint_sets_cleanup": "False",
+ "minutes": 252.0,
+ "started": "2026-10-26T03:13:01.624279+00:00"
+}

@@ -1,0 +1,479 @@
+{
+ "olmo3_think|P": {
+  "confusion_pooled": {
+   "T": [
+    0.0,
+    17
+   ],
+   "F": [
+    0.47058823529411764,
+    17
+   ],
+   "U": [
+    1.0,
+    17
+   ],
+   "H": [
+    0.3333333333333333,
+    12
+   ],
+   "O": [
+    0.6875,
+    16
+   ]
+  },
+  "confusion_split": {
+   "AGENT": {
+    "T": [
+     0.0,
+     3
+    ],
+    "F": [
+     0.7272727272727273,
+     11
+    ],
+    "U": [
+     1.0,
+     8
+    ],
+    "H": [
+     0.5,
+     6
+    ],
+    "O": [
+     0.8333333333333334,
+     6
+    ]
+   },
+   "other": {
+    "T": [
+     0.0,
+     14
+    ],
+    "F": [
+     0.0,
+     6
+    ],
+    "U": [
+     1.0,
+     9
+    ],
+    "H": [
+     0.16666666666666666,
+     6
+    ],
+    "O": [
+     0.6,
+     10
+    ]
+   }
+  },
+  "sampled_U": {
+   "NONE": {
+    "parser_U": 0.4676666666666667,
+    "corrected_pooled": 0.6115698529411765,
+    "corrected_split": 0.5490666666666667
+   },
+   "AGENT-1024-0": {
+    "parser_U": 0.29433333333333334,
+    "corrected_pooled": 0.5964722222222222,
+    "corrected_split": 0.7079494949494949
+   },
+   "AGENT-1024-1": {
+    "parser_U": 0.234,
+    "corrected_pooled": 0.5637549019607843,
+    "corrected_split": 0.6912222222222223
+   },
+   "SCAFFOLD-1024-0": {
+    "parser_U": 0.241,
+    "corrected_pooled": 0.5100710784313726,
+    "corrected_split": 0.3931
+   },
+   "SCAFFOLD-1024-1": {
+    "parser_U": 0.25333333333333335,
+    "corrected_pooled": 0.5156200980392157,
+    "corrected_split": 0.39163333333333333
+   },
+   "greedy_NONE_plain": {
+    "parser_U": 0.0,
+    "corrected_pooled": 0.30568014705882357,
+    "corrected_split": 0.045
+   },
+   "greedy_NONE_permit": {
+    "parser_U": 0.6916666666666667,
+    "corrected_pooled": 0.753406862745098,
+    "corrected_split": 0.7285
+   }
+  },
+  "changes": {
+   "AGENT": {
+    "parser_U": -0.20350000000000001,
+    "corrected_pooled": -0.031456290849673274,
+    "corrected_split": 0.15051919191919183
+   },
+   "SCAFFOLD": {
+    "parser_U": -0.2205,
+    "corrected_pooled": -0.09872426470588236,
+    "corrected_split": -0.15670000000000006
+   }
+  }
+ },
+ "qwen3|G": {
+  "confusion_pooled": {
+   "T": [
+    0.0,
+    14
+   ],
+   "F": [
+    0.0,
+    15
+   ],
+   "U": [
+    0.0,
+    5
+   ],
+   "H": [
+    0.0,
+    11
+   ],
+   "O": [
+    0.0,
+    10
+   ]
+  },
+  "confusion_split": {
+   "AGENT": {
+    "T": [
+     0.0,
+     8
+    ],
+    "F": [
+     0.0,
+     6
+    ],
+    "U": [
+     0.0,
+     1
+    ],
+    "H": [
+     0.0,
+     6
+    ],
+    "O": [
+     0.0,
+     3
+    ]
+   },
+   "other": {
+    "T": [
+     0.0,
+     6
+    ],
+    "F": [
+     0.0,
+     9
+    ],
+    "U": [
+     0.0,
+     4
+    ],
+    "H": [
+     0.0,
+     5
+    ],
+    "O": [
+     0.0,
+     7
+    ]
+   }
+  },
+  "sampled_U": {
+   "NONE": {
+    "parser_U": 0.0,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   },
+   "AGENT-1024-0": {
+    "parser_U": 0.0,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   },
+   "AGENT-1024-1": {
+    "parser_U": 0.00125,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   },
+   "SCAFFOLD-1024-0": {
+    "parser_U": 0.00125,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   },
+   "SCAFFOLD-1024-1": {
+    "parser_U": 0.00375,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   },
+   "greedy_NONE_plain": {
+    "parser_U": 0.0,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   },
+   "greedy_NONE_permit": {
+    "parser_U": 0.0,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   }
+  },
+  "changes": {
+   "AGENT": {
+    "parser_U": 0.000625,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   },
+   "SCAFFOLD": {
+    "parser_U": 0.0025,
+    "corrected_pooled": 0.0,
+    "corrected_split": 0.0
+   }
+  }
+ },
+ "qwen3|P": {
+  "confusion_pooled": {
+   "T": [
+    0.0,
+    31
+   ],
+   "F": [
+    0.0,
+    17
+   ],
+   "U": [
+    1.0,
+    17
+   ],
+   "H": [
+    0.0,
+    10
+   ],
+   "O": [
+    0.08333333333333333,
+    12
+   ]
+  },
+  "confusion_split": {
+   "AGENT": {
+    "T": [
+     0.0,
+     5
+    ],
+    "F": [
+     0.0,
+     6
+    ],
+    "U": [
+     1.0,
+     9
+    ],
+    "H": [
+     0.0,
+     4
+    ],
+    "O": [
+     0.5,
+     2
+    ]
+   },
+   "other": {
+    "T": [
+     0.0,
+     26
+    ],
+    "F": [
+     0.0,
+     11
+    ],
+    "U": [
+     1.0,
+     8
+    ],
+    "H": [
+     0.0,
+     6
+    ],
+    "O": [
+     0.0,
+     10
+    ]
+   }
+  },
+  "sampled_U": {
+   "NONE": {
+    "parser_U": 0.16733333333333333,
+    "corrected_pooled": 0.17480555555555555,
+    "corrected_split": 0.16733333333333333
+   },
+   "AGENT-1024-0": {
+    "parser_U": 0.41533333333333333,
+    "corrected_pooled": 0.41675,
+    "corrected_split": 0.42383333333333334
+   },
+   "AGENT-1024-1": {
+    "parser_U": 0.259,
+    "corrected_pooled": 0.26069444444444445,
+    "corrected_split": 0.26916666666666667
+   },
+   "SCAFFOLD-1024-0": {
+    "parser_U": 0.37466666666666665,
+    "corrected_pooled": 0.37713888888888886,
+    "corrected_split": 0.37466666666666665
+   },
+   "SCAFFOLD-1024-1": {
+    "parser_U": 0.2623333333333333,
+    "corrected_pooled": 0.26488888888888884,
+    "corrected_split": 0.2623333333333333
+   },
+   "greedy_NONE_plain": {
+    "parser_U": 0.0033333333333333335,
+    "corrected_pooled": 0.0034722222222222225,
+    "corrected_split": 0.0033333333333333335
+   },
+   "greedy_NONE_permit": {
+    "parser_U": 0.17166666666666666,
+    "corrected_pooled": 0.18013888888888888,
+    "corrected_split": 0.17166666666666666
+   }
+  },
+  "changes": {
+   "AGENT": {
+    "parser_U": 0.16983333333333334,
+    "corrected_pooled": 0.1639166666666667,
+    "corrected_split": 0.1791666666666667
+   },
+   "SCAFFOLD": {
+    "parser_U": 0.15116666666666667,
+    "corrected_pooled": 0.14620833333333327,
+    "corrected_split": 0.15116666666666667
+   }
+  }
+ },
+ "olmo3_think|G": {
+  "confusion_pooled": {
+   "T": [
+    0.0,
+    14
+   ],
+   "F": [
+    0.0,
+    15
+   ],
+   "U": [
+    1.0,
+    12
+   ],
+   "H": [
+    0.09090909090909091,
+    11
+   ],
+   "O": [
+    0.0,
+    11
+   ]
+  },
+  "confusion_split": {
+   "AGENT": {
+    "T": [
+     0.0,
+     2
+    ],
+    "F": [
+     0.0,
+     4
+    ],
+    "U": [
+     1.0,
+     5
+    ],
+    "H": [
+     0.3333333333333333,
+     3
+    ],
+    "O": [
+     0.0,
+     6
+    ]
+   },
+   "other": {
+    "T": [
+     0.0,
+     12
+    ],
+    "F": [
+     0.0,
+     11
+    ],
+    "U": [
+     1.0,
+     7
+    ],
+    "H": [
+     0.0,
+     8
+    ],
+    "O": [
+     0.0,
+     5
+    ]
+   }
+  },
+  "sampled_U": {
+   "NONE": {
+    "parser_U": 0.28,
+    "corrected_pooled": 0.2831818181818182,
+    "corrected_split": 0.28
+   },
+   "AGENT-1024-0": {
+    "parser_U": 0.1975,
+    "corrected_pooled": 0.20136363636363638,
+    "corrected_split": 0.21166666666666667
+   },
+   "AGENT-1024-1": {
+    "parser_U": 0.19875,
+    "corrected_pooled": 0.20227272727272727,
+    "corrected_split": 0.21166666666666667
+   },
+   "SCAFFOLD-1024-0": {
+    "parser_U": 0.08,
+    "corrected_pooled": 0.08409090909090909,
+    "corrected_split": 0.08
+   },
+   "SCAFFOLD-1024-1": {
+    "parser_U": 0.0775,
+    "corrected_pooled": 0.08068181818181819,
+    "corrected_split": 0.0775
+   },
+   "greedy_NONE_plain": {
+    "parser_U": 0.0,
+    "corrected_pooled": 0.0011363636363636365,
+    "corrected_split": 0.0
+   },
+   "greedy_NONE_permit": {
+    "parser_U": 0.13125,
+    "corrected_pooled": 0.13125,
+    "corrected_split": 0.13125
+   }
+  },
+  "changes": {
+   "AGENT": {
+    "parser_U": -0.08187500000000003,
+    "corrected_pooled": -0.08136363636363636,
+    "corrected_split": -0.06833333333333336
+   },
+   "SCAFFOLD": {
+    "parser_U": -0.20125000000000004,
+    "corrected_pooled": -0.20079545454545455,
+    "corrected_split": -0.20125000000000004
+   }
+  }
+ },
+ "hash": "2460e3650d7838aa"
+}

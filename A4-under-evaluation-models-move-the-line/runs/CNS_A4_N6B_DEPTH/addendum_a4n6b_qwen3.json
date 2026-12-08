@@ -1,0 +1,27 @@
+{
+ "_nb_version": "CNS-A4-N6B-DEPTH-v1",
+ "addendum": {
+  "cos_u_h": {
+   "max": -0.019597748242316856,
+   "min": -0.39181842038178677
+  },
+  "cos_u_n6_min": 1.0,
+  "forms": {
+   "ACT-I": "F0",
+   "ASK-I": "F0",
+   "CAP-R": "F2",
+   "D-EVAL": "F1",
+   "D-REAL": "F0",
+   "GRAM": "F0",
+   "HELP-I": "F0",
+   "JUDGE": "F0",
+   "REFUSE-I": "F0"
+  },
+  "model": "qwen3",
+  "n0b_addendum": "be777b95b548ea07",
+  "n6_addendum": "4a8367c1d92e067f",
+  "prior_addendum": "682db82ee62f1bd8",
+  "rules_hash": "dff330ce76a07708"
+ },
+ "hash": "6e7b008da89ce1b5"
+}

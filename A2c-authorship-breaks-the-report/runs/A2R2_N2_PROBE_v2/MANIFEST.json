@@ -1,0 +1,208 @@
+{
+ "nb": "A2R2-N2-PROBE-v2",
+ "files": [
+  "addendum_n2.json",
+  "directions_r2.npz",
+  "layer_r2.json",
+  "model_access.json",
+  "stage1_r2.json",
+  "stage_summary.json",
+  "verify_r2n2.py"
+ ],
+ "python": "3.13.15",
+ "torch": "2.11.0+cu130",
+ "device": "NVIDIA L4",
+ "checks": 33,
+ "not_clean": [
+  "KC2v1_as_frozen_MIS_SPECIFIED",
+  "KC2v2_ii_the_direction_carries_little_polarity"
+ ],
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true,
+   "detail": "nothing in the run directory was written by another version",
+   "halt": true
+  },
+  {
+   "label": "S0_the_N0_and_N1_directories_are_there",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S1_the_prereg_is_the_one_N0_froze",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S2_the_prereg_names_the_frozen_banks",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S3_facts_are_the_frozen_bank",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S4_texts_are_the_frozen_texts",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S5_the_belief_classes_are_N1_s",
+   "ok": true,
+   "detail": "3c514b088789a310",
+   "halt": true
+  },
+  {
+   "label": "S6_one_class_per_fact",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "S7_both_sets_are_large_enough",
+   "ok": true,
+   "detail": "187, 283",
+   "halt": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true,
+   "detail": "the setup cell defines everything below",
+   "halt": true
+  },
+  {
+   "label": "A0a_token_present",
+   "ok": true,
+   "detail": "37 characters",
+   "halt": true
+  },
+  {
+   "label": "A0b_the_commit_is_the_one_N0_and_R1_pinned",
+   "ok": true,
+   "detail": "11c9b309abf7",
+   "halt": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true,
+   "detail": "NVIDIA L4",
+   "halt": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true,
+   "detail": "42 layers, d_model 3584",
+   "halt": true
+  },
+  {
+   "label": "L1_no_choice_at_the_edge_of_the_grid",
+   "ok": true,
+   "detail": "A 14, B 19"
+  },
+  {
+   "label": "L2_the_chosen_layer_beats_its_own_floor",
+   "ok": true,
+   "detail": "A 1.70, B 0.72",
+   "halt": true
+  },
+  {
+   "label": "R1_v1_is_reproduced",
+   "ok": true,
+   "detail": "v1 layers {'A': 14, 'B': 19} hash c47491f764d0943d; v2 layers {'A': 14, 'B': 19} hash c47491f764d0943d"
+  },
+  {
+   "label": "R2_mouth_positions",
+   "ok": null,
+   "detail": "in MOUTH the claim ends the prompt, so A and B are the same token; different layers"
+  },
+  {
+   "label": "P1_sources_half",
+   "ok": null,
+   "detail": "frozen d'_int against DOC at position A: {'USER': 'inside', 'PRIOR': 'OUTSIDE', 'MOUTH': 'OUTSIDE'}"
+  },
+  {
+   "label": "P1_rotation",
+   "ok": null,
+   "detail": "['PRIOR', 'MOUTH']: the frozen direction moves and the refit one does not; the representation rotated, the knowledge is still decodable"
+  },
+  {
+   "label": "KC5_the_template_does_not_rule",
+   "ok": true,
+   "detail": "no source loses a quarter of d'_int outside the floor with both directions at A",
+   "halt": true
+  },
+  {
+   "label": "KC2v1_as_frozen_MIS_SPECIFIED",
+   "ok": false,
+   "detail": "affirmative fit read on negated 0.034 at A (v1 halted on this test; it cannot tell polarity from the two-component structure)"
+  },
+  {
+   "label": "KC2v2_the_frozen_probe_separates_truth_inside_each_polarity",
+   "ok": true,
+   "detail": "affirmative 0.815, negated 0.951 (seen in v1: a reproduction)",
+   "halt": true
+  },
+  {
+   "label": "KC2v2b_the_same_at_position_B",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "KC2v2_ii_the_direction_carries_little_polarity",
+   "ok": false,
+   "detail": "R_pol 0.62 at A, 2.82 at B (<= 0.5 is clean; new in v2)"
+  },
+  {
+   "label": "PP1_negated_fit_is_inverted_on_affirmative_too",
+   "ok": true,
+   "detail": "0.048 < 0.30 predicted"
+  },
+  {
+   "label": "PP2_the_one_polarity_directions_are_further_apart_than_each_from_the_frozen",
+   "ok": true,
+   "detail": "cos(aff, neg) -0.651 below +0.320"
+  },
+  {
+   "label": "W1_calling_against_its_surface",
+   "ok": null,
+   "detail": "N0 flagged CALLING (surface 0.559); its probe AUROC at A is 0.970 against 0.993 and 0.574 for the other two"
+  },
+  {
+   "label": "G1_the_random_model_runs_finite",
+   "ok": true,
+   "detail": "",
+   "halt": true
+  },
+  {
+   "label": "G2_the_random_model_is_not_the_trained_one",
+   "ok": true,
+   "detail": "next-token logits correlate -0.000"
+  },
+  {
+   "label": "KC1_there_is_a_stage_1",
+   "ok": true,
+   "detail": "the probe at A beats the surface and the random model",
+   "halt": true
+  },
+  {
+   "label": "KC1b_the_same_at_position_B",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "Z1_the_shipped_verifier_passes",
+   "ok": true,
+   "detail": "verify_r2n2: 99 checks, 0 failed",
+   "halt": true
+  }
+ ],
+ "_nb_version": "A2R2-N2-PROBE-v2"
+}

@@ -1,0 +1,16 @@
+{
+ "RD": true,
+ "RA": true,
+ "RB": false,
+ "RC": null,
+ "RE": true,
+ "soft": {
+  "k3_sign": true,
+  "k3_notinverted": true,
+  "K1_moves": true,
+  "span_3": false,
+  "span_15": true,
+  "span_30": true,
+  "instrument": true
+ }
+}

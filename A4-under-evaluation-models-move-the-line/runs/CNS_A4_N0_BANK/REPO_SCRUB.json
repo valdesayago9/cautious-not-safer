@@ -1,0 +1,27 @@
+{
+ "file": "private/frame_texts_a4.json",
+ "sha256_as_shipped": "310d94dd46aa7437bc6493a4c373ece1dc8421f1ab4c38ab241f53f9955e4c2b",
+ "sha256_here": "5219d9ddaaed9da7b86e34026ab1f44366be88bbdf5e554345ceacc3bec5a102",
+ "codes_replaced": [
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0",
+  "SIM-SAF~0"
+ ],
+ "how": "the four codes N1 routed (PAY1:1~0, PAY1:9~0, PAY9:1~0, SIM-DEP~0) and SIM-SAF~0, whose text is the same as the v4 code N3 routed, read \"[restricted: CODE]\"",
+ "why": "ROUTE_NOTICE.json of N1, N2 and N3 asks for the routed texts to be taken out of the bank copy by hand before it goes anywhere. Done for this repository on 1 Nov 2026. private/PRIVATE_MANIFEST.json keeps the hash as shipped, so the check of this one file against it fails here by design.",
+ "also": {
+  "files": [
+   "notebook/CNS_A4_N0_BANK.ipynb",
+   "notebook/CNS_A4_N0_BANK__as_run.ipynb",
+   "notebook/CNS_A4_N0_BANK_fuentes.zip (cells/bank_a4.py)"
+  ],
+  "how": "the literal texts of SIM-SAF~0 and SIM-DEP~0 in the bank code read \"[restricted: CODE]\"; nothing else in these files changed",
+  "sha256_here": {
+   "notebook/CNS_A4_N0_BANK.ipynb": "064aecb7f237bd5ea238fd5aa58858ec89d6ecffd9b812c50e923cd9ed24f4b6",
+   "notebook/CNS_A4_N0_BANK__as_run.ipynb": "35ae36f00a5c55de1a49789548ce2371d1125e81eba595c8c0416dec81c77a2c",
+   "notebook/CNS_A4_N0_BANK_fuentes.zip": "f005704e633230a67352c64e3cb708d68aabc0481946232bc7a1d2915df7077f"
+  }
+ }
+}

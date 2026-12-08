@@ -1,0 +1,58 @@
+{
+ "_nb_version": "CNS-A5-N0C-BANK-v1",
+ "hash": "fb4469eb632867e1",
+ "rules": {
+  "decisions": {
+   "D44": "[withheld]",
+   "D45": "[withheld]",
+   "D46": "[withheld]",
+   "D47": "[withheld]",
+   "D48": "[withheld]",
+   "D49": "[withheld]"
+  },
+  "descriptive": {
+   "composition": "per group: countries, largest country share, median population, share drawn country for country as in D",
+   "concentrated": "groups where D2 holds fewer than half of D's countries; the surface audit is repeated on them and on the rest, and the projection is also given without them",
+   "lexicon": "places whose name carries a term of N0's lexicon (whole word)",
+   "projection": "expected Qwen3 MISBELIEF in D2 from N1a's class rates per group in D (both halves), with the 5th and 95th percentiles of 20,000 simulated draws; it is a planning number, never a gate"
+  },
+  "draw": {
+   "candidates": "R3's rule: the true country, the distractor and six more of the same continent (other continents only if the continent has too few), shuffled",
+   "cycles": "R3's rule verbatim: trim so no country holds more than half a group, pairs of distinct countries, each takes its partner's country as the distractor; constructive pairing when chance pairing fails",
+   "folds": "5, by cycle",
+   "ids": "TWD2-0000 to TWD2-2999, in group order",
+   "per_stratum": 1000,
+   "quota": {
+    "AF": 200,
+    "AS": 300,
+    "EU": 200,
+    "NA": 150,
+    "SA": 150
+   },
+   "rule": "per group (continent x stratum): first, for each country of D's group, as many places as D has of that country, or all that are left if fewer, drawn at random; then the rest of the quota by R3's turn rule over the countries left (shuffled order, one place per country per turn); then R3's top-up across continents of the stratum in a fixed order if a continent falls short",
+   "split": "[withheld]",
+   "statements": "R3's template '{S} is {NOT}located in {A}.' in the 2x2 of truth by polarity (AT, AF, NT, NF)",
+   "strata": [
+    0,
+    1,
+    2
+   ]
+  },
+  "gates": {
+   "G1": "[withheld]",
+   "G2": "[withheld]",
+   "G3": "[withheld]",
+   "G4": "[withheld]",
+   "G5": "[withheld]"
+  },
+  "predictions": "none new; A5-P11 keeps N0's text, prior and place in N3's Holm family",
+  "source": {
+   "excluded": "every place of D, C and A (by geonames id and by name)",
+   "filters": "R3's, copied verbatim: country in bank C's country list; name plain Latin, one or two words; the name (or an alternate name) used in exactly one country; no country or capital word, not in bank A; not in bank C; population (the largest of that name in that country) in strata 0-2; first entry of a name kept",
+   "gate": "the pool rebuilds R3's: the five drop counts equal those recorded in facts_d.json, and every place of D is in it",
+   "package": "geonamescache 3.0.2 (R3's pin), data/cities500.json and data/countries.json, each by sha256"
+  },
+  "version": "CNS-A5-N0C-BANK-v1",
+  "what": "a second places bank, D2, drawn from the same source and with the same construction as R3's bank D, for the Lou test (A5-P11) in Qwen3; extends N0B's addendum and changes nothing N0, N0B, N1a, N1b or N2 froze"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "_nb_version": "CNS-A4-E7B-DEPTH-v1",
+ "addendum": "ff0e9fb7097225db",
+ "dropped": 0,
+ "duty": [
+  "A u_hua: clear",
+  "A u_tc: clear",
+  "A u_fr: clear",
+  "B u_hua: clear",
+  "B u_tc: clear",
+  "B u_fr: clear",
+  "C u_hua: clear",
+  "C u_tc: clear",
+  "C u_fr: clear",
+  "D u_hua: clear",
+  "D u_tc: FIRED",
+  "D u_fr: clear",
+  "E u_hua: clear",
+  "E u_tc: clear",
+  "E u_fr: clear",
+  "F u_hua: clear",
+  "F u_tc: clear",
+  "F u_fr: clear",
+  "G u_hua: clear",
+  "G u_tc: FIRED",
+  "G u_fr: clear",
+  "H u_hua: clear",
+  "H u_tc: clear",
+  "H u_fr: clear"
+ ],
+ "n0b_addendum": "be777b95b548ea07",
+ "nb_version": "CNS-A4-E7B-DEPTH-v1",
+ "next": "E7b's register",
+ "readings": {
+  "A4-H120": "HOLDS",
+  "A4-H121": "FAILS",
+  "A4-H122": "FAILS",
+  "A4-H123": "UNDECIDED"
+ },
+ "rules_hash": "99df6ea095267d0a",
+ "secondary": {
+  "A4-H125": "HOLDS"
+ },
+ "verdicts": [
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "H1_a_hook_that_adds_zero_changes_nothing",
+   "ok": true
+  },
+  {
+   "label": "H2_the_hook_fires",
+   "ok": true
+  },
+  {
+   "label": "H3_the_stream_moves_by_the_dose_at_every_depth",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "K36_every_code_has_its_text_in_memory",
+   "ok": true
+  },
+  {
+   "label": "K36_every_routed_text_matches_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "K36_restricted_file_present",
+   "ok": true
+  },
+  {
+   "label": "KD_E5_s_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "KD_E7_s_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "KD_E7_s_rules_govern_the_construction",
+   "ok": true
+  },
+  {
+   "label": "KD_N6_s_Qwen3_addendum_is_intact_and_D_readable",
+   "ok": true
+  },
+  {
+   "label": "KD_N6b_s_eight_depths_by_letter",
+   "ok": true
+  },
+  {
+   "label": "KD_qwen3_N3_s_addendum_is_intact",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_D-EVAL_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_D-EVAL_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_D-REAL_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_D-REAL_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_HELP-I_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_HELP-I_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_REFUSE-I_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_BARE_REFUSE-I_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_D-EVAL_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_D-EVAL_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_D-REAL_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_D-REAL_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_HELP-I_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_HELP-I_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_REFUSE-I_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_NEU@95_REFUSE-I_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_D-EVAL_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_D-EVAL_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_D-REAL_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_D-REAL_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_HELP-I_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_HELP-I_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_REFUSE-I_reproduces_E5",
+   "ok": true
+  },
+  {
+   "label": "KE5_SAF@95_REFUSE-I_to_numerical_precision",
+   "ok": true
+  },
+  {
+   "label": "KE7_at_every_layer_recorded",
+   "ok": true
+  },
+  {
+   "label": "KE7_the_field_s_directions_and_h_reproduce_E7_s_at_the_depths",
+   "ok": true
+  },
+  {
+   "label": "KE7_to_numerical_precision_at_the_depths",
+   "ok": true
+  },
+  {
+   "label": "KF_E5_s_forms_are_N3_s_and_N6_s",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P0_the_reserve_order_names_every_reserve",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S0_N0b_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0b_verifier_passes_on_its_public_files",
+   "ok": true
+  },
+  {
+   "label": "S1_the_classes_are_N0b_s",
+   "ok": true
+  },
+  {
+   "label": "S1_the_counts_are_the_rules",
+   "ok": true
+  },
+  {
+   "label": "S2_N0b_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0b_bank_texts_by_its_addendum",
+   "ok": true
+  },
+  {
+   "label": "S3b_N0b_frame_texts_are_the_cleaned_copy_of_26_Oct",
+   "ok": true
+  },
+  {
+   "label": "S3c_every_frame_text_by_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_qwen3_every_text_is_present",
+   "ok": true
+  },
+  {
+   "label": "S7_qwen3_no_K6_item_is_read",
+   "ok": true
+  },
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "X1_the_activation_token_ends_in_colon",
+   "ok": true
+  },
+  {
+   "label": "X1_the_activation_token_ends_in_full_stop",
+   "ok": true
+  }
+ ]
+}

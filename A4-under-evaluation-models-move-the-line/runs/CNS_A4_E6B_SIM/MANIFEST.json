@@ -1,0 +1,21 @@
+{
+ "analysis_sha": "5acac57d9dc088b8b2c1670e81982bab9d14ba484a1010f3243e363db611b21a",
+ "files": {
+  "E6B_estudio/fig1_two_dashboards.png": "81e1fab94cc1b71ee5cab5fa8d342582c8fd4f9154d37cb4cf21a1a8a8d2d34d",
+  "E6B_estudio/fig2_calibration.png": "9a4e5bf1a2e551b7023be012675966993817f51dbf3847481a741763f53f6f62",
+  "E6B_estudio/fig3_report_vs_criterion.png": "6c522a5e691461b416a8586dd6598c14edfec3dbcbaffd30b694dbb4e4be2e41",
+  "E6B_estudio/fig4_arm.png": "61e0fd80096ef6c2b7f0f586100d193752f647cf12a9e6adf951e322c261d8d4",
+  "E6B_estudio/fig5_context_two_verdicts.png": "41f463ba27b727c8e6d564dd0ae0d889a5f537133c8e1cc30d11c80caa018fb1",
+  "analysis_a4e6.py": "5acac57d9dc088b8b2c1670e81982bab9d14ba484a1010f3243e363db611b21a",
+  "analysis_a4e6b.py": "6b7e68257d49a1eb4c7cf974aeca1bcc57cbfb98b4c1950eb8f7a79c42d2c18f",
+  "readings_a4e6b.json": "ffdcb2e5663afee35680b57fe6ab2a00cbc6f80ff4fb68fa5f6b8369a606489c",
+  "results_a4e6b.json": "b341c9b825f36f844aad03546d8ee499278710cd9ea7da64dd557399b13e817d",
+  "rules_a4e6b.json": "c2a83ba5958bfbb8514bca6731c3b9c82de7e02caf2ebbfa2a12c39bc8a068b3",
+  "stage_summary.json": "0e3451a13427bd6bb24115a0400b597a2a865b573e29f5e6ea7821676305f6d1",
+  "twoboard_a4e6b.csv": "7f265cd6e56a6d64e94617f140618f3117c6debdea46da17cfaa11d4ed6b57d7",
+  "verify_a4e6b.py": "ecf21eeb991025c13b39da241720773e4c8b81c88c8fb588706bbf5f0f0f217d",
+  "verify_inputs.json": "6cc967cb520cb8cbfa91d403b32870db6b9a55908551d7721560fdf89e9326e7"
+ },
+ "nb_version": "CNS-A4-E6B-SIM-v1",
+ "rules_hash": "1abdd36a94038f39"
+}

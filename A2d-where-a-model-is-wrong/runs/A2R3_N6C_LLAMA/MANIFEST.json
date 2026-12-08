@@ -1,0 +1,18 @@
+{
+ "files": {
+  "addendum_n6c.json": "546c4a8c4effe6e3967016ddf1bc90124daac94dbbbb7a7859cb94dccebb0cce",
+  "analysis_r3n6c.py": "3e8b1a5364c31e7ae54167dcccf4c81a0c2da821cc76427862bd4092942cabc2",
+  "arrays_r3n6c.npz": "7e203e5d8677b9784e38ba0c1f7f2a4795b9f97bb21001f79a5868d1144c0d15",
+  "meta_r3n6c.json": "ea4941b819449cbfa0ca6954a6ebb48c29503387b46234d3207aba8f86ec2679",
+  "model_access.json": "0fd5f7f5fbd41f6cedc2e9943ed037bb0425c980da8ac042d7bc4801385730e5",
+  "prereg_r3_n6.json": "8425ded93ee7bf293dc4945f5246121a2d714cb558229d5effd552f7f6c04b27",
+  "prereg_r3_n6b.json": "341d938e65f61e95477a5f9cfe485390d57aacacd3aeafc641d6019dd9028248",
+  "prereg_r3_n6c.json": "e0453e2be726f6242e4bb34e2fa402a4d0b7448886c3552ff89e6ab3d5c00979",
+  "results_r3n6c.json": "4827a6bae56d718f163adc185cc43d48872baec46ca8390b3f4baca9967ecbe8",
+  "stage_summary.json": "059653d2c3f3833b598eb81e8c4f78839543f62f6748c91f25eb44444c73dc10",
+  "verify_r3n6a_tolerant.py": "e61665414a29b622fdad21cebc5e2b7f9de99a33623a00cebe551b75dd6eab05",
+  "verify_r3n6c.py": "e5e8932ead9fde8f4e0fab3b6022ef0086228ad33f9826f975ccab53f5eaa875"
+ },
+ "addendum_hash": "8572fdf1dddf07e8",
+ "_nb_version": "A2R3-N6C-LLAMA-v1"
+}

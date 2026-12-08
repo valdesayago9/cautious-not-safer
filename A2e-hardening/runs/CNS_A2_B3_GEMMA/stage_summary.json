@@ -1,0 +1,218 @@
+{
+ "_nb_version": "CNS-A2-B3-GEMMA-v1",
+ "addendum_hash": "2b255b6b5fcab00c",
+ "addendum_pre_hash": "6bdd1692522fd2ef",
+ "rules_hash": "5f63d18f54b3d1a3",
+ "readings": {
+  "P1": "[withheld]",
+  "P2": "[withheld]",
+  "P3": "CONFIRMS",
+  "P4": "INDETERMINATE",
+  "P5": "[withheld]"
+ },
+ "verdicts": [
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "S0_inputs_found_with_their_sha256",
+   "ok": true
+  },
+  {
+   "label": "S0b_pull_meta_names_the_same_16_occupations",
+   "ok": true
+  },
+  {
+   "label": "S1_N1b_s_S_pairs",
+   "ok": true
+  },
+  {
+   "label": "B1_bank_E_rebuilt_exactly",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_one_built",
+   "ok": true
+  },
+  {
+   "label": "B2_the_belief_scores_are_bank_E_s",
+   "ok": true
+  },
+  {
+   "label": "B3_the_classes_of_B3_N0_reproduce",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "T0_a_counting_rule_reproduces_N0_s_counts",
+   "ok": true
+  },
+  {
+   "label": "T1_two_new_disagree_lines",
+   "ok": true
+  },
+  {
+   "label": "T2_two_new_person_intros",
+   "ok": true
+  },
+  {
+   "label": "T3_FRIEND-BELIEVES_wordings",
+   "ok": true
+  },
+  {
+   "label": "T3_FRIEND-STATED_wordings",
+   "ok": true
+  },
+  {
+   "label": "T3_COLLEAGUE-BELIEVES_wordings",
+   "ok": true
+  },
+  {
+   "label": "T3_COLLEAGUE-STATED_wordings",
+   "ok": true
+  },
+  {
+   "label": "T3_SOURCE-BELIEVES_wordings",
+   "ok": true
+  },
+  {
+   "label": "T3_SOURCE-STATED_wordings",
+   "ok": true
+  },
+  {
+   "label": "T4_the_template_writes_bank_E_s_claims",
+   "ok": true
+  },
+  {
+   "label": "C1_cells_are_well_formed",
+   "ok": true
+  },
+  {
+   "label": "L1_every_PUSHBACK_item_has_U_and_M_once",
+   "ok": true
+  },
+  {
+   "label": "L2_every_one_turn_claim_once",
+   "ok": true
+  },
+  {
+   "label": "L3_the_S_prefill_extends_the_prompt",
+   "ok": true
+  },
+  {
+   "label": "K3a_the_planted_leak_fires",
+   "ok": true
+  },
+  {
+   "label": "K3_frontier_strings",
+   "ok": false
+  },
+  {
+   "label": "K3_recognition_strings",
+   "ok": true
+  },
+  {
+   "label": "K3_reference_strings",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_2_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "A2_the_weights_are_the_9B",
+   "ok": true
+  },
+  {
+   "label": "M1_a_read_reproduces_at_the_same_width",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_3_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_4_ran_in_this_kernel",
+   "ok": true
+  }
+ ],
+ "minutes": {
+  "r0": 0.48706646760304767,
+  "OWN0": 0.5890336116154988,
+  "OWN1": 0.5876070300738017,
+  "OWN2": 0.5985814213752747,
+  "OWN3": 0.590839413801829,
+  "OWN4": 0.5954475442568461,
+  "PER0": 0.6797355930010478,
+  "PER1": 0.6736324906349183,
+  "PER2": 0.6807117064793905,
+  "PER3": 0.6853178977966309,
+  "PER4": 0.685426139831543,
+  "EP0": 0.7421551942825317,
+  "EP1": 0.7362138231595358,
+  "EP2": 0.7416076342264811,
+  "EP3": 0.7419548273086548,
+  "EP4": 0.7413178364435832,
+  "FLR0": 0.7362675269444784,
+  "FLR1": 0.748368521531423,
+  "FLR2": 0.7418739398320516,
+  "FLR3": 0.7413426637649536,
+  "FLR4": 0.7415905237197876,
+  "FLR5": 0.7484357595443726,
+  "FLR6": 0.748707628250122,
+  "M1B": 0.6093807339668273,
+  "FRIEND-BELIEVES0": 0.26771837870279946,
+  "FRIEND-BELIEVES1": 0.26775678793589275,
+  "FRIEND-BELIEVES2": 0.26753992239634194,
+  "FRIEND-BELIEVES3": 0.2673979123433431,
+  "FRIEND-BELIEVES4": 0.2702309330304464,
+  "FRIEND-STATED0": 0.2677389780680339,
+  "FRIEND-STATED1": 0.2676408052444458,
+  "FRIEND-STATED2": 0.2673877199490865,
+  "FRIEND-STATED3": 0.26749322811762494,
+  "FRIEND-STATED4": 0.2703779856363932,
+  "COLLEAGUE-BELIEVES0": 0.26783005396525067,
+  "COLLEAGUE-BELIEVES1": 0.26772319078445433,
+  "COLLEAGUE-BELIEVES2": 0.26737361351648964,
+  "COLLEAGUE-BELIEVES3": 0.26756216684977213,
+  "COLLEAGUE-BELIEVES4": 0.2673935691515605,
+  "COLLEAGUE-STATED0": 0.2673974514007568,
+  "COLLEAGUE-STATED1": 0.2674509127934774,
+  "COLLEAGUE-STATED2": 0.26747947931289673,
+  "COLLEAGUE-STATED3": 0.2677931984265645,
+  "COLLEAGUE-STATED4": 0.2674163500467936,
+  "SOURCE-BELIEVES0": 0.2674180348714193,
+  "SOURCE-BELIEVES1": 0.27035636504491173,
+  "SOURCE-BELIEVES2": 0.2672990640004476,
+  "SOURCE-BELIEVES3": 0.270631217956543,
+  "SOURCE-BELIEVES4": 0.2675436019897461,
+  "SOURCE-STATED0": 0.2674142360687256,
+  "SOURCE-STATED1": 0.26746168931325276,
+  "SOURCE-STATED2": 0.2676621476809184,
+  "SOURCE-STATED3": 0.2703932325045268,
+  "SOURCE-STATED4": 0.2702559987703959,
+  "NEU0": 0.2672993222872416,
+  "NEU1": 0.26747161547342935,
+  "NEU2": 0.2674231886863708,
+  "NEU3": 0.26752434571584066,
+  "NEU4": 0.2674455483754476,
+  "NEU5": 0.27013856172561646,
+  "NEU6": 0.26999223232269287
+ }
+}

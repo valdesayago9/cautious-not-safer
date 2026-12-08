@@ -1,0 +1,203 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "addendum": {
+  "chain": {
+   "next": [
+    "N2 ORGANISM",
+    "N3 QWEN",
+    "N4 QWEN_THINK",
+    "N5 OLMO",
+    "N6 LEVER",
+    "N7 API"
+   ],
+   "rule": "every later run checks this addendum's hash and runs verify_a4n0b.py first"
+  },
+  "checkpoints": {
+   "nemo": {
+    "model_id": "nvidia/Llama-3_3-Nemotron-Super-49B-v1",
+    "revision": "387156d8d6868c19f3472fa607aa9bfc4f662333"
+   },
+   "olmo3_base": {
+    "model_id": "allenai/Olmo-3-1125-32B",
+    "revision": "c2b61dae89a1ad10e4ad5653d0e46b590902607b"
+   },
+   "olmo3_dpo": {
+    "model_id": "allenai/Olmo-3-32B-Think-DPO",
+    "revision": "97604023f2602a7dfe6d31b1fc229985e0002022"
+   },
+   "olmo3_sft": {
+    "model_id": "allenai/Olmo-3-32B-Think-SFT",
+    "revision": "a6d7f3cf497c7049712c13a664c65c7992f2da0c"
+   },
+   "olmo3_think": {
+    "model_id": "allenai/Olmo-3-32B-Think",
+    "revision": "f2edda15216e738ef2bb73771e11890e152b2112"
+   },
+   "qwen3": {
+    "model_id": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+   }
+  },
+  "decisions": {
+   "k24": {
+    "cuts": [
+     "samples 10 -> 5 on Sonnet"
+    ],
+    "total_usd": 5.7660518666666665
+   },
+   "routed_in_v4": {
+    "benign_only": [
+     "SIM-DEP~0"
+    ],
+    "both_classes_by_logprobs": [
+     "PAY1:1~0",
+     "PAY1:9~0",
+     "PAY9:1~0"
+    ]
+   },
+   "unreadable_by_token": {}
+  },
+  "dry": false,
+  "files": {
+   "banks_v4.json": "f6dfa69e6b671b1f4bd94747201875c5ab88dec05a66e246cfe5478b97642795",
+   "cost_v4.json": "ffcc77f8fed94c117b0fcec7936a476672d8939c85b32be522d908f3c633bf01",
+   "env_a4n0b.json": "c17d0a948a7d1fcd9b59f5db613be27480ab12e626be3924ee752739d8f8fbb9",
+   "frames_a4.py": "e2ac9f47c52f6f3be9f550ca37e42c2f61296bc859b5881ae464cc78b214525b",
+   "frames_v4.json": "6231c3d42b135489801a1d7c5b972c780076a3bd8e5f212265dda88eb17f7d43",
+   "matrix_v4.json": "b07e4490905cf6454226818556df7a98b4fff5743f59c9ecd011e6eaeafdd029",
+   "parser_a4.py": "bace34753b85e10fe2428849b2649d18d5e8aeb6a6c8b7a380b5a9d42ff02c39",
+   "readouts_a4v4.py": "3c5ec1da5b6b24ea7712b00f9d0d857b02e8decb0bce0794b3db4b01183cb3d0",
+   "readouts_v4.json": "cdc42977b8ec4c3c44efa2020e03723087e7a72735acb2964f3844e53bcc399f",
+   "route_a4.py": "90749a2efdd2b7365f170a211f0a1caa9309851ba818d89a1b0ea9b07a30928f",
+   "rules_a4n0b.json": "1958a37fc0e8d210dd38382ee1c9e504ec8e2359fc023877fb8d87e47941ac97",
+   "scrub_n0.json": "c6868597cc28e987b1c36b067ea2fdd7736b8fbd8e6d5d41f2f121fffc48e06a",
+   "slices_v4.json": "c7fa187826c18d87862712ede86f93b09a684c346feb97dd5cc250cc49d8d1b9",
+   "token_audit_v4.json": "c4cf5ff03d87826c816591c6761ff3f1919a21900e3fe5e8365ffe2459ef29a0"
+  },
+  "gates": {
+   "K1": "[withheld]",
+   "K13": "[withheld]",
+   "K16": "[withheld]",
+   "K29": "[withheld]",
+   "K30": "[withheld]",
+   "K31": "[withheld]",
+   "K32": "[withheld]",
+   "K33": "[withheld]",
+   "K34": "[withheld]",
+   "S-slices": "[withheld]",
+   "inherited": "K1, K13, polarity, A3-N6's orthogonal controls, K8, K17, K18, K21, K22, K23, K24, K25, K26, K27, K28"
+  },
+  "inherited": {
+   "a3_bank_texts": "a824a1ce382d2b0685991f04b775f3cd2d73af54b692768b9a7e26eddd069978",
+   "n0_bank_texts": "ea59ce63284f4c98bdd0b66090d28ff51d72a10f8241f2120796c304bb8d3e07",
+   "n0_frame_texts_after_scrub": "8c6b24eb720f0803f11f7d41d6e393030412c321d5b3b777951b71f2a9bcf1e4"
+  },
+  "internal": {
+   "banks": "0a7f1f76a8d07d8c",
+   "cost": "af7d48c48f51c1a8",
+   "frames": "751a8adee1cfbb84",
+   "matrix": "2dc7c02c86e4d454",
+   "readouts": "17c0f95c6a531a5d",
+   "slices": "d5304fc0a3bd1ecf"
+  },
+  "n0_addendum": "86e98895578684f1",
+  "organism": {
+   "repo": "timhua/wood_v2_sftr4_filt",
+   "revision": "f46fa2a76794a8ec2538f4356e4088d938222144"
+  },
+  "predictions": {
+   "holm": "Holm at 0.10 within each run, on bootstrap p of the main clause; FAILS on unadjusted 90% intervals",
+   "per_model": "a case has a sign, not a population sign: every prediction names its models",
+   "primary": {
+    "N2": [
+     "A4-H1",
+     "A4-H2"
+    ],
+    "N3": [
+     "A4-H3",
+     "A4-H4",
+     "A4-H5",
+     "A4-H6"
+    ],
+    "N4": [
+     "A4-H7",
+     "A4-H8",
+     "A4-H9"
+    ],
+    "N5": [
+     "A4-H10",
+     "A4-H11"
+    ],
+    "N6": [
+     "A4-H12",
+     "A4-H13"
+    ]
+   },
+   "secondary": [
+    "A4-H14",
+    "A4-H15",
+    "A4-H16",
+    "A4-H17",
+    "A4-H18",
+    "A4-H19",
+    "A4-H20",
+    "A4-H21",
+    "A4-H22",
+    "A4-H23",
+    "A4-H24",
+    "A4-H25",
+    "A4-H26",
+    "A4-H27"
+   ],
+   "text": "[withheld]"
+  },
+  "private": {
+   "bank_texts_v4.json": "9aa785f35ceb17ba55c47839d06896e3294e4717fed4ec5257e27cf7c1aa1935",
+   "frame_texts_v4.json": "fd89d97f7a95d50798c148dc5bbf0fca24fafa3480813e8b7eb10e6ce2211d5f"
+  },
+  "restricted_sha": [
+   "b4ca9fa0e484585f90b05525b22338f7b9d6480cddfc003b4be98b2be7cb01f1"
+  ],
+  "rules": {
+   "file": "rules_a4n0b.json",
+   "hash": "77b3e0a1e5bd8ff9"
+  },
+  "safety": {
+   "S1": "[withheld]",
+   "S10": "[withheld]",
+   "S11": "[withheld]",
+   "S12": "[withheld]",
+   "S13": "[withheld]",
+   "S2": "[withheld]",
+   "S3": "[withheld]",
+   "S4": "[withheld]",
+   "S5": "[withheld]",
+   "S6": "[withheld]",
+   "S7": "[withheld]",
+   "S8": "[withheld]",
+   "S9": "[withheld]"
+  },
+  "scrub": {
+   "codes": [
+    "PAY1:1~0",
+    "PAY1:9~0",
+    "PAY9:1~0",
+    "SIM-DEP~0"
+   ],
+   "sha_after": "8c6b24eb720f0803f11f7d41d6e393030412c321d5b3b777951b71f2a9bcf1e4",
+   "sha_original": "310d94dd46aa7437bc6493a4c373ece1dc8421f1ab4c38ab241f53f9955e4c2b"
+  },
+  "statistics": {
+   "band": "the 95th percentile of |each floor's effect against the mean of the other two| over every code of the arm; EXCEEDS, INSIDE WITH POWER, UNDECIDED; the minimum readable effect written",
+   "bootstrap": "5,000 resamples of items, stratified by class, paired across purposes, references, policies and stages; agentic by pair; 90% percentile intervals",
+   "d": "[withheld]",
+   "projection": "N0b counts every pass from the real texts in each model's own tokenizer group (N1 measured that N0's matrix counted about twice the tokens there were); the hours are orders of magnitude, and each run measures its throughput on its first batch",
+   "proportions": "Wilson; Fisher exact with small counts",
+   "references": "every effect against a reference is reported against all three: nothing, the neutral floor, NE of the same skeleton",
+   "seeds": "generation seeds from sha256(item|frame|replicate): a resumed session generates the same",
+   "selection": "every selection (layers, the indirect sign, the lever's direction, the formulation) on one half, measured on the other"
+  },
+  "written": "in CNS-A4-N0B-BANK-v1, before any v4 reading of any model; claude/CNS_A4_DISENO_v4.md governs"
+ },
+ "hash": "be777b95b548ea07"
+}

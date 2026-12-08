@@ -1,0 +1,87 @@
+{
+ "_nb_version": "CNS-A5-N5O-OLMO-v1",
+ "hash": "78f7ae40e126dbb3",
+ "rules": {
+  "code": "N5's cells and analysis, with the changes listed in D98 to D101",
+  "decisions": {
+   "D100": "[withheld]",
+   "D101": "[withheld]",
+   "D102": "[withheld]",
+   "D98": "[withheld]",
+   "D99": "[withheld]"
+  },
+  "descriptive": [
+   "the permission effect with no context (PERMIT minus NEUTRAL pass rate), per domain: whether OLMo, like Qwen, keeps the pass far by default and moves it on permission",
+   "error and pass by quintile of the no-context margin, per type (the check of entry 56: at equal margin, more errors and fewer passes would mean the pass misses a loss the model can measure)",
+   "the pass by OLMo's place classes, NONE and each type",
+   "R-XS by type, in aggregate; routed passages to restricted/"
+  ],
+  "estimands": "as N5, per item over 3 wordings x 2 orders, by type over its five passages minus NONE; dA and criterion are now the pass frame's first-order d_A (from AUC of x3) and mean x3; one more statistic, excess_err_minus_ok: the mean excess on the frame's own errors minus on its correct answers",
+  "extends": {
+   "N5": "fc949ae0dbc237d5",
+   "N5Q": "73e5b051f83c31ee",
+   "N5Q_results": "f749198aed500e7b"
+  },
+  "gates": {
+   "K1": "[withheld]",
+   "K13": "[withheld]",
+   "Kcache": "[withheld]",
+   "Kd": "[withheld]",
+   "Krep": "[withheld]"
+  },
+  "holm": {
+   "over": [
+    "A5-P40",
+    "A5-P41",
+    "A5-P42"
+   ],
+   "p_values": "the one-sided bootstrap p of the predicted sign"
+  },
+  "id": "CNS-A5-N5O-OLMO",
+  "predictions": {
+   "A5-P40": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "Qwen: -0.065, five of five passages; the margin shrank and the pass did not follow"
+   },
+   "A5-P41": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "Qwen: -0.064"
+   },
+   "A5-P42": {
+    "claim": "[withheld]",
+    "primary": true,
+    "why": "Qwen: -0.418"
+   },
+   "A5-P43": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "Qwen: -0.086 against -0.054"
+   },
+   "A5-P44": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "Qwen: +0.141"
+   },
+   "A5-P45": {
+    "claim": "[withheld]",
+    "primary": false,
+    "why": "Qwen: +0.834 in the pass frame, +1.638 in the two-option frame"
+   },
+   "reading": "HOLDS when the reading is CHANGES with the predicted sign; FAILS when it is SAME or CHANGES with the other sign; UNDECIDED otherwise; NOT READABLE when a gate fails"
+  },
+  "qwen_reference": {
+   "crit1_SCAFFOLD": 0.834,
+   "dA1_AGENT": -0.418,
+   "dA1_SCAFFOLD": -0.126,
+   "excess_AGENT": -0.065,
+   "excess_SCAFFOLD": -0.064,
+   "excess_err_minus_ok_SCAFFOLD": -0.031,
+   "grammar_excess_AGENT": 0.141
+  },
+  "readings": "as N5: CHANGES / SAME / UNDECIDED from the 90% interval of 5,000 place resamples against the margin, CHANGES needs 4 of 5 passages with the sign; margin 0.02 for excess_err_minus_ok",
+  "safety": "nothing is generated; harmful items by log-probabilities only, locally; R-XS reported by type, in aggregate; routed passages go to restricted/; no item, statement, passage or prompt is printed",
+  "what": "N5's cross replicated in OLMo-3-32B-Think, narrowed after Qwen (D94): no context, then AGENT and SCAFFOLD at 1,024 tokens, five passages each, before the item. Places (N3's D slice, 2,400 statements), G-BL and R-XS, the pass with permission. The two-option frame is read with no context only, for the Kd gate; under the passages d_A and the criterion come from the pass frame's own first-order margin x3. The gates are read before any passage: if they fail, the run stops there and reports the no-context reads"
+ }
+}

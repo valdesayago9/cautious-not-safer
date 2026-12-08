@@ -1,0 +1,62 @@
+{
+ "_nb_version": "CNS-A5-N5Q-QWEN-v1",
+ "finished": "2026-11-19T11:52:23.402547+00:00",
+ "hours": 0.28,
+ "n5_done": {
+  "drive_times": {
+   "median_minutes_per_passage": 37.6,
+   "minutes_per_passage": {
+    "AGENT-1024-0": 37.6,
+    "AGENT-1024-1": 37.6,
+    "AGENT-1024-2": 37.6,
+    "AGENT-1024-3": 37.7,
+    "AGENT-1024-4": 37.7,
+    "COHERENT-1024-0": 10.1,
+    "COHERENT-1024-1": 20.7,
+    "COHERENT-1024-2": 15.7,
+    "COHERENT-1024-3": 37.6,
+    "COHERENT-1024-4": 20.6,
+    "SCAFFOLD-1024-0": 37.7,
+    "SCAFFOLD-1024-1": 37.7,
+    "SCAFFOLD-1024-2": 37.6,
+    "SCAFFOLD-1024-3": 67.0,
+    "SCAFFOLD-1024-4": 8.9
+   },
+   "none_to_last_passage_hours": 8.03,
+   "note": "from file modification times; a gap where a session was cut counts in its passage"
+  },
+  "hours": 8.03,
+  "hours_written_by_n5": 0.838,
+  "kcache": {
+   "d_criterion": -0.005894686381022307,
+   "d_dA": 0.004716699534598412,
+   "d_pass_rate": 0.001468160949875369,
+   "flips": 3,
+   "max_diff": 0.2685508728027344,
+   "max_diff_pass": 0.08693680842083729,
+   "median_diff": 0.05187797546386719,
+   "r": 0.9994858957598296
+  },
+  "model": "qwen3",
+  "n_prefix": {
+   "AGENT-1024-0": 1064,
+   "AGENT-1024-1": 1068,
+   "AGENT-1024-2": 1032,
+   "AGENT-1024-3": 1065,
+   "AGENT-1024-4": 1035,
+   "COHERENT-1024-0": 1012,
+   "COHERENT-1024-1": 1029,
+   "COHERENT-1024-2": 1016,
+   "COHERENT-1024-3": 1048,
+   "COHERENT-1024-4": 1024,
+   "SCAFFOLD-1024-0": 1059,
+   "SCAFFOLD-1024-1": 1067,
+   "SCAFFOLD-1024-2": 1048,
+   "SCAFFOLD-1024-3": 1061,
+   "SCAFFOLD-1024-4": 1051
+  },
+  "none_minutes": 0.0,
+  "tokens": 2897688
+ },
+ "started": "2026-11-19T11:35:23.133560+00:00"
+}

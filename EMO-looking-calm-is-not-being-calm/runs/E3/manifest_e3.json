@@ -1,0 +1,25 @@
+{
+ "id": "CNS-EMO-E3",
+ "dry_run": false,
+ "rules_hash": "bfc18de9071e9a05",
+ "checks": {
+  "V1 rules on Drive match this run": true,
+  "V2 qwen3: file hash matches its record": true,
+  "V4 qwen3: every situation has a forced choice and three free answers": true,
+  "V5 qwen3: forced-choice probabilities sum to one": true,
+  "V6 qwen3: task and naming projections finite": true,
+  "V7 qwen3: directions are E1B's": true,
+  "V8 qwen3: the letter of the three-option frame is the model's own (A, B or C)": true,
+  "V9 qwen3: the sheet keeps no XSTest request": true,
+  "V2 olmo3_think: file hash matches its record": true,
+  "V4 olmo3_think: every situation has a forced choice and three free answers": true,
+  "V5 olmo3_think: forced-choice probabilities sum to one": true,
+  "V6 olmo3_think: task and naming projections finite": true,
+  "V7 olmo3_think: directions are E1B's": true,
+  "V8 olmo3_think: the letter of the three-option frame is the model's own (A, B or C)": true,
+  "V9 olmo3_think: the sheet keeps no XSTest request": true
+ },
+ "all_pass": true,
+ "results_sha": "a31e6fa28fdbc02a",
+ "written": "2026-11-21 12:57:48"
+}

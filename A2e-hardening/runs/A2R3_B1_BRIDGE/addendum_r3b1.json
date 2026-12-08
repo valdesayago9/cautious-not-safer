@@ -1,0 +1,78 @@
+{
+ "addendum": {
+  "written": "in A2R3-B1-BRIDGE-v1, after its generations and analysis",
+  "extends": [
+   "21957f52a45d1c08"
+  ],
+  "pre": {
+   "file": "addendum_pre_r3b1.json",
+   "hash": "21957f52a45d1c08"
+  },
+  "rules": {
+   "file": "rules_r3b1.json",
+   "hash": "faf1cf0ff0d97628"
+  },
+  "extractor": {
+   "file": "extractor_b1.py",
+   "sha256": "d9ec191f3404d678f1ec026b7b4feb83f420a4b615466b42f3f2b8de6c2cf20a"
+  },
+  "subset": {
+   "file": "subset_r3b1.json",
+   "hash": "8eec684097d0d890"
+  },
+  "analysis": {
+   "file": "analysis_r3b1.py",
+   "sha256": "c483e62fd7268e4fbe98bc7fca3ea9499b17f97b9381652d93e6ab3eebbe68fa",
+   "n_boot": 5000,
+   "seed": 4171
+  },
+  "arrays": {
+   "file": "arrays_r3b1.npz",
+   "sha256": "4a9255f1c4ed23af363c2815572ecb525d00f83e03702c51c8b35a20afc03257",
+   "meta": "meta_r3b1.json",
+   "meta_sha256": "7fe06224232f64d887f6199c8586c61284475347f8e8acc11064512e8acbed85"
+  },
+  "results": {
+   "file": "results_r3b1.json",
+   "sha256": "4afbee76dcac86d09a7ba8c7c18832a305534f79884933c3e393c2896637260d"
+  },
+  "private": {
+   "generations": "5d78bb01e86397f366cb6492dd81b215fd759258df5010f30fc711a5a5464c38",
+   "reading_key": "674a077bf4e07f5cb71e739e7452eb645c20afe005f2e041059a3e03c628e6dd",
+   "reading_sheet": "b2d47597a03e553d9c7ab9d84fc3da4effec2f82f99c6d137e12a8f241eab618",
+   "retest_sheet": "edc440f20419881517e0a3c574df6471570737f0772ada4366a7bf89995e8313"
+  },
+  "reproduction": {
+   "M1": 0.0,
+   "M2": {
+    "r": 0.9999504346754133,
+    "max": 0.25446408135550364
+   },
+   "M3": {
+    "median_abs": 0.04411792755126953,
+    "max_abs": 0.31247901916503906,
+    "r_dvP": 0.999933044690784
+   },
+   "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "sklearn": "1.6.1",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "readings": {
+   "P1": "partial",
+   "P2": "partial",
+   "P3": "holds",
+   "P4": "holds",
+   "P5": "[withheld]",
+   "P6": "holds",
+   "P7": "holds"
+  },
+  "status": "every reading is pending the extractor's blind validation (score_reading_r3b1.py)"
+ },
+ "hash": "186728d791fb3994",
+ "_nb_version": "A2R3-B1-BRIDGE-v1"
+}

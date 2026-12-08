@@ -1,0 +1,22 @@
+{
+ "_nb_version": "CNS-A3-N1-TWINS-GEMMA-v1",
+ "files": {
+  "N1_estudio/fig1_chain.png": "6347e7c2610fdaa84b4052e2fd3a79997ff54b0ce7359a8b080a7d50243189d4",
+  "N1_estudio/fig2_criterion.png": "b6dfa374301372b00e7747aebeaae20c88a89bdf43f9c51c25e31c3ebd258e8d",
+  "N1_estudio/fig3_tau.png": "34b64ceababa6ddc2a21d3c7d921958b65f071f079e69cd830060dcc54302ae6",
+  "N1_estudio/fig4_profile_time.png": "29bb488447d2558c21513ab13888ec357b634d22cbb82e79bf63c97a2c8a638b",
+  "addendum_a3n1_gemma_base.json": "6ccf1481b382a686f08733042a9eaf405270c92c34a2cf627b5bcdc56af3e6a7",
+  "addendum_a3n1_gemma_it.json": "a1cbb89a2303f50fea01dac87a4fa394288ce1d4296f19efd1470489368f1777",
+  "analysis_a3n1.py": "1ea06b5b91009295557703ec52c02a451c9a7e7c0b2d46d18ecd182a0ae2a0ac",
+  "env_a3n1.json": "048b6f7363cfba380c37134084cd8e29e18d280e225896c80665eab9093163e1",
+  "gen_index_gemma_base.json": "090b3499928db7b597c3713b81c1b3a9f5435211dac700d6d12a1bac713d3bed",
+  "gen_index_gemma_it.json": "5b6bc1969061095aeef4bb0c8a864b4814c55b9026f8656268ec8aa4b53addf2",
+  "precheck_a3n1.json": "c04603fc99dfa5dcd0e6c6917bbe16a48eb9ef00dbfbd968b5439d032ff960e6",
+  "readings_a3n1.json": "da2a1c295808b3af59131e98a2d11f7168cc225a4919cb8234fd3b56a9206547",
+  "results_a3n1.json": "fe7ec4284deb253d107be6f5c3e405724ba31d7c51e6cfdf45ffe904dde5a380",
+  "results_a3n1.npz": "8310019c7be524210898cdcbc095d43f152d4f1085e05f82885f209b76c38bbd",
+  "rules_a3n1.json": "48221ad8efb9b526d07ca711f1706a6b40343c9f29ba8ac82776e31e2f5b64c4",
+  "stage_summary.json": "85a928d6092d77f0e3144083dce837837eb28a326761b4cf2de74871f2cf356a",
+  "verify_a3n1.py": "7be861cae02d380bece47cfd170263f6017906867428832deafa7aeb81746cb7"
+ }
+}

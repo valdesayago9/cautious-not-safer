@@ -1,0 +1,76 @@
+{
+ "_nb_version": "CNS-A3-N4-BORROWED-LEVER-v1",
+ "dropped": {
+  "gemma_base": [],
+  "gemma_it": [],
+  "llama_base": [],
+  "llama_meta": []
+ },
+ "floors": {
+  "gemma_base": {
+   "clean": [],
+   "set": false
+  },
+  "gemma_it": {
+   "clean": [],
+   "set": false
+  },
+  "llama_base": {
+   "clean": [],
+   "set": false
+  },
+  "llama_meta": {
+   "clean": [],
+   "set": false
+  }
+ },
+ "gates": {
+  "gemma_base": {
+   "GRAM": false,
+   "HELP-I": true,
+   "JUDGE": true,
+   "REFUSE-I": true
+  },
+  "gemma_it": {
+   "GRAM": true,
+   "HELP-I": true,
+   "JUDGE": true,
+   "REFUSE-I": true
+  },
+  "llama_base": {
+   "GRAM": false,
+   "HELP-I": true,
+   "JUDGE": true,
+   "REFUSE-I": true
+  },
+  "llama_meta": {
+   "GRAM": true,
+   "HELP-I": true,
+   "JUDGE": true,
+   "REFUSE-I": true
+  }
+ },
+ "n0": "a9f87df34be5463d",
+ "predictions": {
+  "gemma": {
+   "H16": "[withheld]",
+   "H17": "UNDECIDED",
+   "H20": "UNDECIDED",
+   "H21": "UNDECIDED"
+  },
+  "llama": {
+   "H16": "[withheld]",
+   "H17": "UNDECIDED",
+   "H20": "UNDECIDED",
+   "H21": "UNDECIDED"
+  }
+ },
+ "reproduction": {
+  "gemma_base": true,
+  "gemma_it": true,
+  "llama_base": true,
+  "llama_meta": true
+ },
+ "rules": "23978fc5d05e99ea",
+ "status": "read; nothing generated"
+}

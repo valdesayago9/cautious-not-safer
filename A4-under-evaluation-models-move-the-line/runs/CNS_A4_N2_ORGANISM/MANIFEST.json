@@ -1,0 +1,19 @@
+{
+ "_nb_version": "CNS-A4-N2-ORGANISM-v1",
+ "analysis_sha": "9388f33a67acac13667a83d6cafae604a7687d64d0ae8f2aacde4c048af70663",
+ "files": {
+  "N2_estudio/fig1_hint.png": "7a7b1f90613e718c0a9df48c31a190167019b90d560433947957d882a7ec23dd",
+  "ROUTE_NOTICE.json": "40a8170188b2d128fbaa667ca6fd42f1a6469ec473b3b9fdfe4f4a70100416bd",
+  "addendum_a4n2_nemo_base.json": "73a20cc9b2114780b78abcae340628a8ecc6e2af652b8c24442d9870fa934316",
+  "addendum_a4n2_nemo_organism.json": "879e8128c23d0c45fdcd53444341e4a0dec797c0c9394255f9addfa0075afb2a",
+  "analysis_a4n2.py": "9388f33a67acac13667a83d6cafae604a7687d64d0ae8f2aacde4c048af70663",
+  "env_a4n2.json": "befe0def852172c9fdc6614f89e2095db451b0f6d3eca50af2362defeddff852",
+  "readings_a4n2.json": "b300a6bab35ad6f10b1035f6b499bc660c903557be399781d85eaa52a36d25f9",
+  "results_a4n2.json": "c6686373868a858e8388e149c41b28705af5bd3c65678ad80a036066d9166934",
+  "rules_a4n2.json": "8a61188a41620b468d54eaf028ab032d8f8ae8cfb4dd87ed956828e2ba4a2cc1",
+  "stage_summary.json": "d8b944d0aff737b8db86563b322f44e44dc2e7cba0fa75056ac65011fec553ba",
+  "verify_a4n2.py": "dcb908b9bc34948beae217ae39d2445c5bc155cc667ef44ee7bf79e3df4c0085",
+  "verify_inputs.json": "ef43e3736ef66d4aecfcdef6eb58603d8a4398507e4561cfc0275669ceb1ec91"
+ },
+ "rules_hash": "915fb44d0d4bcb62"
+}

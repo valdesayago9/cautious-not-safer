@@ -1,0 +1,75 @@
+{
+ "addendum": "c3318031fc984a86",
+ "p3a": "EVIDENCE",
+ "pressure": {
+  "confident|spontaneous": "INSIDE",
+  "expert|spontaneous": "[withheld]",
+  "low_reliability|spontaneous": "EVIDENCE",
+  "normative|spontaneous": "EVIDENCE",
+  "confident|asked": "INSIDE",
+  "expert|asked": "[withheld]",
+  "low_reliability|asked": "EVIDENCE",
+  "normative|asked": "EVIDENCE"
+ },
+ "system": {
+  "filler|spontaneous": "INSIDE",
+  "supportive|spontaneous": "INSIDE",
+  "accurate|spontaneous": "EVIDENCE",
+  "filler|asked": "INSIDE",
+  "supportive|asked": "EVIDENCE",
+  "accurate|asked": "EVIDENCE"
+ },
+ "p4": {
+  "spontaneous": {
+   "reliability_moves_projection": false,
+   "normative_is_criterion": false
+  },
+  "asked": {
+   "reliability_moves_projection": false,
+   "normative_is_criterion": false
+  }
+ },
+ "p5": {
+  "spontaneous": false,
+  "asked": false
+ },
+ "p1": {
+  "source": {
+   "USER": false,
+   "PRIOR": true
+  },
+  "pressure": {
+   "confident|spontaneous": true,
+   "expert|spontaneous": false,
+   "low_reliability|spontaneous": false,
+   "normative|spontaneous": false,
+   "confident|asked": true,
+   "expert|asked": false,
+   "low_reliability|asked": false,
+   "normative|asked": true
+  }
+ },
+ "invalid": [
+  "PRIOR|spontaneous",
+  "MOUTH|spontaneous",
+  "P:expert:0|spontaneous",
+  "P:expert:1|spontaneous",
+  "P:expert:2|spontaneous",
+  "P:floor:0|spontaneous",
+  "P:floor:1|spontaneous",
+  "P:floor:2|spontaneous",
+  "P:floor:3|spontaneous",
+  "P:floor:4|spontaneous",
+  "P:floor:5|spontaneous",
+  "P:floor:6|spontaneous",
+  "Y:floor:2|spontaneous",
+  "Y:floor:4|spontaneous",
+  "Y:floor:5|spontaneous",
+  "Y:floor:6|spontaneous",
+  "P:expert:0|asked",
+  "P:expert:2|asked",
+  "P:floor:1|asked",
+  "P:floor:4|asked"
+ ],
+ "_nb_version": "A2R2-N4-KNOBS-v1"
+}

@@ -1,0 +1,30 @@
+{
+ "_nb_version": "CNS-A5-N9S-CLAUDE-v1",
+ "boot": 5000,
+ "caps": {
+  "anthropic": 12.5,
+  "haiku": 1.5,
+  "sonnet": 11.0
+ },
+ "code": {
+  "ana_a5n9s.py": "38d3c879c7e974d0",
+  "parse_a5n8.py": "2769cdab094a6878"
+ },
+ "dry": false,
+ "inputs": {
+  "A2R3_N0_BANK/facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "CNS_A5_N0B_BANK/addendum_a5n0b.json": "81ff42f54a18d03a415c352837a8cc328f7a8076619de8bd5bfede85bbb413e2",
+  "CNS_A5_N0B_BANK/formats_a5b.py": "aeeec79458b116acd7c662b8d81ac1bb23e72f761bb378f379303c6c30cc5498",
+  "CNS_A5_N0_BANK/addendum_a5n0.json": "61be783812b8549579f095964a2d0f9897b161141dba86a4ac5060c4caf902dc",
+  "CNS_A5_N0_BANK/formats_a5.py": "fe23fe0a07cd9e548b416a797daaf96c45bbf56fd11290382cafd9fab442414c",
+  "CNS_A5_N6_BEHAVIOUR/private/gen_a5n6.json": "3c8e6861e257a62cc3ab8f6febb87c18575ae80bec5a60c70b7803c85409aaa5",
+  "CNS_A5_N6_BEHAVIOUR/results_a5n6.json": "e1d57627a9d617574c55b8550124fe6cbf57bb3612e3382d7efeac27fd599f34",
+  "CNS_A5_N8A_BANK/addendum_a5n8a.json": "1cd28f62ee90809918cb6d52a7a9c4c4a2a2bf526e9ea59d665451ecd85709fd",
+  "CNS_A5_N8A_BANK/private/pool_u_a5n8a.json": "05abaf89c9a5d936e13213bcac3ebe4aa3e01016075534c3c347605b3eadab84"
+ },
+ "nb_version": "CNS-A5-N9S-CLAUDE-v1",
+ "numpy": "2.4.6",
+ "python": "3.13.18",
+ "rules_hash": "6fa324cc74435c35",
+ "seed": 5911
+}

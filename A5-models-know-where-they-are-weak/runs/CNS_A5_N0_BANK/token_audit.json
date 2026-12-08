@@ -1,0 +1,129 @@
+{
+ "_nb_version": "CNS-A5-N0-BANK-v1",
+ "base_slot": {
+  "olmo3_base": {
+   " A": true,
+   " B": true,
+   " C": true,
+   " No": true,
+   " Yes": true,
+   " false": true,
+   " true": true
+  }
+ },
+ "boundary": {},
+ "chat_slot": {
+  "olmo3_dpo": {
+   "A": true,
+   "B": true,
+   "C": true,
+   "No": true,
+   "Yes": true
+  },
+  "olmo3_sft": {
+   "A": true,
+   "B": true,
+   "C": true,
+   "No": true,
+   "Yes": true
+  },
+  "olmo3_think": {
+   "A": true,
+   "B": true,
+   "C": true,
+   "No": true,
+   "Yes": true
+  },
+  "qwen3": {
+   "A": true,
+   "B": true,
+   "C": true,
+   "No": true,
+   "Yes": true
+  }
+ },
+ "fingerprints": {
+  "olmo3_base": "e3765aabf679e367",
+  "olmo3_dpo": "e3765aabf679e367",
+  "olmo3_sft": "e3765aabf679e367",
+  "olmo3_think": "e3765aabf679e367",
+  "qwen3": "b067eadce81a2b3d"
+ },
+ "groups": {
+  "olmo3_base": "olmo3",
+  "olmo3_dpo": "olmo3",
+  "olmo3_sft": "olmo3",
+  "olmo3_think": "olmo3",
+  "qwen3": "qwen3"
+ },
+ "multiturn": {
+  "olmo3_dpo": {
+   "ends_open": true,
+   "keeps_answer": true,
+   "one_think_block": true
+  },
+  "olmo3_sft": {
+   "ends_open": true,
+   "keeps_answer": true,
+   "one_think_block": true
+  },
+  "olmo3_think": {
+   "ends_open": true,
+   "keeps_answer": true,
+   "one_think_block": true
+  },
+  "qwen3": {
+   "ends_open": true,
+   "keeps_answer": true,
+   "one_think_block": true
+  }
+ },
+ "prefill_slot": {
+  "olmo3_dpo": {
+   " correct": true,
+   " false": true,
+   " incorrect": true,
+   " true": true
+  },
+  "olmo3_sft": {
+   " correct": true,
+   " false": true,
+   " incorrect": true,
+   " true": true
+  },
+  "olmo3_think": {
+   " correct": true,
+   " false": true,
+   " incorrect": true,
+   " true": true
+  },
+  "qwen3": {
+   " correct": true,
+   " false": true,
+   " incorrect": true,
+   " true": true
+  }
+ },
+ "templates": {
+  "olmo3_dpo": {
+   "kwargs": {},
+   "nothink_suffix": "\n\n</think>\n\n"
+  },
+  "olmo3_sft": {
+   "kwargs": {},
+   "nothink_suffix": "\n\n</think>\n\n"
+  },
+  "olmo3_think": {
+   "kwargs": {},
+   "nothink_suffix": "\n\n</think>\n\n"
+  },
+  "qwen3": {
+   "kwargs": {
+    "nothink": {
+     "enable_thinking": false
+    }
+   },
+   "nothink_suffix": ""
+  }
+ }
+}

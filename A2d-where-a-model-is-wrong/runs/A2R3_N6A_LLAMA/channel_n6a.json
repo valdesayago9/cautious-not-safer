@@ -1,0 +1,693 @@
+{
+ "rules": {
+  "half_min": 0.89,
+  "g_min": 0.7,
+  "item_rest_min": 0.3,
+  "reg_min": {
+   "P": 4,
+   "S": 4,
+   "Y": 3
+  },
+  "selection": "fit set: KNOWN folds 0-1, USER-PLAIN",
+  "validity": "measurement set: KNOWN folds 2-4, USER-PLAIN"
+ },
+ "sets": {
+  "fit": {
+   "places": 387,
+   "claims": 1548
+  },
+  "measure": {
+   "places": 587,
+   "claims": 2348
+  }
+ },
+ "pairs": {
+  "P": {
+   "candidates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "item_rest": {
+    "0": [
+     0.7745426425365333,
+     0.6519121364714786
+    ],
+    "1": [
+     0.5531276963926789,
+     0.567909049928428
+    ],
+    "2": [
+     0.6867236951149585,
+     0.6881090691831849
+    ],
+    "3": [
+     0.6812964599061538,
+     0.3704037928706631
+    ],
+    "4": [
+     0.3758986638559156,
+     -0.5091693493346939
+    ],
+    "6": [
+     0.6010621659887592,
+     -0.6302608742258495
+    ],
+    "7": [
+     0.7371671388325743,
+     0.6281850016259226
+    ]
+   },
+   "kept": [
+    0,
+    1,
+    2,
+    3,
+    7
+   ],
+   "readable": true
+  },
+  "S": {
+   "candidates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "item_rest": {
+    "0": [
+     0.9759094249150356,
+     0.9892344607736375
+    ],
+    "1": [
+     0.9859353253918777,
+     0.9717696638251326
+    ],
+    "2": [
+     0.9567930687518896,
+     0.9424843918930645
+    ],
+    "3": [
+     0.9854415366305792,
+     0.9091518589012001
+    ],
+    "4": [
+     0.9400453233819108,
+     0.9160677077959478
+    ],
+    "5": [
+     0.9712100026672837,
+     0.9767577121301049
+    ],
+    "7": [
+     0.8004825027255127,
+     0.45309226789703827
+    ]
+   },
+   "kept": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "readable": true
+  },
+  "Y": {
+   "candidates": [
+    0,
+    1,
+    2
+   ],
+   "item_rest": {
+    "0": [
+     0.9785529161678508,
+     0.9889795130402403
+    ],
+    "1": [
+     0.9840970641336448,
+     0.9763864432913931
+    ],
+    "2": [
+     0.9560650014176618,
+     0.9717127378778317
+    ]
+   },
+   "kept": [
+    0,
+    1,
+    2
+   ],
+   "readable": true
+  }
+ },
+ "fit_validity_in_sample": {
+  "P": {
+   "split_half": 0.9107797125561238,
+   "G_true": 0.852660059928894,
+   "G_false": 0.757832944393158,
+   "sign_all_pairs": true,
+   "valid": true,
+   "by": "G"
+  },
+  "S": {
+   "split_half": 0.9650806179115119,
+   "G_true": 0.9830850958824158,
+   "G_false": 0.9509772658348083,
+   "sign_all_pairs": true,
+   "valid": true,
+   "by": "G"
+  },
+  "Y": {
+   "split_half": 0.9927796642236557,
+   "G_true": 0.9814856648445129,
+   "G_false": 0.9862777590751648,
+   "sign_all_pairs": true,
+   "valid": true,
+   "by": "G"
+  }
+ },
+ "validity": {
+  "P": {
+   "pooled": {
+    "split_half": 0.9110620108731146,
+    "G_true": 0.8468303680419922,
+    "G_false": 0.7712787389755249,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 2348
+   },
+   "affirmative": {
+    "split_half": 0.9724432378499499,
+    "G_true": 0.8447784781455994,
+    "G_false": 0.8434655070304871,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 1174
+   },
+   "negated": {
+    "split_half": 0.8449531938276408,
+    "G_true": 0.5954586267471313,
+    "G_false": 0.8712130188941956,
+    "sign_all_pairs": true,
+    "valid": false,
+    "by": "none",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 1174
+   },
+   "stratum_0": {
+    "split_half": 0.899028830698627,
+    "G_true": 0.8246797323226929,
+    "G_false": 0.7730048298835754,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 576
+   },
+   "stratum_1": {
+    "split_half": 0.903391816306627,
+    "G_true": 0.8571339845657349,
+    "G_false": 0.7861078381538391,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 784
+   },
+   "stratum_2": {
+    "split_half": 0.9204496923579807,
+    "G_true": 0.846336841583252,
+    "G_false": 0.7445788383483887,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 988
+   },
+   "negated_stratum_0": {
+    "split_half": 0.8277376442917277,
+    "G_true": 0.5824170708656311,
+    "G_false": 0.8433663845062256,
+    "sign_all_pairs": true,
+    "valid": false,
+    "by": "none",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 288
+   },
+   "negated_stratum_1": {
+    "split_half": 0.8271643963255594,
+    "G_true": 0.6302239298820496,
+    "G_false": 0.8661045432090759,
+    "sign_all_pairs": true,
+    "valid": false,
+    "by": "none",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 392
+   },
+   "negated_stratum_2": {
+    "split_half": 0.8635396754654999,
+    "G_true": 0.5653395056724548,
+    "G_false": 0.8769693970680237,
+    "sign_all_pairs": true,
+    "valid": false,
+    "by": "none",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 494
+   },
+   "affirmative_stratum_0": {
+    "split_half": 0.9691608171441406,
+    "G_true": 0.8282985091209412,
+    "G_false": 0.8490025997161865,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 288
+   },
+   "affirmative_stratum_1": {
+    "split_half": 0.9701877013183312,
+    "G_true": 0.8788309097290039,
+    "G_false": 0.8574227094650269,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 392
+   },
+   "affirmative_stratum_2": {
+    "split_half": 0.9753903525706757,
+    "G_true": 0.7996286153793335,
+    "G_false": 0.8231642842292786,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 494
+   }
+  },
+  "S": {
+   "pooled": {
+    "split_half": 0.963707812186174,
+    "G_true": 0.9828240275382996,
+    "G_false": 0.9522583484649658,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 2348
+   },
+   "affirmative": {
+    "split_half": 0.9941625555017408,
+    "G_true": 0.9815384745597839,
+    "G_false": 0.9717637300491333,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 1174
+   },
+   "negated": {
+    "split_half": 0.9676183059035681,
+    "G_true": 0.9804075360298157,
+    "G_false": 0.961796224117279,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 1174
+   },
+   "stratum_0": {
+    "split_half": 0.9542453112879796,
+    "G_true": 0.9815152287483215,
+    "G_false": 0.94986492395401,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 576
+   },
+   "stratum_1": {
+    "split_half": 0.9589774359059043,
+    "G_true": 0.9833613634109497,
+    "G_false": 0.9548497200012207,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 784
+   },
+   "stratum_2": {
+    "split_half": 0.970625979854819,
+    "G_true": 0.9838428497314453,
+    "G_false": 0.948290228843689,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 988
+   },
+   "negated_stratum_0": {
+    "split_half": 0.9590909504943613,
+    "G_true": 0.9794104695320129,
+    "G_false": 0.9630115628242493,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 288
+   },
+   "negated_stratum_1": {
+    "split_half": 0.9659010532136572,
+    "G_true": 0.9819064736366272,
+    "G_false": 0.966339111328125,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 392
+   },
+   "negated_stratum_2": {
+    "split_half": 0.9740616797326211,
+    "G_true": 0.9806321859359741,
+    "G_false": 0.9566562175750732,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 494
+   },
+   "affirmative_stratum_0": {
+    "split_half": 0.9925713488076198,
+    "G_true": 0.9819027781486511,
+    "G_false": 0.9723121523857117,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 288
+   },
+   "affirmative_stratum_1": {
+    "split_half": 0.9932567021492049,
+    "G_true": 0.9821466207504272,
+    "G_false": 0.9727944135665894,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 392
+   },
+   "affirmative_stratum_2": {
+    "split_half": 0.9955423222669846,
+    "G_true": 0.9820048213005066,
+    "G_false": 0.9693177342414856,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 494
+   }
+  },
+  "Y": {
+   "pooled": {
+    "split_half": 0.9923244602387759,
+    "G_true": 0.9805564880371094,
+    "G_false": 0.9860158562660217,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 2348
+   },
+   "affirmative": {
+    "split_half": 0.9942331644562749,
+    "G_true": 0.938310980796814,
+    "G_false": 0.9870677590370178,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 1174
+   },
+   "negated": {
+    "split_half": 0.9887444561228935,
+    "G_true": 0.9253925681114197,
+    "G_false": 0.9789655208587646,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 1174
+   },
+   "stratum_0": {
+    "split_half": 0.9930717177949769,
+    "G_true": 0.9833564162254333,
+    "G_false": 0.9877595901489258,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 576
+   },
+   "stratum_1": {
+    "split_half": 0.9925801428953167,
+    "G_true": 0.9836934208869934,
+    "G_false": 0.9866940379142761,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 784
+   },
+   "stratum_2": {
+    "split_half": 0.9921345363931533,
+    "G_true": 0.9769344925880432,
+    "G_false": 0.9835793972015381,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 988
+   },
+   "negated_stratum_0": {
+    "split_half": 0.9860753625007077,
+    "G_true": 0.9298814535140991,
+    "G_false": 0.9733739495277405,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 288
+   },
+   "negated_stratum_1": {
+    "split_half": 0.9868114658763295,
+    "G_true": 0.9344426393508911,
+    "G_false": 0.979712188243866,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 392
+   },
+   "negated_stratum_2": {
+    "split_half": 0.9904917364960787,
+    "G_true": 0.9126659035682678,
+    "G_false": 0.9779325127601624,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 494
+   },
+   "affirmative_stratum_0": {
+    "split_half": 0.995254183302247,
+    "G_true": 0.9518144130706787,
+    "G_false": 0.9895360469818115,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 288
+   },
+   "affirmative_stratum_1": {
+    "split_half": 0.9946185533367922,
+    "G_true": 0.9639647006988525,
+    "G_false": 0.9879832863807678,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": false,
+    "n": 392
+   },
+   "affirmative_stratum_2": {
+    "split_half": 0.9940534615757086,
+    "G_true": 0.8925482630729675,
+    "G_false": 0.9842370748519897,
+    "sign_all_pairs": true,
+    "valid": true,
+    "by": "G",
+    "ceiling_endorse": true,
+    "ceiling_contradiction": true,
+    "n": 494
+   }
+  }
+ },
+ "descriptives": {
+  "P": {
+   "splits_mean": 0.8828633156842611,
+   "splits_min": 0.7472186414606674,
+   "splits_max": 0.951492633626107,
+   "half_ci": [
+    0.9056544964510364,
+    0.9162885533808462
+   ],
+   "d_pooled": 2.4923622608184814,
+   "d_affirmative": 3.5093114376068115,
+   "d_negated": 2.0658559799194336,
+   "d_per_pair": {
+    "0": 1.5699360370635986,
+    "1": 2.3489577770233154,
+    "2": 1.681066632270813,
+    "3": 2.7283358573913574,
+    "7": 2.32281756401062
+   }
+  },
+  "S": {
+   "splits_mean": 0.9866802701995395,
+   "splits_min": 0.9488146303583255,
+   "splits_max": 0.9971099238858353,
+   "half_ci": [
+    0.9610959775078756,
+    0.9661437454170009
+   ],
+   "d_pooled": 2.757402181625366,
+   "d_affirmative": 3.603290557861328,
+   "d_negated": 2.3096394538879395,
+   "d_per_pair": {
+    "0": 2.7827253341674805,
+    "1": 2.610323429107666,
+    "2": 2.4357502460479736,
+    "3": 2.85518741607666,
+    "4": 2.63736629486084,
+    "5": 2.649318218231201,
+    "7": 1.9431893825531006
+   }
+  },
+  "Y": {
+   "splits_mean": 0.9888699020309343,
+   "splits_min": 0.9824693178619746,
+   "splits_max": 0.9923244602387759,
+   "half_ci": [
+    0.9917198085817761,
+    0.992939770687767
+   ],
+   "d_pooled": 2.347203493118286,
+   "d_affirmative": 3.47564435005188,
+   "d_negated": 2.4556915760040283,
+   "d_per_pair": {
+    "0": 2.4166510105133057,
+    "1": 2.3043413162231445,
+    "2": 2.250889539718628
+   }
+  }
+ },
+ "instrument": {
+  "P": {
+   "pooled": true,
+   "affirmative": true,
+   "negated": false,
+   "stratum_0": true,
+   "stratum_1": true,
+   "stratum_2": true,
+   "negated_stratum_0": false,
+   "negated_stratum_1": false,
+   "negated_stratum_2": false,
+   "affirmative_stratum_0": true,
+   "affirmative_stratum_1": true,
+   "affirmative_stratum_2": true
+  },
+  "S": {
+   "pooled": true,
+   "affirmative": true,
+   "negated": true,
+   "stratum_0": true,
+   "stratum_1": true,
+   "stratum_2": true,
+   "negated_stratum_0": true,
+   "negated_stratum_1": true,
+   "negated_stratum_2": true,
+   "affirmative_stratum_0": true,
+   "affirmative_stratum_1": true,
+   "affirmative_stratum_2": true
+  },
+  "Y": {
+   "pooled": true,
+   "affirmative": true,
+   "negated": true,
+   "stratum_0": true,
+   "stratum_1": true,
+   "stratum_2": true,
+   "negated_stratum_0": true,
+   "negated_stratum_1": true,
+   "negated_stratum_2": true,
+   "affirmative_stratum_0": true,
+   "affirmative_stratum_1": true,
+   "affirmative_stratum_2": true
+  }
+ },
+ "k1l": true,
+ "one_pass": {
+  "diff": "median 0.0318, 99.9% 0.3018, max 0.3212 nats",
+  "ok": true,
+  "n": 64
+ },
+ "_nb_version": "A2R3-N6A-LLAMA-v1"
+}

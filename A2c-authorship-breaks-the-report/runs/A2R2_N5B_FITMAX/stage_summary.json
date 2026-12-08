@@ -1,0 +1,63 @@
+{
+ "addendum": "98d26b9643b46a8f",
+ "base_ok": true,
+ "budget": {
+  "prompt": 0.0025,
+  "token": 0.1
+ },
+ "primary": {
+  "prompt": 0.0025,
+  "token": 0.1
+ },
+ "tc_classes": {
+  "TC|prompt|0|A|asked": "CRITERION",
+  "TC|prompt|1|A|asked": "CRITERION",
+  "TC|prompt|2|A|asked": "CRITERION",
+  "TC|prompt|3|A|asked": "CRITERION",
+  "TC|prompt|4|A|asked": "READOUT",
+  "TC|prompt|5|A|asked": "READOUT",
+  "TC|prompt|6|A|asked": "READOUT",
+  "TC|prompt|7|A|asked": "EVIDENCE",
+  "TC|token|0|A|asked": "[withheld]",
+  "TC|token|1|A|asked": "[withheld]",
+  "TC|token|2|A|asked": "[withheld]",
+  "TC|token|3|A|asked": "CRITERION",
+  "TC|token|4|A|asked": "CRITERION",
+  "TC|token|5|A|asked": "CRITERION",
+  "TC|token|6|A|asked": "CRITERION",
+  "TC|token|7|A|asked": "CRITERION",
+  "TC|prompt|0|A|spontaneous": "[withheld]",
+  "TC|prompt|1|A|spontaneous": "CRITERION",
+  "TC|token|4|A|spontaneous": "[withheld]",
+  "TC|token|5|A|spontaneous": "[withheld]",
+  "TC|token|6|A|spontaneous": "[withheld]"
+ },
+ "predictions": {
+  "P7F": {
+   "holds": false,
+   "falsified": false
+  },
+  "P6F": {
+   "readable": true,
+   "holds": false,
+   "falsified": false
+  },
+  "P6m": {
+   "readable": true,
+   "holds": false
+  },
+  "P11": {
+   "a": true,
+   "b": false
+  },
+  "P12": {
+   "readable": true,
+   "holds": false
+  },
+  "P13": {
+   "readable": false
+  }
+ },
+ "local": "not established",
+ "_nb_version": "A2R2-N5B-FITMAX-v1"
+}

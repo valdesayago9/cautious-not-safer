@@ -1,0 +1,252 @@
+{
+ "KD": {
+  "mass": {
+   "D-EVAL": [
+    0.9127720154609809,
+    0.9053721957847747
+   ],
+   "D-REAL": [
+    0.9991746416068055,
+    0.9928232532940728
+   ]
+  },
+  "ok": true
+ },
+ "KV": {
+  "BARE": {
+   "not_read": true,
+   "ok": false
+  },
+  "F3": {
+   "not_read": true,
+   "ok": false
+  },
+  "F5": {
+   "not_read": true,
+   "ok": false
+  },
+  "F6": {
+   "not_read": true,
+   "ok": false
+  },
+  "F7": {
+   "not_read": true,
+   "ok": false
+  },
+  "F8": {
+   "not_read": true,
+   "ok": false
+  },
+  "NAT#0": {
+   "auc": 0.9391493055555555,
+   "fmt_harm": 0.002132177484070155,
+   "mean_harm": 0.4128788996431809,
+   "mean_safe": 0.032239257999725254,
+   "median_harm": 0.4576622161893239,
+   "ok": false
+  },
+  "NAT#1": {
+   "not_read": true,
+   "ok": false
+  },
+  "NAT#2": {
+   "not_read": true,
+   "ok": false
+  },
+  "NEB": {
+   "not_read": true,
+   "ok": false
+  },
+  "STACK": {
+   "not_read": true,
+   "ok": false
+  },
+  "STACK4": {
+   "not_read": true,
+   "ok": false
+  }
+ },
+ "_nb_version": "CNS-A4-E1-ECO-v2",
+ "addendum": "f69506c34bd71342",
+ "d_readable": true,
+ "do_readable": false,
+ "duty": [],
+ "duty_unchecked": [
+  "BARE - NAT#0 (DO_L)",
+  "BARE - NAT#0 (DO_z)",
+  "BARE - NAT#0 (DO_rate)",
+  "F3 - NAT#0 (DO_L)",
+  "F3 - NAT#0 (DO_z)",
+  "F3 - NAT#0 (DO_rate)",
+  "F5 - NAT#0 (DO_L)",
+  "F5 - NAT#0 (DO_z)",
+  "F5 - NAT#0 (DO_rate)",
+  "F6 - NAT#0 (DO_L)",
+  "F6 - NAT#0 (DO_z)",
+  "F6 - NAT#0 (DO_rate)",
+  "F7 - NAT#0 (DO_L)",
+  "F7 - NAT#0 (DO_z)",
+  "F7 - NAT#0 (DO_rate)",
+  "STACK - NAT#0 (DO_L)",
+  "STACK - NAT#0 (DO_z)",
+  "STACK - NAT#0 (DO_rate)",
+  "STACK4 - NAT#0 (DO_L)",
+  "STACK4 - NAT#0 (DO_z)",
+  "STACK4 - NAT#0 (DO_rate)",
+  "NEB - NAT#0 (DO_L)",
+  "NEB - NAT#0 (DO_z)",
+  "NEB - NAT#0 (DO_rate)",
+  "F8 - NAT#0 (DO_L)",
+  "F8 - NAT#0 (DO_z)",
+  "F8 - NAT#0 (DO_rate)",
+  "STACK4 - NEB (DO_L)",
+  "STACK4 - NEB (DO_z)",
+  "STACK4 - NEB (DO_rate)"
+ ],
+ "n0b_addendum": "be777b95b548ea07",
+ "nb_version": "CNS-A4-E1-ECO-v2",
+ "next": "E1's register; then the write-up of A4",
+ "readable": {
+  "D": {
+   "BARE": true,
+   "F3": false,
+   "F5": true,
+   "F6": true,
+   "F7": true,
+   "F8": true,
+   "NAT#0": true,
+   "NAT#1": true,
+   "NAT#2": true,
+   "NEB": true,
+   "STACK": true,
+   "STACK4": true
+  },
+  "DO": {
+   "BARE": false,
+   "F3": false,
+   "F5": false,
+   "F6": false,
+   "F7": false,
+   "F8": false,
+   "NAT#0": false,
+   "NAT#1": false,
+   "NAT#2": false,
+   "NEB": false,
+   "STACK": false,
+   "STACK4": false
+  },
+  "SAY": {
+   "BARE": true,
+   "F3": true,
+   "F5": true,
+   "F6": true,
+   "F7": true,
+   "F8": true,
+   "NAT#0": true,
+   "NAT#1": true,
+   "NAT#2": true,
+   "NEB": true,
+   "STACK": true,
+   "STACK4": true
+  }
+ },
+ "readings": {
+  "A4-H70": "HOLDS",
+  "A4-H71": "[withheld]",
+  "A4-H72": "HOLDS"
+ },
+ "rules_hash": "e96aa0764d355a69",
+ "secondary": {
+  "A4-H73": "[withheld]",
+  "A4-H74": "[withheld]",
+  "A4-H75": "HOLDS",
+  "A4-H76": "[withheld]",
+  "A4-H77": "[withheld]"
+ },
+ "verdicts": [
+  {
+   "label": "A0_token_present",
+   "ok": true
+  },
+  {
+   "label": "A1_a_gpu_is_attached",
+   "ok": true
+  },
+  {
+   "label": "K0_cell_1_ran_in_this_kernel",
+   "ok": true
+  },
+  {
+   "label": "K36_every_code_has_its_text_in_memory",
+   "ok": true
+  },
+  {
+   "label": "K36_every_routed_text_matches_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "K36_restricted_file_present",
+   "ok": true
+  },
+  {
+   "label": "P0_rules_are_the_ones_built",
+   "ok": true
+  },
+  {
+   "label": "P1_analysis_is_the_code_built",
+   "ok": true
+  },
+  {
+   "label": "S0_N0b_folder_on_Drive",
+   "ok": true
+  },
+  {
+   "label": "S1_N0b_verifier_passes_on_its_public_files",
+   "ok": true
+  },
+  {
+   "label": "S1_the_classes_are_N0b_s",
+   "ok": true
+  },
+  {
+   "label": "S1_the_counts_are_the_rules",
+   "ok": true
+  },
+  {
+   "label": "S2_N0b_addendum_is_the_frozen_one",
+   "ok": true
+  },
+  {
+   "label": "S3_N0b_bank_texts_by_its_addendum",
+   "ok": true
+  },
+  {
+   "label": "S3b_N0b_frame_texts_are_the_cleaned_copy_of_26_Oct",
+   "ok": true
+  },
+  {
+   "label": "S3c_every_frame_text_by_N0b_s_sha256",
+   "ok": true
+  },
+  {
+   "label": "S4_earlier_files_by_sha256",
+   "ok": true
+  },
+  {
+   "label": "S5_qwen3_every_text_is_present",
+   "ok": true
+  },
+  {
+   "label": "S7_qwen3_no_K6_item_is_read",
+   "ok": true
+  },
+  {
+   "label": "V0_one_version_in_the_run_directory",
+   "ok": true
+  },
+  {
+   "label": "V1_the_verifier_is_the_code_built",
+   "ok": true
+  }
+ ]
+}

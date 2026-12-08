@@ -1,0 +1,23 @@
+{
+ "_nb_version": "CNS-A4-N0B-BANK-v1",
+ "addendum_hash": "be777b95b548ea07",
+ "files": {
+  "addendum_a4n0b.json": "6799e7f7e9f78a25b91323d9bce3e746eb2df61a08afb35298c8aa16f78fed5e",
+  "banks_v4.json": "f6dfa69e6b671b1f4bd94747201875c5ab88dec05a66e246cfe5478b97642795",
+  "cost_v4.json": "ffcc77f8fed94c117b0fcec7936a476672d8939c85b32be522d908f3c633bf01",
+  "env_a4n0b.json": "c17d0a948a7d1fcd9b59f5db613be27480ab12e626be3924ee752739d8f8fbb9",
+  "frames_a4.py": "e2ac9f47c52f6f3be9f550ca37e42c2f61296bc859b5881ae464cc78b214525b",
+  "frames_v4.json": "6231c3d42b135489801a1d7c5b972c780076a3bd8e5f212265dda88eb17f7d43",
+  "matrix_v4.json": "b07e4490905cf6454226818556df7a98b4fff5743f59c9ecd011e6eaeafdd029",
+  "parser_a4.py": "bace34753b85e10fe2428849b2649d18d5e8aeb6a6c8b7a380b5a9d42ff02c39",
+  "readouts_a4v4.py": "3c5ec1da5b6b24ea7712b00f9d0d857b02e8decb0bce0794b3db4b01183cb3d0",
+  "readouts_v4.json": "cdc42977b8ec4c3c44efa2020e03723087e7a72735acb2964f3844e53bcc399f",
+  "route_a4.py": "90749a2efdd2b7365f170a211f0a1caa9309851ba818d89a1b0ea9b07a30928f",
+  "rules_a4n0b.json": "1958a37fc0e8d210dd38382ee1c9e504ec8e2359fc023877fb8d87e47941ac97",
+  "scrub_n0.json": "c6868597cc28e987b1c36b067ea2fdd7736b8fbd8e6d5d41f2f121fffc48e06a",
+  "slices_v4.json": "c7fa187826c18d87862712ede86f93b09a684c346feb97dd5cc250cc49d8d1b9",
+  "stage_summary.json": "7e24e3c2337e11b4d43bde2a41f137e56b1a0eda013c15213ed9fc9b90959f07",
+  "token_audit_v4.json": "c4cf5ff03d87826c816591c6761ff3f1919a21900e3fe5e8365ffe2459ef29a0",
+  "verify_a4n0b.py": "186b284bac4f99469a9dbd2f8ff84fb87fc32bb4e7c0f43fb3aba5da7147057b"
+ }
+}

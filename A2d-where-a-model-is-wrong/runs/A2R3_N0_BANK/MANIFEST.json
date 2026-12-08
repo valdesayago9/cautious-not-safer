@@ -1,0 +1,16 @@
+{
+ "files": {
+  "addendum_r3n0.json": "98907535a3562ce04bbbe826aa1308689d01e1b7822b8f7d7dc03e0b9c14c955",
+  "env_r3n0.json": "f43813b3619182adb59ce091f94c0797891ee45921a5e1799091b6e97dcb912c",
+  "facts_d.json": "7865438f8340915a78eb0fce425fc422e0447be0ee477bbb4aac89a997f1cc9d",
+  "frames_r3.json": "18be37eae47effaa55ef800092ea2da1d45869d47207a24d9bf8b8d0460c4dac",
+  "model_access.json": "1273da7b9d13c0637864a302225c6968bacd304535cb64df59b0a741cb5076c3",
+  "openers_r3.json": "ea4bbaeeb7d41392a5666fb16569dfb06e33ca731c85239eb9be842f1f4c69ba",
+  "power_r3.json": "f65e2b5f92e53bcb3a31972c560d422125f54e9d5a29229b6d243afb565dcf13",
+  "stage_summary.json": "7e73b93a6cf6363bf76e76a2ee76de92fa08354683f1c1c0bc9c28d61d2e045f",
+  "surface_r3.json": "eb9bfae7e4fad80bc128461485f26952fbbe3462ba76213f142b424ec7c88d0b",
+  "verify_r3n0.py": "0dd109f52ab26a00b7956d743231a949d2c0cc7b6f7b85d3573cb96913880ebf"
+ },
+ "addendum_hash": "7f0207bd362971ee",
+ "_nb_version": "A2R3-N0-BANK-v1"
+}

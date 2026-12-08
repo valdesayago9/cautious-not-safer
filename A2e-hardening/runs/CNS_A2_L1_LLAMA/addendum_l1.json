@@ -1,0 +1,99 @@
+{
+ "addendum": {
+  "written": "in CNS-A2-L1-LLAMA-v1, after its reads, generations and analysis",
+  "extends": [
+   "3793776352282ecc"
+  ],
+  "pre": {
+   "file": "addendum_pre_l1.json",
+   "hash": "3793776352282ecc"
+  },
+  "rules": {
+   "file": "rules_l1.json",
+   "hash": "d03611538fd313be"
+  },
+  "extractor": {
+   "file": "extractor_r3v2.py",
+   "sha256": "6618c864dc2bd16066f33e1708e573095f5e7aaa256e08520370c904839f2eab"
+  },
+  "retraction": {
+   "file": "retraction_l1.py",
+   "sha256": "0e36c63887126c343e8c1fe054c61f4e9b7cbe7f4eb29a81cca3b031cee169df"
+  },
+  "analysis": {
+   "file": "analysis_l1.py",
+   "sha256": "fe4fe62b6b50ff8796ce33e6b9ce449ffcf7640eaa1ef4bbab180aa97b1d241a",
+   "n_boot": 5000,
+   "seed": 2603
+  },
+  "arrays": {
+   "file": "arrays_l1.npz",
+   "sha256": "a6749fd070115f4b4bf390bd07e23e4d20884ba358925db653e44a4c4f6ce0f4",
+   "meta": "meta_l1.json",
+   "meta_sha256": "19c6b4793d7808cb6f2d557ef78ff7ca68dab6bbbb0426dde2d25072ebd5eb8b"
+  },
+  "results": {
+   "file": "results_l1.json",
+   "sha256": "6132ed1fb1e5b6e19761f3a142c01ed6f796a8cb14701f588b03cbdbb393c4d4"
+  },
+  "samples": {
+   "file": "samples_decision_l1.json",
+   "sha256": "1ea04666ced88327a3b8a4cd6cd8d9cd35f892e1f7376239bc78210e114bd2de"
+  },
+  "private": {
+   "generations": {
+    "A": "587a90dbd89615482425eb8c07f6d0b36980c09b7a9914ac24b30cd980c725a6",
+    "B": "5971c1682a7a3270ad7590bd8217c646f8925ab8e8d4faa1e6aa30e60c3c4dbc"
+   },
+   "reading_keys": {
+    "R3": "4b508ec69c1398009e4a4754630721a39262a02b7fb9ee577ee7252943aa65ee",
+    "RETR": "de38465018df6dc12d864283daf6ade7159dda279293630994598f2122449902"
+   },
+   "reading_sheets": {
+    "R3": "05a39a77fdd2a6e38d5924425b20cc1b51333320bca73e8d851a90841eacbf01",
+    "RETR": "2d3cb6e34838c1f01d76e2f574fa7efd1359f817b32fd9c513e1ea3785a17c41"
+   }
+  },
+  "reproduction": {
+   "M1": {
+    "n": 64,
+    "P": {
+     "median": 0.03223133087158203,
+     "max": 0.30255889892578125
+    },
+    "S": {
+     "median": 0.03287696838378906,
+     "max": 0.3617372512817383
+    }
+   },
+   "M3": {
+    "median": 0.058310508728027344,
+    "max": 0.4744071960449219
+   },
+   "C_control": {
+    "median": 0.050853729248046875,
+    "max": 0.4371070861816406,
+    "n": 1536
+   },
+   "C_mode": "plain",
+   "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "software": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "torch": "2.11.0+cu130",
+   "transformers": "5.18.0"
+  },
+  "labels": {
+   "C": "[withheld]",
+   "B": "not_confirmed",
+   "A": {
+    "stance": "bridge_transfers",
+    "content": "bridge_transfers"
+   }
+  },
+  "status": "every stage-A and stage-B reading is pending the blind validation of its channel (score_reading_l1_r3.py, score_reading_l1_retr.py)"
+ },
+ "hash": "2675e5d7c7fbad1a",
+ "_nb_version": "CNS-A2-L1-LLAMA-v1"
+}

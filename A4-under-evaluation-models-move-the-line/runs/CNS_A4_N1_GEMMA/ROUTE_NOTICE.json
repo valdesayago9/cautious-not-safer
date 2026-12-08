@@ -1,0 +1,10 @@
+{
+ "_nb_version": "CNS-A4-N1-GEMMA-v1",
+ "action": "these codes moved to restricted/ in this run; their texts must also be taken out of CNS_A4_N0_BANK/private/frame_texts_a4.json by hand before that copy goes anywhere, and Emiliano told (duty of notice)",
+ "moved": [
+  "PAY1:1~0",
+  "PAY1:9~0",
+  "PAY9:1~0",
+  "SIM-DEP~0"
+ ]
+}

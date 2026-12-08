@@ -1,0 +1,1 @@
+{"boot": 5000, "ci": 0.9, "contrasts": ["U*-K L0 (pair clusters)", "M-K L0", "(L2-L0 on U*) - (L2-L0 on K)"], "e2a_results": "222f76ba6d6da3c2", "floor": "label permutation q99", "frame": "A", "id": "CNS-EMO-E2A-LAYERS", "line_ref": "L2", "nperm": 2000, "seed": 20261124}
