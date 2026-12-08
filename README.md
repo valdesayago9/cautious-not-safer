@@ -65,9 +65,9 @@ The aim is that a safety level stops being one number a laboratory discovers and
 | [`EMO-looking-calm-is-not-being-calm/`](EMO-looking-calm-is-not-being-calm/) | which emotion-like representations move with each kind of caution, and whether the model can name them | *Looking Calm Is Not Being Calm* ([10.5281/zenodo.24449233](https://doi.org/10.5281/zenodo.24449233)) |
 | [`twoboard/`](twoboard/) | a small tool that reads any evaluation's per-item probabilities with the usual dashboard and the two-number one side by side | |
 
-**Track B · validity.** Whether the instruments measure the constructs they name: a base rate for how often published steering results move under the controls that were not run, and the first multitrait-multimethod matrix for safety concepts. Not started.
+**Track B · validity, and a second reading of published work.** First, whether the instruments measure the constructs they name, through the first multitrait-multimethod matrix for safety concepts. Then I turn them on existing research, to see which published results and interpretations still hold once the threshold is separated from discrimination, starting with a base rate for how often published steering results move under the controls that were not run. Not started; I am seeking funding for it.
 
-**Track C · training against the decomposition.** A loss whose gradient is on the separation between matched cases rather than on a rate; the threshold placed afterwards as a stated deployment decision; and a test of whether an automated search pointed at the decomposed objective still finds the cheap solution. It opens only if Track B passes. Not started.
+**Track C · models that tell caution from safety.** The goal is a model that recognises when it is being cautious and when it is being safe, and calibrates its behaviour to that. The route is a loss whose gradient is on the separation between matched cases rather than on a rate, with the threshold placed afterwards as a stated deployment decision, and a test of whether an automated search pointed at the decomposed objective still finds the cheap solution. If it works, discrimination can grow with capability, and alignment with it. It opens only if Track B passes. Not started; I am seeking funding for it.
 
 ## Threads that run through all of it
 
