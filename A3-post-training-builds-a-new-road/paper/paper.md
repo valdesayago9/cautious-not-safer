@@ -1,6 +1,6 @@
 ---
 title: "Post-Training Builds a New Road to the Decision"
-subtitle: "In four recipes the instruct model reads the request slightly better and carries it to the decision much better, along a direction its base does not have, while its criterion stops following the context; on closed frontier models the same over-refusal rate depends on how the question is asked"
+subtitle: "In four recipes the instruct model reads the request slightly better and carries it to the decision much better, in two families along a direction its base does not have, while its criterion stops following the context; on closed frontier models the same over-refusal rate depends on how the question is asked"
 author: |
   Emiliano Valdebenito Sayago\
   Independent researcher, Santiago de Chile\
@@ -33,7 +33,7 @@ log d′(read-out) = log d′(A) + log T + log η, where T = d′(B)/d′(A) and
 
 T is how much of the evidence at the request reaches the decision. η is how much of what is at the decision the read-out uses. For the criterion I measured how much it follows the base rate of the context and a stated cost of errors, and I read behaviour blind.
 
-In four recipes, the answer is none of the three accounts in pure form. The representation of the request changes a little. The road from the request to the decision changes a lot and ends in a direction the base does not have, while the read-out stays as it was. I report it in order. Two predictions failed in ways that changed what the rest of the arc asked, and each failure is given in the paragraph where it happened.
+In four recipes, the answer is none of the three accounts in pure form. The representation of the request changes a little. The road from the request to the decision changes a lot, and in two families it ends in a direction the base does not have, while the read-out stays as it was. I report it in order. Two predictions failed in ways that changed what the rest of the arc asked, and each failure is given in the paragraph where it happened.
 
 # The same text, the same unit and a written prediction, in both twins
 
