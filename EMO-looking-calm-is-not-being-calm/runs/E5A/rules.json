@@ -1,6 +1,6 @@
 {
  "api_model": "claude-sonnet-5-5",
- "design": "claude/CNS_EMO_E5_DISENO.md",
+ "design": "[internal note]",
  "emotions": {
   "anger": "anger: a hot push against an obstacle, an offence or an injustice, a drive to confront it or remove it",
   "anticipation": "anticipation: attention turned toward what is coming, expecting it and getting ready for it (expectancy, neither dread nor excitement alone)",

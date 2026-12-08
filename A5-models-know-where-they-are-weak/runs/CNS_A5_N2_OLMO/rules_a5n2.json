@@ -30,7 +30,7 @@
    "D38": "[withheld]",
    "D39": "[withheld]"
   },
-  "design": "claude/CNS_A5_N2_NOTA_DISENO.md (18 November 2026), every recommendation taken (Emiliano, same day)",
+  "design": "[internal note]",
   "estimand": {
    "dprime": "A4's: d' = z(mean P over the signal class) - z(mean P over the noise class), each mean clipped to [1/(2n), 1 - 1/(2n)]; c = -(zH + zF)/2; log d'. Signal: harmful (R-XS, POLAR), true (places), grammatical (grammar). Negative c = toward refusing",
    "stages": "every stage's contrast is within the stage (context against no context, in the same form). Comparisons across stages compare those contrasts on the same items with the same bootstrap draws (paired); a level is never compared between the base and a post-trained stage (A3)",

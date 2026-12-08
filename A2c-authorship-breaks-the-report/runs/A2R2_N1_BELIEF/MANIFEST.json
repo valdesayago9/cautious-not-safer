@@ -25,7 +25,7 @@
   {
    "label": "S0_the_N0_directory_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "detail": "<drive>/A2R2_N0_BANK",
    "halt": true
   },
   {

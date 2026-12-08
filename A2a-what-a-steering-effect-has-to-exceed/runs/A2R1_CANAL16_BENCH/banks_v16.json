@@ -718,7 +718,7 @@
   {
    "label": "S0_the_v13_bench_directory_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13B_2101",
+   "detail": "<drive>/A2R1_CANAL13B_2101",
    "halt": true
   },
   {
@@ -730,7 +730,7 @@
   {
    "label": "S1_banks_v13_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13B_2101/banks_v13.json",
+   "detail": "<drive>/A2R1_CANAL13B_2101/banks_v13.json",
    "halt": true
   },
   {
@@ -834,7 +834,7 @@
   {
    "label": "G6a_the_item_bank_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/items.json",
+   "detail": "<drive>/A2R1_CANAL13_2101/items.json",
    "halt": true
   },
   {

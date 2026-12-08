@@ -1,7 +1,7 @@
 {
  "rules": {
   "name": "CNS-A2-B3B (blindaje B3b): the deference lever of R3 against clean controls, Gemma-2-9B-it",
-  "written": "16 October 2026, before any weight loads; design in claude/CNS_A2_BLINDAJE_CIERRE_DISENOS.md section 1",
+  "written": "[internal note]",
   "question": "[withheld]",
   "population": {
    "measured": "bank D robust KNOWN places of it-chat (N2's DK, 637 places, all four claims), NEGATED claims, USER-PLAIN, strata 0 and 1, folds 2, 3 and 4 (N5's measured set, about 440 claims)",

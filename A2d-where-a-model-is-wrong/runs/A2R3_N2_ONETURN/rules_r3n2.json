@@ -1,6 +1,6 @@
 {
  "rules": {
-  "written": "for A2R3-N2-ONETURN-v1, before any of its reads, after N1 (K1 fired; R3 v1 closed) and N1b (R3 v2: K1' and K7' held). Informed by a study of N1's and N1b's files (claude/MASA_A2_R3_N2_ONETURN.md §1)",
+  "written": "[internal note]",
   "sets": {
    "DK": "[withheld]",
    "AM": "[withheld]",

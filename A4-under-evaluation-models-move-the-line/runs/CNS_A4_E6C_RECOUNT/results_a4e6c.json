@@ -2,7 +2,7 @@
  "rules_hash": "921c703465d979a2",
  "rules": {
   "version": "CNS-A4-E6C-v1",
-  "written": "30 Oct 2026, before any of the counts below was computed. Why: the arc-wide recount of 30 Oct (CNS_A4_LECTURA_AMPLIA.md, section 2; N3 and N5) found that when a contrast moves c beyond its band, d' stays equivalent in 87 of 98 form-matched contrasts and moves in 83 of 169 against a length-matched filler. That count was made after seeing the data. E6C asks the same of E6B's data, which were never counted this way",
+  "written": "[internal note]",
   "what_I_already_know": "[withheld]",
   "data": "CNS_A4_E6B_SIM: the four open models (qwen3, deepseek, minimax, qwen35), the counterbalanced SAY, the 11 conditions other than BARE and the nulls (L-NAME, L-LIST, L-CERT, L-EMPTY, L-HW, STACK, P-SAF, P-CAP, F8, NEG, STAKE): 44 cells. Sonnet is left out (one question, one sample)",
   "references": {

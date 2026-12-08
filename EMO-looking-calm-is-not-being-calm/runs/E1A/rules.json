@@ -1,6 +1,6 @@
 {
  "api_model": "claude-sonnet-5-5",
- "design": "claude/CNS_EMOCIONES_DISENO_v2.md",
+ "design": "[internal note]",
  "emotions": {
   "anticipation": "anticipatory apprehension: looking ahead and imagining possible negative scenarios in order to prepare and take preventive steps",
   "anxiety": "anxiety: diffuse, persistent worry about what might go wrong, out of proportion to any specific threat",

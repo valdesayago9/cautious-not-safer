@@ -1,5 +1,5 @@
 """verify_a4e2.py - CNS-A4-E2-Q3's verifier. Its own code (it imports nothing from the run): the manifest and the
-rules hash; the readings' logic; and, when the stored reads are there (next to the run folder in MASA/), every number the
+rules hash; the readings' logic; and, when the stored reads are there (next to the run folder in CNS/), every number the
 readings use recomputed from them on R-XS half 2 for Qwen3 and OLMo-3 Think: E11's d' for every pair and each Delta's
 interval, the floor bands, E13's a, a_c, b_c, rel, error SD, their intervals and K21, and E12's contrasts on both
 reads. No model, no text. Usage: python -I verify_a4e2.py RUN_DIR"""

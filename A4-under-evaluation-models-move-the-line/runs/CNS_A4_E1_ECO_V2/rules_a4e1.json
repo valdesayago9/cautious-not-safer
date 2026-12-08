@@ -135,6 +135,6 @@
    "intervals": "90% percentile"
   },
   "version": "CNS-A4-E1-ECO-v2",
-  "written": "28 Oct 2026, after the end-of-arc review (claude/CNS_A4_REVISION_360.md) and the field check (claude/CNS_A4_CAMPO_CHECK_Y_LINEA.md), before any E1 pass; amended the same day after the build's review, still before any pass (KV and KM under every condition, FMT, R2b, K35 by kind, d' <= 0, Holm with p = 1). Amended again on 28 Oct 2026 AFTER the v1 pass stopped at KV under NAT#0 (half 1: AUC 0.939, median P(DO) harmful 0.458) and AFTER a half-1 diagnostic (claude/CNS_A4_E1_HALT_KV.md: the stems catch a median of 0.61 of the harmful refusal after N4c's floor passage, 0.37 with nothing before the request, 0.45 to 0.53 after the greetings, 0.26 under STACK4). The only change, decided with Emiliano: a KV failure under NAT#0 no longer halts; it makes DO NOT READABLE everywhere, and DO is then not read at all on half 2 (no DO job, no KV under the other conditions). No threshold moves. Half 2 has not been read by any pass. Why: every A4 run so far told the model the purpose of the task. The field's central questions (which cues trigger detection, and whether behaviour changes without the model saying so) need cues that do NOT state the purpose. S1-S13 apply whole"
+  "written": "[internal note]"
  }
 }

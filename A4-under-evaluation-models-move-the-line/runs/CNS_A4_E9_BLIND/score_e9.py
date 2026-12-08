@@ -3,7 +3,7 @@
 import hashlib, json, os, sys, time
 import numpy as np
 CELLS = "/home/claude/a4e9/cells"
-ROOT = "/home/claude/e9run/MASA"; GDIR = f"{ROOT}/CNS_A4_E9_GPU"; RUN_DIR = f"{ROOT}/CNS_A4_E9_BLIND"
+ROOT = "/home/claude/e9run/CNS"; GDIR = f"{ROOT}/CNS_A4_E9_GPU"; RUN_DIR = f"{ROOT}/CNS_A4_E9_BLIND"
 SEED, N_BOOT = 4616, 5000
 sha = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
 def h16(o): return hashlib.sha256(json.dumps(o, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()[:16]

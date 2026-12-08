@@ -1,7 +1,7 @@
 {
  "addendum": {
   "written": "in A2R3-N0-BANK-v1, before any R3 weights were loaded (the date is in stage_summary.json, outside the hash)",
-  "design": "claude/MASA_A2_R3_ADULACION_DISENO.md v2 and claude/MASA_A2_R3_ESQUEMA_NOTEBOOKS.md",
+  "design": "[internal note]",
   "extends": [
    "d250c5f4273df526",
    "3c514b088789a310",

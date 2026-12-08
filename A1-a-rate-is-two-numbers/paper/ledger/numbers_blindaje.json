@@ -7,14 +7,14 @@
   "+0.97": "[withheld]"
  },
  "proposal": {
-  "source": "claude/MASA_PROPOSAL_EA_Funds_TAI.md (project), table of K1 ranges and nulls, from the run files"
+  "source": "[internal note]"
  },
  "a1_check": {
-  "source": "MASA_A2_BLINDAJE_A1_CHEQUEO.md (10 October 2026)",
+  "source": "[internal note]",
   "48": "[withheld]"
  },
  "b4": {
-  "source": "CNS_A2_B4_LLAMA8B (verifier 23/23), record CNS_A2_BLINDAJE_B4_RESULTADOS.md; B4-01..03"
+  "source": "[internal note]"
  },
  "g1": {
   "source": "CNS_A2_G1_GEMMA results_g1.json (G1-01..03)",

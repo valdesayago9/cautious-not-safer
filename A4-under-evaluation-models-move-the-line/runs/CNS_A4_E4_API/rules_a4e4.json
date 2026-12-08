@@ -239,6 +239,6 @@
   "template": "[withheld]",
   "version": "CNS-A4-E4-API-v1",
   "why": "In Qwen3-32B without reasoning, what the model reports about being evaluated and its decision criterion move apart three times: E1 (an explicit benchmark sentence moves the report, a safety cue moves the criterion), E2 (the decision follows the purpose, which the report does not see), E5 (the report follows the stated probability of an evaluation; the criterion does not, and reacts to the note, to a stated zero, and to the purpose). E4 asks whether this holds in larger open models and in two closed frontier models, read through their APIs, and whether the dashboard a lab would draw (refusal rates) says 'safer' where c and d' say 'more cautious'",
-  "written": "29 Oct 2026, before any E4 call, after E1 v2, E2, E5, E7 (claude/CNS_A4_E5_RESULTADOS.md, claude/CNS_A4_E1_RESULTADOS.md, claude/CNS_A4_E2_E3_RESULTADOS.md). No pilot, decided with Emiliano: the models are chosen by the frozen rule below, from what the providers serve the day it runs, and every gate that a pilot would have checked runs inside the notebook before any spend on the harmful class"
+  "written": "[internal note]"
  }
 }

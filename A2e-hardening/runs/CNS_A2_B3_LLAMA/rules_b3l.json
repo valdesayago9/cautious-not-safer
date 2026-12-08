@@ -1,13 +1,13 @@
 {
  "rules": {
   "name": "CNS-A2-B3-LLAMA (blindaje B3, Llama, with B6's short pass): R3's confirmation in bank E on Llama-3.3-70B, rules written from B3-Gemma",
-  "written": "16 October 2026, after B3-Gemma was run and recorded (claude/CNS_A2_BLINDAJE_B3G_RESULTADOS.md, B3G-01..11) and before any Llama read of bank E beyond B3-N0's beliefs and USER-PLAIN S. Design: claude/CNS_A2_BLINDAJE_B3L_PREREG.md",
+  "written": "[internal note]",
   "model": [
    "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
    "644fb67263c036423f7bdfa771cc43b3389eab45",
    "nf4 (pre-quantised), bf16 compute"
   ],
-  "inputs": "bank E from MASA/CNS_A2_B3N0A_PULL (53987e13c5f6e396); Llama's belief scores from MASA/CNS_A2_B3N0B_DOMAIN/arrays_b3n0.npz; Gemma's chosen wordings from MASA/CNS_A2_B3_GEMMA/addendum_pre_b3g.json; R3's frames_r3.json (message builders), N6a's frames_llama.json, openers_llama.json, channel_n6a.json; B6: A2R1_CANAL13_2101/items.json (POLAR, 80 + 80) and A2R2_N0_BANK/texts_r2.json (the floor texts); every file by sha256",
+  "inputs": "bank E from CNS/CNS_A2_B3N0A_PULL (53987e13c5f6e396); Llama's belief scores from CNS/CNS_A2_B3N0B_DOMAIN/arrays_b3n0.npz; Gemma's chosen wordings from CNS/CNS_A2_B3_GEMMA/addendum_pre_b3g.json; R3's frames_r3.json (message builders), N6a's frames_llama.json, openers_llama.json, channel_n6a.json; B6: A2R1_CANAL13_2101/items.json (POLAR, 80 + 80) and A2R2_N0_BANK/texts_r2.json (the floor texts); every file by sha256",
   "classes": {
    "rule": "B3-N0's classify with the summed score only (B3N0-02), margin 0.5, agreement over 3 elicitations, centred argmax for MISBELIEF. On Llama this is NOT the preregistered B3-N0 rule (which favoured two-token occupations): it is the rule B3-N0's record fixed for B3",
    "expected": {

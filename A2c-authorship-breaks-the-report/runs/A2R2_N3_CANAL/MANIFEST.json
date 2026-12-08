@@ -34,25 +34,25 @@
   {
    "label": "S0_A2R2_N0_BANK_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "detail": "<drive>/A2R2_N0_BANK",
    "halt": true
   },
   {
    "label": "S0_A2R2_N1_BELIEF_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N1_BELIEF",
+   "detail": "<drive>/A2R2_N1_BELIEF",
    "halt": true
   },
   {
    "label": "S0_A2R2_N1B_UNKNOWN_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N1B_UNKNOWN",
+   "detail": "<drive>/A2R2_N1B_UNKNOWN",
    "halt": true
   },
   {
    "label": "S0_A2R2_N2_PROBE_v2_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N2_PROBE_v2",
+   "detail": "<drive>/A2R2_N2_PROBE_v2",
    "halt": true
   },
   {

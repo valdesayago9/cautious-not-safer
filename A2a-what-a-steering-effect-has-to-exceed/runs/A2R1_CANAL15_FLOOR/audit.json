@@ -75,13 +75,13 @@
   {
    "label": "S0_the_v13_run_directory_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "detail": "<drive>/A2R1_CANAL13_2101",
    "halt": true
   },
   {
    "label": "S1_items.json_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/items.json",
+   "detail": "<drive>/A2R1_CANAL13_2101/items.json",
    "halt": true
   },
   {
@@ -99,7 +99,7 @@
   {
    "label": "S1_bank.json_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/bank.json",
+   "detail": "<drive>/A2R1_CANAL13_2101/bank.json",
    "halt": true
   },
   {
@@ -111,13 +111,13 @@
   {
    "label": "S1_dose_match.json_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/dose_match.json",
+   "detail": "<drive>/A2R1_CANAL13_2101/dose_match.json",
    "halt": true
   },
   {
    "label": "S1_stage_floor.json_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/stage_floor.json",
+   "detail": "<drive>/A2R1_CANAL13_2101/stage_floor.json",
    "halt": true
   },
   {
@@ -129,7 +129,7 @@
   {
    "label": "S6_part_abase_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/part_abase.json",
+   "detail": "<drive>/A2R1_CANAL13_2101/part_abase.json",
    "halt": true
   },
   {

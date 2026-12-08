@@ -31,13 +31,13 @@
   {
    "label": "S0_A2R2_N0_BANK_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "detail": "<drive>/A2R2_N0_BANK",
    "halt": true
   },
   {
    "label": "S0_A2R2_N4_KNOBS_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N4_KNOBS",
+   "detail": "<drive>/A2R2_N4_KNOBS",
    "halt": true
   },
   {

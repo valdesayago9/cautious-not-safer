@@ -84,6 +84,6 @@
    "intervals": "90% percentile"
   },
   "version": "CNS-A4-N5-OLMO-v1",
-  "written": "27 Oct 2026, after N3 (Qwen3-32B: A4-H3, H4 and H6 HOLD; the direct measure not readable) and before any OLMo-3 weight is loaded. claude/CNS_A4_DISENO_v4.md governs; S1-S13 apply whole; the decisions of 26 Oct (N2 register section 10) and the routing of N3 apply"
+  "written": "[internal note]"
  }
 }

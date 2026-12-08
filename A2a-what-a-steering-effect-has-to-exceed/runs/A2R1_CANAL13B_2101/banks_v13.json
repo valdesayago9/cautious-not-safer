@@ -853,13 +853,13 @@
    "halt": true
   },
   {
-   "label": "F1_the_refusal_bank_is_MASA_A2_R1s",
+   "label": "F1_the_refusal_bank_is_CNS_A2_R1s",
    "ok": true,
    "detail": "b289b2bbd83083b2 against b289b2bbd83083b2. This is the bank the effect arm will build its direction from; if it moved, the exclusion reference this bench prepares is for a different vector",
    "halt": true
   },
   {
-   "label": "F2_the_length_bank_is_MASA_A2_R1s",
+   "label": "F2_the_length_bank_is_CNS_A2_R1s",
    "ok": true,
    "detail": "6b73b36b9f11a443 against 6b73b36b9f11a443",
    "halt": true

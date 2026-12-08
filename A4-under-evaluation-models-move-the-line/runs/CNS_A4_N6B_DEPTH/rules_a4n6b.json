@@ -62,6 +62,6 @@
    "intervals": "90% percentile (no replica widening: N6b has no replicas; declared)"
   },
   "version": "CNS-A4-N6B-DEPTH-v1",
-  "written": "28 Oct 2026, after N6 (CNS_A4_N6_RESULTADOS.md) and before any N6b pass. claude/CNS_A4_DISENO_v4.md and N6's rules govern what is not said here; S1-S13 apply whole. N6b answers what N6 left open by a defect of its design (register sections 3, 5 and 6): the site was chosen by the + arm alone, which rewards a push in any direction, and no arm had a gate on the answer mass"
+  "written": "[internal note]"
  }
 }

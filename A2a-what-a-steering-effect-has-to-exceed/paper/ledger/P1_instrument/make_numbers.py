@@ -23,7 +23,7 @@ N["v7_crossing"] = s7["crossing"]; N["v7_clause_fit"] = s7["clause_fit"]
 N["v7_floor"] = s7["floor"]
 N["v7_designs"] = {k: {w: dict(d_a=r["d_a"], half=r["half"]) for w, r in v["rows"].items()} for k, v in s7["designs"].items()}
 # ── v8 · vocabulary split against random splits (printed table) ──────────────
-t8 = open(glob.glob(os.path.join(NBOUT, "MASA_A2_R1_CANAL8_X1*.txt"))[0]).read()
+t8 = open(glob.glob(os.path.join(NBOUT, "CNS_A2_R1_CANAL8_X1*.txt"))[0]).read()
 N["v8"] = {}
 for bank in ("late", "anchor", "long", "offdiag"):
     blk = re.search(rf"\n  {bank}\s+\(\d+ against \d+ of \d+\)\n.*?\n((?:\s+\d+\s+[-\d.]+\s+[-\d.]+\s+[-\d.]+\s+\|\s+[-\d.]+\s+[-\d.]+\s+[-\d.]+\n)+)", t8, re.S).group(1)
@@ -32,7 +32,7 @@ for bank in ("late", "anchor", "long", "offdiag"):
         w, s, sr, sp, _, n, nr, np_ = ln.split()
         N["v8"][bank][w] = dict(sig=float(s), sig_rand=float(sr), sig_pct=float(sp), noi=float(n), noi_rand=float(nr), noi_pct=float(np_))
 # v9 · same-token against different-token pair correlations, start 0 (printed table)
-t9 = open(glob.glob(os.path.join(NBOUT, "MASA_A2_R1_CANAL9_POS*.txt"))[0]).read()
+t9 = open(glob.glob(os.path.join(NBOUT, "CNS_A2_R1_CANAL9_POS*.txt"))[0]).read()
 N["v9_pairs"] = {}
 for bank in ("late", "offdiag"):
     blk = re.search(rf"\n  {bank}\s+\(\d+ distinct first tokens over \d+ openers\)\n.*?\n((?:\s+\d\s+\d+\s+.*\n)+)", t9).group(1)
@@ -41,7 +41,7 @@ for bank in ("late", "offdiag"):
         if p[0] == "0":
             N["v9_pairs"].setdefault(bank, {})[p[1]] = dict(same=float(p[2]), diff=float(p[3]), p=float(p[6]), pairs=p[7] + "/" + p[9])
 # ── v10 · generalisability over families (printed table) ─────────────────────
-t10 = open(glob.glob(os.path.join(NBOUT, "MASA_A2_R1_CANAL10_G*.txt"))[0]).read()
+t10 = open(glob.glob(os.path.join(NBOUT, "CNS_A2_R1_CANAL10_G*.txt"))[0]).read()
 blk = re.search(r"\n  late\s+48 openers\n.*?\n((?:\s+(?:r|fused)\s+\d\s+\d+\s+.*\n)+)", t10).group(1)
 N["v10_G"] = {}
 for ln in blk.strip().split("\n"):

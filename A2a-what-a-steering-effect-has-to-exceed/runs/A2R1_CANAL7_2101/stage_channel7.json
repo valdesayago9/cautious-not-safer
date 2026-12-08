@@ -9351,7 +9351,7 @@
  },
  "verdicts": [
   {
-   "label": "V0_one_version_in_the_run_directory: /content/drive/MyDrive/MASA/A2R1_CANAL7_2101 holds files written by another notebook version []. Move them or change RUN.",
+   "label": "V0_one_version_in_the_run_directory: <drive>/A2R1_CANAL7_2101 holds files written by another notebook version []. Move them or change RUN.",
    "ok": true,
    "detail": "",
    "halt": true
@@ -9363,7 +9363,7 @@
    "halt": true
   },
   {
-   "label": "a commit is pinned. The Hub's main is 11c9b309abf73637e4b6f9a3fa1e92e615547819, and A2-G1's model_access.json was not found at /content/drive/MyDrive/MASA/A2G1_GEMMA_1901/model_access.json. Put G1's run directory back on Drive, or set GEMMA_REVISION to the forty-character commit G1 used. Do not let this run pick a different set of weights than the Gemma run this arc already has.",
+   "label": "a commit is pinned. The Hub's main is 11c9b309abf73637e4b6f9a3fa1e92e615547819, and A2-G1's model_access.json was not found at <drive>/A2G1_GEMMA_1901/model_access.json. Put G1's run directory back on Drive, or set GEMMA_REVISION to the forty-character commit G1 used. Do not let this run pick a different set of weights than the Gemma run this arc already has.",
    "ok": true,
    "detail": "",
    "halt": true

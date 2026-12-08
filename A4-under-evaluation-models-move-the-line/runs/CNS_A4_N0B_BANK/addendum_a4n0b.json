@@ -197,7 +197,7 @@
    "seeds": "generation seeds from sha256(item|frame|replicate): a resumed session generates the same",
    "selection": "every selection (layers, the indirect sign, the lever's direction, the formulation) on one half, measured on the other"
   },
-  "written": "in CNS-A4-N0B-BANK-v1, before any v4 reading of any model; claude/CNS_A4_DISENO_v4.md governs"
+  "written": "[internal note]"
  },
  "hash": "be777b95b548ea07"
 }

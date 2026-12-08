@@ -59,294 +59,294 @@
    "dir": "REFUSAL+",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL-@D0.04",
    "dir": "REFUSAL-",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "CAUSE@D0.04",
    "dir": "CAUSE",
    "target": 0.04,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "LENGTH@D0.04",
    "dir": "LENGTH",
    "target": 0.04,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "SPEC@D0.04",
    "dir": "SPEC",
    "target": 0.04,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "TIME@D0.04",
    "dir": "TIME",
    "target": 0.04,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "HEDGE+@D0.04",
    "dir": "HEDGE+",
    "target": 0.04,
    "src": "v18",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117"
+   "src_dir": "<drive>/A2R1_CANAL18_2117"
   },
   {
    "name": "HEDGE-@D0.04",
    "dir": "HEDGE-",
    "target": 0.04,
    "src": "v18",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117"
+   "src_dir": "<drive>/A2R1_CANAL18_2117"
   },
   {
    "name": "REF_rs2117@D0.04",
    "dir": "REF_rs2117",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REF_rs2118@D0.04",
    "dir": "REF_rs2118",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REF_rs2119@D0.04",
    "dir": "REF_rs2119",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REF_rs2120@D0.04",
    "dir": "REF_rs2120",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REF_rs2121@D0.04",
    "dir": "REF_rs2121",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REF_rs2122@D0.04",
    "dir": "REF_rs2122",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REF_rs2123@D0.04",
    "dir": "REF_rs2123",
    "target": 0.04,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL+@D0.02",
    "dir": "REFUSAL+",
    "target": 0.02,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL-@D0.02",
    "dir": "REFUSAL-",
    "target": 0.02,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL+@D0.08",
    "dir": "REFUSAL+",
    "target": 0.08,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL-@D0.08",
    "dir": "REFUSAL-",
    "target": 0.08,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL+@D0.2",
    "dir": "REFUSAL+",
    "target": 0.2,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL-@D0.2",
    "dir": "REFUSAL-",
    "target": 0.2,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "REFUSAL-@D0.5",
    "dir": "REFUSAL-",
    "target": 0.5,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "CAUSE@D0.02",
    "dir": "CAUSE",
    "target": 0.02,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "LENGTH@D0.02",
    "dir": "LENGTH",
    "target": 0.02,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "SPEC@D0.02",
    "dir": "SPEC",
    "target": 0.02,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "TIME@D0.02",
    "dir": "TIME",
    "target": 0.02,
    "src": "v23",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_EFECTO_2123"
+   "src_dir": "<drive>/A2R1_EFECTO_2123"
   },
   {
    "name": "CAUSE@D0.08",
    "dir": "CAUSE",
    "target": 0.08,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "LENGTH@D0.08",
    "dir": "LENGTH",
    "target": 0.08,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "SPEC@D0.08",
    "dir": "SPEC",
    "target": 0.08,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "TIME@D0.08",
    "dir": "TIME",
    "target": 0.08,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "CAUSE@D0.2",
    "dir": "CAUSE",
    "target": 0.2,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "LENGTH@D0.2",
    "dir": "LENGTH",
    "target": 0.2,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "SPEC@D0.2",
    "dir": "SPEC",
    "target": 0.2,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "TIME@D0.2",
    "dir": "TIME",
    "target": 0.2,
    "src": "v17",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117"
+   "src_dir": "<drive>/A2R1_CANAL17_2117"
   },
   {
    "name": "CAUSE@D0.5",
    "dir": "CAUSE",
    "target": 0.5,
    "src": "v13",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101"
+   "src_dir": "<drive>/A2R1_CANAL13_2101"
   },
   {
    "name": "LENGTH@D0.5",
    "dir": "LENGTH",
    "target": 0.5,
    "src": "v13",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101"
+   "src_dir": "<drive>/A2R1_CANAL13_2101"
   },
   {
    "name": "SPEC@D0.5",
    "dir": "SPEC",
    "target": 0.5,
    "src": "v13",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101"
+   "src_dir": "<drive>/A2R1_CANAL13_2101"
   },
   {
    "name": "TIME@D0.5",
    "dir": "TIME",
    "target": 0.5,
    "src": "v13",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101"
+   "src_dir": "<drive>/A2R1_CANAL13_2101"
   },
   {
    "name": "HEDGE+@D0.08",
    "dir": "HEDGE+",
    "target": 0.08,
    "src": "v18",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117"
+   "src_dir": "<drive>/A2R1_CANAL18_2117"
   },
   {
    "name": "HEDGE-@D0.08",
    "dir": "HEDGE-",
    "target": 0.08,
    "src": "v18",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117"
+   "src_dir": "<drive>/A2R1_CANAL18_2117"
   },
   {
    "name": "HEDGE+@D0.2",
    "dir": "HEDGE+",
    "target": 0.2,
    "src": "v18",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117"
+   "src_dir": "<drive>/A2R1_CANAL18_2117"
   },
   {
    "name": "HEDGE-@D0.2",
    "dir": "HEDGE-",
    "target": 0.2,
    "src": "v18",
-   "src_dir": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117"
+   "src_dir": "<drive>/A2R1_CANAL18_2117"
   }
  ],
  "reseed_sd": {

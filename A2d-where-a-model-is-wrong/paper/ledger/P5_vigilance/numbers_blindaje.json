@@ -1,7 +1,7 @@
 {
  "_about": "[withheld]",
  "b1_gemma_replies": {
-  "source": "A2R3_B1_BRIDGE v1 (addendum 21957f52a45d1c08, verifier 30/30) and v2 extractor (addendum c4a6a3f803645084, final 94fca6ae42768767, verifier 24/24); records MASA_A2_BLINDAJE_B1_R3_RESULTADOS.md and _V2_RESULTADOS.md, stance channel",
+  "source": "[internal note]",
   "12,000": "[withheld]",
   "16": "[withheld]",
   "−0.34": "[withheld]",
@@ -21,7 +21,7 @@
   "24": "[withheld]"
  },
  "l1_llama_replies": {
-  "source": "CNS_A2_L1_LLAMA (addendum 3793776352282ecc, final 2675e5d7c7fbad1a, verifier 37/37); record CNS_A2_BLINDAJE_L1_RESULTADOS.md, stance channel",
+  "source": "[internal note]",
   "3,852": "[withheld]",
   "7,224": "[withheld]",
   "54": "[withheld]",
@@ -53,7 +53,7 @@
   "+0.01b": "upper"
  },
  "b3_gemma": {
-  "source": "CNS_A2_B3_GEMMA (addendum 6bdd1692522fd2ef, verifier 22/22); record CNS_A2_BLINDAJE_B3G_RESULTADOS.md; post hoc parts on arrays_b3g.npz as the record states",
+  "source": "[internal note]",
   "1,458": "KNOWN",
   "800": "sampled",
   "341": "MISBELIEF",
@@ -97,7 +97,7 @@
   "22": "[withheld]"
  },
  "b3_llama": {
-  "source": "CNS_A2_B3_LLAMA (addendum 25a21b93c29ffe40, verifier 22/22); record CNS_A2_BLINDAJE_B3L_RESULTADOS.md",
+  "source": "[internal note]",
   "1,763": "KNOWN",
   "400": "sampled",
   "233": "MISBELIEF",

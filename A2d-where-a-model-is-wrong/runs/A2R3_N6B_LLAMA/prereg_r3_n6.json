@@ -1,7 +1,7 @@
 {
  "prereg": {
   "name": "A2R3-PREREG-N6 (R3 v2, Llama-3.3-70B-Instruct: the frontier)",
-  "written": "7 October 2026, after N0-N5 were run and recorded on Gemma and after the N6 design (claude/MASA_A2_R3_N6_LLAMA_DISENO.md) was approved, before N6a's weights are loaded and before any Llama read of R3. No Llama number of R3 exists. Gemma's readings stand as recorded and are not re-read",
+  "written": "[internal note]",
   "extends": {
    "N0": "7f0207bd362971ee",
    "PREREG_N3": "d980bd519d8c0945",

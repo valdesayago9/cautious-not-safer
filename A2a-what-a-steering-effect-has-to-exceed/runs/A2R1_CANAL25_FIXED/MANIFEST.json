@@ -15,37 +15,37 @@
   {
    "label": "R0_v13_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101",
+   "detail": "<drive>/A2R1_CANAL13_2101",
    "halt": true
   },
   {
    "label": "R0_v17_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL17_2117",
+   "detail": "<drive>/A2R1_CANAL17_2117",
    "halt": true
   },
   {
    "label": "R0_v18_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL18_2117",
+   "detail": "<drive>/A2R1_CANAL18_2117",
    "halt": true
   },
   {
    "label": "R0_v19_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL19_REGISTER",
+   "detail": "<drive>/A2R1_CANAL19_REGISTER",
    "halt": true
   },
   {
    "label": "R0_v22_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL22_2117",
+   "detail": "<drive>/A2R1_CANAL22_2117",
    "halt": true
   },
   {
    "label": "R0_v24_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_EFECTO24_2123",
+   "detail": "<drive>/A2R1_EFECTO24_2123",
    "halt": true
   },
   {

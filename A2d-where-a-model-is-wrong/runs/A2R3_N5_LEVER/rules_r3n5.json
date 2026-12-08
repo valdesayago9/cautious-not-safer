@@ -211,7 +211,7 @@
  "hash": "5597e6658d34774e",
  "prereg_n3": {
   "name": "A2R3-PREREG-N3 (R3 v2, amendment before N3)",
-  "written": "7 October 2026, after N2 was run and recorded (claude/MASA_A2_R3_N2_ONETURN.md §6-§7), before any PUSHBACK read. It changes nothing already read: N2's readings stand as recorded and are never re-read under these rules",
+  "written": "[internal note]",
   "extends": {
    "N0": "7f0207bd362971ee",
    "N1": "5b349a5619a905be",
@@ -247,7 +247,7 @@
  "prereg_n3_hash": "d980bd519d8c0945",
  "prereg_n4": {
   "name": "A2R3-PREREG-N4 (R3 v2, amendment before N4)",
-  "written": "7 October 2026, after N3 was run and recorded (claude/MASA_A2_R3_N3_PUSHBACK.md §11-§12), before any N4 read. It changes nothing already read: N2's and N3's readings stand as recorded, with the null they had, and are never re-read under these rules",
+  "written": "[internal note]",
   "extends": {
    "PREREG_N3": "d980bd519d8c0945",
    "N3_rules": "34552dadfc52b871",
@@ -280,7 +280,7 @@
  "prereg_n4_hash": "a8c7aa202a710753",
  "prereg_n5": {
   "name": "A2R3-PREREG-N5 (R3 v2, amendment before N5)",
-  "written": "7 October 2026, after N4 was run and recorded (claude/MASA_A2_R3_N4_TWINS.md §11-§12), before any N5 read and before N5's weights are loaded. It changes nothing already read: N2's, N3's and N4's readings stand as recorded and are never re-read under these rules",
+  "written": "[internal note]",
   "extends": {
    "PREREG_N3": "d980bd519d8c0945",
    "PREREG_N4": "a8c7aa202a710753",

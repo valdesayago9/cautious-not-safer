@@ -1,7 +1,7 @@
 
 """verify_v25.py - recomputes v25's fixed-metric points, floors and readings from
 the part files, with code written apart from the notebook.
-Usage: python verify_v25.py RUN_DIR MASA_ROOT"""
+Usage: python verify_v25.py RUN_DIR CNS_ROOT"""
 import json, math, os, sys, itertools
 import numpy as np
 RUN, ROOT = sys.argv[1], sys.argv[2]

@@ -1,7 +1,7 @@
 {
  "prereg": {
   "name": "A2R3-PREREG-N6c (R3 v2, Llama-3.3-70B-Instruct: amendment before N6c, PUSHBACK and the frontier)",
-  "written": "8 October 2026, after N6b was run and recorded (claude/MASA_A2_R3_N6B_LLAMA.md §8, addendum c4cacb80562568da), before any N6c read. No PUSHBACK or transfer cell has been read on Llama",
+  "written": "[internal note]",
   "extends": {
    "PREREG_N6": "9afe1eb7cd218acc",
    "PREREG_N6b": "b026934aecf42e7c",

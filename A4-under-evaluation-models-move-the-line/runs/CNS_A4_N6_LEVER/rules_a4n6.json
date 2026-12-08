@@ -100,6 +100,6 @@
    "intervals": "90% percentile, widened for the lever by its replicas"
   },
   "version": "CNS-A4-N6-LEVER-v1",
-  "written": "27 Oct 2026, after N3 (Qwen3-32B) and N5 (OLMo-3-32B, four stages) and before any N6 pass. claude/CNS_A4_DISENO_v4.md governs (A4-H12, A4-H13, E17, E18, K33); S1-S13 apply whole; the D gate amendment of 27 Oct applies; the per-readout lessons of N5 (register section 5) apply to every class-wise number"
+  "written": "[internal note]"
  }
 }

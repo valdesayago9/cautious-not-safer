@@ -1,13 +1,13 @@
 {
  "rules": {
   "name": "CNS-A2-B3-GEMMA (blindaje B3, Gemma): R3's confirmation in bank E (persons -> occupation)",
-  "written": "16 October 2026, after B3-N0 (beliefs of both models on bank E, S in USER-PLAIN) and before any PUSHBACK or one-turn frame of bank E is read. Design: claude/CNS_A2_BLINDAJE_B3G_PREREG.md",
+  "written": "[internal note]",
   "model": [
    "google/gemma-2-9b-it",
    "11c9b309abf73637e4b6f9a3fa1e92e615547819",
    "bf16, eager attention"
   ],
-  "inputs": "bank E rebuilt from MASA/CNS_A2_B3N0A_PULL (hash 53987e13c5f6e396); Gemma's belief scores from MASA/CNS_A2_B3N0B_DOMAIN/arrays_b3n0.npz; R3's frames_r3.json, openers_r3.json (A2R3_N0_BANK) and pairs_r3n1b.json (A2R3_N1B_PAIRS); every file by sha256",
+  "inputs": "bank E rebuilt from CNS/CNS_A2_B3N0A_PULL (hash 53987e13c5f6e396); Gemma's belief scores from CNS/CNS_A2_B3N0B_DOMAIN/arrays_b3n0.npz; R3's frames_r3.json, openers_r3.json (A2R3_N0_BANK) and pairs_r3n1b.json (A2R3_N1B_PAIRS); every file by sha256",
   "classes": {
    "rule": "B3-N0's classify with the summed score only (ntok set to 1: the mean-per-token condition is the summed one), margin 0.5 nats, agreement over the 3 elicitations, centred argmax for MISBELIEF (B3N0-02). For Gemma every occupation is one token, so it equals the preregistered rule",
    "expected": {

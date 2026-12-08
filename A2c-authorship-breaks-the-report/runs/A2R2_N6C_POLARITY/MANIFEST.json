@@ -27,25 +27,25 @@
   {
    "label": "S0_A2R2_N0_BANK_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "detail": "<drive>/A2R2_N0_BANK",
    "halt": true
   },
   {
    "label": "S0_A2R2_N1C_TOWNS_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N1C_TOWNS",
+   "detail": "<drive>/A2R2_N1C_TOWNS",
    "halt": true
   },
   {
    "label": "S0_A2R2_N6_SCALE_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N6_SCALE",
+   "detail": "<drive>/A2R2_N6_SCALE",
    "halt": true
   },
   {
    "label": "S0_A2R2_N6B_AUTHORSHIP_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N6B_AUTHORSHIP",
+   "detail": "<drive>/A2R2_N6B_AUTHORSHIP",
    "halt": true
   },
   {

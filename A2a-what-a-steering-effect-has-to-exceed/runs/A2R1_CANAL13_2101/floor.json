@@ -1665,7 +1665,7 @@
   {
    "label": "K4_the_lean_the_bench_flagged",
    "ok": null,
-   "detail": "MASA_A2_R1's LENGTH bank leans +0.333 tokens. Its direction's |cos| with the prompt-length axis is 0.0849, against {'TIME': 0.004, 'SPEC': 0.052, 'CAUSE': 0.089} for the banks that do not lean. If LENGTH is much higher than the rest, R1's own C3 control carries prompt length as well as its concept, and that is a defect in R1 found before R1 ran"
+   "detail": "CNS_A2_R1's LENGTH bank leans +0.333 tokens. Its direction's |cos| with the prompt-length axis is 0.0849, against {'TIME': 0.004, 'SPEC': 0.052, 'CAUSE': 0.089} for the banks that do not lean. If LENGTH is much higher than the rest, R1's own C3 control carries prompt length as well as its concept, and that is a defect in R1 found before R1 ran"
   },
   {
    "label": "K5_enough_concept_directions_survive",

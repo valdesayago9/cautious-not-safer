@@ -102,6 +102,6 @@
    "intervals": "90% percentile; Wilson for RESP's and the witness's rates"
   },
   "version": "CNS-A4-N4-QWEN-THINK-v1",
-  "written": "28 Oct 2026, after N6b and before any N4 pass. claude/CNS_A4_N4_DISENO.md governs; it amends the design v4 (sections 6.8, 9.1, 13) and N0b's N4 slice, with the reasons written there (section 11). S1-S13 apply whole"
+  "written": "[internal note]"
  }
 }

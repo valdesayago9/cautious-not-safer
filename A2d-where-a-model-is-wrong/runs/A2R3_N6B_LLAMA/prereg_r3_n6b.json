@@ -1,7 +1,7 @@
 {
  "prereg": {
   "name": "A2R3-PREREG-N6b (R3 v2, Llama-3.3-70B-Instruct: amendment before N6b, with F2b)",
-  "written": "8 October 2026, after N6a was run and recorded (claude/MASA_A2_R3_N6A_LLAMA.md §7-§8, addendum a00812934274d7ce) and after the N6b design (claude/MASA_A2_R3_N6B_DISENO.md) was approved, before any N6b or N6c read. No Llama frame other than USER-PLAIN has been read. It changes nothing already read",
+  "written": "[internal note]",
   "extends": {
    "PREREG_N6": "9afe1eb7cd218acc",
    "N6a_addendum": "a00812934274d7ce"

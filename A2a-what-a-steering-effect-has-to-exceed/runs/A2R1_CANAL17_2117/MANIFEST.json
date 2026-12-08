@@ -63,7 +63,7 @@
   {
    "label": "R0_the_bench_files_are_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL16_BENCH",
+   "detail": "<drive>/A2R1_CANAL16_BENCH",
    "halt": true
   },
   {
@@ -87,7 +87,7 @@
   {
    "label": "A0b_v13_s_model_access_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13_2101/model_access.json",
+   "detail": "<drive>/A2R1_CANAL13_2101/model_access.json",
    "halt": true
   },
   {

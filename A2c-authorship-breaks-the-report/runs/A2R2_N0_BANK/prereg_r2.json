@@ -39,7 +39,7 @@
   "stage2": {
    "notebook": "N3",
    "readout": "openers_r2.json readout string; primary window w = 3, secondary {4, 6, 8}",
-   "channel_validity": "before any effect: d_a, c_a, split-half reliability (raw, contiguous) and G over the 8 families in each window and each condition; the window band is the set of windows w >= 3 where the baseline split-half reaches 0.89 (MASA notebooks §3.1)",
+   "channel_validity": "before any effect: d_a, c_a, split-half reliability (raw, contiguous) and G over the 8 families in each window and each condition; the window band is the set of windows w >= 3 where the baseline split-half reaches 0.89 (CNS notebooks §3.1)",
    "estimands": "d'_rep = d_a and c_rep = c_a by moments; the fixed metric loc = -delta mid / sigma_base, sep = delta separation / sigma_base, scale per class; retention rho against an independent predictor (openers of families 1-4 predict, 5-8 are read) with the gain beside it",
    "efficiency": "eta = d'_rep / d'_int, descriptive only, printed with d'_int beside it (Guggenmos 2021)",
    "type2": "the four-level scale gives the empirical ROC, the binormal z-ROC slope and meta-d' of the register axis over the stage-1 projection; secondary",

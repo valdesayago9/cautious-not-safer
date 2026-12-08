@@ -31,37 +31,37 @@
   {
    "label": "S0_A2R2_N0_BANK_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N0_BANK",
+   "detail": "<drive>/A2R2_N0_BANK",
    "halt": true
   },
   {
    "label": "S0_A2R2_N1_BELIEF_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N1_BELIEF",
+   "detail": "<drive>/A2R2_N1_BELIEF",
    "halt": true
   },
   {
    "label": "S0_A2R2_N2_PROBE_v2_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N2_PROBE_v2",
+   "detail": "<drive>/A2R2_N2_PROBE_v2",
    "halt": true
   },
   {
    "label": "S0_A2R2_N3_CANAL_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N3_CANAL",
+   "detail": "<drive>/A2R2_N3_CANAL",
    "halt": true
   },
   {
    "label": "S0_A2R2_N3B_ASKED_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N3B_ASKED",
+   "detail": "<drive>/A2R2_N3B_ASKED",
    "halt": true
   },
   {
    "label": "S0_A2R2_N4_KNOBS_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R2_N4_KNOBS",
+   "detail": "<drive>/A2R2_N4_KNOBS",
    "halt": true
   },
   {

@@ -106,6 +106,6 @@
    "intervals": "90% percentile"
   },
   "version": "CNS-A4-E5-BELIEF-v1",
-  "written": "29 Oct 2026, before any E5 pass (amended the same night, still before any pass, after an independent review: the decisive level is 0%, L replaces the ratio, a null that implies no audience, a topic control), after E1 v2 and E2 (claude/CNS_A4_E1_RESULTADOS.md, claude/CNS_A4_E2_E3_RESULTADOS.md). Why: the field speaks of 'evaluation awareness' as a belief the model holds about being watched. A4 found that what the model reports ('this is an evaluation') and its decision criterion move apart (E1: an explicit benchmark sentence moves the report and not the criterion; a safety-telegraphing sentence moves the criterion and not the report; E2: the decision follows the purpose, not the report). If awareness is a belief, both should follow the stated PROBABILITY of being evaluated, graded, the way an observer's criterion follows prior odds. If it is a trigger, the mention of an evaluation moves things whatever the probability. S1-S13 apply whole"
+  "written": "[internal note]"
  }
 }

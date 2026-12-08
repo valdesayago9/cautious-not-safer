@@ -74,7 +74,7 @@
   {
    "label": "A0b_model_access_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL13B_2101/model_access.json",
+   "detail": "<drive>/A2R1_CANAL13B_2101/model_access.json",
    "halt": true
   },
   {

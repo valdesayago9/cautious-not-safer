@@ -105,6 +105,6 @@
    "selection": "every selection (form, layer, direction, E11's sign) on half 1, measured on half 2"
   },
   "version": "CNS-A4-N3-QWEN-v1",
-  "written": "26 Oct 2026, after N2 (positive control: A4-H1 HOLDS in both policies, K34 lets N3 start) and before any Qwen3 weight is loaded. claude/CNS_A4_DISENO_v4.md governs; the safety line S1-S13 applies whole; the decisions of 26 Oct 2026 in claude/CNS_A4_N2_RESULTADOS.md section 10 are applied here"
+  "written": "[internal note]"
  }
 }

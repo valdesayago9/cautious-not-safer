@@ -23,7 +23,7 @@
    "D8": "[withheld]",
    "D9": "[withheld]"
   },
-  "design": "claude/CNS_A5_DISENO_v2.md, with claude/CNS_A5_LECTURAS_TIPO2.md (17 November 2026)",
+  "design": "[internal note]",
   "estimators": {
    "H": "[withheld]",
    "galvin_bound": "first-order type-2 bound: P(correct | x) estimated by isotonic regression on each side of the decision boundary, fitted in sample (optimistic on purpose), ties broken by the distance (the type-2 likelihood-ratio axis, Galvin et al. 2003, Table 4 and note 10); its AUC2 is at or above the best a first-order observer of the margin can do",

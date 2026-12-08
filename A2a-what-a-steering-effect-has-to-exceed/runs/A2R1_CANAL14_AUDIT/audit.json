@@ -283,7 +283,7 @@
   {
    "label": "S0_the_v7_run_directory_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101",
+   "detail": "<drive>/A2R1_CANAL7_2101",
    "halt": true
   },
   {
@@ -361,7 +361,7 @@
   {
    "label": "S1_items_json_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/items.json",
+   "detail": "<drive>/A2R1_CANAL7_2101/items.json",
    "halt": true
   },
   {
@@ -379,7 +379,7 @@
   {
    "label": "S4_part_blate_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_blate.json",
+   "detail": "<drive>/A2R1_CANAL7_2101/part_blate.json",
    "halt": true
   },
   {
@@ -409,7 +409,7 @@
   {
    "label": "S4_part_blong_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_blong.json",
+   "detail": "<drive>/A2R1_CANAL7_2101/part_blong.json",
    "halt": true
   },
   {
@@ -439,7 +439,7 @@
   {
    "label": "S4_part_banchor_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_banchor.json",
+   "detail": "<drive>/A2R1_CANAL7_2101/part_banchor.json",
    "halt": true
   },
   {
@@ -469,7 +469,7 @@
   {
    "label": "S4_part_boffdiag_is_there",
    "ok": true,
-   "detail": "/content/drive/MyDrive/MASA/A2R1_CANAL7_2101/part_boffdiag.json",
+   "detail": "<drive>/A2R1_CANAL7_2101/part_boffdiag.json",
    "halt": true
   },
   {
