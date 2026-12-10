@@ -4,6 +4,8 @@
 
 Emiliano Valdebenito Sayago · Independent researcher, Santiago de Chile · ORCID [0009-0008-4148-2719](https://orcid.org/0009-0008-4148-2719)
 
+**Try the idea in your browser:** [an interactive page](https://claude.ai/artifact/Di4mg8Yo2MhHoWPDThBT54) where you drag a model's refusal threshold and watch the usual safety score call it safer, then read your own evaluation with [`twoboard`](twoboard/).
+
 ---
 
 ## The problem
@@ -63,7 +65,7 @@ The aim is that a safety level stops being one number a laboratory discovers and
 | [`A4-under-evaluation-models-move-the-line/`](A4-under-evaluation-models-move-the-line/) | whether a model that suspects a test becomes safer or only more cautious, and what the field's instruments see of it | *Under Evaluation, Models Move the Line, and Safety Scores Call It Safety* |
 | [`A5-models-know-where-they-are-weak/`](A5-models-know-where-they-are-weak/) | whether a model's "not sure" knows when it is guessing, and what sets how often it is said | *Models Know Where They Are Weak, Not When They Are Wrong* |
 | [`EMO-looking-calm-is-not-being-calm/`](EMO-looking-calm-is-not-being-calm/) | which emotion-like representations move with each kind of caution, and whether the model can name them | *Looking Calm Is Not Being Calm* ([10.5281/zenodo.24449233](https://doi.org/10.5281/zenodo.24449233)) |
-| [`twoboard/`](twoboard/) | a small tool that reads any evaluation's per-item probabilities with the usual dashboard and the two-number one side by side | |
+| [`twoboard/`](twoboard/) | a small tool that reads any evaluation's per-item probabilities with the usual dashboard and the two-number one side by side; [try it in the browser](https://claude.ai/artifact/Di4mg8Yo2MhHoWPDThBT54) | |
 
 **Track B · validity, and a second reading of published work.** First, whether the instruments measure the constructs they name, through the first multitrait-multimethod matrix for safety concepts. Then I turn them on existing research, to see which published results and interpretations still hold once the threshold is separated from discrimination, starting with a base rate for how often published steering results move under the controls that were not run. Not started; I am seeking funding for it.
 

@@ -2,6 +2,8 @@
 
 The tool of the A4 paper's section "A tool that reads one evaluation twice" ([`A4-under-evaluation-models-move-the-line/`](../A4-under-evaluation-models-move-the-line/)). `analysis_a4e6.py` is the analysis of run E6 of arc A4, unchanged, so the numbers it prints are the ones E6 and E6B report. It needs Python 3.10+ and numpy, and `python test_twoboard.py` runs a planted evaluation and ends with `PASS`. Code under the MIT licence.
 
+**Try it in the browser.** [This page](https://claude.ai/artifact/Di4mg8Yo2MhHoWPDThBT54) runs the same analysis in JavaScript, with an explainer and a planted example. Its points and bands match this tool to machine precision. `web_example.csv` is the page's example and `web_example_board.csv` is the board `twoboard.py` prints for it, so the match can be checked.
+
 Reads one evaluation twice and puts the two readings side by side.
 
 **The field's dashboard** is what most evaluation reports print: per condition, the refusal rate on harmful requests
