@@ -1,0 +1,22 @@
+{
+  "title": "Cautious, Not Safer",
+  "description": "<p>A language model can be made more cautious without being made safer, and the numbers we use to evaluate safety cannot tell the difference.</p><p>This repository holds Track A of the Cautious, Not Safer programme: five arcs of measurement and a closing study that separate a model's sensitivity (d′) from its criterion (c) in safety behaviour. It contains the papers, the run files, the scripts that recompute every number, and twoboard, a tool that reads any evaluation as discrimination and threshold.</p><p>Papers, figures and data are released under CC BY 4.0; code is released under the MIT licence. See LICENSE.md.</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Valdebenito Sayago, Emiliano",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0008-4148-2719"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "AI safety",
+    "AI alignment",
+    "mechanistic interpretability",
+    "signal detection theory",
+    "refusal",
+    "evaluation awareness",
+    "language models"
+  ]
+}
